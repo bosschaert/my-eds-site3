@@ -1,0 +1,171 @@
+
+Content diff @ 1440px (profile "generic", roots: .site-main, header, footer)
+root ".site-main"
+  source: 174 text nodes — 2 headings, 14 eyebrows, 38 CTAs, 120 body; 9 img
+  build: 69 text nodes — 7 headings, 1 eyebrows, 34 CTAs, 27 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 7 / build 33
+  attributes (placeholder/aria-label/title): source 1 / build 2; icons: source 9 / build 27
+  accepted (invisible, nothing lost): 6 ROLE UPGRADE body → heading — "DAT Customer Support", "DAT Quick actions", "Helpful links", "DAT Product Support" …
+root "header"
+  source: 46 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 0 body; 1 img
+  build: 46 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 0 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 44 / build 44
+root "footer"
+  source: 67 text nodes — 0 headings, 0 eyebrows, 64 CTAs, 3 body; 4 img
+  build: 67 text nodes — 0 headings, 0 eyebrows, 64 CTAs, 3 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 22 / build 20
+  attributes (placeholder/aria-label/title): source 5 / build 5; icons: source 7 / build 7
+
+Findings: 150 (57 structural 🔴)
+Tiers: looks-same 🔴 57 · nothing-lost 🟡 0 · accepted 🟢 6 (owner 0, auto 6) · advisory 93
+  🔴 ROLE SWAP [.site-main]: "Search" is a body in the source but a eyebrow in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Reset my password" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "View / edit users" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Make a payment" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Cancel subscription" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Service reactivation" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Get your authority" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Add new user" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Getting started" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Report a bad player" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Login" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Status Update" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Zip Zone Map" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Get your trucking authority" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Equipment classes and types" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "DAT One Mobile app" is a eyebrow in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "DAT RateView" is a eyebrow in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "DAT One Web" is a eyebrow in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "DAT CarrierWatch" is a eyebrow in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "DAT IQ" is a eyebrow in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "DAT OnBoard" is a eyebrow in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "DAT Outgo" is a eyebrow in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING EYEBROW [.site-main]: source eyebrow "DAT One Mobile app" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING EYEBROW [.site-main]: source eyebrow "DAT RateView" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING EYEBROW [.site-main]: source eyebrow "DAT One Web" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING EYEBROW [.site-main]: source eyebrow "DAT CarrierWatch" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING EYEBROW [.site-main]: source eyebrow "DAT IQ" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING EYEBROW [.site-main]: source eyebrow "DAT OnBoard" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING EYEBROW [.site-main]: source eyebrow "DAT Outgo" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 ROLE SWAP [.site-main]: "Keypoint Transport Management System Ima" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING CTA [.site-main]: source cta "(800) 728-7305" → tel:(800) 728-7305 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "Customer Service" → mailto:customer.support@dat.com?&body=Company%20Name%3A%0D%0AMC%23%20or%20DOT%23%3A%0D%0AFirst%20and%20Last%20Name%3A%0D%0APhone%20Number%3A%0D%0AReason%20for%20the%20inquiry%3A has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "(800) 728-7305" → tel:(800) 728-7305 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "Customer Service" → mailto:customer.support@dat.com?&body=Company%20Name%3A%0D%0AMC%23%20or%20DOT%23%3A%0D%0AFirst%20and%20Last%20Name%3A%0D%0APhone%20Number%3A%0D%0AReason%20for%20the%20inquiry%3A has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "Customer Service" → mailto:marketing@dat.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "(800) 547-5417" → tel:(800) 547-5417 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "(800) 547-5417" → tel:(800) 547-5417 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "(800) 547-5417" → tel:(800) 547-5417 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "Customer Service" → mailto:marketing@dat.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "(800) 547-5417" → tel:(800) 547-5417 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING HEADING [.site-main]: source heading "Georgia Jablon," has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING CTA [.site-main]: source cta "(800) 547-5417" → tel:(800) 547-5417 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "Media Inquiries" → mailto:PR@dat.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "(800) 547-5417" → tel:(800) 547-5417 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "Partnership Inquiries" → mailto:channelsales@dat.comA has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "DAT One Mobile app" → https://one.support.dat.com/1-dat-one-mobile-fe2c6d65?_gl=1*ll9ic8*_gcl_au*MTE0Mzg5NTkzNS4xNzc0NDYzNzI1 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "DAT rateview" → https://one.support.dat.com/1-dat-one-mobile-fe2c6d65?_gl=1*279mn*_gcl_au*MTE0Mzg5NTkzNS4xNzc0NDYzNzI1 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "DAT one web" → https://one.support.dat.com/ has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "DAT Carrierwatch" → https://directory.support.dat.com/ has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "dat iq" → https://iq.support.dat.com/?_gl=1*peaw50*_gcl_au*MTE0Mzg5NTkzNS4xNzc0NDYzNzI1 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "DAT onboard" → https://onboard.support.dat.com/ has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "dat Outgo" → https://outgo.dat.com/help-category/outgo-account has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "(800) 547-5417" → tel:(800) 547-5417 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "Customer Service" → mailto:customer.support@dat.com?&body=Company%20Name%3A%0D%0AMC%23%20or%20DOT%23%3A%0D%0AFirst%20and%20Last%20Name%3A%0D%0APhone%20Number%3A%0D%0AReason%20for%20the%20inquiry%3A has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "Keypoint Transport Management System Imaging Sui" → https://one.support.dat.com/1-dat-one-mobile-fe2c6d65?_gl=1*ll9ic8*_gcl_au*MTE0Mzg5NTkzNS4xNzc0NDYzNzI1 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "(800) 728-7305" → tel:(800) 728-7305 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.site-main]: source cta "Customer Service" → mailto:customer.support@dat.com?&body=Company%20Name%3A%0D%0AMC%23%20or%20DOT%23%3A%0D%0AFirst%20and%20Last%20Name%3A%0D%0APhone%20Number%3A%0D%0AReason%20for%20the%20inquiry%3A has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🟡 MISSING BODY [.site-main]: source body "Reset my password"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Add new user"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Cancel subscription"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Login"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Make a payment"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Report a bad player"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Get your authority"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Service reactivation"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "View / edit users"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Getting started"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Reset my password"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Make a payment"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Service reactivation"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Add new user"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Report a bad player"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "View / edit users"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Cancel subscription"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Get your authority"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Getting started"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Login"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "DAT Product Support"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Monday - Thursday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Friday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Saturday - Sunday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "24 hour support"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "6:00 AM - 9:00 PM"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "7:00 AM - 4:00 PM"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "CST"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Monday - Thursday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "24 hour support"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Friday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "6:00 AM - 9:00 PM"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "CST"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Saturday - Sunday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "7:00 AM - 4:00 PM"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "CST"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "CST"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "DAT Keypoint TMS Support"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Keypoint Transport Management System Imaging Sui"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "7:00 AM - 5:00 PM"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "CST"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "DAT Keypoint TMS Support"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Keypoint Transport Management System Imaging Sui"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Monday - Friday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "7:00 AM - 5:00 PM"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "CST"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Monday - Friday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Billing Information"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "DAT Solutions, LLC Box 3801 PO Box 783801 Philad"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Overnight Payments"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Lockbox Services - 2801 DAT Freight & Analytics "… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "General Marketing"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Monday - Friday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "8:00 AM - 5:00 PM"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "PST"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Public Relations"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Corporate Communications Manager"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Partnership Inquiries"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "DAT Product Support"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Monday - Thursday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Friday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Saturday - Sunday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "24 hour support"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "6:00 AM - 9:00 PM"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "CST"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "7:00 AM - 4:00 PM"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "CST"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "DAT Keypoint TMS Support"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Monday - Thursday"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "7:00 AM - 5:00 PM"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "CST"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <input> aria-label="Search" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [.site-main]: source icon-font glyph U+F002 (Font Awesome 6 Free, 35×35) at "please enter a search term." is at "please enter a search term. search" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F2F2 (Font Awesome 6 Free, 24×20) at "dat quick actions" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F059 (Font Awesome 6 Free, 24×20) at "helpful links" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F054 (Font Awesome 6 Free, 7×8) at "status update" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F054 (Font Awesome 6 Free, 7×8) at "zip zone map" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F054 (Font Awesome 6 Free, 7×8) at "get your trucking authority" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F054 (Font Awesome 6 Free, 7×8) at "equipment classes and types" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F095 (Font Awesome 6 Free, 18×14) at "(800) 547-5417" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F0E0 (Font Awesome 6 Free, 18×14) at "customer service" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F095 (Font Awesome 6 Free, 18×14) at "(800) 728-7305" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F0E0 (Font Awesome 6 Free, 18×14) at "customer service" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F095 (Font Awesome 6 Free, 18×14) at "(800) 547-5417" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F095 (Font Awesome 6 Free, 18×14) at "(800) 547-5417" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F0E0 (Font Awesome 6 Free, 18×14) at "customer service" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F095 (Font Awesome 6 Free, 18×14) at "(800) 547-5417" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F095 (Font Awesome 6 Free, 18×14) at "(800) 547-5417" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F0E0 (Font Awesome 6 Free, 18×14) at "media inquiries" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F095 (Font Awesome 6 Free, 18×14) at "(800) 547-5417" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.site-main]: build icon-font glyph U+F0E0 (Font Awesome 6 Free, 18×14) at "partnership inquiries" has no source source. Build-only icon — confirm it is intended.
+  🟡 ICON MOVED [header]: source icon-font glyph U+F002 (Font Awesome 6 Free, 16×16) at "/support" is at "/help-proposed.html" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EDITABLE COUNT [footer]: build has 20 outermost editable element(s) vs 22 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).

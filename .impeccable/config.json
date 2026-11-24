@@ -4,10 +4,28 @@
     "ignoreFiles": [],
     "ignoreValues": [
       {
+        "rule": "design-system-font",
+        "value": "sequel sans book body",
+        "createdAt": "2026-11-18T18:05:40.997Z",
+        "reason": "replica brief: live dat.com renders the disclaimer in 'Sequel Sans Book Body' (computed style, owner-origin woff2)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "sequel-sans-fallback",
+        "createdAt": "2026-11-18T19:52:15.204Z",
+        "reason": "C0 foundation: metric-matched local fallback face for the owner-licensed Sequel Sans (deploy step 4), not a new brand font"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "sequel-sans-book-fallback",
+        "createdAt": "2026-11-18T19:52:15.211Z",
+        "reason": "C0 foundation: metric-matched local fallback face for the owner-licensed Sequel Sans (deploy step 4), not a new brand font"
+      },
+      {
         "rule": "overused-font",
         "value": "arial",
-        "createdAt": "2026-10-09T21:24:07.176Z",
-        "reason": "replica migration: video-player stage reproduces the source site's embedded player chrome (video.js default Arial stack); design changes are out of scope without an inconsistency-register entry"
+        "createdAt": "2026-11-18T21:52:17.158Z",
+        "reason": "replica migration: Arial is the source page's own face (gated prototype stardust/prototypes/newsletter-signup.css, lifted from cloud.comms.dat.com CSS); design kept by mandate"
       }
     ]
   }

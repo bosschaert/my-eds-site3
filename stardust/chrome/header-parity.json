@@ -1,0 +1,151 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-11-19T07:10:43.268Z",
+ "source": "https://www.dat.com/",
+ "build": "https://main--7ccb8694--aemcoder.aem.live/",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 15,
+  "decided": 0
+ },
+ "findings": [
+  {
+   "key": "link-missing@390 link",
+   "width": 390,
+   "path": "link",
+   "id": "link-missing",
+   "severity": "warn",
+   "detail": "top-level link / not in the build header"
+  },
+  {
+   "key": "link-href@390 Toggle navigation [click]",
+   "width": 390,
+   "path": "Toggle navigation",
+   "action": "click",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "2 link(s) point elsewhere: Products: void(0); → /; Solutions: void(0); → /"
+  },
+  {
+   "key": "motion@390 Toggle navigation [click]",
+   "width": 390,
+   "path": "Toggle navigation",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates color; the build does not"
+  },
+  {
+   "key": "link-href@390 Toggle navigation > Products [click]",
+   "width": 390,
+   "path": "Toggle navigation > Products",
+   "action": "click",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "1 link(s) point elsewhere: Services: void(0); → /"
+  },
+  {
+   "key": "link-href@390 Toggle navigation > Solutions [click]",
+   "width": 390,
+   "path": "Toggle navigation > Solutions",
+   "action": "click",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "2 link(s) point elsewhere: Find the solution right for you: /carriers → /shippers; Find the solution right for you: /brokers → /shippers"
+  },
+  {
+   "key": "motion@390 Toggle navigation > search [click]",
+   "width": 390,
+   "path": "Toggle navigation > search",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates color; the build does not"
+  },
+  {
+   "key": "budget-truncated@390 (source)",
+   "width": 390,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "link-missing@1440 link",
+   "width": 1440,
+   "path": "link",
+   "id": "link-missing",
+   "severity": "warn",
+   "detail": "top-level link / not in the build header"
+  },
+  {
+   "key": "link-href@1440 Products [hover]",
+   "width": 1440,
+   "path": "Products",
+   "action": "hover",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "1 link(s) point elsewhere: Services: void(0); → /"
+  },
+  {
+   "key": "state-extra@1440 Products [key]",
+   "width": 1440,
+   "path": "Products",
+   "action": "key",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on key on the build only"
+  },
+  {
+   "key": "link-href@1440 Solutions [hover]",
+   "width": 1440,
+   "path": "Solutions",
+   "action": "hover",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "2 link(s) point elsewhere: Find the solution right for you: /carriers → /shippers; Find the solution right for you: /brokers → /shippers"
+  },
+  {
+   "key": "motion@1440 Solutions [hover]",
+   "width": 1440,
+   "path": "Solutions",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the build animates transform, color; the source does not"
+  },
+  {
+   "key": "state-extra@1440 Solutions [key]",
+   "width": 1440,
+   "path": "Solutions",
+   "action": "key",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on key on the build only"
+  },
+  {
+   "key": "motion@1440 Resources [hover]",
+   "width": 1440,
+   "path": "Resources",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the build animates color; the source does not"
+  },
+  {
+   "key": "state-extra@1440 Resources [key]",
+   "width": 1440,
+   "path": "Resources",
+   "action": "key",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on key on the build only"
+  }
+ ]
+}

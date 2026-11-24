@@ -1,70 +1,119 @@
-<!-- stardust provenance: skill=stardust:dynamics · phase=plan draft · 2026-10-09T18:44:21.775Z · input stardust/.work/dynamics-b2/_dynamics.json (5 pages, 42 findings) · target probe https://main--d9ddbc54--aemcoder.aem.page · reconciled against stardust/migrated -->
+<!-- stardust provenance: skill=stardust:dynamics · phase=plan draft · 2026-11-18T17:48:55.867Z · input stardust/current/_dynamics.json (8 pages, 90 findings) · target probe https://main--7ccb8694--aemcoder.aem.page -->
 # Dynamic features — draft inventory (curate into `stardust/dynamic-features.md`)
 
-One row per detected finding. Merge duplicates, drop noise, keep every axis honest. Columns: disposition = what we do · reproducibility = what it needs · status = where it stands (reference/triage.md).
+One row per detected finding. Merge duplicates, drop noise, keep every axis honest. Columns: disposition = what we do · target = the delivery form (widget where no authored rows remain) · reproducibility = what it needs · status = where it stands (reference/triage.md).
 
-| # | id | class | feature | pages | disposition | reproducibility | status | pattern | decision needed | notes |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | a-cms-app-settings-object-datalayer | A | CMS / app settings object dataLayer | 5/5 | static-snapshot | self | pending | read-settings | — (keys name endpoints, ids, vendors) |  |
-| 2 | a-cms-app-settings-object-utag-data | A | CMS / app settings object utag_data | 5/5 | static-snapshot | self | pending | read-settings | — (keys name endpoints, ids, vendors) |  |
-| 3 | a-unknown-third-party-host-charts3-equitystory-com | A | unknown third-party host charts3.equitystory.com | 2/5 | static-snapshot | needs-human-capture | delivered-by-capture | inspect | inspect the XHR, add a vendor row | output already carries "charts3.equitystory.com" |
-| 4 | a-first-party-api-get-cs-cz-api-dc | A | first-party API GET /cs-cz/api-dc/ | 1/5 (reach 1/99) | data-fed | needs-business-decision | pending | off-origin-data | which tier for the target host; consumer on the migrated pages? | **dead on target (404)** |
-| 5 | a-first-party-api-get-de-country-selector-api-dc | A | first-party API GET /de/country-selector/api-dc/ | 1/5 (reach 1/99) | data-fed | needs-business-decision | pending | off-origin-data | which tier for the target host; consumer on the migrated pages? | **dead on target (404)** |
-| 6 | a-first-party-api-get-de-investoren-aktie-api-dc | A | first-party API GET /de/investoren/aktie/api-dc/ | 1/5 (reach 1/99) | data-fed | needs-business-decision | pending | off-origin-data | which tier for the target host; consumer on the migrated pages? | **dead on target (404)** |
-| 7 | a-first-party-api-get-de-stories-api-dc | A | first-party API GET /de/stories/api-dc/ | 1/5 (reach 1/99) | data-fed | needs-business-decision | pending | off-origin-data | which tier for the target host; consumer on the migrated pages? | **dead on target (404)** |
-| 8 | a-unknown-third-party-host-api-admiralcloud-com | A | unknown third-party host api.admiralcloud.com | 1/5 | static-snapshot | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
-| 9 | a-unknown-third-party-host-analytics-admiralcloud-com | A | unknown third-party host analytics.admiralcloud.com | 1/5 | static-snapshot | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
-| 10 | a-unknown-third-party-host-mediafra-217-admiralcloud-com | A | unknown third-party host mediafra-217.admiralcloud.com | 1/5 | static-snapshot | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
-| 11 | a-first-party-api-get-de-api-dc | A | first-party API GET /de/api-dc/ | 1/5 (reach 1/99) | data-fed | needs-business-decision | pending | off-origin-data | which tier for the target host; consumer on the migrated pages? | **dead on target (404)** |
-| 12 | cr-client-rendered-slot-video-js-vjs-default-skin-vjs-paused | CR | client-rendered slot video-js vjs-default-skin vjs-paused | 1/5 | static-snapshot | self | pending | settled-dom-snapshot | inspect the consumer |  |
-| 13 | cr-client-rendered-slot-vjs-control-bar | CR | client-rendered slot vjs-control-bar | 1/5 | static-snapshot | self | pending | settled-dom-snapshot | inspect the consumer |  |
-| 14 | cr-client-rendered-slot-vjs-progress-control-vjs-control | CR | client-rendered slot vjs-progress-control vjs-control | 1/5 | static-snapshot | self | pending | settled-dom-snapshot | inspect the consumer |  |
-| 15 | cr-client-rendered-slot-vjs-progress-holder-vjs-slider-vjs-s | CR | client-rendered slot vjs-progress-holder vjs-slider vjs-slider-horizontal | 1/5 | static-snapshot | self | pending | settled-dom-snapshot | inspect the consumer |  |
-| 16 | cr-client-rendered-slot-vjs-current-time-vjs-time-control-vj | CR | client-rendered slot vjs-current-time vjs-time-control vjs-control | 1/5 | static-snapshot | self | pending | settled-dom-snapshot | inspect the consumer |  |
-| 17 | cr-client-rendered-slot-vjs-current-time-display | CR | client-rendered slot vjs-current-time-display | 1/5 | static-snapshot | self | pending | settled-dom-snapshot | inspect the consumer |  |
-| 18 | cr-client-rendered-slot-vjs-error-display-vjs-modal-dialog-v | CR | client-rendered slot vjs-error-display vjs-modal-dialog vjs-hidden | 1/5 | static-snapshot | self | delivered-by-capture | settled-dom-snapshot | inspect the consumer | output already carries "This is a modal window." |
-| 19 | cr-client-rendered-slot-vjs-caption-settings-vjs-modal-overl | CR | client-rendered slot vjs-caption-settings vjs-modal-overlay vjs-hidden | 1/5 | static-snapshot | self | pending | settled-dom-snapshot | inspect the consumer |  |
-| 20 | cr-client-rendered-slot-vjs-tracksettings | CR | client-rendered slot vjs-tracksettings | 1/5 | static-snapshot | self | pending | settled-dom-snapshot | inspect the consumer |  |
-| 21 | cr-client-rendered-slot-vjs-tracksettings-colors | CR | client-rendered slot vjs-tracksettings-colors | 1/5 | static-snapshot | self | pending | settled-dom-snapshot | inspect the consumer |  |
-| 22 | cr-client-rendered-slot-vjs-fg-color-vjs-tracksetting | CR | client-rendered slot vjs-fg-color vjs-tracksetting | 1/5 | static-snapshot | self | pending | settled-dom-snapshot | inspect the consumer |  |
-| 23 | cr-client-rendered-slot-vjs-text-opacity-vjs-opacity | CR | client-rendered slot vjs-text-opacity vjs-opacity | 1/5 | static-snapshot | self | pending | settled-dom-snapshot | inspect the consumer |  |
-| 24 | d-first-party-data-file-get-assets-hash-javascript-hyphenopo | D | first-party data file GET /_assets/{hash}/JavaScript/Hyphenopoly/ExcludedWords.json | 5/5 (reach 99/99) | data-fed | self | pending | sheet-sync | none (sync from the source origin) | **dead on target (404)** |
-| 25 | f-form-tx-solr-search-form-pi-results-header-origin-de-meta- | F | form "tx-solr-search-form-pi-results-header" → origin /de/meta/suche/ (1 fields) | 4/5 | rebuild-native | needs-backend | pending | forms | production endpoint; interim capture ships now |  |
-| 26 | f-form-tx-solr-search-form-pi-results-header-origin-cs-cz-me | F | form "tx-solr-search-form-pi-results-header" → origin /cs-cz/meta/content-syndication-search/ (1 fields) | 1/5 | rebuild-native | needs-backend | pending | forms | production endpoint; interim capture ships now |  |
-| 27 | i18n-locale-variants-de-de-en-x-default | I18N | locale variants de-DE,en,x-default | 3/5 | rebuild-native | needs-business-decision | delivered-by-capture | locale-tree | scope of the locale trees | output already carries "https://www.continental.com/en/investors" |
-| 28 | i18n-locale-variants-en-us-cz-cz | I18N | locale variants en-us,cz,cz | 1/5 | rebuild-native | needs-business-decision | pending | locale-tree | scope of the locale trees |  |
-| 29 | i18n-locale-variants-en-us-en-hv-en-en | I18N | locale variants en-us,en,hv,en,en | 1/5 | rebuild-native | needs-business-decision | delivered-by-capture | locale-tree | scope of the locale trees | output already carries "https://www.continental.com/en/" |
-| 30 | l-listing-candidate-c-country-selector-list-mb-6-6-cards | L | listing candidate c-country-selector__list mb-6 (6 cards) | 1/5 | index-backed | needs-business-decision | pending | listing-index-backed | index-driven or editorially curated? |  |
-| 31 | l-listing-candidate-c-heroteaser-fixed-slides-3-cards | L | listing candidate c-heroteaser-fixed__slides (3 cards) | 1/5 | index-backed | needs-business-decision | pending | listing-index-backed | index-driven or editorially curated? |  |
-| 32 | m-modal-trigger-c-cs-stage-overlay-target-outside-dom-at-cap | M | modal trigger c-cs-stage__overlay → target outside DOM at capture | 1/5 | rebuild-native | self | pending | modal-loader | none |  |
-| 33 | t-unknown-third-party-host-d-delivery-consentmanager-net | T | unknown third-party host d.delivery.consentmanager.net | 5/5 | embed-passthrough | needs-business-decision | pending | consent-gated-tags | CMP domain script reuse on the new host |  |
-| 34 | t-unknown-third-party-host-cdn-consentmanager-net | T | unknown third-party host cdn.consentmanager.net | 5/5 | embed-passthrough | needs-business-decision | pending | consent-gated-tags | CMP domain script reuse on the new host |  |
-| 35 | t-tag-manager-google-tag-manager | T | tag manager: Google Tag Manager | 5/5 | embed-passthrough | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
-| 36 | t-third-party-mount-div-data-src-tag-manager-injected-widget | T | third-party mount <div data-src> (tag-manager-injected widget) | 4/5 | embed-passthrough | needs-credential | pending | embed-passthrough | vendor account ids stay the owner's |  |
-| 37 | t-unknown-third-party-host-plugins-flockler-com | T | unknown third-party host plugins.flockler.com | 1/5 | embed-passthrough | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
-| 38 | t-third-party-mount-div-data-article-cluster-focus-image-tag | T | third-party mount <div data-article-cluster-focus-image> (tag-manager-injected widget) | 1/5 | embed-passthrough | needs-credential | pending | embed-passthrough | vendor account ids stay the owner's |  |
-| 39 | t-unknown-third-party-host-player-admiralcloud-com | T | unknown third-party host player.admiralcloud.com | 1/5 | embed-passthrough | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
-| 40 | t-unknown-third-party-host-images-admiralcloud-com | T | unknown third-party host images.admiralcloud.com | 1/5 | embed-passthrough | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
-| 41 | v-iframe-without-src-runtime-injected-embed | V | iframe without src (runtime-injected embed) | 5/5 | embed-passthrough | needs-human-capture | pending | embed-passthrough | resolve the runtime src from a rendered capture |  |
-| 42 | x-commerce-signals-cart-true-prices-0 | X | commerce signals (cart: true, prices: 0) | 5/5 | decided-out | needs-backend | pending | decided-out | auth / commerce on the new host? |  |
+| # | id | class | feature | pages | disposition | target | reproducibility | status | pattern | decision needed | notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | a-cms-app-settings-object-datalayer | A | CMS / app settings object dataLayer | 8/8 | static-snapshot | content | self | pending | read-settings | — (keys name endpoints, ids, vendors) |  |
+| 2 | a-unknown-third-party-host-www-google-com | A | unknown third-party host www.google.com | 7/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 3 | a-unknown-third-party-host-script-crazyegg-com | A | unknown third-party host script.crazyegg.com | 7/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 4 | a-unknown-third-party-host-cdn-segment-com | A | unknown third-party host cdn.segment.com | 7/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 5 | a-unknown-third-party-host-px-ads-linkedin-com | A | unknown third-party host px.ads.linkedin.com | 7/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 6 | a-unknown-third-party-host-c-6sc-co | A | unknown third-party host c.6sc.co | 7/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 7 | a-unknown-third-party-host-ipv6-6sc-co | A | unknown third-party host ipv6.6sc.co | 7/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 8 | a-unknown-third-party-host-epsilon-6sense-com | A | unknown third-party host epsilon.6sense.com | 7/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 9 | a-unknown-third-party-host-dev-visualwebsiteoptimizer-com | A | unknown third-party host dev.visualwebsiteoptimizer.com | 7/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 10 | a-unknown-third-party-host-api-segment-io | A | unknown third-party host api.segment.io | 7/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 11 | a-cms-app-settings-object-wp | A | CMS / app settings object wp | 7/8 | static-snapshot | content | self | pending | read-settings | — (keys name endpoints, ids, vendors) |  |
+| 12 | a-unknown-third-party-host-cta-service-cms2-hubspot-com | A | unknown third-party host cta-service-cms2.hubspot.com | 6/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 13 | a-unknown-third-party-host-js-callrail-com | A | unknown third-party host js.callrail.com | 6/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 14 | a-unknown-third-party-host-t-co | A | unknown third-party host t.co | 6/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 15 | a-unknown-third-party-host-pixel-config-reddit-com | A | unknown third-party host pixel-config.reddit.com | 6/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 16 | a-unknown-third-party-host-alb-reddit-com | A | unknown third-party host alb.reddit.com | 6/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 17 | a-unknown-third-party-host-api-claydar-com | A | unknown third-party host api.claydar.com | 6/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 18 | a-first-party-api-post-wp-admin-admin-ajax-php | A | first-party API POST /wp-admin/admin-ajax.php | 6/8 (reach 23/25) | data-fed | block | needs-business-decision | pending | off-origin-data | which tier for the target host; consumer on the migrated pages? | **dead on target (404)** |
+| 19 | a-unknown-third-party-host-rum-collector-2-pingdom-net | A | unknown third-party host rum-collector-2.pingdom.net | 3/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 20 | a-unknown-third-party-host-sumome-com | A | unknown third-party host sumome.com | 3/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 21 | a-unknown-third-party-host-reddit-com | A | unknown third-party host reddit.com | 2/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 22 | a-unknown-third-party-host-hagen-challenges-cloudflare-com | A | unknown third-party host hagen.challenges.cloudflare.com | 1/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 23 | a-first-party-api-post-blog-wp-admin-admin-ajax-php | A | first-party API POST /blog/wp-admin/admin-ajax.php | 1/8 (reach 1/25) | data-fed | block | needs-business-decision | pending | off-origin-data | which tier for the target host; consumer on the migrated pages? | **dead on target (404)** |
+| 24 | a-unknown-third-party-host-api-shelf-io | A | unknown third-party host api.shelf.io | 1/8 | static-snapshot | — | needs-human-capture | pending | inspect | inspect the XHR, add a vendor row |  |
+| 25 | f-form-backend-hubspot-forms | F | form backend: HubSpot forms | 6/8 | rebuild-native | block | needs-backend | pending | forms | production backend (vendor form id + field mapping) |  |
+| 26 | f-form-backend-salesforce-pardot | F | form backend: Salesforce / Pardot | 6/8 | rebuild-native | block | needs-backend | pending | forms | production backend (vendor form id + field mapping) |  |
+| 27 | f-form-protection-captcha-antibot | F | form protection: captcha / antibot | 1/8 | rebuild-native | block | needs-backend | pending | forms | production backend (vendor form id + field mapping) |  |
+| 28 | f-form-remora-interest-form-no-action-js-wired-8-fields | F | form "remora-interest-form" → no action (JS-wired) (8 fields) | 1/8 | rebuild-native | block | needs-business-decision | pending | forms | production endpoint; interim capture ships now | regulated-pii: never auto-wire; submission blocked until a human configures the secured endpoint |
+| 29 | f-form-less-control-group-in-input-dynamic-28-controls | F | form-less control group in input.dynamic (28 controls) | 1/8 | rebuild-native | widget | needs-backend | pending | forms | production endpoint; interim capture ships now |  |
+| 30 | f-form-email-email-select-segment-origin-newsletter-signup-1 | F | form "email:email+select:segment" → origin /newsletter-signup (12 fields) | 1/8 | rebuild-native | block | needs-backend | pending | forms | production endpoint; interim capture ships now |  |
+| 31 | i18n-locale-variants-iq-us | I18N | locale variants iq,us | 5/8 | rebuild-native | runtime | needs-business-decision | pending | locale-tree | scope of the locale trees |  |
+| 32 | i18n-locale-variants-iq-iq-iq-iq-iq | I18N | locale variants iq,iq,iq,iq,iq | 1/8 | rebuild-native | runtime | needs-business-decision | pending | locale-tree | scope of the locale trees |  |
+| 33 | i18n-locale-variants-iq-us-us | I18N | locale variants iq,us,us | 1/8 | rebuild-native | runtime | needs-business-decision | pending | locale-tree | scope of the locale trees |  |
+| 34 | l-listing-candidate-swiper-wrapper-elementor-slides-12-cards | L | listing candidate swiper-wrapper elementor-slides (12 cards) | 1/8 | index-backed | block | needs-business-decision | pending | listing-index-backed | index-driven or editorially curated? |  |
+| 35 | m-modal-trigger-aria-haspopup-chrome-only-button-content | M | modal trigger aria-haspopup (chrome only) → button:content | 8/8 (reach 78/25) | rebuild-native | runtime | self | pending | chrome-interaction | none (the header contract is the spec) |  |
+| 36 | s-site-search-form | S | site search form → / | 6/8 (reach 5/25) | index-backed | widget | self | pending | search-index-backed | none (corpus = the migrated pages; second corpora stay out) |  |
+| 37 | s-site-search-form-blog | S | site search form → /blog/ | 1/8 (reach 5/25) | index-backed | widget | self | pending | search-index-backed | none (corpus = the migrated pages; second corpora stay out) |  |
+| 38 | s-site-search-form-blog | S | site search form → /blog | 1/8 (reach 5/25) | index-backed | widget | self | pending | search-index-backed | none (corpus = the migrated pages; second corpora stay out) |  |
+| 39 | s-site-search-form-js-submitted | S | site search form → (JS-submitted) | 1/8 (reach 5/25) | index-backed | widget | self | pending | search-index-backed | none (corpus = the migrated pages; second corpora stay out) |  |
+| 40 | t-consent-onetrust | T | consent: OneTrust | 8/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | CMP domain script reuse on the new host |  |
+| 41 | t-tag-manager-google-tag-manager | T | tag manager: Google Tag Manager | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 42 | t-marketing-ad-retargeting-pixel | T | marketing: ad / retargeting pixel | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 43 | t-unknown-third-party-host-j-6sc-co | T | unknown third-party host j.6sc.co | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 44 | t-unknown-third-party-host-cdn01-basis-net | T | unknown third-party host cdn01.basis.net | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 45 | t-analytics-google-analytics-ads | T | analytics: Google Analytics / Ads | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 46 | t-unknown-third-party-host-www-linkedin-com | T | unknown third-party host www.linkedin.com | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 47 | t-unknown-third-party-host-b-6sc-co | T | unknown third-party host b.6sc.co | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 48 | t-unknown-third-party-host-px4-ads-linkedin-com | T | unknown third-party host px4.ads.linkedin.com | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 49 | t-rum-new-relic | T | RUM: New Relic | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 50 | t-unknown-third-party-host-pixel-sync-sitescout-com | T | unknown third-party host pixel-sync.sitescout.com | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 51 | t-unknown-third-party-host-pixel-sitescout-com | T | unknown third-party host pixel.sitescout.com | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 52 | t-unknown-third-party-host-pixel-tapad-com | T | unknown third-party host pixel.tapad.com | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 53 | t-unknown-third-party-host-sync-crwdcntrl-net | T | unknown third-party host sync.crwdcntrl.net | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 54 | t-unknown-third-party-host-loadm-exelator-com | T | unknown third-party host loadm.exelator.com | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 55 | t-unknown-third-party-host-load77-exelator-com | T | unknown third-party host load77.exelator.com | 7/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 56 | t-unknown-third-party-host-rum-static-pingdom-net | T | unknown third-party host rum-static.pingdom.net | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 57 | t-marketing-hubspot-tracking | T | marketing: HubSpot tracking | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 58 | t-unknown-third-party-host-static-ads-twitter-com | T | unknown third-party host static.ads-twitter.com | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 59 | t-unknown-third-party-host-www-redditstatic-com | T | unknown third-party host www.redditstatic.com | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 60 | t-unknown-third-party-host-tracking-g2crowd-com | T | unknown third-party host tracking.g2crowd.com | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 61 | t-unknown-third-party-host-cdn-callrail-com | T | unknown third-party host cdn.callrail.com | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 62 | t-unknown-third-party-host-static-claydar-com | T | unknown third-party host static.claydar.com | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 63 | t-unknown-third-party-host-ws-zoominfo-com | T | unknown third-party host ws.zoominfo.com | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 64 | t-analytics-session-replay | T | analytics: session replay | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 65 | t-unknown-third-party-host-cdn-claydar-com | T | unknown third-party host cdn.claydar.com | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 66 | t-unknown-third-party-host-analytics-twitter-com | T | unknown third-party host analytics.twitter.com | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 67 | t-unknown-third-party-host-tracking-api-g2-com | T | unknown third-party host tracking-api.g2.com | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 68 | t-unknown-third-party-host-www-facebook-com | T | unknown third-party host www.facebook.com | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 69 | t-unknown-third-party-host-track-hubspot-com | T | unknown third-party host track.hubspot.com | 6/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 70 | t-unknown-third-party-host-c-bing-com | T | unknown third-party host c.bing.com | 4/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 71 | t-third-party-mount-div-data-id-tag-manager-injected-widget | T | third-party mount <div data-id> (tag-manager-injected widget) | 4/8 | embed-passthrough | embed | needs-credential | pending | embed-passthrough | vendor account ids stay the owner's |  |
+| 72 | t-unknown-third-party-host-load-sumome-com | T | unknown third-party host load.sumome.com | 3/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 73 | t-unknown-third-party-host-rum-collector-2-pingdom-net | T | unknown third-party host rum-collector-2.pingdom.net | 3/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 74 | t-unknown-third-party-host-cdn-static-outgo-com | T | unknown third-party host cdn-static.outgo.com | 1/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 75 | t-unknown-third-party-host-api-shelf-io | T | unknown third-party host api.shelf.io | 1/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 76 | t-unknown-third-party-host-fei-pro-market-net | T | unknown third-party host fei.pro-market.net | 1/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 77 | t-unknown-third-party-host-us-u-openx-net | T | unknown third-party host us-u.openx.net | 1/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 78 | t-unknown-third-party-host-ce-lijit-com | T | unknown third-party host ce.lijit.com | 1/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 79 | t-unknown-third-party-host-image2-pubmatic-com | T | unknown third-party host image2.pubmatic.com | 1/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 80 | t-third-party-mount-div-data-element-type-tag-manager-inject | T | third-party mount <div data-element_type> (tag-manager-injected widget) | 1/8 | embed-passthrough | embed | needs-credential | pending | embed-passthrough | vendor account ids stay the owner's |  |
+| 81 | t-unknown-third-party-host-b9xrssb9dpwr-statuspage-io | T | unknown third-party host b9xrssb9dpwr.statuspage.io | 1/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 82 | t-unknown-third-party-host-browser-sentry-cdn-com | T | unknown third-party host browser.sentry-cdn.com | 1/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 83 | t-unknown-third-party-host-js-hubspot-com | T | unknown third-party host js.hubspot.com | 1/8 | embed-passthrough | embed | needs-business-decision | pending | consent-gated-tags | which tags run on the new host; property ids |  |
+| 84 | v-iframe-without-src-runtime-injected-embed | V | iframe without src (runtime-injected embed) | 8/8 | embed-passthrough | embed | needs-human-capture | pending | embed-passthrough | resolve the runtime src from a rendered capture |  |
+| 85 | v-video-hosted-player | V | video: hosted player | 1/8 | embed-passthrough | content | self | pending | media-as-url | none (player ids are public) |  |
+| 86 | x-sign-in-account-links | X | sign-in / account links | 7/8 | decided-out | — | needs-backend | pending | decided-out | auth / commerce on the new host? |  |
+| 87 | x-commerce-signals-cart-false-prices-10 | X | commerce signals (cart: false, prices: 10) | 1/8 | decided-out | — | needs-backend | pending | decided-out | auth / commerce on the new host? |  |
+| 88 | chrome-drawer | M | header drawer: Toggle navigation (chrome only) | 1/1 | rebuild-native | runtime | self | pending | chrome-interaction | none (the header contract is the spec) |  |
+| 89 | chrome-menu | M | header menu: Products, Solutions, Resources (chrome only) | 1/1 | rebuild-native | runtime | self | pending | chrome-interaction | none (the header contract is the spec) |  |
+| 90 | chrome-search | S | header search: search (chrome only) | 1/1 | index-backed | widget | self | pending | search-index-backed | none (results from the query index; overlay and typeahead per the contract) |  |
 
 ## Triage
 
-- **Ships autonomously (reproducibility `self`):** 15 row(s) — read-settings, settled-dom-snapshot, sheet-sync, modal-loader.
-- **One owner decision batch:** 22 row(s) — which tier for the target host; consumer on the migrated pages? · inspect the XHR, add a vendor row · production endpoint; interim capture ships now · scope of the locale trees · index-driven or editorially curated? · CMP domain script reuse on the new host.
-- **Already delivered by the capture pipeline:** 4 row(s) — no work.
-- **Host-bound on the target:** 6 of 6 probed API paths — the off-origin data work.
+- **Ships autonomously (reproducibility `self`):** 11 row(s) — read-settings, chrome-interaction, search-index-backed, media-as-url.
+- **One owner decision batch:** 77 row(s) — inspect the XHR, add a vendor row · which tier for the target host; consumer on the migrated pages? · production backend (vendor form id + field mapping) · production endpoint; interim capture ships now · scope of the locale trees · index-driven or editorially curated?.
+- **Already delivered by the capture pipeline:** 0 row(s) — no work.
+- **Host-bound on the target:** 2 of 2 probed API paths — the off-origin data work.
+- **Martech:** OneTrust · 0/2 route(s) enabled by the owner — `stardust/martech-handoff.md`.
 
 ## Phases
 
-- **capture** — 12
-- **detect** — 6
-- **tags** — 6
-- **off-origin data** — 5
+- **tags** — 42
+- **detect** — 22
+- **forms** — 6
+- **interactive** — 4
+- **search** — 4
 - **locale wave** — 3
 - **embeds** — 3
-- **forms** — 2
-- **listings** — 2
-- **data** — 1
-- **interactive** — 1
-- **register** — 1
+- **off-origin data** — 2
+- **register** — 2
+- **listings** — 1
+- **media** — 1

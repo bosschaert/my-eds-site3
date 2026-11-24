@@ -1,0 +1,75 @@
+/* s-qa — quick-actions card (prototype help.css .s-card--qa + .s-qa + .s-qbtn) */
+.s-qa {
+  margin-top: 40px;
+  padding: 24px 0 35px;
+  border: 1px solid #c7cfd6;
+  border-radius: 4px;
+  background: var(--c-white);
+}
+
+.s-qa .s-qa-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+}
+
+.s-qa .s-qa-head :is(h1, h2, h3, h4, h5, h6) {
+  color: #000;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.s-qa .s-qa-icon {
+  flex: none;
+  width: 24px;
+  height: 20px;
+  background-color: #000;
+  mask: url("stopwatch.svg") center / contain no-repeat;
+}
+
+.s-qa .s-qa-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 34px;
+  padding: 0 24px;
+}
+
+.s-qa .s-qa-grid a:any-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--c-blue);
+  color: var(--c-white);
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 12px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+@media (width >= 768px) {
+  .s-qa {
+    padding: 24px 24px 14px;
+    border-bottom: 0;
+    border-radius: 4px 4px 0 0;
+  }
+
+  .s-qa .s-qa-head {
+    padding: 0;
+  }
+
+  .s-qa .s-qa-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 250px);
+    gap: 24px 20px;
+    padding: 0;
+  }
+}

@@ -1,0 +1,63 @@
+/* ==========================================================================
+   DAT replica — page modules for the `static` template
+   (applicant-privacy-policy; siblings legal, api-integration, site-map, blog-category)
+   Two generic modules: .page-title (dark title band) + .legal-text (long text column).
+   Values lifted from www.dat.com: elementor post-16941 kit, hello-elementor reset.css,
+   bootstrap 4.3.1 base, dat/style.css. Mobile-first; 768 / 1025 = elementor splits.
+   ========================================================================== */
+
+.site-main { display: block; }
+
+/* ---- page-title: dark band, min-height 130, heading vertically centred ---- */
+.page-title { background: var(--c-ink-2); }
+.page-title__inner {
+  display: flex; align-items: center; min-height: 130px;
+  max-width: 1140px; margin: 0 auto; padding: 0 10px 0 35px; /* column 10 + widget 25 (<=1024) */
+}
+.page-title__heading {
+  width: 100%;
+  font-family: var(--font-sans); font-weight: 600; font-size: 22px; line-height: 28px;
+  color: var(--c-white);
+}
+
+/* ---- legal-text: spacer 50/10 (+ column padding) above, 50 below ---- */
+.legal-text { padding: 30px 20px 70px; }  /* spacer 10|50 + 2x10 column; section 0 20 */
+.legal-text__body {
+  max-width: 1140px; margin: 0 auto; padding: 10px;
+  font-family: var(--font-sans); font-size: 16px; line-height: 22px; color: var(--c-gray-450);
+}
+.legal-text strong, .legal-text b { font-weight: bolder; } /* bootstrap; resolves to 700 */
+.legal-text a { color: var(--c-blue-link); }
+.legal-text ol, .legal-text ul { margin: 0 0 16px; padding-left: 40px; }
+.legal-text ul { list-style: disc; }
+.legal-text ol ol, .legal-text ol ul, .legal-text ul ol, .legal-text ul ul { margin-bottom: 0; }
+.legal-text ol ul, .legal-text ul ul { list-style: circle; }
+.legal-text ol ol ul, .legal-text ol ul ul, .legal-text ul ol ul, .legal-text ul ul ul { list-style: square; }
+
+/* tables (hello-elementor reset); margin carried by the wrapper so it still collapses in the scroll box */
+.legal-text__table { margin-block-end: 15px; }
+.legal-text table {
+  width: 700px; margin: 0; /* authored inline width on live */
+  border-collapse: collapse; border-spacing: 0; background: transparent; font-size: .9em;
+}
+.legal-text td, .legal-text th {
+  padding: 15px; border: 1px solid hsla(0, 0%, 50%, .502); line-height: 1.5; vertical-align: top;
+}
+.legal-text tbody > tr:nth-child(odd) > td { background-color: hsla(0, 0%, 50%, .071); }
+.legal-text tbody tr:hover > td { background-color: hsla(0, 0%, 50%, .102); }
+
+/* live (dat/style.css @<=768): td/th nowrap on a dark ground. Kept as captured; the
+   tables overflow the page there, so each sits in its own scroll box (register R-03). */
+@media (max-width: 768px) {
+  .legal-text__table { overflow-x: auto; scrollbar-width: none; } /* touch scroll; no 15px bar */
+  .legal-text td, .legal-text th { white-space: nowrap; background-color: var(--c-ink-2) !important; }
+}
+
+@media (min-width: 768px) {
+  .page-title__heading { font-size: 46px; line-height: 52px; }
+  .legal-text { padding: 70px 23px 70px; }
+}
+@media (min-width: 1025px) {
+  .page-title__inner { padding: 0 10px; }
+  .legal-text { padding: 70px 0 70px; }
+}

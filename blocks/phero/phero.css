@@ -1,0 +1,124 @@
+/* phero — photo hero (prototype .phero) */
+.phero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 360px;
+  overflow: hidden;
+}
+
+.phero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: #000000b3;
+  opacity: 0.5;
+}
+
+.phero .phero-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.phero .phero-media :is(.phero-desk, .phero-mob),
+.phero .phero-media :is(p, picture) {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.phero .phero-media img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.phero .phero-media .phero-desk {
+  display: none;
+}
+
+.phero .phero-media.single .phero-desk {
+  display: block;
+}
+
+.phero .phero-inner,
+.phero .phero-down {
+  position: relative;
+  z-index: 2;
+}
+
+.phero .phero-inner {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+.phero .phero-copy {
+  width: 100%;
+  padding: 10px;
+}
+
+.phero .phero-title :is(h1, h2, h3) {
+  margin: 0;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.phero .phero-text {
+  margin-top: 20px;
+  color: #fff;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.phero .phero-text p {
+  margin: 0;
+}
+
+.phero .phero-down {
+  display: block;
+  width: 40px;
+  height: 40px;
+  margin: 10px auto 21px;
+  background: url("/img/dat/Frame-23-resized.png") center / 40px 40px no-repeat;
+}
+
+@media (width >= 768px) {
+  .phero {
+    min-height: 460px;
+  }
+
+  .phero .phero-media .phero-desk {
+    display: block;
+  }
+
+  .phero .phero-media .phero-mob {
+    display: none;
+  }
+
+  .phero .phero-inner {
+    padding: 0;
+  }
+
+  .phero .phero-copy {
+    width: 55.789%;
+  }
+
+  .phero .phero-title :is(h1, h2, h3) {
+    font-size: 75px;
+    line-height: 75px;
+  }
+
+  .phero .phero-text {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}

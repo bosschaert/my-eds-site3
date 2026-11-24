@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.dat.com/
+  build: http://localhost:8791/index-proposed.html
+
+■ header: ✓ parity — 6 paired of 6/6 texts, 1/1 icons
+
+■ footer: 3 delta(s) — 37 paired of 37/37 texts, 7/7 icons
+  OFFSET       the region and its 37 paired text(s) sit Δy +43px from live as one block — content identical; the page above is a different height (fix that, or a live feed rendered another length)
+  ICON         "X"  icon #0 near "X": Δw +2px (8→10)
+  ICON         icon #1: Δw +5px (161→166); Δh +2px (60→62)
+  ICON         icon #2: Δw +5px (161→166); Δh +2px (60→62)
+
+✗ 3 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

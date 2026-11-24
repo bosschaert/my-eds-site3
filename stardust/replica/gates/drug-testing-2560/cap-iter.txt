@@ -1,0 +1,18 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.dat.com/drug-testing
+  modules  8 sections: capped 1450 ×3, 1140 ×2, 622 ×1, 264 ×1 · full-bleed ×1
+  contentMaxWidth fluid · shellMaxWidth fluid · root body.wp-singular.page-template-default > main.site-main.page
+build  http://localhost:8791/drug-testing-proposed.html
+  modules  8 sections: capped 1450 ×3, 1140 ×2, 622 ×1, 264 ×1, 240 ×1 · full-bleed ×0
+  contentMaxWidth fluid · shellMaxWidth fluid · root body.page-program > main.site-main
+rows
+  ✓ content cap: fluid on both sides — no wrapper, no shared module cap
+  ✓ module 1/8: 1140px = 1140px
+  ✗ module 2/8: live full-bleed (#scroll-to-first-section) → build 240px (#scroll-to-first-section > div.p-stickycta__inner > a.btn.btn--sm)
+  ✓ module 3/8: 1450px = 1450px
+  ✓ module 4/8: 1450px = 1450px
+  ✓ module 5/8: 622px = 622px
+  ✓ module 6/8: 1450px = 1450px
+  ✓ module 7/8: 1140px = 1120px
+  ✓ module 8/8: 264px = 264px
+cap-probe: FAIL at 2560 — 1 of 9 rows failed (evidence stardust/replica/gates/drug-testing-2560/cap-iter.json)

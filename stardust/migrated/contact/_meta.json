@@ -1,0 +1,443 @@
+{
+  "slug": "contact",
+  "type": "support",
+  "renderBranch": "A'",
+  "template": "help",
+  "modules": [
+    "s-search",
+    "s-qa",
+    "s-links",
+    "s-contact",
+    "s-numbers"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "s-page"
+  ],
+  "canonShas": {
+    "header": "646951cdd174",
+    "footer": "fe0b42f7e16a",
+    "css": "0f0d161148bf"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "duplicate-of",
+      "of": "help",
+      "source": "https://www.dat.com/contact redirects to /support",
+      "note": "near-clone of the help archetype rendered from its own capture"
+    }
+  ],
+  "metadata": {
+    "title": "Customer Support - DAT",
+    "description": "The DAT load board is trucking's super-database for freight and truckload capacity.",
+    "canonical": null,
+    "lang": "en-US"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Customer Support - DAT",
+    "description": "The DAT load board is trucking's super-database for freight and truckload capacity.",
+    "url": "https://www.dat.com/contact"
+  },
+  "migratedAt": "2026-11-18T22:04:55Z",
+  "designMdSha": "bafa170116ce",
+  "designJsonSha": "af51d483f743",
+  "sourceCurrentSha": "e99f436b95f3",
+  "sourceProposedSha": "080164552792",
+  "fidelityTier": "sibling",
+  "archetypeSource": "help",
+  "archetypeSha": "080164552792",
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "content-fidelity",
+    "content-count"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance exit 0, 0 varying of 4 probes (h1, .support-pg-section, .cgQuickActionBtn, .search-box) (stardust/rollout/units/support-variance.json)",
+    "content-fidelity": "verbatim clone of help: contact.json headings/body/ctas/media identical to help.json (same /support document; only fetchedAt/url/consent-modal differ)",
+    "content-count": "content-diff capture(scripts stripped) vs migrated @1280: nothing-lost 0; looks-same 57 = finding-for-finding identical to archetype help's (cd-help.txt), all covered by contentDeviations (stardust/.work/migrate/cd-contact.txt)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "role-upgrade",
+      "source": "live <cg-button onclick=window.open> quick actions / helpful links / product links (body/eyebrow, no anchors)",
+      "target": "real <a href> links, same URLs and labels (23 ROLE SWAP + 7 MISSING EYEBROW)",
+      "reason": "inherited from the gated archetype help (replica residual, identical findings); semantic upgrade, no content lost"
+    },
+    {
+      "kind": "drop-duplicate",
+      "source": "live 2-3 hidden breakpoint copies of support cards / helpful numbers (26 MISSING CTA: tel/mailto Customer Service, phone numbers, mobile lowercase labels, channelsales typo href)",
+      "target": "one responsive copy carrying every visible link once",
+      "reason": "inherited from the gated archetype help; hidden per-width duplicates, nothing visible lost"
+    },
+    {
+      "kind": "tokenisation",
+      "source": "h6 'Georgia Jablon,' + nested span (MISSING HEADING)",
+      "target": "same h6 + span",
+      "reason": "content-diff tokenises the live heading differently; identical to archetype help"
+    }
+  ],
+  "assetsBundled": 4,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.dat.com/one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/iq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contract-bid",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/fuel-card",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/broker-tms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dat-solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/carriers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/carriers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/trendlines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/trendlines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards#pricing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/report-a-bad-player",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/guides",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/wp-content/uploads/2021/02/dat-zip-zone-directory.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/wp-content/uploads/2021/02/postsearchreference.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/partner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/partner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources/faq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/press-room",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources/faq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/press-room",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/fraud-protection",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/fraud-protection",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/site-map",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/legal",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/privacy-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/site-map",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/legal",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/privacy-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards#pricing",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "contact/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "contact/_meta.json",
+  "driverVersion": "1"
+}

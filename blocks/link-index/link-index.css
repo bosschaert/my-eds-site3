@@ -1,0 +1,116 @@
+/* link-index — measured on live www.dat.com/site-map (WordPress page template: .page-header h1 +
+   .sitemap-wrapper ul.top-level-parent) and /blog-category (variant terms: .taxonomy-term-base
+   h3 + empty .taxonomy-term-wrapper). Phone first; desktop from 768px. */
+.link-index {
+  max-width: var(--container-narrow);
+  margin: 0 auto;
+  padding: 10px 26px;
+  color: var(--c-gray-450);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.link-index .link-index-heading :is(h1, h2, h3, h4, h5, h6) {
+  padding: 0 10px;
+  color: var(--c-gray-500);
+  font-size: 28.832px;
+  font-weight: 600;
+  line-height: 52px;
+}
+
+.link-index .link-index-list {
+  margin-top: 44px;
+}
+
+.link-index .link-index-list ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link-index .link-index-list > ul {
+  margin-bottom: 16px;
+}
+
+.link-index .link-index-list > ul:has(+ ul) {
+  margin-bottom: 0;
+}
+
+.link-index .link-index-list > ul > li {
+  margin-bottom: 6px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #ddd;
+}
+
+.link-index .link-index-list li ul {
+  margin: 4px 0 8px;
+  padding-left: 12px;
+}
+
+.link-index .link-index-list a:any-link {
+  color: var(--c-blue-link);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.link-index .link-index-list > ul > li > :is(a, p > a):any-link {
+  font-weight: 500;
+}
+
+.link-index .link-index-list a:any-link:hover {
+  color: var(--c-blue);
+}
+
+/* variant terms (blog taxonomy-term index): small grey title over the term list */
+.link-index.terms {
+  padding: 10px;
+}
+
+.link-index.terms .link-index-heading :is(h1, h2, h3, h4, h5, h6) {
+  padding: 0;
+  font-size: 22.784px;
+  line-height: 22px;
+}
+
+.link-index.terms .link-index-list {
+  margin-top: 20px;
+}
+
+.link-index.terms .link-index-list > ul {
+  margin-bottom: 0;
+}
+
+/* collapsed groups (a further authored list): one link per item, sub-page lists not shown */
+.link-index .link-index-list > ul.link-index-collapsed li ul {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .link-index .link-index-heading :is(h1, h2, h3, h4, h5, h6) {
+    padding: 0;
+    font-size: 46px;
+  }
+
+  .link-index .link-index-list {
+    margin-top: 52px;
+  }
+
+  .link-index .link-index-list > ul > li {
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+  }
+
+  .link-index .link-index-list li ul {
+    padding-left: 16px;
+  }
+
+  .link-index.terms .link-index-heading :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 22px;
+  }
+
+  .link-index.terms .link-index-list {
+    margin-top: 20px;
+  }
+}

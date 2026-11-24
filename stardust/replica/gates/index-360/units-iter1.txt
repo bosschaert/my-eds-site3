@@ -1,0 +1,79 @@
+[live-session] waiting to pace live navigations to www.dat.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 360px, tol 4px — https://www.dat.com/ vs http://localhost:8791/index-proposed.html
+unit 1 of landing-persona-card (required) .box-buttons > .elementor-container > .elementor-column=.personas .persona: origin 0,1996 360×438 vs served 10,1998 340×408 → Δx +10 Δy +2 Δw -20 Δh -30  ✗ unit size; 8 elements: 0 within 4px, 5 off, 0 hidden, 3 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "i am a" | 10,20 340×25 | 139,20 61×35 | +129 | 0 | -279 | +10 | ✗ |
+| heading "broker" | 10,55 340×22 | 125,55 89×22 | +115 | 0 | -251 | 0 | ✗ |
+| link "learn more" | 60,97 240×38 | 50,97 240×38 | -10 | 0 | 0 | 0 | ✗ |
+| image "image:img.attachment-full.size-full#" | 10,155 340×185 | 0,155 340×185 | -10 | 0 | 0 | 0 | ✗ |
+| text "move more freight and solve for any " | 22,358 316×32 | 0,340 340×50 | -22 | -18 | +24 | +18 | ✗ |
+| box "box:div.elementor-widget-wrap.elemen" | 10,0 340×408 | — | | | | | ✗ missing |
+| box "box:div.elementor-widget-container#1" | 10,20 340×35 | — | | | | | ✗ missing |
+| box "box:div.elementor-widget-container#2" | 10,55 340×22 | — | | | | | ✗ missing |
+unit 2 of landing-persona-card (required) .box-buttons > .elementor-container > .elementor-column=.personas .persona: origin 0,2435 360×454 vs served 10,2436 340×424 → Δx +10 Δy +1 Δw -20 Δh -30  ✗ unit size; 8 elements: 0 within 4px, 5 off, 0 hidden, 3 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "i am a" | 10,20 340×25 | 139,20 61×35 | +129 | 0 | -279 | +10 | ✗ |
+| heading "carrier" | 10,55 340×22 | 123,55 93×22 | +113 | 0 | -247 | 0 | ✗ |
+| link "learn more" | 60,97 240×38 | 50,97 240×38 | -10 | 0 | 0 | 0 | ✗ |
+| image "image:img.attachment-full.size-full#" | 10,155 340×185 | 0,155 340×185 | -10 | 0 | 0 | 0 | ✗ |
+| text "find the best loads first on truckin" | 22,358 316×48 | 0,340 340×66 | -22 | -18 | +24 | +18 | ✗ |
+| box "box:div.elementor-widget-wrap.elemen" | 10,0 340×424 | — | | | | | ✗ missing |
+| box "box:div.elementor-widget-container#1" | 10,20 340×35 | — | | | | | ✗ missing |
+| box "box:div.elementor-widget-container#2" | 10,55 340×22 | — | | | | | ✗ missing |
+unit 3 of landing-persona-card (required) .box-buttons > .elementor-container > .elementor-column=.personas .persona: origin 0,2889 360×444 vs served 10,2890 340×424 → Δx +10 Δy +1 Δw -20 Δh -20  ✗ unit size; 8 elements: 0 within 4px, 5 off, 0 hidden, 3 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "i am a" | 10,20 340×25 | 139,20 61×35 | +129 | 0 | -279 | +10 | ✗ |
+| heading "shipper" | 10,55 340×22 | 118,55 103×22 | +108 | 0 | -237 | 0 | ✗ |
+| link "learn more" | 60,97 240×38 | 50,97 240×38 | -10 | 0 | 0 | 0 | ✗ |
+| image "image:img.attachment-full.size-full#" | 10,155 340×185 | 0,155 340×185 | -10 | 0 | 0 | 0 | ✗ |
+| text "take charge of your transportation a" | 22,358 316×48 | 0,340 340×66 | -22 | -18 | +24 | +18 | ✗ |
+| box "box:div.elementor-widget-wrap.elemen" | 10,0 340×424 | — | | | | | ✗ missing |
+| box "box:div.elementor-widget-container#1" | 10,20 340×35 | — | | | | | ✗ missing |
+| box "box:div.elementor-widget-container#2" | 10,55 340×22 | — | | | | | ✗ missing |
+.eve-cta-slide=.prow: no visible unit on the origin side (3 / 3 DOM matches)
+unit 1 of footer-link-column (required) #top_footer_nav > .elementor-container > .elementor-column=.footer__cols .footer__col: origin 0,8915 360×178 vs served 0,8915 360×177 → Δx 0 Δy 0 Δw 0 Δh -1; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "company" | 0,20 360×25 | 0,20 360×25 | 0 | 0 | 0 | 0 | ✓ |
+| link "company" | 152,22 57×12 | 152,22 57×12 | 0 | 0 | 0 | 0 | ✓ |
+| link "leadership" | 0,59 360×23 | 0,58 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "history" | 0,83 360×23 | 0,82 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "careers" | 0,107 360×23 | 0,106 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "news & events" | 0,131 360×23 | 0,130 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "partner with us" | 0,155 360×23 | 0,154 360×23 | 0 | -1 | 0 | 0 | ✓ |
+unit 2 of footer-link-column (required) #top_footer_nav > .elementor-container > .elementor-column=.footer__cols .footer__col: origin 0,9092 360×202 vs served 0,9092 360×201 → Δx 0 Δy 0 Δw 0 Δh -1; 8 elements: 8 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "products" | 0,20 360×25 | 0,20 360×25 | 0 | 0 | 0 | 0 | ✓ |
+| link "products" | 149,22 63×12 | 149,22 63×12 | 0 | 0 | 0 | 0 | ✓ |
+| link "load board" | 0,59 360×23 | 0,58 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "rateview analytics" | 0,83 360×23 | 0,82 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "dat iq benchmark" | 0,107 360×23 | 0,106 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "operating authority" | 0,131 360×23 | 0,130 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "product reviews" | 0,155 360×23 | 0,154 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "dat outgo" | 0,179 360×23 | 0,178 360×23 | 0 | -1 | 0 | 0 | ✓ |
+unit 3 of footer-link-column (required) #top_footer_nav > .elementor-container > .elementor-column=.footer__cols .footer__col: origin 0,9294 360×202 vs served 0,9292 360×201 → Δx 0 Δy -2 Δw 0 Δh -1; 8 elements: 8 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "resources" | 0,20 360×25 | 0,20 360×25 | 0 | 0 | 0 | 0 | ✓ |
+| link "resources" | 146,22 69×12 | 146,22 69×12 | 0 | 0 | 0 | 0 | ✓ |
+| link "faqs" | 0,59 360×23 | 0,58 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "blog" | 0,83 360×23 | 0,82 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "press room" | 0,107 360×23 | 0,106 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "guides" | 0,131 360×23 | 0,130 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "videos" | 0,155 360×23 | 0,154 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "podcast" | 0,179 360×23 | 0,178 360×23 | 0 | -1 | 0 | 0 | ✓ |
+unit 4 of footer-link-column (required) #top_footer_nav > .elementor-container > .elementor-column=.footer__cols .footer__col: origin 0,9495 360×154 vs served 0,9493 360×153 → Δx 0 Δy -2 Δw 0 Δh -1; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "support" | 0,20 360×25 | 0,20 360×25 | 0 | 0 | 0 | 0 | ✓ |
+| link "support" | 153,22 54×12 | 153,22 54×12 | 0 | 0 | 0 | 0 | ✓ |
+| link "product login" | 0,59 360×23 | 0,58 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "fraud protection" | 0,83 360×23 | 0,82 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "support request" | 0,107 360×23 | 0,106 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "contact us" | 0,131 360×23 | 0,130 360×23 | 0 | -1 | 0 | 0 | ✓ |
+Units: 7 compared; elements within 29, off 15, hidden 0, missing 9; 1 selector error(s) → FAIL
+json → stardust/replica/gates/index-360/units-iter1.json

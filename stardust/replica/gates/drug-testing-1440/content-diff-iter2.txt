@@ -1,0 +1,49 @@
+
+Content diff @ 1440px (profile "generic", roots: .site-main, header, footer)
+root ".site-main"
+  source: 59 text nodes — 20 headings, 0 eyebrows, 17 CTAs, 22 body; 14 img
+  build: 82 text nodes — 27 headings, 0 eyebrows, 24 CTAs, 31 body; 21 img
+  editable texts (outermost h*/p/ul/ol): source 35 / build 43
+  attributes (placeholder/aria-label/title): source 0 / build 5; icons: source 18 / build 18
+root "header"
+  source: 46 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 0 body; 1 img
+  build: 46 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 0 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 44 / build 44
+root "footer"
+  source: 67 text nodes — 0 headings, 0 eyebrows, 64 CTAs, 3 body; 4 img
+  build: 67 text nodes — 0 headings, 0 eyebrows, 64 CTAs, 3 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 22 / build 20
+  attributes (placeholder/aria-label/title): source 5 / build 5; icons: source 7 / build 7
+
+Findings: 29 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 29
+  🟠 EXTRA [.site-main]: build heading "Factoring" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build cta "Learn More" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build heading "RateView" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build cta "Learn More" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build heading "Load Board" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build cta "Learn More" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build heading "Factoring" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build cta "Learn More" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build heading "RateView" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build cta "Learn More" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build heading "Load Board" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build cta "Learn More" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build heading "Factoring" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.site-main]: build cta "Learn More" has no source source — Unexpected node with no source.
+  🟡 EXTRA [.site-main]: build body "Get paid fast and improve your cash flow" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "See current truckload rates on every lane" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "Find the right load for the right truck, anywher" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "Get paid fast and improve your cash flow" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "See current truckload rates on every lane" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "Find the right load for the right truck, anywher" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "Get paid fast and improve your cash flow" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "‹" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <span> aria-label="Previous" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <span> aria-label="Next" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Slide 1" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Slide 2" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Slide 3" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [header]: source icon-font glyph U+F002 (Font Awesome 6 Free, 16×16) at "/drug-testing" is at "/drug-testing-proposed.html" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EDITABLE COUNT [footer]: build has 20 outermost editable element(s) vs 22 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).

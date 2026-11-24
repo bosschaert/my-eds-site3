@@ -1,0 +1,317 @@
+{
+  "archetype": "https://www.dat.com/blog",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "search": ".search-box",
+    "pills": ".sogment",
+    "filter": ".advance-box",
+    "card": ".reefer-box",
+    "date": ".reefer-date"
+  },
+  "archetypeRaw": {
+    "sections": [],
+    "probes": {
+      "search": {
+        "sel": ".search-box",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 1200,
+            "h": 42
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(99, 100, 102)",
+          "padding": "0px 0px 0px 0px",
+          "font": "sequel sans 16px/22px 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Search"
+      },
+      "pills": {
+        "sel": ".sogment",
+        "count": 2,
+        "first": {
+          "rect": {
+            "w": 1410,
+            "h": 101
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(99, 100, 102)",
+          "padding": "0px 0px 0px 0px",
+          "font": "sequel sans 16px/22px 400",
+          "borderRadius": "0px",
+          "heading": "h3 sequel sans 22px/31px 600 rgb(255, 255, 255)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Stories for: All Carrier Broker Shipper"
+      },
+      "filter": {
+        "sel": ".advance-box",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 310,
+            "h": 1221
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgb(255, 255, 255)",
+          "color": "rgb(99, 100, 102)",
+          "padding": "20px 20px 20px 20px",
+          "font": "sequel sans 16px/22px 400",
+          "borderRadius": "0px",
+          "heading": "h4 sequel sans 20px/25px 500 rgb(78, 90, 101)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Active Filters CLEAR ALL FILTERS All blog items will show by"
+      },
+      "card": {
+        "sel": ".reefer-box",
+        "count": 12,
+        "first": {
+          "rect": {
+            "w": 320,
+            "h": 531
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(99, 100, 102)",
+          "padding": "0px 0px 0px 0px",
+          "font": "sequel sans 16px/22px 400",
+          "borderRadius": "0px",
+          "heading": "h3 sequel sans 16px/26px 400 rgb(255, 255, 255)",
+          "image": {
+            "w": 320,
+            "h": 220
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "November 16, 2026Market UpdateReefer Report: Rates edge up a"
+      },
+      "date": {
+        "sel": ".reefer-date",
+        "count": 12,
+        "first": {
+          "rect": {
+            "w": 320,
+            "h": 43
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgb(45, 57, 67)",
+          "color": "rgb(99, 100, 102)",
+          "padding": "10px 15px 10px 15px",
+          "font": "sequel sans 16px/22px 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": {
+            "w": 20,
+            "h": 20
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "November 16, 2026Market Update"
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://www.dat.com/resources",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "search",
+          "msg": "rect{w 1200 \u2192 1010}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "pills",
+          "msg": "rect{w 1410 \u2192 1110}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "filter",
+          "msg": "rect{h 1221 \u2192 1524}; heading h4 sequel sans 20px/25px 500 rgb(78, 90, 101) \u2192 h4 sequel sans 20px/25px 700 rgb(78, 90, 101)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "12 \u2192 31 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "1 \u2192 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{h 531 \u2192 540}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "date",
+          "msg": "12 \u2192 31 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "date",
+          "msg": "1 \u2192 3 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "date",
+          "msg": "image{w 20 \u2192 1, h 20 \u2192 1}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "search": {
+            "sel": ".search-box",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1010,
+                "h": 42
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(99, 100, 102)",
+              "padding": "0px 0px 0px 0px",
+              "font": "sequel sans 16px/22px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Search"
+          },
+          "pills": {
+            "sel": ".sogment",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 1110,
+                "h": 101
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(99, 100, 102)",
+              "padding": "0px 0px 0px 0px",
+              "font": "sequel sans 16px/22px 400",
+              "borderRadius": "0px",
+              "heading": "h3 sequel sans 22px/31px 600 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Segment: All Carrier Broker Shipper"
+          },
+          "filter": {
+            "sel": ".advance-box",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 310,
+                "h": 1524
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgb(99, 100, 102)",
+              "padding": "20px 20px 20px 20px",
+              "font": "sequel sans 16px/22px 400",
+              "borderRadius": "0px",
+              "heading": "h4 sequel sans 20px/25px 700 rgb(78, 90, 101)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ".hover-arrow { position: relative; display: inline-block; } "
+          },
+          "card": {
+            "sel": ".reefer-box",
+            "count": 31,
+            "first": {
+              "rect": {
+                "w": 318,
+                "h": 540
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(99, 100, 102)",
+              "padding": "0px 0px 0px 0px",
+              "font": "sequel sans 16px/22px 400",
+              "borderRadius": "0px",
+              "heading": "h3 sequel sans 16px/26px 400 rgb(255, 255, 255)",
+              "image": {
+                "w": 318,
+                "h": 220
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "March 21, 2024 In Depth Guide <img alt=\"Resource Icon\" data-"
+          },
+          "date": {
+            "sel": ".reefer-date",
+            "count": 31,
+            "first": {
+              "rect": {
+                "w": 318,
+                "h": 42
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(45, 57, 67)",
+              "color": "rgb(99, 100, 102)",
+              "padding": "10px 15px 10px 15px",
+              "font": "sequel sans 16px/22px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 1,
+                "h": 1
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 3,
+            "text": "March 21, 2024 In Depth Guide <img alt=\"Resource Icon\" data-"
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 1,
+    "varying": 1,
+    "probesVarying": [
+      "search",
+      "pills",
+      "filter",
+      "card",
+      "date"
+    ]
+  }
+}

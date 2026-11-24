@@ -1,328 +1,770 @@
 {
   "_provenance": {
     "writtenBy": "stardust:rollout/blocks",
-    "writtenAt": "2026-10-09T18:42:50.206Z",
+    "writtenAt": "2026-11-18T19:40:33.337Z",
     "readArtifacts": [
       "stardust/rollout/coverage/pages.json"
     ],
     "stardustVersion": "0.0.0"
   },
-  "generatedAt": "2026-10-10T13:00:31.955Z",
+  "generatedAt": "2026-11-19T05:16:36.353Z",
   "blocks": [
     {
-      "id": "breadcrumb",
-      "label": "breadcrumb",
+      "id": "about",
+      "label": "about",
       "kind": "module",
-      "signature": "module:breadcrumb",
+      "signature": "module:about",
       "source": null,
       "usedByTemplates": [
-        "en-career-working-at-continental"
+        "index"
       ],
       "usedByPages": [
-        "en-career-working-at-continental"
+        "index"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "breadcrumb",
+        "edsBlockName": "about",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "content-list",
-      "label": "content-list",
+      "id": "arow",
+      "label": "arow",
       "kind": "module",
-      "signature": "module:content-list",
+      "signature": "module:arow",
       "source": null,
       "usedByTemplates": [
-        "en-investors"
+        "fleet-compliance"
       ],
       "usedByPages": [
-        "en-investors"
+        "fleet-compliance"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "content-list",
+        "edsBlockName": "arow",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "content-slider",
-      "label": "content-slider",
+      "id": "awards",
+      "label": "awards",
       "kind": "module",
-      "signature": "module:content-slider",
+      "signature": "module:awards",
       "source": null,
       "usedByTemplates": [
-        "en-career-working-at-continental"
+        "index"
       ],
       "usedByPages": [
-        "en-career-working-at-continental"
+        "index"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "content-slider",
+        "edsBlockName": "awards",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "cs-article-cluster",
-      "label": "cs-article-cluster",
+      "id": "awards2",
+      "label": "awards2",
       "kind": "module",
-      "signature": "module:cs-article-cluster",
+      "signature": "module:awards2",
       "source": null,
       "usedByTemplates": [
-        "en-stories"
+        "fleet-compliance"
       ],
       "usedByPages": [
-        "en-stories"
+        "fleet-compliance"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "cs-article-cluster",
+        "edsBlockName": "awards2",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "cs-stage",
-      "label": "cs-stage",
+      "id": "blist",
+      "label": "blist",
       "kind": "module",
-      "signature": "module:cs-stage",
+      "signature": "module:blist",
       "source": null,
       "usedByTemplates": [
-        "en-stories"
+        "blog"
       ],
       "usedByPages": [
-        "en-stories"
+        "blog"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "cs-stage",
+        "edsBlockName": "blist",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "fact-box",
-      "label": "fact-box",
+      "id": "blog-top",
+      "label": "blog-top",
       "kind": "module",
-      "signature": "module:fact-box",
+      "signature": "module:blog-top",
       "source": null,
       "usedByTemplates": [
-        "en",
-        "en-investors"
+        "blog"
       ],
       "usedByPages": [
-        "en",
-        "en-investors"
-      ],
-      "instanceCount": 2,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "fact-box",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "hero-stage-slider",
-      "label": "hero-stage-slider",
-      "kind": "module",
-      "signature": "module:hero-stage-slider",
-      "source": null,
-      "usedByTemplates": [
-        "en",
-        "en-investors"
-      ],
-      "usedByPages": [
-        "en",
-        "en-investors"
-      ],
-      "instanceCount": 2,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "hero-stage-slider",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "hero-teaser",
-      "label": "hero-teaser",
-      "kind": "module",
-      "signature": "module:hero-teaser",
-      "source": null,
-      "usedByTemplates": [
-        "en-career-working-at-continental",
-        "en-general-legal-notice"
-      ],
-      "usedByPages": [
-        "en-career-working-at-continental",
-        "en-general-legal-notice"
-      ],
-      "instanceCount": 2,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "hero-teaser",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "image",
-      "label": "image",
-      "kind": "module",
-      "signature": "module:image",
-      "source": null,
-      "usedByTemplates": [
-        "en",
-        "en-career-working-at-continental"
-      ],
-      "usedByPages": [
-        "en",
-        "en-career-working-at-continental"
-      ],
-      "instanceCount": 2,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "figure",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "news-sidebar",
-      "label": "news-sidebar",
-      "kind": "module",
-      "signature": "module:news-sidebar",
-      "source": null,
-      "usedByTemplates": [
-        "en-investors"
-      ],
-      "usedByPages": [
-        "en-investors"
+        "blog"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "news-sidebar",
+        "edsBlockName": "blog-top",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "page-options",
-      "label": "page-options",
+      "id": "course-grid",
+      "label": "course-grid",
       "kind": "module",
-      "signature": "module:page-options",
+      "signature": "module:course-grid",
       "source": null,
       "usedByTemplates": [
-        "en-career-working-at-continental"
+        "university"
       ],
       "usedByPages": [
-        "en-career-working-at-continental"
+        "university"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "page-options",
+        "edsBlockName": "course-grid",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "tabs",
-      "label": "tabs",
+      "id": "ctaband",
+      "label": "ctaband",
       "kind": "module",
-      "signature": "module:tabs",
+      "signature": "module:ctaband",
       "source": null,
       "usedByTemplates": [
-        "en-investors"
+        "fleet-compliance"
       ],
       "usedByPages": [
-        "en-investors"
+        "fleet-compliance"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "tabs",
+        "edsBlockName": "ctaband",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "teaser",
-      "label": "teaser",
+      "id": "fineprint",
+      "label": "fineprint",
       "kind": "module",
-      "signature": "module:teaser",
+      "signature": "module:fineprint",
       "source": null,
       "usedByTemplates": [
-        "en",
-        "en-career-working-at-continental",
-        "en-investors"
+        "index"
       ],
       "usedByPages": [
-        "en",
-        "en-career-working-at-continental",
-        "en-investors"
-      ],
-      "instanceCount": 3,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "teaser",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "text-media",
-      "label": "text-media",
-      "kind": "module",
-      "signature": "module:text-media",
-      "source": null,
-      "usedByTemplates": [
-        "en",
-        "en-career-working-at-continental",
-        "en-general-legal-notice",
-        "en-investors"
-      ],
-      "usedByPages": [
-        "en",
-        "en-career-working-at-continental",
-        "en-general-legal-notice",
-        "en-investors"
-      ],
-      "instanceCount": 4,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "text-media",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "video-player",
-      "label": "video-player",
-      "kind": "module",
-      "signature": "module:video-player",
-      "source": null,
-      "usedByTemplates": [
-        "en"
-      ],
-      "usedByPages": [
-        "en"
+        "index"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "video-player",
+        "edsBlockName": "fineprint",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "frow",
+      "label": "frow",
+      "kind": "module",
+      "signature": "module:frow",
+      "source": null,
+      "usedByTemplates": [
+        "fleet-compliance"
+      ],
+      "usedByPages": [
+        "fleet-compliance"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "frow",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hero-form",
+      "label": "hero-form",
+      "kind": "module",
+      "signature": "module:hero-form",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "hero-form",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "intro",
+      "label": "intro",
+      "kind": "module",
+      "signature": "module:intro",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "intro",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "legal-text",
+      "label": "legal-text",
+      "kind": "module",
+      "signature": "module:legal-text",
+      "source": null,
+      "usedByTemplates": [
+        "applicant-privacy-policy"
+      ],
+      "usedByPages": [
+        "applicant-privacy-policy"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "default-content",
+        "blockPath": null,
+        "convertedAt": "2026-11-19T05:16:36.309Z"
+      }
+    },
+    {
+      "id": "nl-form",
+      "label": "nl-form",
+      "kind": "module",
+      "signature": "module:nl-form",
+      "source": null,
+      "usedByTemplates": [
+        "newsletter-signup"
+      ],
+      "usedByPages": [
+        "newsletter-signup"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "nl-form",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "nl-title",
+      "label": "nl-title",
+      "kind": "module",
+      "signature": "module:nl-title",
+      "source": null,
+      "usedByTemplates": [
+        "newsletter-signup"
+      ],
+      "usedByPages": [
+        "newsletter-signup"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "nl-title",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "p-cards",
+      "label": "p-cards",
+      "kind": "module",
+      "signature": "module:p-cards",
+      "source": null,
+      "usedByTemplates": [
+        "drug-testing"
+      ],
+      "usedByPages": [
+        "drug-testing"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "p-cards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "p-faq",
+      "label": "p-faq",
+      "kind": "module",
+      "signature": "module:p-faq",
+      "source": null,
+      "usedByTemplates": [
+        "drug-testing"
+      ],
+      "usedByPages": [
+        "drug-testing"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "p-faq",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "p-feature",
+      "label": "p-feature",
+      "kind": "module",
+      "signature": "module:p-feature",
+      "source": null,
+      "usedByTemplates": [
+        "drug-testing"
+      ],
+      "usedByPages": [
+        "drug-testing"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "p-feature",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "p-hero",
+      "label": "p-hero",
+      "kind": "module",
+      "signature": "module:p-hero",
+      "source": null,
+      "usedByTemplates": [
+        "drug-testing"
+      ],
+      "usedByPages": [
+        "drug-testing"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "p-hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "p-quote",
+      "label": "p-quote",
+      "kind": "module",
+      "signature": "module:p-quote",
+      "source": null,
+      "usedByTemplates": [
+        "drug-testing"
+      ],
+      "usedByPages": [
+        "drug-testing"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "p-quote",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "p-tools",
+      "label": "p-tools",
+      "kind": "module",
+      "signature": "module:p-tools",
+      "source": null,
+      "usedByTemplates": [
+        "drug-testing"
+      ],
+      "usedByPages": [
+        "drug-testing"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "p-tools",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "page-title",
+      "label": "page-title",
+      "kind": "module",
+      "signature": "module:page-title",
+      "source": null,
+      "usedByTemplates": [
+        "applicant-privacy-policy"
+      ],
+      "usedByPages": [
+        "applicant-privacy-policy"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "default-content",
+        "blockPath": null,
+        "convertedAt": "2026-11-19T05:16:36.353Z"
+      }
+    },
+    {
+      "id": "partners",
+      "label": "partners",
+      "kind": "module",
+      "signature": "module:partners",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "partners",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "personas",
+      "label": "personas",
+      "kind": "module",
+      "signature": "module:personas",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "personas",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "phero",
+      "label": "phero",
+      "kind": "module",
+      "signature": "module:phero",
+      "source": null,
+      "usedByTemplates": [
+        "fleet-compliance"
+      ],
+      "usedByPages": [
+        "fleet-compliance"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "phero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pricing",
+      "label": "pricing",
+      "kind": "module",
+      "signature": "module:pricing",
+      "source": null,
+      "usedByTemplates": [
+        "fleet-compliance"
+      ],
+      "usedByPages": [
+        "fleet-compliance"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "pricing",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "promo-bar",
+      "label": "promo-bar",
+      "kind": "module",
+      "signature": "module:promo-bar",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "promo-bar",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "prow",
+      "label": "prow",
+      "kind": "module",
+      "signature": "module:prow",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "prow",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "quote",
+      "label": "quote",
+      "kind": "module",
+      "signature": "module:quote",
+      "source": null,
+      "usedByTemplates": [
+        "fleet-compliance"
+      ],
+      "usedByPages": [
+        "fleet-compliance"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "quote",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "rescards",
+      "label": "rescards",
+      "kind": "module",
+      "signature": "module:rescards",
+      "source": null,
+      "usedByTemplates": [
+        "fleet-compliance"
+      ],
+      "usedByPages": [
+        "fleet-compliance"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "rescards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "s-contact",
+      "label": "s-contact",
+      "kind": "module",
+      "signature": "module:s-contact",
+      "source": null,
+      "usedByTemplates": [
+        "help"
+      ],
+      "usedByPages": [
+        "help"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "s-contact",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "s-links",
+      "label": "s-links",
+      "kind": "module",
+      "signature": "module:s-links",
+      "source": null,
+      "usedByTemplates": [
+        "help"
+      ],
+      "usedByPages": [
+        "help"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "s-links",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "s-numbers",
+      "label": "s-numbers",
+      "kind": "module",
+      "signature": "module:s-numbers",
+      "source": null,
+      "usedByTemplates": [
+        "help"
+      ],
+      "usedByPages": [
+        "help"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "s-numbers",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "s-qa",
+      "label": "s-qa",
+      "kind": "module",
+      "signature": "module:s-qa",
+      "source": null,
+      "usedByTemplates": [
+        "help"
+      ],
+      "usedByPages": [
+        "help"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "s-qa",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "s-search",
+      "label": "s-search",
+      "kind": "module",
+      "signature": "module:s-search",
+      "source": null,
+      "usedByTemplates": [
+        "help"
+      ],
+      "usedByPages": [
+        "help"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "s-search",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "stats",
+      "label": "stats",
+      "kind": "module",
+      "signature": "module:stats",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "stats",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "tcards",
+      "label": "tcards",
+      "kind": "module",
+      "signature": "module:tcards",
+      "source": null,
+      "usedByTemplates": [
+        "fleet-compliance"
+      ],
+      "usedByPages": [
+        "fleet-compliance"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "tcards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "uni-hero",
+      "label": "uni-hero",
+      "kind": "module",
+      "signature": "module:uni-hero",
+      "source": null,
+      "usedByTemplates": [
+        "university"
+      ],
+      "usedByPages": [
+        "university"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "uni-hero",
         "blockPath": null,
         "convertedAt": null
       }

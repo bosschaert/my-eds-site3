@@ -1,0 +1,9 @@
+measure: http://localhost:8791/blog-proposed.html @360: horizontal overflow +7px (scrollWidth 367 > viewport 360)
+measure  http://localhost:8791/blog-proposed.html
+  widths 360 · 1 selector(s) · 1 props · first match
+
+@ 360px
+  root  scrollWidth   367  viewport 360  scrollHeight   9870  ◄◄ OVERFLOW +7px
+  html
+       x     0  y      0  w   360  h  9870  vis  "DAT + The Convoy Platform: A new chapte…"
+      display: block

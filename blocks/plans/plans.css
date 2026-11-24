@@ -1,0 +1,601 @@
+/* plans — plans & pricing tabs with comparison tables */
+.plans {
+  background: #0a0d10;
+  color: #fff;
+}
+
+/* shippers panel */
+.plans .plans-shipper {
+  padding: 22px 48px 40px;
+  background: #1b232b;
+  text-align: center;
+}
+
+.plans .plans-shipper h3 {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.plans .plans-shipper p.button-wrapper {
+  margin-top: 20px;
+}
+
+.plans .plans-shipper a.button:any-link {
+  width: 240px;
+  background: #fff;
+  color: var(--c-blue);
+}
+
+.plans .plans-shipper ul {
+  margin: 60px 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.plans .plans-shipper li {
+  padding: 6px 0 6px 30px;
+  background: url("../lbrow/grey-check.png") 0 50% / 18px no-repeat;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 32px;
+}
+
+.plans .plans-head {
+  padding: 60px 20px 40px;
+  text-align: center;
+}
+
+.plans .plans-head h4 {
+  color: #fff;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 40px;
+  text-transform: uppercase;
+}
+
+.plans .plans-head h3 {
+  margin-top: 35px;
+  color: #fff;
+  font-size: 22.784px;
+  font-weight: 600;
+  line-height: 27px;
+}
+
+.plans .plans-head h3:first-of-type {
+  display: none;
+}
+
+.plans .plans-head p {
+  display: flex;
+  justify-content: center;
+  margin-top: 78px;
+}
+
+.plans .plans-head img {
+  width: 116px;
+  height: auto;
+}
+
+.plans .plans-body {
+  padding: 67px 26px 117px;
+}
+
+.plans .plans-tabs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.plans .plans-tab {
+  width: 188px;
+  height: 64px;
+  padding: 0;
+  border: 0;
+  border-radius: 32px;
+  background: var(--c-blue);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 64px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.plans .plans-tab[aria-selected="true"] {
+  background: #1b232b;
+}
+
+.plans .plans-tab p {
+  margin: 0;
+}
+
+.plans .plans-panel {
+  margin-top: 101px;
+}
+
+.plans .plans-panel[hidden] {
+  display: none;
+}
+
+/* comparison table */
+.plans .plans-scroll {
+  margin: 0 10px;
+  overflow-x: auto;
+  background: #192129;
+}
+
+.plans .plans-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.plans .plans-table :is(th, td) {
+  padding: 0 10px;
+  font-weight: 400;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.plans .plans-table :is(th, td):not(:first-child) {
+  width: 135px;
+}
+
+.plans .plans-table :is(th, td):first-child {
+  width: 144px;
+}
+
+.plans .plans-corner {
+  vertical-align: middle;
+}
+
+.plans .plans-corner img {
+  display: none;
+  width: 100px;
+  margin: 0 auto;
+}
+
+.plans .plans-table .plans-name {
+  padding-top: 62px;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.plans .plans-name p,
+.plans .plans-price p,
+.plans .plans-val p {
+  margin: 0;
+}
+
+.plans .plans-table .plans-price {
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.plans .plans-table .plans-cta {
+  padding: 63px 10px 16px;
+}
+
+.plans .plans-cta a.button:any-link {
+  min-width: 0;
+  width: 100%;
+  max-width: 115px;
+  padding: 4px 6px;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 13px;
+}
+
+.plans .plans-table-title {
+  text-align: left;
+}
+
+.plans .plans-table-title h4 {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.plans .plans-ribbon span {
+  display: block;
+  padding: 10px 0;
+  background: linear-gradient(90deg, #00c6f5, #0046e0);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  text-transform: uppercase;
+}
+
+/* phone rows: the source's 59 / 70 px stripes, the recommendation row 67 */
+.plans .plans-table tbody tr {
+  height: 59px;
+  background: #192129;
+}
+
+.plans .plans-table tbody tr:nth-child(even) {
+  height: 70px;
+  background: #2e3a45;
+}
+
+.plans .plans-table tbody tr:first-child {
+  height: 67px;
+}
+
+.plans .plans-table th.plans-feature {
+  position: relative;
+  padding: 8px 28px 8px 6px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 13px;
+  text-align: left;
+}
+
+.plans .plans-feature p {
+  margin: 0;
+}
+
+.plans .plans-feature small {
+  display: block;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.plans .plans-info {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  width: 15px;
+  height: 15px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #4d5a66;
+  color: #fff;
+  font-size: 9px;
+  line-height: 15px;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.plans .plans-tip {
+  position: absolute;
+  z-index: 2;
+  bottom: 100%;
+  left: 0;
+  display: none;
+  width: 240px;
+  padding: 10px;
+  border-radius: 4px;
+  background: #fff;
+  color: #192129;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.plans .plans-feature:hover .plans-tip {
+  display: block;
+}
+
+.plans .plans-detail {
+  display: none;
+}
+
+.plans .plans-table .plans-val {
+  border-left: 1px solid #3e4a55;
+  font-size: 12.8px;
+  line-height: 19.2px;
+}
+
+.plans .plans-val.is-check {
+  color: transparent;
+  font-size: 0;
+}
+
+.plans .plans-val.is-check::after {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 6px;
+  border: solid #1c60f2;
+  border-width: 0 0 1.5px 1.5px;
+  transform: rotate(-45deg);
+}
+
+/* phone plan cards */
+.plans .plans-cards {
+  position: relative;
+  padding: 0 35px;
+}
+
+.plans .plans-cards-view {
+  overflow: hidden;
+}
+
+.plans .plans-cards-track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.plans .plans-card {
+  flex: 0 0 100%;
+  padding: 72px 0 41px;
+  background: #1b232b;
+  text-align: center;
+}
+
+.plans .plans-card h6 {
+  margin: -72px 0 36px;
+  padding: 8px 0 9px;
+  background: linear-gradient(90deg, #00c6f5, #0046e0);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+
+.plans .plans-card h2 {
+  color: #fff;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.plans .plans-card p {
+  margin-top: 12px;
+  padding: 0 20px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.plans .plans-card h2 + p {
+  margin-top: 20px;
+}
+
+.plans .plans-price sup,
+.plans .plans-card p sup {
+  margin-right: 4px;
+  font-size: 50%;
+  vertical-align: 0.9em;
+}
+
+.plans .plans-card p:has(sup) {
+  height: 31px;
+  margin-top: 25px;
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.plans .plans-card p:has(sup) + p {
+  margin-top: 0;
+  font-size: 22px;
+  line-height: 24px;
+}
+
+.plans .plans-card p.button-wrapper {
+  margin-top: 40px;
+  padding: 0;
+}
+
+.plans .plans-card a.button:any-link {
+  width: 100%;
+}
+
+.plans .plans-prev,
+.plans .plans-next {
+  position: absolute;
+  top: 50%;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: solid #fff;
+  border-width: 0 0 3px 3px;
+  background: none;
+  transform: translateY(-50%) scale(0.5) rotate(45deg);
+  cursor: pointer;
+}
+
+.plans .plans-prev {
+  left: 0;
+}
+
+.plans .plans-next {
+  right: 0;
+  transform: translateY(-50%) scale(0.5) rotate(-135deg);
+}
+
+.plans .plans-compare {
+  margin: 48px 0 74px;
+  text-align: center;
+}
+
+.plans .plans-compare h4 {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+
+.plans .plans-price p:first-child {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 40px;
+}
+
+/* detail dialog */
+.plans-dialog {
+  max-width: 900px;
+  padding: 30px;
+  border: 0;
+  border-radius: 8px;
+}
+
+.plans-dialog::backdrop {
+  background: rgb(0 0 0 / 60%);
+}
+
+.plans-dialog-close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  border: 0;
+  background: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.plans-dialog .plans-dialog-media img {
+  width: 100%;
+  height: auto;
+}
+
+.plans-dialog-title {
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+@media (width >= 768px) {
+  .plans .plans-head {
+    padding: 30px 10px 63px;
+  }
+
+  .plans .plans-head h3 {
+    margin-top: 35px;
+    font-size: 22px;
+    line-height: 26px;
+  }
+
+  .plans .plans-head p {
+    display: none;
+  }
+
+  .plans .plans-body {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 35px 160px 64px;
+  }
+
+  .plans .plans-tabs {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 30px;
+  }
+
+  .plans .plans-tab {
+    width: auto;
+    height: 61px;
+    padding: 0 50px;
+    border-radius: 20px 20px 0 0;
+    font-size: 20px;
+    line-height: 61px;
+  }
+
+  .plans .plans-panel {
+    margin-top: 0;
+    padding: 43px 14px 50px;
+    background: #192129;
+  }
+
+  .plans .plans-cards,
+  .plans .plans-compare {
+    display: none;
+  }
+
+  .plans .plans-table :is(th, td):first-child {
+    width: 265px;
+  }
+
+  .plans .plans-table :is(th, td):not(:first-child) {
+    width: auto;
+  }
+
+  .plans .plans-table .plans-name {
+    padding: 0 0 5px;
+    font-size: 23px;
+    line-height: 34.5px;
+  }
+
+  .plans .plans-scroll {
+    margin: 0;
+  }
+
+  .plans .plans-corner img {
+    display: block;
+  }
+
+  .plans .plans-table tbody tr,
+  .plans .plans-table tbody tr:nth-child(even),
+  .plans .plans-table tbody tr:first-child {
+    height: auto;
+  }
+
+  .plans .plans-table .plans-corner {
+    padding: 24px 10px 10px 45px;
+    vertical-align: bottom;
+  }
+
+  .plans .plans-price p:first-child {
+    font-size: 46px;
+    line-height: 52px;
+  }
+
+  .plans .plans-table .plans-price {
+    height: 138px;
+    padding: 10px 10px 35px;
+    font-size: 19.8px;
+    line-height: 29.7px;
+  }
+
+  .plans .plans-table .plans-cta {
+    height: 70px;
+    padding: 0 10px 10px;
+  }
+
+  .plans .plans-ribbons td {
+    height: 60px;
+  }
+
+  /* the source keeps the ribbon / table-title row as an empty spacer on desktop */
+  .plans .plans-ribbons span {
+    visibility: hidden;
+  }
+
+  .plans .plans-ribbons h4 {
+    color: transparent;
+  }
+
+  .plans .plans-table-title h4 {
+    padding-left: 22px;
+    font-size: 17px;
+    line-height: 25px;
+  }
+
+  .plans .plans-table th.plans-feature {
+    padding: 22px 40px 22px 22px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .plans .plans-feature small {
+    font-size: 12.8px;
+    line-height: 19.2px;
+  }
+
+  .plans .plans-shipper {
+    padding: 22px 40px 50px;
+    text-align: left;
+  }
+
+  .plans .plans-shipper ul {
+    columns: 2;
+  }
+}

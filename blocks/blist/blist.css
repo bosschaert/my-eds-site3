@@ -1,0 +1,424 @@
+/* blist — DAT blog listing (lifted from stardust/prototypes/blog.css § Listing) */
+
+.blist {
+  --c-card: #212830;
+  --c-meta: #2d3943;
+  --c-muted: #7b8793;
+
+  display: block;
+  align-items: flex-start;
+  padding: 40px 0 0;
+  color: #636466;
+  line-height: 22px;
+}
+
+.blist [hidden],
+.blist .ftag {
+  display: none;
+}
+
+/* ---- filter sidebar (UI only, no backend) ---- */
+.blist .blist-side {
+  display: none;
+  flex: 0 0 350px;
+}
+
+.blist .fbox {
+  margin: -60px 40px 0 0;
+  padding: 20px;
+  background: var(--c-white);
+  box-shadow: 4px 0 10px rgb(0 0 0 / 18%);
+}
+
+.blist .fgroup-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.blist .fbox-title {
+  display: inline-grid;
+  width: 120px;
+  margin: 8px 0 16px;
+}
+
+.blist .fbox-title h4 {
+  color: #4e5a65;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 25px;
+}
+
+.blist .fbox-title em {
+  font-style: normal;
+}
+
+.blist .fbox-clear {
+  display: block;
+  max-width: 80px;
+  margin-top: 3px;
+  color: var(--c-blue-link);
+  font-size: 12px;
+  line-height: 18px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.blist .fhint {
+  position: relative;
+  margin-top: 20px;
+}
+
+.blist .fhint-icon {
+  display: block;
+  width: 17px;
+  height: 16px;
+  border-radius: 50%;
+  background: #2e3a45;
+}
+
+.blist .fhint-icon::after {
+  content: "";
+  display: block;
+  width: 3px;
+  height: 8px;
+  margin: 4px auto 0;
+  background: var(--c-white);
+  mask: url("./info.svg") center / contain no-repeat;
+}
+
+.blist .fhint-text {
+  position: absolute;
+  right: 0;
+  bottom: 130%;
+  z-index: 3;
+  width: 200px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  background: #2e3a45;
+  color: var(--c-white);
+  font-size: 12px;
+  line-height: 16px;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.blist .fhint:hover .fhint-text {
+  visibility: visible;
+  opacity: 1;
+}
+
+.blist .fbox hr {
+  height: 0;
+  margin: 16px 0;
+  border: 0;
+  border-top: 1px solid rgb(0 0 0 / 10%);
+}
+
+.blist .fgroup-head h5 {
+  margin: 20px 0 10px 12px;
+  color: #4e5a65;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+}
+
+.blist .fbox ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.blist .fbox li {
+  position: relative;
+  min-height: 23px;
+  margin-bottom: 8px;
+  padding-left: 36px;
+}
+
+.blist .fbox li input {
+  position: absolute;
+  top: 5px;
+  left: 16px;
+  width: 13px;
+  height: 13px;
+  margin: 0;
+}
+
+.blist .fbox li label {
+  display: inline-block;
+  color: #000;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.blist .fcustom-btn,
+.blist .drp button {
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+/* ---- results ---- */
+.blist .blist-main {
+  flex: 1;
+  min-width: 0;
+  padding: 0 15px;
+}
+
+.blist .blist-count {
+  margin: 0 0 40px;
+  padding: 0 15px 20px 0;
+  color: var(--c-muted);
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.blist .blist-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: 30px;
+}
+
+.blist .bcard {
+  margin-bottom: 40px;
+}
+
+.blist .bcard-media {
+  display: block;
+}
+
+.blist .bcard-media img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.blist .bcard-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 15px;
+  background: var(--c-meta);
+}
+
+.blist .bcard-date {
+  color: var(--c-muted);
+  font-size: 12px;
+  line-height: 22px;
+}
+
+.blist .bcard-cat img {
+  width: 20px;
+  height: 20px;
+}
+
+.blist .bcard-body {
+  padding: 20px;
+  background: var(--c-card);
+}
+
+.blist .bcard-title {
+  margin-bottom: 10px;
+}
+
+.blist .bcard-title h3 {
+  overflow: hidden;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 34px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.blist .bcard-title a:any-link {
+  color: var(--c-white);
+  font-weight: 600;
+  letter-spacing: 0.8px;
+}
+
+.blist .bcard-text {
+  margin-bottom: 16.5px;
+  color: var(--c-muted);
+  font-size: 11px;
+  line-height: 20px;
+}
+
+.blist .bcard-more a.button:any-link {
+  display: block;
+  max-width: none;
+  margin: 22px 29px;
+  padding: 8px;
+  border: 0;
+  border-radius: 50px;
+  background: var(--c-blue);
+  color: var(--c-white);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16.5px;
+  letter-spacing: 0.8px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.blist .bpager {
+  padding: 35px 0 28px;
+  color: #636466;
+  text-align: center;
+}
+
+.blist .bpager ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.blist .bpager li {
+  display: inline;
+}
+
+.blist .bpager a:any-link {
+  padding: 0 10px;
+  color: var(--c-blue-link);
+  line-height: 24px;
+}
+
+@media (width >= 768px) {
+  .blist {
+    display: flex;
+    padding: 60px 40px 0 0;
+  }
+
+  .blist .blist-side {
+    display: block;
+  }
+
+  .blist .blist-count {
+    margin: -30px 0 40px;
+    padding: 0;
+  }
+
+  .blist .blist-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .blist .bcard-title {
+    min-height: 80px;
+  }
+
+  .blist .bcard-title h3 {
+    overflow: visible;
+    font-size: 16px;
+    line-height: 26px;
+    white-space: normal;
+  }
+
+  .blist .bcard-text {
+    margin-bottom: 18px;
+    font-size: 12px;
+  }
+
+  .blist .bcard-more a.button:any-link {
+    margin: 43px 28px 22px;
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .blist .bpager {
+    padding: 38px 0 41px;
+  }
+}
+
+/* ---- variant resources: resource library listing (live .new-resources, measured) ---- */
+.blist.resources .fbox-title h4 {
+  font-weight: 700;
+}
+
+.blist.resources .bcard-meta {
+  min-height: 45.28px;
+}
+
+.blist.resources .bcard-title {
+  min-height: 90px;
+}
+
+.blist.resources .bcard-title h3 {
+  overflow: visible;
+  line-height: 26px;
+  white-space: normal;
+}
+
+.blist.resources .bcard-title a:any-link {
+  display: block;
+  line-height: normal;
+  text-transform: capitalize;
+}
+
+.blist.resources .bcard-text {
+  margin-bottom: 0;
+}
+
+.blist.resources .bcard-more a.button:any-link {
+  margin: 22px 29px;
+}
+
+/* live: count row = count (2 lines on phones) + the empty sort column's 24px */
+.blist.resources .blist-count {
+  min-height: 88px;
+}
+
+/* pager: bootstrap page boxes, wrapping rows, current page blue */
+.blist.resources .bpager {
+  padding: 20px 0 24px;
+}
+
+.blist.resources .bpager ul {
+  display: inline-block;
+  font-size: 0;
+}
+
+.blist.resources .bpager li {
+  display: inline-block;
+  margin-left: -1px;
+  font-size: 20px;
+  line-height: 30px;
+  vertical-align: top;
+}
+
+.blist.resources .bpager li:first-child {
+  margin-left: 0;
+}
+
+.blist.resources .bpager li[aria-current] {
+  padding: 8px 17.6px;
+  border-radius: 4px 0 0 4px;
+  background: #007bff;
+  color: var(--c-white);
+}
+
+.blist.resources .bpager a:any-link {
+  display: block;
+  padding: 8px 17.6px;
+  background: var(--c-white);
+  color: #000;
+  line-height: 30px;
+}
+
+@media (width >= 768px) {
+  /* live: the count row (count + sort column, 46px) starts the main column, no pull-up */
+  .blist.resources .blist-count {
+    min-height: 46px;
+    margin: 0 0 40px;
+  }
+
+  .blist.resources .bcard-text {
+    min-height: 60px;
+  }
+
+  .blist.resources .bcard-more a.button:any-link {
+    margin: 22px 28px;
+  }
+
+  .blist.resources .bpager {
+    padding: 20px 0 24px;
+  }
+}

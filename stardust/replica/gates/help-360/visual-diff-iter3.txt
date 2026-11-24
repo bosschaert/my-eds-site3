@@ -1,0 +1,415 @@
+[live-session] waiting to pace live navigations to www.dat.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 448 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/help-360/vdiff-iter3/
+
+build red flags (advisory): 
+  • IMAGERY GAP: source renders 18 images, build renders 7. The build renders far fewer images than the source — confirm intended (CSS backgrounds) vs missing assets.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4353,
+  "textLen": 1456,
+  "images": [
+   {
+    "src": "dat-tm-logo.svg",
+    "natural": "206x35",
+    "rendered": "206x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_People_Drivers_female_truck_driving_team_1800x1200-1.svg",
+    "natural": "632x422",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_Equipment_Aerial_View_autumn_road_with_truck_1800x1200-1.svg",
+    "natural": "632x422",
+    "rendered": "320x214",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_Equipment_Aerial_View_autumn_road_with_truck_1800x1200-1.svg",
+    "natural": "632x422",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_Equipment_Aerial_View_autumn_road_with_truck_1800x1200-1.svg",
+    "natural": "632x422",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_People_Drivers_female_truck_driving_team_1800x1200-1.svg",
+    "natural": "632x422",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_People_Drivers_female_truck_driving_team_1800x1200-1.svg",
+    "natural": "632x422",
+    "rendered": "320x214",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_People_Drivers_female_truck_driving_team_1800x1200-1.svg",
+    "natural": "632x422",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_People_Drivers_female_truck_driving_team_1800x1200-1.svg",
+    "natural": "632x422",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_Equipment_Aerial_View_autumn_road_with_truck_1800x1200-1.svg",
+    "natural": "632x422",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.5-DAT-Load-board.svg",
+    "natural": "184x60",
+    "rendered": "175x67",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Loadboard-1.svg",
+    "natural": "130x65",
+    "rendered": "130x75",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-review-DAT-iQ.svg",
+    "natural": "130x65",
+    "rendered": "130x75",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.6-iQ.svg",
+    "natural": "175x58",
+    "rendered": "175x68",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ot_company_logo.png",
+    "natural": "2042x280",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=2&event_id=0458fb73-3c35-4145-81f4-243cb5f97abe&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5f8f8935-355c-40bd-8a38-bff6e20fa086&tw_document_href=https%3A%2F%2Fwww.dat.com%2Fsupport&tw_engaged_ms=20&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=2&tw_session_id=1795028100019-708404208&twpid=tw.1795024108186.514300383452111524&txn_id=o8ux3&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=2&event_id=0458fb73-3c35-4145-81f4-243cb5f97abe&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5f8f8935-355c-40bd-8a38-bff6e20fa086&tw_document_href=https%3A%2F%2Fwww.dat.com%2Fsupport&tw_engaged_ms=20&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=2&tw_session_id=1795028100019-708404208&twpid=tw.1795024108186.514300383452111524&txn_id=o8ux3&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [],
+  "eyebrows": [
+   {
+    "text": "Search DAT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Facebook",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "X",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "LinkedIn",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Youtube",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Instagram",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Sign Up",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "example",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "elementor-widget-container",
+    "width": 296,
+    "left": 43
+   },
+   {
+    "sel": "elementor-widget-container",
+    "width": 296,
+    "left": 43
+   },
+   {
+    "sel": "elementor-widget-container",
+    "width": 296,
+    "left": 43
+   },
+   {
+    "sel": "elementor-widget-container",
+    "width": 304,
+    "left": 35
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4353,
+  "textLen": 1480,
+  "images": [
+   {
+    "src": "dat-tm-logo.svg",
+    "natural": "206x35",
+    "rendered": "206x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_Equipment_Aerial_View_autumn_road_with_truck_1800x1200-1.svg",
+    "natural": "632x422",
+    "rendered": "320x214",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_People_Drivers_female_truck_driving_team_1800x1200-1.svg",
+    "natural": "632x422",
+    "rendered": "320x214",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.5-DAT-Load-board.svg",
+    "natural": "184x60",
+    "rendered": "175x67",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Loadboard-1.svg",
+    "natural": "130x65",
+    "rendered": "130x75",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-review-DAT-iQ.svg",
+    "natural": "130x65",
+    "rendered": "130x75",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.6-iQ.svg",
+    "natural": "175x58",
+    "rendered": "175x68",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "DAT Customer Support",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DAT Quick actions",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Helpful links",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DAT Product Support",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DAT Keypoint TMS Support",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Helpful numbers",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Facebook",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "X",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "LinkedIn",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Youtube",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Instagram",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "s-search",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "s-card",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "s-links__item",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "s-links__item",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "s-links__item",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "s-links__item",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "s-contact",
+    "width": 278,
+    "left": 41
+   },
+   {
+    "sel": "s-contact",
+    "width": 278,
+    "left": 41
+   },
+   {
+    "sel": "s-num",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "s-num",
+    "width": 270,
+    "left": 45
+   },
+   {
+    "sel": "s-num",
+    "width": 270,
+    "left": 45
+   }
+  ]
+ }
+}

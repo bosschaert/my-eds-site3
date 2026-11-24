@@ -1,0 +1,69 @@
+/* learnmore — icon CTA trio on black */
+.learnmore {
+  padding: 50px 0 10px;
+  background: #000;
+  color: #fff;
+}
+
+.learnmore .learnmore-group {
+  padding: 25px 10px 35px;
+  background: #1b2229;
+  text-align: center;
+}
+
+.learnmore .learnmore-group[hidden] {
+  display: none;
+}
+
+.learnmore h2 {
+  color: #fff;
+  font-size: 25.632px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.learnmore .learnmore-items {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 45px;
+}
+
+.learnmore .learnmore-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.learnmore .learnmore-item img {
+  width: auto;
+  height: 92px;
+}
+
+.learnmore a.button:any-link {
+  width: 240px;
+}
+
+@media (width >= 768px) {
+  .learnmore .learnmore-group {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 25px 0 34px;
+  }
+
+  .learnmore h2 {
+    font-size: 36px;
+  }
+
+  .learnmore .learnmore-items {
+    flex-direction: row;
+    justify-content: center;
+    gap: 0;
+    margin-top: 45px;
+  }
+
+  .learnmore .learnmore-item {
+    flex: 0 0 373px;
+  }
+}

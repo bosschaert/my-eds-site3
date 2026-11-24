@@ -1,0 +1,136 @@
+/* vhero — video hero (mobile-app) */
+.vhero {
+  padding: 32px 10px 48px;
+  background: #192129;
+  color: #fff;
+}
+
+.vhero .vhero-media p {
+  margin: 0;
+}
+
+.vhero .vhero-play {
+  position: relative;
+  display: block;
+}
+
+.vhero .vhero-play img {
+  width: 100%;
+  height: 296px;
+  object-fit: cover;
+}
+
+.vhero .vhero-play::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 140px;
+  height: 140px;
+  border: 11px solid #fff;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.vhero .vhero-play::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  border: solid transparent;
+  border-width: 28px 0 28px 46px;
+  border-left-color: #fff;
+  transform: translate(-35%, -50%);
+}
+
+.vhero .vhero-copy {
+  padding: 26px 10px 0;
+}
+
+.vhero h1 {
+  color: #fff;
+  font-size: 28.832px;
+  font-weight: 600;
+  line-height: 34.6px;
+}
+
+.vhero .vhero-copy > p {
+  margin-top: 22px;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.vhero .vhero-copy > p + p:not(.button-wrapper) {
+  margin-top: 22px;
+}
+
+.vhero p.button-wrapper {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.vhero a.button:any-link {
+  width: 240px;
+}
+
+.vhero p.button-wrapper:has(a.secondary) {
+  display: none;
+}
+
+.vhero-dialog {
+  width: min(90vw, 960px);
+  padding: 0;
+  border: 0;
+  background: #000;
+}
+
+.vhero-dialog::backdrop {
+  background: rgb(0 0 0 / 80%);
+}
+
+.vhero-dialog iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.vhero-close {
+  position: absolute;
+  top: 0;
+  right: 6px;
+  border: 0;
+  background: none;
+  color: #fff;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+@media (width >= 768px) {
+  .vhero {
+    display: grid;
+    grid-template-columns: 550px 550px;
+    justify-content: center;
+    gap: 20px;
+    min-height: 626px;
+    padding: 97px 0 60px;
+  }
+
+  .vhero .vhero-play img {
+    height: 367px;
+  }
+
+  .vhero .vhero-copy {
+    padding: 29px 0 0;
+  }
+
+  .vhero h1 {
+    font-size: 46px;
+    line-height: 52px;
+  }
+
+  .vhero p.button-wrapper {
+    text-align: left;
+  }
+}

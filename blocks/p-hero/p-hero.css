@@ -1,0 +1,141 @@
+/* p-hero — program hero (prototype drug-testing.css § p-hero + § p-stickycta, mobile-first,
+   768 = desktop columns). Blocks own their cap; the shell is fluid. */
+main .p-hero {
+  position: relative;
+  min-height: 50vh;
+  margin-top: -85px;
+  padding: 95px 0 25px;
+  background: var(--c-ink-2);
+  color: var(--c-white);
+  line-height: 22px;
+}
+
+.p-hero .p-hero-media {
+  padding: 10px 10px 0;
+}
+
+.p-hero .p-hero-media picture {
+  display: block;
+}
+
+.p-hero .p-hero-media img {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.p-hero .p-hero-copy {
+  padding: 20px 20px 0;
+}
+
+.p-hero .p-hero-title :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--c-white);
+  font-size: 28.832px;
+  font-weight: 600;
+  line-height: 37.4816px;
+}
+
+.p-hero .p-hero-text {
+  min-height: 100px;
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.p-hero .p-hero-ctas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding-top: 94px;
+}
+
+.p-hero .p-hero-cta {
+  display: contents;
+}
+
+.p-hero .p-hero-cta p {
+  display: contents;
+}
+
+.p-hero .p-hero-cta a.button {
+  width: 240px;
+  padding: 8px 22px;
+}
+
+/* scroll CTA band — live #scroll-to-first-section is opacity 0 at rest; 1px spacer below */
+main .p-hero-band {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  height: 54px;
+  margin-bottom: 1px;
+  padding: 10px;
+  background: #2d3943;
+  line-height: 22px;
+  opacity: 0;
+}
+
+main .p-hero-band .p-hero-band-inner {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.p-hero-wrapper .p-hero-band p {
+  display: contents;
+}
+
+.p-hero-wrapper .p-hero-band a.button {
+  width: 240px;
+  padding: 8px 22px;
+  border-radius: 22px;
+  line-height: 13.5px;
+}
+
+@media (width >= 768px) {
+  main .p-hero {
+    min-height: 79vh;
+    padding: 201px 0 117px;
+  }
+
+  .p-hero .p-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding-top: 10px;
+  }
+
+  .p-hero .p-hero-media {
+    padding: 0 10px;
+    text-align: center;
+  }
+
+  .p-hero .p-hero-media img {
+    width: 450px;
+  }
+
+  .p-hero .p-hero-copy {
+    padding: 0 10px;
+  }
+
+  .p-hero .p-hero-title :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 46px;
+    line-height: 52px;
+  }
+
+  .p-hero .p-hero-ctas {
+    display: grid;
+    grid-template-columns: 45% 48%;
+    align-items: end;
+    gap: 0;
+    margin-top: 94px;
+    padding-top: 0;
+  }
+
+  .p-hero .p-hero-cta + .p-hero-cta a.button {
+    justify-self: end;
+  }
+}

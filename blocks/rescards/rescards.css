@@ -1,0 +1,228 @@
+/* rescards — resource cards (prototype .rescards + mobile .rescar carousel) */
+.rescards {
+  padding: 78px 15px 60px;
+  background: var(--c-ink);
+  color: #fff;
+  line-height: 22px;
+}
+
+.rescards p {
+  margin: 0;
+}
+
+.rescards .rescards-head {
+  max-width: 688px;
+  margin: 0 auto;
+  padding: 0 33px;
+  text-align: center;
+}
+
+.rescards .rescards-title {
+  margin-bottom: 24px;
+}
+
+.rescards .rescards-title :is(h2, h3) {
+  margin: 0;
+  color: #fff;
+  font-size: 25.632px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.rescards .rescards-text {
+  color: #fff;
+}
+
+/* desktop grid (authored cards) — hidden on phones, where the copy carousel shows */
+.rescards .rescards-grid {
+  display: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* phone: carousel */
+.rescards .rescar {
+  height: 520px;
+  margin-top: 16px;
+  padding-top: 48px;
+  overflow: hidden;
+}
+
+.rescards .rescar-clip {
+  overflow: hidden;
+}
+
+.rescards .rescar-track {
+  display: flex;
+  margin: 0;
+  padding: 0 0 0 50px;
+  list-style: none;
+  transform: translateX(var(--rx, -510px));
+}
+
+.rescards .rescar-track > li {
+  flex: 0 0 230px;
+  margin: 8px 25px 48px 0;
+}
+
+.rescards .rescar-nav {
+  display: none;
+}
+
+.rescards .rcard {
+  position: relative;
+  padding: 24px 34px 25px;
+  border: 1px solid rgb(0 0 0 / 12.5%);
+  border-radius: 4px;
+  background: #11161a;
+  text-align: center;
+}
+
+.rescards .rcard-link {
+  display: block;
+}
+
+.rescards .rcard-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.rescards .rcard-link :is(p, picture) {
+  margin: 0;
+}
+
+.rescards .rcard-link img {
+  width: 48px;
+  height: 58px;
+  margin: 4px auto;
+  object-fit: contain;
+}
+
+.rescards .rcard-title {
+  margin: 16px 0;
+  overflow: hidden;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 25px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.rescards .rcard-title :is(h3, h4, h5) {
+  display: inline;
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.rescards .rcard-text {
+  display: -webkit-box;
+  overflow: hidden;
+  color: #fff;
+  font-size: 12px;
+  line-height: 22px;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.rescards .rcard-more {
+  margin-top: 16px;
+  padding: 4px;
+  border: 2px solid var(--c-blue);
+  border-radius: 30px;
+  background: var(--c-blue);
+  font-size: 9.008px;
+  font-weight: 500;
+  line-height: 22px;
+  text-transform: none;
+}
+
+.rescards .rescar-dots {
+  display: flex;
+  justify-content: center;
+  margin-top: -38px;
+}
+
+.rescards .rescar-dot {
+  width: 24px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.rescards .rescar-dot span {
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: 6px auto;
+  border-radius: 50%;
+  background: #3b4854;
+}
+
+.rescards .rescar-dot.active span {
+  background: #fff;
+}
+
+.rescards .rescards-foot {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.rescards .rescards-foot a.button:any-link {
+  width: 240px;
+}
+
+@media (width >= 768px) {
+  .rescards {
+    padding: 115px 15px 76px;
+  }
+
+  .rescards .rescards-head {
+    padding: 0;
+  }
+
+  .rescards .rescards-title :is(h2, h3) {
+    font-size: 36px;
+  }
+
+  .rescards .rescards-text {
+    margin-bottom: 60px;
+  }
+
+  .rescards .rescar {
+    display: none;
+  }
+
+  .rescards .rescards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 30px;
+    max-width: 1140px;
+    margin: 16px auto 0;
+    padding: 0 15px 48px;
+  }
+
+  .rescards .rescards-grid > li {
+    margin: 8px 0 48px;
+  }
+
+  .rescards .rescards-grid .rcard {
+    padding: 24px 36px 25px;
+  }
+
+  .rescards .rescards-grid .rcard-text {
+    line-height: 18px;
+  }
+
+  .rescards .rescards-grid .rcard-more {
+    font-size: 12px;
+    text-transform: uppercase;
+  }
+
+}

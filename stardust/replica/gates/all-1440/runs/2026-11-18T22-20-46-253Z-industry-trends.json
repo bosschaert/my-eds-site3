@@ -1,0 +1,250 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-18T22:20:46.252Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.dat.com",
+    "eds": "https://main--7ccb8694--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "industry-trends",
+      "dat-carrier-select"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 1,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "dat-carrier-select",
+      "path": "/dat-carrier-select",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.16,
+      "textPct": 16.15,
+      "heightDelta": 42,
+      "originH": 5496,
+      "edsH": 5454,
+      "alignedPct": 2.25,
+      "alignedUsed": true,
+      "totalShift": 42,
+      "steps": [
+        {
+          "y": 832,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 3081,
+          "shift": -39,
+          "cumulative": -41
+        },
+        {
+          "y": 4745,
+          "shift": -1,
+          "cumulative": -42
+        }
+      ],
+      "offsetBound": 55,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 5,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 9,
+        "variable": []
+      },
+      "units": {
+        "units": 5,
+        "within": 0,
+        "off": 5,
+        "hidden": 0,
+        "missing": 5,
+        "errors": 1,
+        "requiredOff": 10
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/dat-carrier-select",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "industry-trends",
+      "path": "/industry-trends",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 33,
+      "textPct": 39.4,
+      "heightDelta": -279,
+      "originH": 8264,
+      "edsH": 8543,
+      "alignedPct": 6.34,
+      "alignedUsed": true,
+      "totalShift": 281,
+      "steps": [
+        {
+          "y": 185,
+          "shift": 5,
+          "cumulative": 5
+        },
+        {
+          "y": 690,
+          "shift": 98,
+          "cumulative": 103
+        },
+        {
+          "y": 1685,
+          "shift": 130,
+          "cumulative": 233
+        },
+        {
+          "y": 5015,
+          "shift": 47,
+          "cumulative": 280
+        },
+        {
+          "y": 7513,
+          "shift": -1,
+          "cumulative": 279
+        }
+      ],
+      "offsetBound": 83,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 5 step(s), 281px total — +5px at y=185, +98px at y=690, +130px at y=1685, +47px at y=5015, −1px at y=7513 (bound 83px)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "units": {
+        "units": 5,
+        "within": 0,
+        "off": 10,
+        "hidden": 0,
+        "missing": 5,
+        "errors": 1,
+        "requiredOff": 15
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/industry-trends",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hotBands": [
+        "1500-2000:55.2%",
+        "2000-2500:56.6%",
+        "2500-3000:36.3%",
+        "3000-3500:37.6%",
+        "3500-4000:31%",
+        "4000-4500:35.8%",
+        "4500-5000:43.1%",
+        "5000-5500:52.6%",
+        "5500-6000:31.8%",
+        "6000-6500:71.4%",
+        "6500-7000:51.3%"
+      ],
+      "error": null
+    }
+  ]
+}

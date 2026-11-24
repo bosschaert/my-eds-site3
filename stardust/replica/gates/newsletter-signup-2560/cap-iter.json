@@ -1,0 +1,167 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-18T19:12:04.735Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.dat.com/newsletter-signup",
+      "http://localhost:8791/newsletter-signup-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.dat.com/newsletter-signup",
+    "http://localhost:8791/newsletter-signup-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > div.layout.layout-canvas-g",
+      "isBody": false,
+      "leaves": 26,
+      "w2": 2048
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 2048,
+        "via": "max-width",
+        "selector": "body",
+        "tier": -1,
+        "share": 1,
+        "section": -1,
+        "w1": 1440,
+        "maxWidth": "2048px"
+      },
+      {
+        "kind": "module",
+        "px": 516,
+        "via": "fixed",
+        "selector": "form > div.smartcapture-controls > div.sc-formfield-label > label",
+        "tier": 22,
+        "share": 0.04,
+        "section": 2,
+        "w1": 516,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.layout.layout-canvas-g > div.section > div.columns.col1 > table.stylingblock-content-wrapper",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "div.layout.layout-canvas-g > div.section > div.columns.col1 > table.stylingblock-content-wrapper",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "div.layout.layout-canvas-g > div.section > div.columns.col1 > table.stylingblock-content-wrapper",
+        "px": 516,
+        "capSelector": "form > div.smartcapture-controls > div.sc-formfield-label > label"
+      }
+    ],
+    "shellMaxWidth": 2048,
+    "contentMaxWidth": 2048,
+    "contentFrom": "shell",
+    "maxCap": 2048,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 60
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.nl-page > div.layout > main.nl-main",
+      "isBody": false,
+      "leaves": 25,
+      "w2": 2048
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 2048,
+        "via": "max-width",
+        "selector": "body.nl-page",
+        "tier": -2,
+        "share": 1,
+        "section": -1,
+        "w1": 1440,
+        "maxWidth": "2048px"
+      },
+      {
+        "kind": "module",
+        "px": 516,
+        "via": "fixed",
+        "selector": "form.nl-form > div.nl-consent > div.nl-consent__label > label",
+        "tier": 6,
+        "share": 0.04,
+        "section": 1,
+        "w1": 516,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.nl-page > div.layout > main.nl-main > div.nl-title",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body.nl-page > div.layout > main.nl-main > div.nl-cols",
+        "px": 516,
+        "capSelector": "form.nl-form > div.nl-consent > div.nl-consent__label > label"
+      }
+    ],
+    "shellMaxWidth": 2048,
+    "contentMaxWidth": 2048,
+    "contentFrom": "shell",
+    "maxCap": 2048,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 29
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 2048px = build 2048px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 3 vs build 2 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "live full-bleed (div.layout.layout-canvas-g > div.section > div.columns.col1 > table.stylingblock-content-wrapper) → build 516px (form.nl-form > div.nl-consent > div.nl-consent__label > label)",
+        "advisory": true
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/newsletter-signup-2560/cap-iter.json"
+}

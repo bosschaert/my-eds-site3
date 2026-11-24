@@ -1,0 +1,1005 @@
+{
+  "slug": "view",
+  "type": "landing",
+  "renderBranch": "A'",
+  "template": "index",
+  "modules": [
+    "promo-bar",
+    "hero-form",
+    "personas",
+    "intro",
+    "awards",
+    "stats",
+    "prow",
+    "about",
+    "partners",
+    "fineprint"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "promo-bar",
+    "hero-form",
+    "personas",
+    "intro",
+    "awards",
+    "stats",
+    "prow",
+    "prow",
+    "prow",
+    "prow",
+    "prow",
+    "prow",
+    "about",
+    "about",
+    "partners",
+    "fineprint"
+  ],
+  "canonShas": {
+    "header": "f62b8a00faff",
+    "footer": "fe0b42f7e16a",
+    "css": "0f0d161148bf"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "duplicate-of",
+      "of": "index",
+      "source": "https://www.dat.com/view redirects to /",
+      "note": "delivered as a clone of the home page with the same verbatim content"
+    }
+  ],
+  "metadata": {
+    "title": "DAT Freight &amp; Analytics - DAT",
+    "description": "Find loads and trucks fast with full access to the trusted DAT Network. Freight matching designed for shippers, brokers and carriers.",
+    "canonical": null,
+    "lang": "en-US"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "DAT Freight &amp; Analytics - DAT",
+    "description": "Find loads and trucks fast with full access to the trusted DAT Network. Freight matching designed for shippers, brokers and carriers.",
+    "url": "https://www.dat.com/view"
+  },
+  "migratedAt": "2026-11-18T21:06:05Z",
+  "designMdSha": "bafa170116ce",
+  "designJsonSha": "af51d483f743",
+  "sourceCurrentSha": "1f6e4f656313",
+  "sourceProposedSha": "39131dc2dbfd",
+  "fidelityTier": "sibling",
+  "archetypeSource": "index",
+  "archetypeSha": "39131dc2dbfd",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity",
+    "variance-probe"
+  ],
+  "gateEvidence": {
+    "content-count": "content-diff capture(scripts stripped) vs migrated @1440: Tiers looks-same 0 / nothing-lost 0, advisory 5 incl. counter 140→150 (deviation) (stardust/.work/migrate/cd-view.txt)",
+    "content-fidelity": "verbatim clone of index (view.json headings/body/imgs identical to index; ctas differ only by tracking params, dropped)",
+    "variance-probe": "sibling-variance exit 0, 0 varying probes (stardust/rollout/units/landing-variance.json)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "drop-tracking",
+      "source": "fineprint hrefs ?__hstc/__hssc/__hsfp (HubSpot tracking)",
+      "target": "https://www.outgo.com/legal/tpb-platform-agreement, https://www.outgo.com/rates",
+      "reason": "tracking parameters dropped (content-preservation: drop tracking)"
+    },
+    {
+      "kind": "capture-state",
+      "source": "stats counter \"140\" (mid count-up at capture)",
+      "target": "150",
+      "reason": "nondeterministic Elementor count-up; final value rendered, as on the archetype (replica residual, permanent)"
+    }
+  ],
+  "assetsBundled": 4,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.dat.com/one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/iq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contract-bid",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/fuel-card",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/broker-tms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dat-solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/carriers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/carriers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/trendlines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/trendlines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/support",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards#pricing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/carriers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/iq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/iq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/iq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/iq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/support",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/partner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/partner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources/faq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/press-room",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources/faq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/press-room",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/support",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/fraud-protection",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/support",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/support",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/fraud-protection",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/support",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/support",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/site-map",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/legal",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/privacy-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/site-map",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/legal",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/privacy-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards#pricing",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "view/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "view/_meta.json",
+  "driverVersion": "1"
+}

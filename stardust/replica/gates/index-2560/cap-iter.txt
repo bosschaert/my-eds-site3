@@ -1,0 +1,23 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.dat.com/
+  modules  14 sections: capped 1450 ×8, 1290 ×4, 1140 ×1, 730 ×1 · full-bleed ×0
+  contentMaxWidth 1450px (module) · shellMaxWidth fluid · root body.home.wp-singular > main.site-main.page
+build  http://localhost:8791/index-proposed.html
+  modules  12 sections: capped 1450 ×10, 1290 ×1, 1140 ×1 · full-bleed ×0
+  contentMaxWidth 1450px (module) · shellMaxWidth fluid · root body.home > main.site-main
+rows
+  ✓ content cap: live 1450px = build 1450px (±20, shared module cap)
+  ⚠ sections: live 14 vs build 12 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ✓ module 1/14: 1450px = 1450px
+  ✓ module 2/14: 1440px = 1440px
+  ✓ module 3/14: 1450px = 1450px
+  ⚠ module 4/14: live 1290px → build 1450px, Δ160px (body.home > main.site-main > section.intro > div.intro__inner)
+  ⚠ module 5/14: live 730px → build 1140px, Δ410px (body.home > main.site-main > section.awards > ul.awards__row)
+  ✓ module 6/14: 1450px = 1450px
+  ✓ module 7/14: 1450px = 1450px
+  ⚠ module 8/14: live 1290px → build 1450px, Δ160px (body.home > main.site-main > section.prow.prow--b > div.prow__grid)
+  ⚠ module 9/14: live 1290px → build 1450px, Δ160px (body.home > main.site-main > section.prow.prow--a > div.prow__grid)
+  ✓ module 10/14: 1290px = 1290px
+  ✓ module 11/14: 1450px = 1450px
+  ✓ module 12/14: 1450px = 1450px
+cap-probe: PASS at 2560 — 0 of 14 rows failed (evidence stardust/replica/gates/index-2560/cap-iter.json)

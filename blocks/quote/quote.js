@@ -1,49 +1,35 @@
 /**
- * quote — the source c-quote (portrait in a circle, large quote mark, quote text, author),
- * alone or beside an image column (source has-columns row, col-12 col-sm-6 mb-5).
+ * quote — testimonial over a darkened full-bleed photo: eyebrow (with rule), quote, attribution.
+ * Schema: stardust/eds-schema/fleet-compliance.json § quote. Decode tier: template-slotted.
  *
- * Content: one row per column. A cell holding a <blockquote> is the quote column:
- *   <p><img portrait></p>? <blockquote><p>text</p></blockquote> <p>author</p>
- * any other cell is an image column (<p><img></p> + caption / creator <p>s).
- * Variants: static, alt-icon („ above the text), image-left, dark (black text), yellow.
- * Decoration (template-slotted): authored nodes are MOVED into the slots (EW1); the quote mark
- * is CSS chrome. Re-entrant (EW9).
+ * Authoring (classified by content): background image; h5 eyebrow; quote paragraph;
+ * attribution paragraph (the last paragraph).
  */
-function el(tag, className, ...kids) {
-  const node = document.createElement(tag);
-  if (className) node.className = className;
-  node.append(...kids);
-  return node;
-}
-
-function quoteColumn(cell) {
-  const quote = el('div', 'quote-box');
-  const bq = cell.querySelector('blockquote');
-  const imgP = [...cell.children].find((c) => c !== bq && c.querySelector('img, picture'));
-  if (imgP) quote.append(el('div', 'quote-image-container', imgP));
-  const textBox = el('div', 'quote-text-container');
-  textBox.append(el('div', 'quote-text', ...bq.childNodes));
-  bq.remove();
-  const rest = [...cell.children].filter((c) => c.textContent.trim());
-  if (rest.length) textBox.append(el('div', 'quote-author', ...rest));
-  quote.append(textBox);
-  return quote;
+function wrapNode(node, className) {
+  const w = document.createElement('div');
+  w.className = className;
+  w.append(node);
+  return w;
 }
 
 export default function decorate(block) {
-  if (block.querySelector('.quote-column')) return;
-  const rows = [...block.children];
-  rows.forEach((row) => {
-    const cell = row.firstElementChild || row;
-    const col = el('div', 'quote-column');
-    if (cell.querySelector('blockquote')) {
-      col.classList.add('is-quote');
-      col.append(quoteColumn(cell));
-    } else {
-      col.classList.add('is-image');
-      col.append(...cell.childNodes);
-    }
-    row.replaceWith(col);
+  const pic = block.querySelector('picture, img');
+  const heading = block.querySelector('h1, h2, h3, h4, h5, h6');
+  const paras = [...block.querySelectorAll('p')]
+    .filter((p) => !p.querySelector('picture, img') && p.textContent.trim());
+
+  const bg = document.createElement('div');
+  bg.className = 'quote-bg';
+  if (pic) {
+    const holder = pic.closest('p') || pic;
+    bg.append(holder);
+  }
+  const inner = document.createElement('div');
+  inner.className = 'quote-inner';
+  if (heading) inner.append(wrapNode(heading, 'quote-eyebrow'));
+  paras.forEach((p, i) => {
+    const by = paras.length > 1 && i === paras.length - 1;
+    inner.append(wrapNode(p, by ? 'quote-by' : 'quote-text'));
   });
-  if (rows.length > 1) block.classList.add('has-columns');
+  block.replaceChildren(bg, inner);
 }

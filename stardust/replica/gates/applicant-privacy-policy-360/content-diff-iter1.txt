@@ -1,0 +1,23 @@
+[live-session] waiting to pace live navigations to www.dat.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 978 ms
+
+Content diff @ 360px (profile "generic", roots: .elementor-16941, header, footer)
+root ".elementor-16941"
+  source: 81 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 80 body; 0 img
+  build: 81 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 80 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+root "header"
+  source: 46 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 0 body; 1 img
+  build: 46 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 0 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 44 / build 44
+root "footer"
+  source: 67 text nodes — 0 headings, 0 eyebrows, 64 CTAs, 3 body; 4 img
+  build: 67 text nodes — 0 headings, 0 eyebrows, 64 CTAs, 3 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 22 / build 20
+  attributes (placeholder/aria-label/title): source 5 / build 5; icons: source 7 / build 7
+
+Findings: 2 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 2
+  🟡 ICON MOVED [header]: source icon-font glyph U+F002 (Font Awesome 6 Free, 0×0) at "/applicant-privacy-policy" is at "/applicant-privacy-policy-proposed.html" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EDITABLE COUNT [footer]: build has 20 outermost editable element(s) vs 22 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).

@@ -1,0 +1,194 @@
+/* nl-form — Email Subscription Center aside + contact-preferences form.
+   Lifted from stardust/prototypes/newsletter-signup.css (.nl-cols / .nl-aside / .nl-form);
+   UA control metrics restated because the foundation sets `font: inherit` on controls. */
+
+.nl-form .nl-cols {
+  display: grid;
+  grid-template-columns: 100%;
+  padding: 10px;
+}
+
+.nl-form .nl-aside {
+  padding: 0 40px;
+}
+
+.nl-form .nl-form-col {
+  padding: 0 60px 0 7px;
+}
+
+.nl-form .nl-aside-text {
+  width: 100%;
+  color: #636466;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+.nl-form .nl-aside-text p {
+  margin: 16px 0;
+}
+
+.nl-form .nl-aside-text ul {
+  margin: 0;
+  padding: 0;
+  list-style: disc outside;
+}
+
+.nl-form a:any-link {
+  color: #00e;
+  text-decoration: underline;
+}
+
+.nl-form .nl-legend p {
+  margin: 0;
+  padding: 0 2px;
+}
+
+.nl-form .nl-form-fields {
+  margin: 0;
+}
+
+.nl-form .nl-form-fields p {
+  margin: 16px 0;
+}
+
+.nl-form .nl-form-fields label {
+  display: inline-block;
+  padding: 12px 12px 12px 0;
+}
+
+.nl-form .nl-form-fields :is(input, select, button) {
+  font: 13.3333px Arial, sans-serif;
+}
+
+.nl-form .nl-form-fields :is(input[type="email"], input[type="text"], select) {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+.nl-form .nl-products p::before {
+  content: "\a0";
+}
+
+.nl-form .nl-interest {
+  display: inline-block;
+  padding: 12px 12px 12px 0;
+}
+
+.nl-form .nl-interest p {
+  margin: 0;
+}
+
+.nl-form .nl-consent-label p {
+  margin: 0;
+}
+
+.nl-form .nl-consent-legal p {
+  font-size: 14px;
+}
+
+.nl-form .nl-form-submit {
+  width: 100%;
+  margin-top: 0;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  background-color: #0046e0;
+  color: white;
+  cursor: pointer;
+}
+
+.nl-form .nl-form-submit p {
+  display: inline;
+  margin: 0;
+}
+
+.nl-form .nl-form-status {
+  color: #636466;
+  font-size: 14px;
+}
+
+.nl-form .nl-aside-text.is-link p {
+  margin: 0;
+}
+
+/* toggle switch */
+.nl-form .nl-form-fields .switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.nl-form .switch input {
+  width: 0;
+  height: 0;
+  opacity: 0;
+}
+
+.nl-form .slider {
+  position: absolute;
+  inset: 0;
+  background-color: #ccc;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.nl-form .slider::before {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 4px;
+  width: 26px;
+  height: 26px;
+  background-color: white;
+  transition: 0.4s;
+}
+
+.nl-form input:checked + .slider {
+  background-color: #2196f3;
+}
+
+.nl-form input:focus + .slider {
+  box-shadow: 0 0 1px #2196f3;
+}
+
+.nl-form input:focus-visible + .slider {
+  outline: 2px solid #2196f3;
+  outline-offset: 2px;
+}
+
+.nl-form input:checked + .slider::before {
+  transform: translateX(26px);
+}
+
+.nl-form .slider.round {
+  border-radius: 40px;
+}
+
+.nl-form .slider.round::before {
+  border-radius: 50%;
+}
+
+@media (width >= 481px) {
+  .nl-form .nl-cols {
+    grid-template-columns: 35% 65%;
+  }
+
+  .nl-form .nl-aside {
+    padding: 0 43px 0 40px;
+  }
+
+  .nl-form .nl-form-col {
+    padding: 0 60px 0 10px;
+  }
+}
+
+@media (width >= 601px) {
+  .nl-form .nl-form-submit {
+    width: auto;
+  }
+}

@@ -1,37 +1,32 @@
-# Dynamics parity check — https://main--d9ddbc54--aemcoder.aem.live — 2026-10-10T12:47:19.233Z
+# Dynamics parity check — https://main--7ccb8694--aemcoder.aem.live — 2026-11-19T07:16:11.850Z
 
-Replayed 25 checks over 18 features · pass 22 · fail 3. Flows, not presence.
+Replayed 17 checks over 15 features · pass 17 · fail 0. Flows, not presence.
 
 | feature | class | status | check | result | detail | third-party requests |
 |---|---|---|---|---|---|---|
-| header quick search + results over the migrated corpus | S | interim | fetch-json | PASS | 200 · 99 rows · keys columns,data,offset,limit,total,:type |  |
-| header quick search + results over the migrated corpus | S | interim | search-query | PASS | 1 results (source 1) · first: impressum · matches the source | cdn.continental.com:200×3 |
-| header quick search + results over the migrated corpus | S | interim | search-query | PASS | 1 results (source 1) · first: produktanfragen · matches the source | cdn.continental.com:200×3 |
-| header quick search + results over the migrated corpus | S | interim | search-query | FAIL | 3 results (source 6) · first: legal notice · count 3 vs source 6 · top-3 titles differ — source: legal notice / contact form data protection / trust · here: legal notice / contact form data protection / data protection | cdn.continental.com:200×3 |
-| Solr results lists (press releases, media library, career events) | L | interim | dom-count | PASS | 9 × .search .search-result (min 9) | cdn.continental.com:200×3 |
-| Solr results lists (press releases, media library, career events) | L | interim | dom-count | PASS | 2 × .search, .video-player (min 1) | cdn.continental.com:200×3 |
-| image / share lightbox (data-lightbox) | M | done | click-dialog | PASS | dialog 1440px · heading "" · 0 fields · Escape closes: true | cdn.continental.com:200×4 |
-| image / share lightbox (data-lightbox) | M | done | click-dialog | PASS | dialog 1440px · heading "Share:" · 0 fields · Escape closes: true | cdn.continental.com:200×3 |
-| language menu dropdown + country selector | M | done | dom-count | PASS | 1 × .lang-menu-dropdown a[href^="/de"] (min 1) | cdn.continental.com:200×3 charts3.equitystory.com:200×11 |
-| language menu dropdown + country selector | M | done | dom-count | PASS | 1 × .lang-menu-dropdown a[href^="/en"] (min 1) | cdn.continental.com:200×3 charts3.equitystory.com:200×11 |
-| hreflang alternates (de/en/x-default + country sites) | I18N | interim | dom-count | FAIL | 0 × link[rel=alternate][hreflang] (min 2) | cdn.continental.com:200×3 charts3.equitystory.com:200×11 |
-| stories stage overlay | M | done | dom-count | PASS | 1 × .cs-stage .cs-stage-overlay[href] (min 1) | cdn.continental.com:200×3 |
-| hero slider, tabs, accordions, content slider, fact-box counters | L | done | dom-count | PASS | 4 × .tabs [role=tab] (min 2) | cdn.continental.com:200×3 |
-| hero slider, tabs, accordions, content slider, fact-box counters | L | done | dom-count | PASS | 14 × .accordion details, .accordion [aria-expanded] (min 2) | cdn.continental.com:200×3 |
-| hero slider, tabs, accordions, content slider, fact-box counters | L | done | no-page-errors | PASS | none on 9 page(s) |  |
-| AdmiralCloud player | V | interim | video-plays | FAIL | iframe/video: false · no <video> · playback requests 2 (ok) · no player: neither a vendor iframe nor a <video> found · 1 ≥400 — check whether the probe leaked auth to the vendor | cdn.continental.com:200×3 player.admiralcloud.com:200×1 api.admiralcloud.com:403×1 |
-| EquityStory share-price / IR widgets | T | interim | dom-count | PASS | 1 × iframe[src*=equitystory], script[src*=equitystory], [id*=equitystory i], [class*=equitystory i] (min 1) | cdn.continental.com:200×3 charts3.equitystory.com:200×11 |
-| job search / job list widgets | T | interim | dom-count | PASS | 2 × form.job-search-box input.job-search-input (min 1) | cdn.continental.com:200×3 plugins.flockler.com:200×3 api.flockler.app:200×1 stats-api.flockler.app:200×1 media-api.flockler.com:303×14 fl-1.cdn.flockler.com:200×1 |
-| job search / job list widgets | T | interim | dom-count | PASS | 1 × .job-list-item (min 1) | cdn.continental.com:200×3 |
-| contact forms (Portugal one-pager, sustainability) | F | interim | dom-count | PASS | 6 × form.webform-form [required] (min 6) | cdn.continental.com:200×3 |
-| contact forms (Portugal one-pager, sustainability) | F | interim | dom-count | PASS | 5 × form.webform-form [required] (min 1) | cdn.continental.com:200×3 |
-| data-protection request form (caralegal iframe) | F | done | dom-count | PASS | 1 × .embed.caralegal iframe[src*="caralegal"] (min 1) | cdn.continental.com:200×3 webform.caralegal.de:200×13 publiclink.caralegal.de:200×1 www.captcha.eu:200×1 |
-| consentmanager CMP + GTM + analytics | T | scaffolded-awaiting-owner | consent-gate | PASS | no request to 4 gated host pattern(s) before consent | cdn.continental.com:200×3 charts3.equitystory.com:200×11 |
-| first-party icons / data files | D | done | dom-count | PASS | 86 × .u-icon svg, svg use (min 20) | cdn.continental.com:200×3 charts3.equitystory.com:200×11 |
-| Flockler social wall | E | interim | dom-count | PASS | 1 × .embed.flockler iframe[src*="flockler"] (min 1) | cdn.continental.com:200×3 plugins.flockler.com:200×3 api.flockler.app:200×1 stats-api.flockler.app:200×1 media-api.flockler.com:303×14 fl-1.cdn.flockler.com:200×1 |
+| header mega menu: Products / Solutions / Resources | M | done | dom-count | PASS | 3 × header .site-nav-item-mega > .site-nav-link[aria-expanded] (min 3) | www.dat.com:200×4 |
+| header mega menu: Products / Solutions / Resources | M | done | dom-count | PASS | 43 × header .site-nav-item-mega a (min 40) | www.dat.com:200×3 |
+| header mobile drawer (Toggle navigation) | M | done | dom-count | PASS | 1 × header button.site-nav-toggle[aria-expanded] (min 1) | www.dat.com:200×4 |
+| site search: header search modal + /help search box | S | interim | dom-count | PASS | 1 × header form.search-modal-form[role="search"][action="https://www.dat.com/"] input[name="s"] (min 1) | www.dat.com:200×4 |
+| site search: header search modal + /help search box | S | interim | dom-count | PASS | 1 × .s-search form[role="search"] input[name="search"] (min 1) | www.dat.com:200×3 |
+| blog / resources listing search boxes (sticky + inline) | S | pending fix | dom-count | PASS | 2 × .blog-top form[role="search"][action^="https://www.dat.com"] (min 1) | www.dat.com:200×3 |
+| blog / resources card listings, filter sidebar, home awards slider | L | interim | dom-count | PASS | 12 × .blist article.bcard (min 12) | www.dat.com:200×3 |
+| blog / resources card listings, filter sidebar, home awards slider | L | interim | dom-count | PASS | 12 × .blist article.bcard (min 12) | www.dat.com:200×3 |
+| blog / resources card listings, filter sidebar, home awards slider | L | interim | dom-count | PASS | 9 × .blog-top article (min 9) | www.dat.com:200×3 |
+| blog / resources card listings, filter sidebar, home awards slider | L | interim | dom-count | PASS | 12 × .awards .awards-track > * (min 12) | www.dat.com:200×4 |
+| video: Wistia hosted player | V | done | video-plays | PASS | iframe/video: true · no <video> · playback requests 24 (ok) | www.dat.com:200×4 fast.wistia.net:200×13 browser.sentry-cdn.com:200×1 embed-ssl.wistia.com:200×1 fast.wistia.com:200×1 distillery.wistia.com:204×2 pipedream.wistia.com:200×3 embed-cloudfront.wistia.com:200×24 fg8vvsvnieiv3ej16jby.litix.io:200×1 |
+| video: Wistia hosted player | V | done | video-plays | PASS | iframe/video: true · no <video> · playback requests 24 (ok) | www.dat.com:200×4 fast.wistia.net:200×12 browser.sentry-cdn.com:200×1 embed-ssl.wistia.com:200×1 fast.wistia.com:200×1 distillery.wistia.com:204×3 pipedream.wistia.com:200×3 embed-cloudfront.wistia.com:200×24 |
+| tags / analytics / consent: OneTrust, 2 GTM containers and every tag host they load (incl. runtime-injected tracking iframes) | T | scaffolded-awaiting-owner | martech | PASS | no tag host requested (43 gated · 1 cross-site host(s) blocked) |  |
+| tags / analytics / consent: OneTrust, 2 GTM containers and every tag host they load (incl. runtime-injected tracking iframes) | T | scaffolded-awaiting-owner | martech | PASS | no tag host requested (43 gated · 1 cross-site host(s) blocked) |  |
+| tags / analytics / consent: OneTrust, 2 GTM containers and every tag host they load (incl. runtime-injected tracking iframes) | T | scaffolded-awaiting-owner | martech | PASS | no tag host requested (43 gated · 1 cross-site host(s) blocked) |  |
+| no uncaught page errors on archetypes | X | done | no-page-errors | PASS | none on 5 page(s) |  |
+| martech: consent + tag routing | T | scaffolded-off | martech | PASS | no tag host requested (2 gated · 1 cross-site host(s) blocked) |  |
 
 ## Features without checks
 
-- download cart (tx_condownload checkboxes, header folder, zip export) (F) — interim · owner: server-side zip endpoint (assumed: per-file links); the client cart panel is not built — header cart button is inert (count 0)
-- IP-redirect banner data (/<path>/api-dc/) (A) — interim · owner: geo-redirect service for the new host (host-bound: dead on target)
-- sign-in / portal links (X) — done
+- lead / factoring interest form (home hero-form) + vendor form backends (F) — scaffolded-awaiting-owner · owner: name the endpoint for the remora/factoring interest form: HubSpot form id + field mapping, Pardot form handler, or the outgo remora API; and the captcha/antibot (Cloudflare Turnstile) site key
+- newsletter signup form (/newsletter-signup) (F) — scaffolded-awaiting-owner · owner: name the newsletter subscription endpoint (HubSpot / Pardot list) and the segment/topic field mapping
+- WordPress runtime: wp settings object + POST /wp-admin/admin-ajax.php (A) — decided-out · owner: confirm no admin-ajax consumer must survive (e.g. listing load-more) — else it moves under listings-static L-1
+- locale variants /iq and /us app-store links (I18N) — decided-out · owner: scope of the locale trees (migrate /iq, keep on source, or drop)
+- sign-in / account links (DAT One login, outgo account) (X) — decided-out
+- commerce signals (10 price strings, no cart) (X) — decided-out · owner: revisit at rollout: who edits prices (authored copy vs a price sheet)

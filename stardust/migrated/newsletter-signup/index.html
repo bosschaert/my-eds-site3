@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- stardust:migrate
+  writtenBy:        stardust:migrate
+  writtenAt:        2026-11-18T19:38:25Z
+  page:             Email Subscription Center
+  slug:             newsletter-signup
+  pagePath:         migrated/newsletter-signup/index.html
+  renderBranch:     A
+  sourceProposed:   stardust/prototypes/newsletter-signup-proposed.html
+  sourceCurrent:    stardust/current/pages/newsletter-signup.json
+  againstDirection: stardust/direction.md (Active)
+  designMd:         DESIGN.md (sha: bafa170116ce)
+  designJson:       DESIGN.json (sha: af51d483f743)
+  canonShas:        header:2f8ca385e4ff footer:null css:0f0d161148bf
+  decisionTrace:    _meta.json
+  brokenInternalLinks: 1
+  stardustVersion:  local
+-->
+<style>
+:root {
+  --font-sans: "Sequel Sans", "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-book: "Sequel Sans Book Body", "Sequel Sans", "Helvetica Neue", Arial, sans-serif;
+
+  --c-ink: #0a0d10;          /* nav / footer ground */
+  --c-ink-2: #192129;        /* headings, logo strip */
+  --c-slate: #4e5a65;
+  --c-gray-600: #58626d;     /* slide headings, "I am a" */
+  --c-gray-500: #636d79;     /* muted body */
+  --c-gray-450: #636466;
+  --c-gray-footer: #8a8a8a;
+  --c-rule: #979797;
+  --c-mist: #f6f7f9;         /* light section ground */
+  --c-tile: #f1f1f1;         /* carousel text tiles */
+  --c-blue: #0046e0;         /* primary */
+  --c-blue-link: #1c60f2;
+  --c-blue-100: #e9effe;
+  --c-blue-200: #c7d7fa;
+  --c-blue-300: #9fbbf7;
+  --c-purple: #9900e0;
+  --c-white: #fff;
+  --c-black: #000;
+
+  --nav-h: 64px;
+  --nav-h-m: 61px;
+  --container: 1290px;
+  --container-narrow: 1140px;
+}
+</style>
+<link rel="stylesheet" href="../assets/canon.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Email Subscription Center - DAT","url":"https://www.dat.com/newsletter-signup"}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email Subscription Center - DAT</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../assets/newsletter-signup.css">
+</head>
+<body class="nl-page">
+<div class="layout">
+<header class="nl-header">
+<a class="nl-header__brand" href="../index.html"><img src="https://image.comms.dat.com/lib/fe91137377620c7c76/m/2/DAT_F_A_LOGO_LIGHT.BG.png" alt="DAT Freight &amp; Analytics" width="200" height="34"></a>
+<a class="nl-header__phone" href="tel:800.551.8847">800.551.8847</a>
+</header>
+<main class="nl-main" data-template="newsletter-signup">
+<div class="nl-title" data-section="1"><h1>Email Subscription Center </h1></div>
+<div class="nl-cols" data-section="2">
+<aside class="nl-aside">
+<div class="nl-aside__text"><p> If you can't wait to hear from us, check us out on: </p></div>
+<div class="nl-aside__text"><a href="../blog/index.html">Freight Talk Blog</a></div>
+<div class="nl-aside__text"><p><strong>Follow Us On Social Media:</strong></p>
+<ul class="nl-aside__social"><li><a href="https://www.facebook.com/loadboards"> Facebook</a></li> <li><a href="https://twitter.com/loadboards"> Twitter</a></li> <li><a href="https://www.linkedin.com/company/dat-freight-and-analytics"> LinkedIn</a></li> <li><a href="https://www.instagram.com/datfreight/"> Instagram</a></li></ul></div>
+</aside>
+<div class="nl-form-col">
+<p class="nl-legend" id="nl-legend"> Please Select Your Contact Preferences </p>
+<form class="nl-form" action="#" method="post" aria-labelledby="nl-legend" onsubmit="return false">
+<label for="nl-email">Email</label> <input id="nl-email" name="email" type="email" required placeholder="Example@domain.com" autocomplete="email"> <br> <br>
+<label for="segment">I Am A</label> <select id="segment" name="segment" required> <option selected value=""> Select </option> <option value="Carrier-Owner/Operator"> Carrier-Owner/Operator </option> <option value="Broker"> Broker </option> <option value="Carrier"> Carrier </option> <option value="Broker/Carrier"> Broker/Carrier </option> <option value="Shipper"> Shipper </option> <option value="Other"> Other </option> </select> <br><br>
+<p id="nl-products">&nbsp;Products Interested In </p> <br>
+<div class="nl-toggles" role="group" aria-labelledby="nl-products">
+<div class="nl-toggles__row"> <label class="switch"><input type="checkbox" id="nl-van" name="checkboxname" value="Van"><span class="slider round"></span></label> <label for="nl-van">Van</label> &nbsp;&nbsp;&nbsp;&nbsp; <label class="switch"><input type="checkbox" id="nl-reefer" name="checkboxname" value="Reefer"><span class="slider round"></span></label> <label for="nl-reefer">Reefer</label> </div>
+<div class="nl-toggles__row"> <label class="switch"><input type="checkbox" id="nl-flatbed" name="checkboxname" value="Flatbed"><span class="slider round"></span></label> <label for="nl-flatbed">Flatbed</label> <label class="switch"><input type="checkbox" id="nl-other" name="checkboxname" value="Other"><span class="slider round"></span></label> <label for="nl-other">Other</label> </div>
+</div> <br><br>
+&nbsp;<label id="nl-interest">Interest</label> <br>
+<label><input type="checkbox" name="muhRadio" value="Industry News For Brokers"> Industry News For Brokers</label> &nbsp;&nbsp;&nbsp;<label><input type="checkbox" name="muhRadio" value="Starting a Brokerage"> Starting a Brokerage</label> <label><input type="checkbox" name="muhRadio" value="Trucking Regulations"> Trucking Regulations</label><br>
+<label><input type="checkbox" name="muhRadio" value="Driver News"> Driver News</label> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<label> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox" name="muhRadio" value="Factoring"> Factoring</label> <br><br>
+<div class="nl-consent">
+<div class="nl-consent__label"><label for="nl-email-marketing">It is ok for DAT to contact me via email about DAT products or services.</label></div>
+<div class="nl-consent__control"><label class="switch"><input id="nl-email-marketing" name="email_marketing" type="checkbox" value="true"><span class="slider round"></span></label>
+<p class="nl-consent__gap"> </p> <p> </p>
+<p class="nl-consent__legal">By submitting this form I agree that I have read and accept the DAT Solutions <a href="../privacy-policy/index.html" data-broken-link="true">privacy policy.</a> You may withdraw this consent at any time. </p></div>
+</div>
+<input type="submit" value="Submit">
+</form>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

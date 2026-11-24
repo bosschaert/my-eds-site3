@@ -1,0 +1,36 @@
+/* p-band — program statement band (live elementor heading section on #192129, 1440:
+   0 250 padding, heading 46/52 600, 119 above / below). Mobile-first, 768 = desktop. */
+main .p-band {
+  padding: 60px 20px;
+  background: var(--c-ink-2);
+}
+
+.p-band .p-band-title :is(h1, h2, h3, h4, h5, h6, p) {
+  margin: 0;
+  color: var(--c-white);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.p-band .p-band-title em {
+  color: #0046dd;
+  font-style: normal;
+}
+
+main .p-band.desk-only {
+  display: none;
+}
+
+@media (width >= 768px) {
+  main .p-band,
+  main .p-band.desk-only {
+    display: block;
+    padding: 119px 250px;
+  }
+
+  .p-band .p-band-title :is(h1, h2, h3, h4, h5, h6, p) {
+    font-size: 46px;
+    line-height: 52px;
+  }
+}

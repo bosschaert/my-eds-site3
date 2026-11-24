@@ -1,0 +1,400 @@
+{
+  "archetype": "https://www.dat.com/applicant-privacy-policy",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "hero": "h1",
+    "text": ".elementor-widget-text-editor",
+    "li": ".elementor-widget-text-editor li"
+  },
+  "archetypeRaw": {
+    "sections": [],
+    "probes": {
+      "hero": {
+        "sel": "h1",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 1120,
+            "h": 52
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)",
+          "padding": "0px 0px 0px 0px",
+          "font": "sequel sans 46px/52px 600",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Applicant Privacy Policy"
+      },
+      "text": {
+        "sel": ".elementor-widget-text-editor",
+        "count": 4,
+        "first": {
+          "rect": {
+            "w": 1120,
+            "h": 3082
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(99, 100, 102)",
+          "padding": "0px 0px 0px 0px",
+          "font": "sequel sans 16px/22px 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 2,
+        "text": "EMPLOYMENT CANDIDATE PRIVACY NOTICE CONCERNING PERSONAL DATA"
+      },
+      "li": {
+        "sel": ".elementor-widget-text-editor li",
+        "count": 60,
+        "first": {
+          "rect": {
+            "w": 1080,
+            "h": 110
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(99, 100, 102)",
+          "padding": "0px 0px 0px 0px",
+          "font": "sequel sans 16px/22px 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "decimal",
+          "before": null
+        },
+        "clusters": 3,
+        "text": "Introduction We are committed to the protection and promotio"
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://www.dat.com/blog-category",
+      "findings": [
+        {
+          "kind": "SECTIONS",
+          "msg": "0 vs 1 top-level sections (archetype: -; sibling: elementor-section.elementor-top-section) \u2014 a different template family or an extra/missing section"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "hero",
+          "msg": "\"h1\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "text",
+          "msg": "4 \u2192 3 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "text",
+          "msg": "2 \u2192 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "text",
+          "msg": "rect{w 1120 \u2192 978, h 3082 \u2192 21}; color rgb(99, 100, 102) \u2192 rgb(202, 207, 211); font sequel sans 16px/22px 400 \u2192 sequel sans 14px/24.5px 400"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "li",
+          "msg": "\".elementor-widget-text-editor li\" matches 60 on the archetype, 0 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [
+          {
+            "label": "elementor-section.elementor-top-section",
+            "h": 62
+          }
+        ],
+        "probes": {
+          "hero": {
+            "sel": "h1",
+            "count": 0
+          },
+          "text": {
+            "sel": ".elementor-widget-text-editor",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 978,
+                "h": 21
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(202, 207, 211)",
+              "padding": "0px 0px 0px 0px",
+              "font": "sequel sans 14px/24.5px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Download the DAT One mobile app"
+          },
+          "li": {
+            "sel": ".elementor-widget-text-editor li",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.dat.com/site-map",
+      "findings": [
+        {
+          "kind": "SECTIONS",
+          "msg": "0 vs 1 top-level sections (archetype: -; sibling: elementor-section.elementor-top-section) \u2014 a different template family or an extra/missing section"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "hero",
+          "msg": "rect{w 1120 \u2192 1088}; color rgb(255, 255, 255) \u2192 rgb(99, 109, 121)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "text",
+          "msg": "4 \u2192 3 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "text",
+          "msg": "2 \u2192 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "text",
+          "msg": "rect{w 1120 \u2192 978, h 3082 \u2192 21}; color rgb(99, 100, 102) \u2192 rgb(202, 207, 211); font sequel sans 16px/22px 400 \u2192 sequel sans 14px/24.5px 400"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "li",
+          "msg": "\".elementor-widget-text-editor li\" matches 60 on the archetype, 0 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [
+          {
+            "label": "elementor-section.elementor-top-section",
+            "h": 13769
+          }
+        ],
+        "probes": {
+          "hero": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1088,
+                "h": 52
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(99, 109, 121)",
+              "padding": "0px 0px 0px 0px",
+              "font": "sequel sans 46px/52px 600",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Site Map"
+          },
+          "text": {
+            "sel": ".elementor-widget-text-editor",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 978,
+                "h": 21
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(202, 207, 211)",
+              "padding": "0px 0px 0px 0px",
+              "font": "sequel sans 14px/24.5px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Download the DAT One mobile app"
+          },
+          "li": {
+            "sel": ".elementor-widget-text-editor li",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.dat.com/api-integration",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "hero",
+          "msg": "rect{w 1120 \u2192 1088}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "text",
+          "msg": "rect{w 1120 \u2192 1088, h 3082 \u2192 344}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "li",
+          "msg": "\".elementor-widget-text-editor li\" matches 60 on the archetype, 0 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "hero": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1088,
+                "h": 52
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "0px 0px 0px 0px",
+              "font": "sequel sans 46px/52px 600",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Integrating DAT's Products and Tools"
+          },
+          "text": {
+            "sel": ".elementor-widget-text-editor",
+            "count": 4,
+            "first": {
+              "rect": {
+                "w": 1088,
+                "h": 344
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(99, 100, 102)",
+              "padding": "0px 0px 0px 0px",
+              "font": "sequel sans 16px/22px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Get insights from DAT\u2019s award-winning products and tools del"
+          },
+          "li": {
+            "sel": ".elementor-widget-text-editor li",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.dat.com/legal",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "text",
+          "msg": "rect{h 3082 \u2192 162}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "li",
+          "msg": "\".elementor-widget-text-editor li\" matches 60 on the archetype, 0 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "hero": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1120,
+                "h": 52
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "0px 0px 0px 0px",
+              "font": "sequel sans 46px/52px 600",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Legal"
+          },
+          "text": {
+            "sel": ".elementor-widget-text-editor",
+            "count": 4,
+            "first": {
+              "rect": {
+                "w": 1120,
+                "h": 162
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(99, 100, 102)",
+              "padding": "0px 0px 0px 0px",
+              "font": "sequel sans 16px/22px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Terms and Conditions \u2013 this agreement contains the legal ter"
+          },
+          "li": {
+            "sel": ".elementor-widget-text-editor li",
+            "count": 0
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 4,
+    "varying": 4,
+    "probesVarying": [
+      "SECTIONS",
+      "hero",
+      "text",
+      "li"
+    ]
+  }
+}

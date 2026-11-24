@@ -1,0 +1,79 @@
+/* awards — black band, badge row (desktop) / marquee (phones) (index.css § awards) */
+.awards {
+  padding: 30px 15px;
+  background: #000;
+  text-align: center;
+}
+
+.awards .awards-title :is(h2, h3, h4) {
+  margin-bottom: 40px;
+  color: #fff;
+  font-size: 22.784px;
+  font-weight: 600;
+  line-height: 25.0624px;
+}
+
+.awards .awards-row {
+  display: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.awards .awards-clip {
+  height: 78px;
+  overflow: hidden;
+}
+
+.awards .awards-track {
+  display: flex;
+  width: max-content;
+  transform: translateX(-262.5px);
+}
+
+.awards .awards-slide {
+  display: flex;
+  flex: none;
+  justify-content: center;
+  width: 87.5px;
+}
+
+.awards .awards-slide figure {
+  margin: 0;
+}
+
+.awards .awards-slide img {
+  width: 67px;
+  height: 78px;
+  object-fit: contain;
+}
+
+@media (width >= 768px) {
+  .awards {
+    padding: 20px 0;
+  }
+
+  .awards .awards-title :is(h2, h3, h4) {
+    font-size: 22px;
+    line-height: 22px;
+  }
+
+  .awards .awards-marquee {
+    display: none;
+  }
+
+  .awards .awards-row {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    place-items: center center;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 10px 0;
+  }
+
+  .awards .awards-row img {
+    width: 80px;
+    height: 92px;
+    object-fit: contain;
+  }
+}

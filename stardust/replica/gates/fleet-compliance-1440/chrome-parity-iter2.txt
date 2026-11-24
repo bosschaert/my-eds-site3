@@ -1,0 +1,11 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.dat.com/carriers (live side from cache stardust/replica/gates/fleet-compliance-1440/chrome-live.json, probed 2026-11-18T19:14:19.546Z — delete the file to re-probe)
+  build: http://localhost:8791/fleet-compliance-proposed.html
+
+■ header: 1 delta(s) — 6 paired of 6/6 texts, 1/1 icons
+  PAIR         "Solutions"  color rgb(255, 255, 255) → rgba(255, 255, 255, 0.5); textDecorationLine underline → none
+
+■ footer: ✓ parity — 37 paired of 37/37 texts, 7/7 icons
+  OFFSET       the region and its 37 paired text(s) sit Δy +71px from live as one block — content identical; the page above is a different height (fix that, or a live feed rendered another length)
+
+✗ 1 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

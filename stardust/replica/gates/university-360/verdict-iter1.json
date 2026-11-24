@@ -1,0 +1,72 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/university-360/diff-iter1.png",
+    "json": "stardust/replica/gates/university-360/pixel-iter1.json",
+    "pct": 0.31,
+    "alignedPct": 0.23,
+    "alignedUsed": true,
+    "totalShift": 4,
+    "steps": [
+      {
+        "y": 3582,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 3762,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 3961,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4165,
+        "shift": 1,
+        "cumulative": 0
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-11-18T19:07:40.153Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/university-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/university-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/university-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/university-360/clip-iter1.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/university-360/units-iter1.txt"
+    }
+  },
+  "structural": 1,
+  "nothingLost": 0,
+  "at": "2026-11-18T19:08:52.098Z"
+}

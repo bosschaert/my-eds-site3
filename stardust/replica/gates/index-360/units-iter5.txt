@@ -1,0 +1,76 @@
+[live-session] waiting to pace live navigations to www.dat.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 630 ms
+unit-geometry @ 360px, tol 4px — https://www.dat.com/ vs http://localhost:8791/index-proposed.html
+unit 1 of landing-persona-card (required) .box-buttons > .elementor-container > .elementor-column > .elementor-widget-wrap=.personas .persona: origin 10,1996 340×408 vs served 10,1996 340×408 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 4 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "i am a" | 0,20 340×25 | 0,20 340×35 | 0 | 0 | 0 | +10 | ✗ |
+| heading "broker" | 0,55 340×22 | 0,55 340×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "learn more" | 50,97 240×38 | 50,97 240×38 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.attachment-full.size-full#" | 0,155 340×185 | 0,155 340×185 | 0 | 0 | 0 | 0 | ✓ |
+| text "move more freight and solve for any " | 12,358 316×32 | 12,358 316×32 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.elementor-widget-container#1" | 0,20 340×35 | — | | | | | ✗ missing |
+| box "box:div.elementor-widget-container#2" | 0,55 340×22 | — | | | | | ✗ missing |
+unit 2 of landing-persona-card (required) .box-buttons > .elementor-container > .elementor-column > .elementor-widget-wrap=.personas .persona: origin 10,2435 340×424 vs served 10,2434 340×424 → Δx 0 Δy -1 Δw 0 Δh 0; 7 elements: 4 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "i am a" | 0,20 340×25 | 0,20 340×35 | 0 | 0 | 0 | +10 | ✗ |
+| heading "carrier" | 0,55 340×22 | 0,55 340×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "learn more" | 50,97 240×38 | 50,97 240×38 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.attachment-full.size-full#" | 0,155 340×185 | 0,155 340×185 | 0 | 0 | 0 | 0 | ✓ |
+| text "find the best loads first on truckin" | 12,358 316×48 | 12,358 316×48 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.elementor-widget-container#1" | 0,20 340×35 | — | | | | | ✗ missing |
+| box "box:div.elementor-widget-container#2" | 0,55 340×22 | — | | | | | ✗ missing |
+unit 3 of landing-persona-card (required) .box-buttons > .elementor-container > .elementor-column > .elementor-widget-wrap=.personas .persona: origin 10,2889 340×424 vs served 10,2889 340×424 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 4 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "i am a" | 0,20 340×25 | 0,20 340×35 | 0 | 0 | 0 | +10 | ✗ |
+| heading "shipper" | 0,55 340×22 | 0,55 340×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "learn more" | 50,97 240×38 | 50,97 240×38 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.attachment-full.size-full#" | 0,155 340×185 | 0,155 340×185 | 0 | 0 | 0 | 0 | ✓ |
+| text "take charge of your transportation a" | 12,358 316×48 | 12,358 316×48 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.elementor-widget-container#1" | 0,20 340×35 | — | | | | | ✗ missing |
+| box "box:div.elementor-widget-container#2" | 0,55 340×22 | — | | | | | ✗ missing |
+.eve-cta-slide=.prow: no visible unit on the origin side (3 / 6 DOM matches)
+unit 1 of footer-link-column (required) #top_footer_nav > .elementor-container > .elementor-column=.footer__cols .footer__col: origin 0,8915 360×178 vs served 0,8915 360×177 → Δx 0 Δy 0 Δw 0 Δh -1; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "company" | 0,20 360×25 | 0,20 360×25 | 0 | 0 | 0 | 0 | ✓ |
+| link "company" | 152,22 57×12 | 152,22 57×12 | 0 | 0 | 0 | 0 | ✓ |
+| link "leadership" | 0,59 360×23 | 0,58 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "history" | 0,83 360×23 | 0,82 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "careers" | 0,107 360×23 | 0,106 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "news & events" | 0,131 360×23 | 0,130 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "partner with us" | 0,155 360×23 | 0,154 360×23 | 0 | -1 | 0 | 0 | ✓ |
+unit 2 of footer-link-column (required) #top_footer_nav > .elementor-container > .elementor-column=.footer__cols .footer__col: origin 0,9092 360×202 vs served 0,9091 360×203 → Δx 0 Δy -1 Δw 0 Δh +1; 8 elements: 8 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "products" | 0,20 360×25 | 0,20 360×25 | 0 | 0 | 0 | 0 | ✓ |
+| link "products" | 149,22 63×12 | 149,22 63×12 | 0 | 0 | 0 | 0 | ✓ |
+| link "load board" | 0,59 360×23 | 0,60 360×23 | 0 | +1 | 0 | 0 | ✓ |
+| link "rateview analytics" | 0,83 360×23 | 0,84 360×23 | 0 | +1 | 0 | 0 | ✓ |
+| link "dat iq benchmark" | 0,107 360×23 | 0,108 360×23 | 0 | +1 | 0 | 0 | ✓ |
+| link "operating authority" | 0,131 360×23 | 0,132 360×23 | 0 | +1 | 0 | 0 | ✓ |
+| link "product reviews" | 0,155 360×23 | 0,156 360×23 | 0 | +1 | 0 | 0 | ✓ |
+| link "dat outgo" | 0,179 360×23 | 0,180 360×23 | 0 | +1 | 0 | 0 | ✓ |
+unit 3 of footer-link-column (required) #top_footer_nav > .elementor-container > .elementor-column=.footer__cols .footer__col: origin 0,9294 360×202 vs served 0,9294 360×201 → Δx 0 Δy 0 Δw 0 Δh -1; 8 elements: 8 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "resources" | 0,20 360×25 | 0,20 360×25 | 0 | 0 | 0 | 0 | ✓ |
+| link "resources" | 146,22 69×12 | 146,22 69×12 | 0 | 0 | 0 | 0 | ✓ |
+| link "faqs" | 0,59 360×23 | 0,58 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "blog" | 0,83 360×23 | 0,82 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "press room" | 0,107 360×23 | 0,106 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "guides" | 0,131 360×23 | 0,130 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "videos" | 0,155 360×23 | 0,154 360×23 | 0 | -1 | 0 | 0 | ✓ |
+| link "podcast" | 0,179 360×23 | 0,178 360×23 | 0 | -1 | 0 | 0 | ✓ |
+unit 4 of footer-link-column (required) #top_footer_nav > .elementor-container > .elementor-column=.footer__cols .footer__col: origin 0,9495 360×154 vs served 0,9494 360×155 → Δx 0 Δy -1 Δw 0 Δh +1; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "support" | 0,20 360×25 | 0,20 360×25 | 0 | 0 | 0 | 0 | ✓ |
+| link "support" | 153,22 54×12 | 153,22 54×12 | 0 | 0 | 0 | 0 | ✓ |
+| link "product login" | 0,59 360×23 | 0,60 360×23 | 0 | +1 | 0 | 0 | ✓ |
+| link "fraud protection" | 0,83 360×23 | 0,84 360×23 | 0 | +1 | 0 | 0 | ✓ |
+| link "support request" | 0,107 360×23 | 0,108 360×23 | 0 | +1 | 0 | 0 | ✓ |
+| link "contact us" | 0,131 360×23 | 0,132 360×23 | 0 | +1 | 0 | 0 | ✓ |
+Units: 7 compared; elements within 41, off 3, hidden 0, missing 6; 1 selector error(s) → FAIL
+json → stardust/replica/gates/index-360/units-iter5.json

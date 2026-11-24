@@ -1,0 +1,11 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.dat.com/newsletter-signup
+  build: http://localhost:8791/newsletter-signup-proposed.html
+
+■ header: ✓ parity — 1 paired of 1/1 texts, 1/1 icons
+  (live has no <header>: auto-detected table.stylingblock-content-wrapper — pass --region header=<liveSel>|<buildSel> to override)
+
+■ footer: 1 delta(s)
+  REGION       live: no element matches "footer"; build: no element matches "footer" — pass --region footer=<liveSel>|<buildSel>
+
+✗ 1 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

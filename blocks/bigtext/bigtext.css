@@ -1,0 +1,43 @@
+/* bigtext — statement band */
+.bigtext {
+  padding: 10px 35px 72px;
+}
+
+.bigtext h2 {
+  color: #636d79;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 37px;
+}
+
+.bigtext p {
+  margin-top: 50px;
+  color: #636466;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.bigtext em {
+  color: #1c60f2;
+  font-style: normal;
+}
+
+@media (width >= 768px) {
+  .bigtext {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 10px 160px 105px;
+  }
+
+  .bigtext h2 {
+    font-size: 93px;
+    line-height: 108px;
+  }
+
+  .bigtext p {
+    margin-top: 90px;
+    font-size: 43px;
+    line-height: 52px;
+  }
+}

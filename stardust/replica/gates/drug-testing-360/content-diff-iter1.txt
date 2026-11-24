@@ -1,0 +1,50 @@
+
+Content diff @ 360px (profile "generic", roots: .site-main, header, footer)
+root ".site-main"
+  source: 73 text nodes — 24 headings, 2 eyebrows, 21 CTAs, 26 body; 18 img
+  build: 66 text nodes — 22 headings, 0 eyebrows, 14 CTAs, 30 body; 16 img
+  editable texts (outermost h*/p/ul/ol): source 43 / build 39
+  attributes (placeholder/aria-label/title): source 2 / build 3; icons: source 22 / build 15
+root "header"
+  source: 46 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 0 body; 1 img
+  build: 46 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 0 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 44 / build 44
+root "footer"
+  source: 67 text nodes — 0 headings, 0 eyebrows, 64 CTAs, 3 body; 4 img
+  build: 67 text nodes — 0 headings, 0 eyebrows, 64 CTAs, 3 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 22 / build 20
+  attributes (placeholder/aria-label/title): source 5 / build 5; icons: source 7 / build 7
+
+Findings: 30 (15 structural 🔴)
+Tiers: looks-same 🔴 15 · nothing-lost 🟡 2 · accepted 🟢 0 (owner 0, auto 0) · advisory 13
+  🔴 ROLE SWAP [.site-main]: "What’s included in CleanFleet’s programs" is a cta in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Does CleanFleet offer workplace training" is a cta in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Is CleanFleet testing convenient?" is a cta in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "What sets CleanFleet apart?" is a cta in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Why choose CleanFleet for drug testing?" is a cta in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING HEADING [.site-main]: source heading "Factoring" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING CTA [.site-main]: source cta "Learn More" → https://www.dat.com/load-boards has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING HEADING [.site-main]: source heading "Factoring" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING CTA [.site-main]: source cta "Learn More" → https://www.dat.com/factoring has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING EYEBROW [.site-main]: source eyebrow "‹" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING ICON [.site-main]: source icon-font glyph U+F077 (Font Awesome 6 Free, 0×0) at "what’s included in cleanfleet’s programs" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.site-main]: source icon-font glyph U+F077 (Font Awesome 6 Free, 0×0) at "does cleanfleet offer workplace training" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.site-main]: source icon-font glyph U+F077 (Font Awesome 6 Free, 0×0) at "is cleanfleet testing convenient?" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.site-main]: source icon-font glyph U+F077 (Font Awesome 6 Free, 0×0) at "what sets cleanfleet apart?" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.site-main]: source icon-font glyph U+F077 (Font Awesome 6 Free, 0×0) at "why choose cleanfleet for drug testing?" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING BODY [.site-main]: source body "CleanFleet works with you to develop and manage "… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Get paid fast and improve your cash flow"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Get paid fast and improve your cash flow"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [.site-main]: build body "CleanFleet works with you to develop and manage " has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "CleanFleet’s offers a range of testing services " has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [.site-main]: build has 39 outermost editable element(s) vs 43 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 MISSING ARIA-LABEL [.site-main]: source <span> aria-label="Previous" has no build <span> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.site-main]: source <span> aria-label="Next" has no build <span> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Slide 1" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Slide 2" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Slide 3" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ICON [.site-main]: source image DAT-One-Card-Logo.png (48×58) at "factoring get paid fast and improve your" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source image DAT-One-Card-Logo.png (48×58) at "factoring get paid fast and improve your" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON MOVED [header]: source icon-font glyph U+F002 (Font Awesome 6 Free, 0×0) at "/drug-testing" is at "/drug-testing-proposed.html" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EDITABLE COUNT [footer]: build has 20 outermost editable element(s) vs 22 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).

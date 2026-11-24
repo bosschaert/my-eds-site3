@@ -1,0 +1,112 @@
+{
+  "round": "iter3",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/fleet-compliance-360/diff-iter3.png",
+    "json": "stardust/replica/gates/fleet-compliance-360/pixel-iter3.json",
+    "pct": 6.63,
+    "alignedPct": 4.61,
+    "alignedUsed": true,
+    "totalShift": 138,
+    "steps": [
+      {
+        "y": 123,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 232,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 4435,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 5571,
+        "shift": 2,
+        "cumulative": 1
+      },
+      {
+        "y": 6956,
+        "shift": -6,
+        "cumulative": -5
+      },
+      {
+        "y": 7190,
+        "shift": 4,
+        "cumulative": -1
+      },
+      {
+        "y": 7856,
+        "shift": -7,
+        "cumulative": -8
+      },
+      {
+        "y": 8455,
+        "shift": 6,
+        "cumulative": -2
+      },
+      {
+        "y": 8693,
+        "shift": 1,
+        "cumulative": -1
+      },
+      {
+        "y": 8828,
+        "shift": -1,
+        "cumulative": -2
+      },
+      {
+        "y": 9231,
+        "shift": 1,
+        "cumulative": -1
+      },
+      {
+        "y": 9290,
+        "shift": -1,
+        "cumulative": -2
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": "offsets: 22 step(s), 138px total — +1px at y=123, −1px at y=232, −1px at y=4435, +2px at y=5571, −6px at y=6956, +4px at y=7190, … 16 more (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-11-18T19:13:34.592Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/fleet-compliance-360/content-diff-iter3.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/fleet-compliance-360/visual-diff-iter3.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/fleet-compliance-360/chrome-parity-iter3.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/fleet-compliance-360/clip-iter3.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/fleet-compliance-360/units-iter3.txt"
+    }
+  },
+  "structural": 1,
+  "nothingLost": 0,
+  "at": "2026-11-18T19:23:18.114Z"
+}

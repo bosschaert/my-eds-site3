@@ -1,0 +1,333 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-18T19:09:05.913Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.dat.com/university",
+      "http://localhost:8791/university-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.dat.com/university",
+    "http://localhost:8791/university-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.wp-singular.page-template",
+      "isBody": true,
+      "leaves": 62,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 242,
+        "via": "fixed",
+        "selector": "body.wp-singular.page-template > div.hero-section > div.hero-content-logo",
+        "tier": 2,
+        "share": 0,
+        "section": 1,
+        "w1": 242,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 628,
+        "via": "fixed",
+        "selector": "body.wp-singular.page-template > div.hero-section > div.hero-content > p",
+        "tier": 3,
+        "share": 0.02,
+        "section": 1,
+        "w1": 628,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 628,
+        "via": "fixed",
+        "selector": "body.wp-singular.page-template > div.hero-section > div.hero-content > p",
+        "tier": 3,
+        "share": 0.02,
+        "section": 1,
+        "w1": 628,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 1450,
+        "via": "max-width",
+        "selector": "body.wp-singular.page-template > div.courses-section",
+        "tier": 1,
+        "share": 0.26,
+        "section": 2,
+        "w1": 1440,
+        "maxWidth": "1450px"
+      },
+      {
+        "kind": "module",
+        "px": 240,
+        "via": "max-width",
+        "selector": "div.course-card > div.course-info > div.course-card-btn > a.btn.btn-sm",
+        "tier": 6,
+        "share": 0.02,
+        "section": 2,
+        "w1": 240,
+        "maxWidth": "240px"
+      },
+      {
+        "kind": "module",
+        "px": 240,
+        "via": "max-width",
+        "selector": "div.course-card > div.course-info > div.course-card-btn > a.btn.btn-sm",
+        "tier": 6,
+        "share": 0.02,
+        "section": 2,
+        "w1": 240,
+        "maxWidth": "240px"
+      },
+      {
+        "kind": "module",
+        "px": 240,
+        "via": "max-width",
+        "selector": "div.course-card > div.course-info > div.course-card-btn > a.btn.btn-sm",
+        "tier": 6,
+        "share": 0.02,
+        "section": 2,
+        "w1": 240,
+        "maxWidth": "240px"
+      },
+      {
+        "kind": "module",
+        "px": 240,
+        "via": "max-width",
+        "selector": "div.course-card > div.course-info > div.course-card-btn > a.btn.btn-sm",
+        "tier": 6,
+        "share": 0.02,
+        "section": 2,
+        "w1": 240,
+        "maxWidth": "240px"
+      },
+      {
+        "kind": "module",
+        "px": 240,
+        "via": "max-width",
+        "selector": "div.course-card > div.course-info > div.course-card-btn > a.btn.btn-sm",
+        "tier": 6,
+        "share": 0.02,
+        "section": 2,
+        "w1": 240,
+        "maxWidth": "240px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.wp-singular.page-template > header.site-header",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body.wp-singular.page-template > div.hero-section",
+        "px": 628,
+        "capSelector": "body.wp-singular.page-template > div.hero-section > div.hero-content > p"
+      },
+      {
+        "index": 2,
+        "selector": "body.wp-singular.page-template > div.courses-section",
+        "px": 1450,
+        "capSelector": "body.wp-singular.page-template > div.courses-section"
+      },
+      {
+        "index": 3,
+        "selector": "body.wp-singular.page-template > footer.elementor.elementor-location-footer",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 4,
+        "selector": "#hs-web-interactives-top-anchor",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1450,
+    "contentFrom": "module",
+    "maxCap": 1450,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 104
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.page-university > main.site-main",
+      "isBody": false,
+      "leaves": 19,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 242,
+        "via": "fixed",
+        "selector": "body.page-university > main.site-main > section.uni-hero > div.uni-hero__logo",
+        "tier": 2,
+        "share": 0,
+        "section": 0,
+        "w1": 242,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 628,
+        "via": "fixed",
+        "selector": "main.site-main > section.uni-hero > div.uni-hero__content > p",
+        "tier": 3,
+        "share": 0.05,
+        "section": 0,
+        "w1": 628,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 628,
+        "via": "fixed",
+        "selector": "main.site-main > section.uni-hero > div.uni-hero__content > p",
+        "tier": 3,
+        "share": 0.05,
+        "section": 0,
+        "w1": 628,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 1450,
+        "via": "max-width",
+        "selector": "body.page-university > main.site-main > section.course-grid",
+        "tier": 1,
+        "share": 0.84,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1450px"
+      },
+      {
+        "kind": "module",
+        "px": 240,
+        "via": "fixed",
+        "selector": "li.course-card > div.course-card__body > div.course-card__cta > a.btn.btn--sm",
+        "tier": 6,
+        "share": 0.05,
+        "section": 1,
+        "w1": 240,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 240,
+        "via": "fixed",
+        "selector": "li.course-card > div.course-card__body > div.course-card__cta > a.btn.btn--sm",
+        "tier": 6,
+        "share": 0.05,
+        "section": 1,
+        "w1": 240,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 240,
+        "via": "fixed",
+        "selector": "li.course-card > div.course-card__body > div.course-card__cta > a.btn.btn--sm",
+        "tier": 6,
+        "share": 0.05,
+        "section": 1,
+        "w1": 240,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 240,
+        "via": "fixed",
+        "selector": "li.course-card > div.course-card__body > div.course-card__cta > a.btn.btn--sm",
+        "tier": 6,
+        "share": 0.05,
+        "section": 1,
+        "w1": 240,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 240,
+        "via": "fixed",
+        "selector": "li.course-card > div.course-card__body > div.course-card__cta > a.btn.btn--sm",
+        "tier": 6,
+        "share": 0.05,
+        "section": 1,
+        "w1": 240,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.page-university > main.site-main > section.uni-hero",
+        "px": 628,
+        "capSelector": "main.site-main > section.uni-hero > div.uni-hero__content > p"
+      },
+      {
+        "index": 1,
+        "selector": "body.page-university > main.site-main > section.course-grid",
+        "px": 1450,
+        "capSelector": "body.page-university > main.site-main > section.course-grid"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1450,
+    "contentFrom": "module",
+    "maxCap": 1450,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 75
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1450px = build 1450px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 5 vs build 2 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/5",
+        "detail": "live full-bleed (body.wp-singular.page-template > header.site-header) → build 628px (main.site-main > section.uni-hero > div.uni-hero__content > p)",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 2/5",
+        "detail": "live 628px → build 1450px, Δ822px (body.page-university > main.site-main > section.course-grid)",
+        "advisory": true
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/university-2560/cap-iter.json"
+}

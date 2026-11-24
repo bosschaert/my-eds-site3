@@ -1,123 +1,98 @@
-/* quote — source c-quote (site.css .c-quote*, rem = 17.5px) + its has-columns row */
+/* quote — testimonial (prototype .quote) */
 .quote {
-  display: flex;
-  flex-wrap: wrap;
-  box-sizing: border-box;
-  max-width: var(--content-max);
-  margin: 0 auto;
+  position: relative;
+  isolation: isolate;
+  min-height: 700px;
+  margin-bottom: -2px;
+  padding: 25px 0;
+  overflow: hidden;
+  background-color: #0a0d10;
+  color: #fff;
+  line-height: 22px;
+  text-align: center;
 }
 
-.quote .quote-column {
-  box-sizing: border-box;
-  flex: 0 0 100%;
-  max-width: 100%;
-  padding: 0 16px;
+.quote .quote-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
 }
 
-.quote.has-columns .quote-column { margin-bottom: 48px; }
-
-@media (width >= 767px) {
-  .quote.has-columns .quote-column {
-    flex: 0 0 50%;
-    max-width: 50%;
-  }
+.quote .quote-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(10 13 16 / 78%);
+  mix-blend-mode: multiply;
 }
 
-.quote .quote-column.is-image > p {
+.quote .quote-bg :is(p, picture) {
+  width: 100%;
+  height: 100%;
   margin: 0;
 }
 
-.quote .quote-column.is-image img {
-  display: block;
+.quote .quote-bg img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
 }
 
-.quote .quote-box {
-  --quote-text-color: var(--c-orange);
-  --quote-text-font-size: 1.3714rem;
-  --quote-author-font-size: 1.1429rem;
-  --quote-icon-top-spacing: 4.1143rem;
-  --quote-icon-font-size: 20.5714rem;
-  --quote-image-max-width: 13.7143rem;
-
-  width: 100%;
-  margin-top: -.6857rem;
-}
-
-.quote.dark .quote-box { --quote-text-color: #000; }
-.quote.yellow .quote-box { --quote-text-color: #fff; }
-
-@media (width >= 767px) {
-  .quote.static .quote-box {
-    --quote-text-font-size: 1.1429rem;
-    --quote-author-font-size: .9143rem;
-    --quote-icon-top-spacing: 3.4286rem;
-    --quote-icon-font-size: 17.1429rem;
-    --quote-image-max-width: 10.2857rem;
-  }
-}
-
-.quote .quote-image-container {
-  max-width: var(--quote-image-max-width);
-  margin: .6857rem auto 0;
-}
-
-.quote .quote-box .quote-image-container p { margin: 0; }
-
-.quote .quote-box .quote-image-container img {
-  display: block;
-  max-width: 100%;
-  height: auto;
+.quote .quote-inner {
+  max-width: 1140px;
   margin: 0 auto;
-  border-radius: 50%;
+  padding: 72px 39px 0;
 }
 
-.quote .quote-text-container {
-  position: relative;
-  padding-top: var(--quote-icon-top-spacing);
+.quote .quote-eyebrow {
+  margin-bottom: 8px;
 }
 
-.quote .quote-text-container::before {
-  content: "\201C";
-  position: absolute;
-  left: 0;
-  top: 0;
-  font-family: var(--font-sans, inherit);
-  font-weight: 300;
-  font-size: var(--quote-icon-font-size);
-  line-height: .72;
-  transform: translateX(-10%);
-  color: var(--c-orange);
-  pointer-events: none;
+.quote .quote-eyebrow :is(h3, h4, h5, h6) {
+  margin: 0;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
 }
 
-.quote.yellow .quote-text-container::before { color: #fff; }
-
-.quote.alt-icon .quote-text-container::before {
-  content: "\201E";
-  top: auto;
-  bottom: 100%;
-  line-height: .52;
+.quote .quote-eyebrow::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 2px;
+  margin: 38px auto 0;
+  background: #fff;
 }
 
 .quote .quote-text {
-  color: var(--quote-text-color);
-  font-size: var(--quote-text-font-size);
-  line-height: 1.4;
+  margin: 59px 0 48px;
+  font-family: "Sequel Sans Boldbody", var(--font-sans);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 21px;
+  letter-spacing: 0.041rem;
 }
 
-.quote .quote-text-container .quote-text p { margin: 0; }
-
-.quote .quote-author {
-  margin-top: 1.3714rem;
-  font-size: var(--quote-author-font-size);
-  line-height: 1.4;
-  color: #000;
+.quote .quote-by {
+  padding-top: 16px;
+  font-size: 16px;
+  line-height: 22px;
 }
 
-.quote .quote-text-container .quote-author p { margin: 0; }
-.quote .quote-author strong { font-weight: 700; }
+.quote p {
+  margin: 0;
+}
 
-/* the quote row under a section header row (o-container__header margin-bottom 2.7429rem) */
-main .section > .default-content-wrapper + .quote-wrapper { margin-top: 2.7429rem; }
+@media (width >= 768px) {
+  .quote .quote-inner {
+    padding: 72px 63px 0;
+  }
+
+  .quote .quote-text {
+    font-size: 34px;
+    line-height: 50px;
+  }
+}

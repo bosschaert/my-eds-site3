@@ -1,0 +1,108 @@
+
+Content diff @ 360px (profile "generic", roots: .site-main, header, footer)
+root ".site-main"
+  source: 200 text nodes — 50 headings, 7 eyebrows, 22 CTAs, 121 body; 42 img
+  build: 187 text nodes — 42 headings, 4 eyebrows, 22 CTAs, 119 body; 34 img
+  editable texts (outermost h*/p/ul/ol): source 112 / build 45
+  attributes (placeholder/aria-label/title): source 3 / build 3; icons: source 59 / build 23
+  accepted (invisible, nothing lost): 1 ROLE UPGRADE eyebrow → heading — "Most Popular"
+root "header"
+  source: 46 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 0 body; 1 img
+  build: 46 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 0 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 44 / build 44
+root "footer"
+  source: 67 text nodes — 0 headings, 0 eyebrows, 64 CTAs, 3 body; 4 img
+  build: 67 text nodes — 0 headings, 0 eyebrows, 64 CTAs, 3 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 22 / build 20
+  attributes (placeholder/aria-label/title): source 5 / build 5; icons: source 7 / build 7
+
+Findings: 87 (18 structural 🔴)
+Tiers: looks-same 🔴 18 · nothing-lost 🟡 2 · accepted 🟢 1 (owner 0, auto 1) · advisory 67
+  🔴 MISSING HEADING [.site-main]: source heading "Find the Plan That's Best for You" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING HEADING [.site-main]: source heading "Logistics & Supply Chain Podcasts – Freightvine " has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING HEADING [.site-main]: source heading "Resources" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING HEADING [.site-main]: source heading "Trucking Fleet Services" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING HEADING [.site-main]: source heading "Freight Broker Authority" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING HEADING [.site-main]: source heading "Logistics & Supply Chain Podcasts – Freightvine " has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING HEADING [.site-main]: source heading "Resources" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING HEADING [.site-main]: source heading "Trucking Fleet Services" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING HEADING [.site-main]: source heading "Freight Broker Authority" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING EYEBROW [.site-main]: source eyebrow "‹" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING ICON [.site-main]: source css icon bg:dat-prev-white.png (30×30) at "button#1" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.site-main]: source css icon bg:dat-next-white.png (30×30) at "button#2" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.site-main]: source css icon bg:dat-prev-white.png (0×0) at "button#3" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.site-main]: source css icon bg:dat-next-white.png (0×0) at "button#4" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.site-main]: source image d070e6e7-636d-42d5-a71e-24bc0b341e52.png (48×58) at "/resources/podcasts" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.site-main]: source image d070e6e7-636d-42d5-a71e-24bc0b341e52.png (48×58) at "/resources" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.site-main]: source image d070e6e7-636d-42d5-a71e-24bc0b341e52.png (48×58) at "/carriers" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.site-main]: source image d070e6e7-636d-42d5-a71e-24bc0b341e52.png (48×58) at "/solutions/broker-authority" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟠 FONT FORK [.site-main]: 11 matched line(s) render a DIFFERENT face: body "Find out which companies are": source Segoe UI→sys vs build Sequel Sans (11%); body "Set up multiple searches and": source Segoe UI→sys vs build Sequel Sans (11%); body "Set up multiple searches and": source Segoe UI→sys vs build Sequel Sans (11%); body "Block companies you don’t wa": source Segoe UI→sys vs build Sequel Sans (11%); body "Find better-paying opportuni": source Segoe UI→sys vs build Sequel Sans (14%); body "Our team helps carriers with": source Segoe UI→sys vs build Sequel Sans (12%); body "Set up multiple searches and": source Segoe UI→sys vs build Sequel Sans (11%); body "Research accurate, historica": source Segoe UI→sys vs build Sequel Sans (10%) (+3 more). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟡 MISSING SR-ONLY TEXT [.site-main]: source body "Loading..." (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 MISSING SR-ONLY TEXT [.site-main]: source body "Loading..." (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 MISSING BODY [.site-main]: source body "Podcasts Presented by DAT iQ Get the inside scoo"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Learn more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Trucking Resources For Brokers, Carriers, Owner-"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Learn more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Solutions for carriers Whether you’re a new carr"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Learn more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Freight Broker Authority Get Authority Start bro"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Learn more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Podcasts Presented by DAT iQ Get the inside scoo"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Learn more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Trucking Resources For Brokers, Carriers, Owner-"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Learn more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Solutions for carriers Whether you’re a new carr"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Learn more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Freight Broker Authority Get Authority Start bro"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.site-main]: source body "Learn more"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.site-main]: build body "i" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [.site-main]: build has 45 outermost editable element(s) vs 112 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 MISSING TITLE [.site-main]: source <img> title="Find The Best Loads.jpg" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA TITLE [.site-main]: build <iframe> title="DAT One video" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [.site-main]: source image Frame-23-resized.png (40×40) at "/carriers" is at "/fleet-compliance-proposed.html" in the build — same icon, paired by order within "solutions for carriers". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "access up to 500 load searches and truck" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "see inbound and outbound load volume by " has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "find out which companies are most active" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "see the average spot market rates for ev" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "set up multiple searches and filter your" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "see the average spot market rates for ev" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "set up multiple searches and filter your" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "block companies you don’t want to work w" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "find better-paying opportunities with tr" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "our team helps carriers with past-due fr" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "see the average spot market rates for ev" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "set up multiple searches and filter your" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "research accurate, historical demand for" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "get access to shipper-to-carrier contrac" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "find out which companies are the most ac" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F129 (Font Awesome 6 Free, 3×8) at "facilitate collaboration among your offi" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 0×0) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 0×0) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 0×0) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 0×0) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 6×9) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 6×9) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 6×9) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 6×9) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 6×9) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 6×9) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 6×9) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 6×9) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON MOVED [header]: source icon-font glyph U+F002 (Font Awesome 6 Free, 0×0) at "/carriers" is at "/fleet-compliance-proposed.html" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EDITABLE COUNT [footer]: build has 20 outermost editable element(s) vs 22 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).

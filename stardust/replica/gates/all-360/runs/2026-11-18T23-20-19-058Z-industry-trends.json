@@ -1,0 +1,374 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-18T23:20:19.057Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.dat.com",
+    "eds": "https://main--7ccb8694--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "industry-trends",
+      "dat-carrier-select",
+      "drug-testing"
+    ]
+  },
+  "totals": {
+    "pages": 3,
+    "pass": 3,
+    "pixelOnlyPass": 3,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 3
+  },
+  "rows": [
+    {
+      "slug": "dat-carrier-select",
+      "path": "/dat-carrier-select",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.56,
+      "textPct": 6.78,
+      "heightDelta": 0,
+      "originH": 7663,
+      "edsH": 7663,
+      "alignedPct": 0.7,
+      "alignedUsed": true,
+      "totalShift": 4,
+      "steps": [
+        {
+          "y": 922,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1385,
+          "shift": -1,
+          "cumulative": -2
+        },
+        {
+          "y": 1665,
+          "shift": 1,
+          "cumulative": -1
+        },
+        {
+          "y": 7518,
+          "shift": 1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 77,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 1,
+      "clipPass": true,
+      "clipAllowance": 1,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [
+        {
+          "kind": "TEXT CLIPPED",
+          "advisory": false,
+          "n": 1,
+          "clipper": "p",
+          "path": "div.p-quote.block > div.p-quote-card > div.p-quote-text > p",
+          "text": "ready to make a purchase? get a custom quote from our sales ",
+          "cutMin": 23,
+          "cutMax": 23
+        }
+      ],
+      "clipAllowReason": "p-quote copy line-clamped to 3 lines exactly like live (same block as drug-testing, cut 23px); origin probe reports the same 1 TEXT CLIPPED; source-faithful",
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "units": {
+        "units": 5,
+        "within": 5,
+        "off": 0,
+        "hidden": 0,
+        "missing": 5,
+        "errors": 1,
+        "requiredOff": 5
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/dat-carrier-select",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "drug-testing",
+      "path": "/drug-testing",
+      "template": "drug-testing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2,
+      "textPct": 8.07,
+      "heightDelta": -1,
+      "originH": 7419,
+      "edsH": 7420,
+      "alignedPct": 0.46,
+      "alignedUsed": true,
+      "totalShift": 3,
+      "steps": [
+        {
+          "y": 943,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1387,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 1676,
+          "shift": 1,
+          "cumulative": 1
+        }
+      ],
+      "offsetBound": 74,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 1,
+      "clipPass": true,
+      "clipAllowance": 1,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [
+        {
+          "kind": "TEXT CLIPPED",
+          "advisory": false,
+          "n": 1,
+          "clipper": "p",
+          "path": "div.p-quote.block > div.p-quote-card > div.p-quote-text > p",
+          "text": "ready to make a purchase? get a custom quote from our sales ",
+          "cutMin": 23,
+          "cutMax": 23
+        }
+      ],
+      "clipAllowReason": "p-quote copy is line-clamped to 3 lines exactly like live (.two-line + -webkit-line-clamp 3, cut 23px); origin probe reports the same 1 TEXT CLIPPED; replica progress.json types.program residual clip@360 permanent, source-faithful",
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "units": {
+        "units": 5,
+        "within": 10,
+        "off": 0,
+        "hidden": 0,
+        "missing": 5,
+        "errors": 1,
+        "requiredOff": 5
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/drug-testing-360",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "industry-trends",
+      "path": "/industry-trends",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.3,
+      "textPct": 7.76,
+      "heightDelta": 2,
+      "originH": 11337,
+      "edsH": 11335,
+      "alignedPct": 0.47,
+      "alignedUsed": true,
+      "totalShift": 18,
+      "steps": [
+        {
+          "y": 1448,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1767,
+          "shift": 1,
+          "cumulative": 2
+        },
+        {
+          "y": 3887,
+          "shift": -1,
+          "cumulative": 1
+        },
+        {
+          "y": 4990,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 7345,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 9133,
+          "shift": -4,
+          "cumulative": -5
+        },
+        {
+          "y": 9310,
+          "shift": 2,
+          "cumulative": -3
+        },
+        {
+          "y": 9804,
+          "shift": 2,
+          "cumulative": -1
+        },
+        {
+          "y": 10023,
+          "shift": -2,
+          "cumulative": -3
+        },
+        {
+          "y": 10207,
+          "shift": 2,
+          "cumulative": -1
+        },
+        {
+          "y": 11190,
+          "shift": -1,
+          "cumulative": -2
+        }
+      ],
+      "offsetBound": 113,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "units": {
+        "units": 5,
+        "within": 10,
+        "off": 0,
+        "hidden": 0,
+        "missing": 5,
+        "errors": 1,
+        "requiredOff": 5
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/industry-trends",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

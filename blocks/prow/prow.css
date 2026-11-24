@@ -1,0 +1,298 @@
+/* prow — product row: logo tile + image carousel + text carousel (index.css § prow) */
+.prow {
+  padding: 50px 20px;
+}
+
+.prow.lead {
+  padding-top: 60px;
+}
+
+.prow.reverse {
+  padding: 0 20px;
+}
+
+.prow .prow-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.prow .prow-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 50px 10px;
+  background: #000;
+  text-align: center;
+}
+
+.prow .prow-cover {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.prow .prow-cta {
+  position: relative;
+  z-index: 2;
+}
+
+.prow .prow-cta a.button:any-link {
+  width: 240px;
+}
+
+.prow .prow-logo img {
+  width: 96px;
+  height: auto;
+  margin-bottom: 40px;
+}
+
+.prow .prow-title :is(h2, h3, h4) {
+  margin-bottom: 35px;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.prow .carousel {
+  position: relative;
+  min-width: 0;
+}
+
+.prow .carousel-clip {
+  height: 100%;
+  overflow: hidden;
+}
+
+.prow .carousel-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.7s ease;
+}
+
+.prow .carousel-slide {
+  position: relative;
+  flex: 0 0 100%;
+  min-width: 0;
+}
+
+.prow .prow-media {
+  height: 300px;
+}
+
+.prow .prow-img {
+  position: absolute;
+  inset: 0;
+}
+
+.prow .prow-img :is(picture, img) {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.prow .prow-img img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.prow .prow-img-desk {
+  display: none;
+}
+
+.prow .prow-img-link {
+  position: absolute;
+  inset: 0;
+}
+
+.prow .prow-text {
+  background: var(--c-tile);
+}
+
+.prow .prow-text .carousel-slide {
+  display: flex;
+}
+
+.prow .prow-slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 320px;
+  padding: 20px;
+  color: var(--c-gray-600);
+  text-align: center;
+}
+
+.prow .prow-slide-heading p {
+  margin-bottom: 30px;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.prow .prow-slide-text p {
+  margin-bottom: 50px;
+  font-size: 14px;
+  line-height: 19.6px;
+}
+
+.prow .prow-slide-cta a.button:any-link {
+  white-space: nowrap;
+}
+
+.prow .carousel-dots {
+  position: absolute;
+  right: 0;
+  bottom: 10px;
+  left: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.prow .carousel-dot {
+  display: block;
+  width: 6px;
+  height: 6px;
+  margin: 0 6px;
+  border-radius: 50%;
+  background: #000;
+  opacity: 0.2;
+  cursor: pointer;
+}
+
+.prow .carousel-dot.is-active {
+  opacity: 1;
+}
+
+.prow .carousel-arrow {
+  position: absolute;
+  top: -4px;
+  z-index: 3;
+  width: 24px;
+  height: 36px;
+  cursor: pointer;
+}
+
+.prow .carousel-arrow::before {
+  content: "";
+  position: absolute;
+  top: 9px;
+  left: 9px;
+  width: 16px;
+  height: 16px;
+  border-bottom: 3px solid #555;
+  border-left: 3px solid #555;
+  transform: rotate(45deg);
+}
+
+.prow .carousel-arrow-prev {
+  left: -14px;
+}
+
+.prow .carousel-arrow-next {
+  right: -14px;
+}
+
+.prow .carousel-arrow-next::before {
+  left: -2px;
+  transform: rotate(-135deg);
+}
+
+@media (width >= 768px) {
+  .prow,
+  .prow.lead,
+  .prow.reverse {
+    padding: 0 0 80px;
+  }
+
+  .prow.lead {
+    padding-top: 80px;
+  }
+
+  .prow .prow-grid {
+    display: grid;
+    grid-template-areas: "tile . media text";
+    grid-template-columns: 413fr 38fr 413fr 426fr;
+    width: calc(100% - 150px);
+    max-width: 1450px;
+    height: 400px;
+    margin: 0 auto;
+  }
+
+  .prow.reverse .prow-grid {
+    grid-template-areas: "text media . tile";
+    grid-template-columns: 426fr 413fr 38fr 413fr;
+  }
+
+  .prow .prow-tile {
+    grid-area: tile;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 40px 10px 0;
+  }
+
+  .prow .prow-media {
+    grid-area: media;
+    height: 400px;
+  }
+
+  .prow .prow-text {
+    grid-area: text;
+  }
+
+  .prow .prow-logo img {
+    width: 150px;
+    margin-bottom: 20px;
+  }
+
+  .prow.reverse .prow-logo img {
+    margin-top: 10px;
+  }
+
+  .prow .prow-title :is(h2, h3, h4) {
+    margin-bottom: 20px;
+    font-size: 22px;
+  }
+
+  .prow .prow-img-desk {
+    display: block;
+  }
+
+  .prow .prow-img-mob {
+    display: none;
+  }
+
+  .prow .prow-text,
+  .prow .prow-text .carousel-track {
+    height: 400px;
+  }
+
+  .prow .prow-slide {
+    min-height: 400px;
+    padding: 50px;
+  }
+
+  .prow .prow-slide-heading p {
+    margin-bottom: 20px;
+    font-size: 30px;
+    line-height: 30px;
+  }
+
+  .prow .prow-slide-text p {
+    margin-bottom: 10px;
+    font-size: 17px;
+    line-height: 23.8px;
+  }
+
+  .prow .carousel-dots {
+    bottom: 7px;
+  }
+
+  .prow .carousel-arrow {
+    display: none;
+  }
+}

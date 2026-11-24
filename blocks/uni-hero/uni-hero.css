@@ -1,0 +1,80 @@
+/* uni-hero — lifted from stardust/prototypes/university.css (.uni-hero, BEM → kebab-case) */
+.uni-hero {
+  position: relative;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: -35px;
+  padding: 80px 0;
+  background: #0a0e11;
+  color: var(--c-white);
+}
+
+/* live: 50% black overlay */
+.uni-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgb(0 0 0 / 50%);
+}
+
+.uni-hero .uni-hero-logo {
+  position: relative;
+  z-index: 2;
+}
+
+.uni-hero .uni-hero-logo img {
+  width: 150px;
+  height: auto;
+}
+
+.uni-hero .uni-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 90%;
+  max-width: 100%;
+  margin: 40px 120px 0;
+}
+
+.uni-hero .uni-hero-content :is(h1, h2) {
+  margin-bottom: 20px;
+  color: var(--c-white);
+  font-size: 28.832px;
+  font-weight: 600;
+  line-height: 39px;
+}
+
+.uni-hero .uni-hero-content p {
+  margin-bottom: 1.5em;
+  font-size: 16px;
+  line-height: 25.2px;
+}
+
+@media (width >= 767px) {
+  .uni-hero {
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-top: 0;
+  }
+
+  .uni-hero .uni-hero-logo img {
+    width: auto;
+  }
+
+  .uni-hero .uni-hero-content {
+    width: 53%;
+    max-width: 70%;
+    margin: 0 120px;
+  }
+
+  .uni-hero .uni-hero-content :is(h1, h2) {
+    font-size: 46px;
+  }
+
+  .uni-hero .uni-hero-content p {
+    width: 628px;
+    max-width: 1200px;
+  }
+}

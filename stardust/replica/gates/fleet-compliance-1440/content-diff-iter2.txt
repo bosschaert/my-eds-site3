@@ -1,0 +1,54 @@
+
+Content diff @ 1440px (profile "generic", roots: .site-main, header, footer)
+root ".site-main"
+  source: 186 text nodes — 46 headings, 5 eyebrows, 22 CTAs, 113 body; 38 img
+  build: 188 text nodes — 47 headings, 8 eyebrows, 22 CTAs, 111 body; 38 img
+  editable texts (outermost h*/p/ul/ol): source 100 / build 47
+  attributes (placeholder/aria-label/title): source 1 / build 11; icons: source 51 / build 41
+  accepted (invisible, nothing lost): 1 ROLE UPGRADE eyebrow → heading — "Most Popular"
+root "header"
+  source: 46 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 0 body; 1 img
+  build: 46 text nodes — 0 headings, 0 eyebrows, 46 CTAs, 0 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 44 / build 44
+root "footer"
+  source: 67 text nodes — 0 headings, 0 eyebrows, 64 CTAs, 3 body; 4 img
+  build: 67 text nodes — 0 headings, 0 eyebrows, 64 CTAs, 3 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 22 / build 20
+  attributes (placeholder/aria-label/title): source 5 / build 5; icons: source 7 / build 7
+
+Findings: 33 (6 structural 🔴)
+Tiers: looks-same 🔴 6 · nothing-lost 🟡 0 · accepted 🟢 1 (owner 0, auto 1) · advisory 27
+  🔴 ROLE SWAP [.site-main]: "Learn more" is a body in the source but a eyebrow in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Learn more" is a body in the source but a eyebrow in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Learn more" is a body in the source but a eyebrow in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.site-main]: "Learn more" is a body in the source but a eyebrow in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING ICON [.site-main]: source css icon bg:dat-prev-white.png (0×0) at "button#3" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.site-main]: source css icon bg:dat-next-white.png (0×0) at "button#4" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA [.site-main]: build body "‹" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [.site-main]: build has 47 outermost editable element(s) vs 100 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 MISSING TITLE [.site-main]: source <img> title="Find The Best Loads.jpg" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA TITLE [.site-main]: build <iframe> title="DAT One video" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Previous" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Next" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Previous" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <span> aria-label="Previous" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Next" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <span> aria-label="Next" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Slide 1" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Slide 2" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Slide 3" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.site-main]: build <button> aria-label="Slide 4" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [.site-main]: source image Frame-23-resized.png (40×40) at "/carriers" is at "/fleet-compliance-proposed.html" in the build — same icon, paired by order within "solutions for carriers". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.site-main]: source css icon bg:dat-prev-white.png (30×30) at "button#1" is at "previous" in the build — same icon, paired by order within "get the best loads first". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.site-main]: source css icon bg:dat-next-white.png (30×30) at "button#2" is at "next" in the build — same icon, paired by order within "get the best loads first". Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 0×0) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 0×0) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 0×0) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 0×0) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 0×0) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 0×0) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 0×0) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.site-main]: source icon-font glyph U+F054 (Font Awesome 6 Free, 0×0) at "learn more" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON MOVED [header]: source icon-font glyph U+F002 (Font Awesome 6 Free, 16×16) at "/carriers" is at "/fleet-compliance-proposed.html" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EDITABLE COUNT [footer]: build has 20 outermost editable element(s) vs 22 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).

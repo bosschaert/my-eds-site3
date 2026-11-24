@@ -1,0 +1,129 @@
+/* svccards — product cards on ink */
+.svccards {
+  padding: 78px 48px 40px;
+  background: #0a0d10;
+  color: #fff;
+  text-align: center;
+}
+
+.svccards .svccards-head h2 {
+  color: #fff;
+  font-size: 25.632px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.svccards .svccards-head h5 {
+  margin-top: 16px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 23px;
+}
+
+.svccards .svccards-grid {
+  display: flex;
+  justify-content: center;
+  margin-top: 112px;
+}
+
+.svccards .svccard {
+  display: none;
+  flex-direction: column;
+  width: 264px;
+  min-height: 386px;
+  border-radius: 4px;
+  background: #11161b;
+}
+
+.svccards .svccard.is-active {
+  display: flex;
+}
+
+.svccards .svccard-body {
+  flex: 1;
+  padding: 49px 39px 20px;
+}
+
+.svccards .svccard-body img {
+  width: 48px;
+  height: 58px;
+  margin: 0 auto;
+}
+
+.svccards .svccard-body h4 {
+  margin-top: 19px;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 25px;
+}
+
+.svccards .svccard-body p:not(:first-child) {
+  margin-top: 16px;
+  font-size: 12px;
+  line-height: 22px;
+}
+
+.svccards .svccard-foot {
+  padding: 13px 38px 38px;
+  border-top: 1px solid rgb(255 255 255 / 5%);
+}
+
+.svccards .svccard-foot a.button:any-link {
+  width: 100%;
+}
+
+.svccards .svccards-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.svccards .svccards-dots button {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #4e5a65;
+  cursor: pointer;
+}
+
+.svccards .svccards-dots button.is-active {
+  background: #fff;
+}
+
+@media (width >= 768px) {
+  .svccards {
+    min-height: 723px;
+    padding: 78px 0 56px;
+  }
+
+  .svccards .svccards-head {
+    max-width: 688px;
+    margin: 0 auto;
+  }
+
+  .svccards .svccards-head h2 {
+    font-size: 36px;
+  }
+
+  .svccards .svccards-grid {
+    gap: 32px;
+    margin-top: 128px;
+  }
+
+  .svccards .svccard {
+    display: flex;
+  }
+
+  .svccards .svccard-body p:not(:first-child) {
+    line-height: 18px;
+  }
+
+  .svccards .svccards-dots {
+    display: none;
+  }
+}

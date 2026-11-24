@@ -1,0 +1,27 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.dat.com/carriers
+  other    3 capped box(es) outside the section tier (in the JSON) — e.g. 1316px #wistia_chrome_27
+  modules  15 sections: capped 1450 ×9, 1140 ×4 · full-bleed ×2
+  contentMaxWidth 1450px (module) · shellMaxWidth fluid · root body.wp-singular.page-template-default > main.site-main.page
+build  http://localhost:8791/fleet-compliance-proposed.html
+  modules  16 sections: capped 1450 ×6, 1140 ×5, 240 ×1 · full-bleed ×4
+  contentMaxWidth 1450px (module) · shellMaxWidth fluid · root body.carriers > main.site-main
+rows
+  ✓ content cap: live 1450px = build 1450px (±20, shared module cap)
+  ⚠ sections: live 15 vs build 16 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ⚠ module 1/15: live 1450px → build 1140px, Δ-310px (body.carriers > main.site-main > section.phero > div.phero__inner)
+  ✓ module 2/15: 1140px = 1140px
+  ✓ module 3/15: 1450px = 1450px
+  ⚠ module 4/15: live 1450px (div.elementor-container.elementor-column-gap-no > div.elementor-column.elementor-top-column > div.elementor-widget-wrap.elementor-element-populated > div.elementor-element.elementor-widget) → build full-bleed (body.carriers > main.site-main > section.loading-stub)
+  ⚠ module 5/15: live 1450px → build 240px, Δ-1210px (main.site-main > section.pricing > div.pricing__video > a.btn.btn--sm)
+  ⚠ module 6/15: live full-bleed (#blank-board) → build 1450px (body.carriers > main.site-main > section.arow.arow--dark)
+  ⚠ module 7/15: live 1450px (div.elementor-element.elementor-element-bd0c87e > div.elementor-widget-container > div.dat-features > div.container-fluid.user-box) → build full-bleed (body.carriers > main.site-main > div.gap.gap--30)
+  ✓ module 8/15: 1450px = 1450px
+  ✓ module 9/15: 1450px = 1450px
+  ⚠ module 10/15: live full-bleed (main.site-main.page > div.page-content > div.elementor > section.elementor-section.elementor-top-section) → build 1450px (body.carriers > main.site-main > section.arow.arow--dark)
+  ⚠ module 11/15: live 1450px (div.elementor-element.elementor-widget > div.elementor-widget-container > div.dat-features > div.container-fluid.user-box) → build full-bleed (body.carriers > main.site-main > div.gap.gap--20)
+  ⚠ module 12/15: live 1140px → build 1450px, Δ310px (body.carriers > main.site-main > section.arow.arow--connect)
+  ⚠ module 13/15: live 1450px → build 1140px, Δ-310px (body.carriers > main.site-main > section.quote > div.quote__inner)
+  ⚠ module 14/15: live 1140px (div.page-content > div.elementor > section.elementor-nested-section.elementor-section > div.elementor-container.elementor-column-gap-default) → build full-bleed (body.carriers > main.site-main > section.awards2)
+  ✓ module 15/15: 1140px = 1120px
+cap-probe: PASS at 2560 — 0 of 17 rows failed (evidence stardust/replica/gates/fleet-compliance-2560/cap-iter.json)

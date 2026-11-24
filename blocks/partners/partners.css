@@ -1,0 +1,54 @@
+/* partners — association logos strip (index.css § partners) */
+.partners {
+  padding: 10px 0;
+  background: var(--c-ink-2);
+}
+
+.partners .partners-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  place-items: center center;
+  min-height: 87px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.partners .partners-logo-1 img {
+  width: 79px;
+}
+
+.partners .partners-logo-2 img {
+  width: 69px;
+}
+
+.partners .partners-logo-3 img {
+  width: 59px;
+}
+
+@media (width >= 768px) {
+  .partners {
+    padding: 15px 0;
+  }
+
+  .partners .partners-row {
+    grid-template-columns: repeat(3, 250px);
+    justify-content: center;
+    max-width: 1450px;
+    min-height: 104px;
+    margin: 0 auto;
+  }
+
+  .partners .partners-logo-1 img,
+  .partners .partners-logo-2 img {
+    width: 101px;
+  }
+
+  .partners .partners-logo-3 img {
+    width: 74px;
+  }
+
+  .partners .partners-logo-3 {
+    transform: translateX(-13px);
+  }
+}

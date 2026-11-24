@@ -1,0 +1,15 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.dat.com/applicant-privacy-policy
+  shell     1140px  max-width body.wp-singular.page-template > div.elementor > section.elementor-section.elementor-top-section > div.elementor-container.elementor-column-gap-default  (tier 2, holds 99% of the text)
+  modules  4 sections: capped 1450 ×1, 700 ×1 · full-bleed ×2
+  contentMaxWidth 1140px (shell) · shellMaxWidth 1140px · root body.wp-singular.page-template > div.elementor
+build  http://localhost:8791/applicant-privacy-policy-proposed.html
+  shell     1140px  max-width body.page-static > main.site-main > section.legal-text > div.legal-text__body  (tier 2, holds 99% of the text)
+  modules  2 sections: capped 1140 ×1, 700 ×1 · full-bleed ×0
+  contentMaxWidth 1140px (shell) · shellMaxWidth 1140px · root body.page-static > main.site-main
+rows
+  ✓ wrapper cap: live 1140px = build 1140px (±20)
+  ⚠ sections: live 4 vs build 2 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ⚠ module 1/4: live 1450px → build 1140px, Δ-310px (body.page-static > main.site-main > section.page-title > div.page-title__inner)
+  ⚠ module 2/4: live full-bleed (body.wp-singular.page-template > div.elementor > section.elementor-section.elementor-top-section) → build 700px (li > ul > div.legal-text__table > table)
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/applicant-privacy-policy-2560/cap-iter.json)

@@ -1,0 +1,13 @@
+[live-session] waiting to pace live navigations to www.dat.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 828 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.dat.com/newsletter-signup
+  build: http://localhost:8791/newsletter-signup-proposed.html
+
+■ header: 1 delta(s) — 1 paired of 1/1 texts, 1/1 icons
+  (live has no <header>: auto-detected table.stylingblock-content-wrapper — pass --region header=<liveSel>|<buildSel> to override)
+  REGION BOX   Δw -38px (398→360)
+
+■ footer: 1 delta(s)
+  REGION       live: no element matches "footer"; build: no element matches "footer" — pass --region footer=<liveSel>|<buildSel>
+
+✗ 2 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

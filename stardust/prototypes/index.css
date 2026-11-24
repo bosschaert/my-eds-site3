@@ -1,0 +1,302 @@
+/* ==========================================================================
+   DAT replica — page modules for the `landing` template (index, /home-1, /view)
+   Mobile-first; 768px = elementor desktop/tablet split, 1025px = desktop.
+   Every value lifted from www.dat.com computed styles (post-39698 kit).
+   ========================================================================== */
+
+.site-main { display: block; overflow: hidden; }
+/* live renders desktop-only and mobile-only copies of several sections (elementor-hidden-*); mirrored */
+@media (max-width: 767px) { .is-desk { display: none !important; } }
+@media (min-width: 768px) { .is-mob { display: none !important; } }
+
+/* ---- promo-bar: gradient strip with underlined link ---- */
+.promo-bar {
+  margin-top: 28px; padding: 16px 10px;
+  background-image: linear-gradient(90deg, var(--c-blue) 0%, var(--c-purple) 100%);
+  text-align: center; font-size: 21px; line-height: 25px;
+}
+.promo-bar__link {
+  display: inline; font-size: 21px; line-height: 25px; font-weight: 500;
+  color: var(--c-mist); text-decoration: underline;
+}
+.promo-bar__link--d { display: none; }
+
+/* ---- hero-form: copy column + signup panel ---- */
+.hero-form {
+  padding: 10px 0 0;
+  background: linear-gradient(to bottom, rgba(255,255,255,0) 50%, #fff 100%),
+    linear-gradient(70deg, #c9d7f4 0%, #c9d7f4 10%, #fff 25%, #fff 70%, #c9d7f4 120%, #c9d7f4 100%);
+}
+.hero-form__copy { padding: 24px; }
+.hero-form__logo { width: 100%; height: 48px; margin-bottom: 24px; object-fit: contain; object-position: left center; }
+.hero-form__title { font-size: 34px; line-height: 36px; font-weight: 600; color: var(--c-ink-2); margin-bottom: 20px; }
+.hero-form__body { font-size: 16px; line-height: 22px; color: #000; margin-bottom: 20px; }
+.hero-form__body p { margin-bottom: 20px; }
+.hero-form__more { display: none; font-size: 18px; line-height: 22px; color: #000; margin-bottom: 20px; }
+.hero-form__more a { font-size: 18px; line-height: 27px; color: var(--c-blue); text-decoration: underline; }
+.callout {
+  display: grid; grid-template-columns: 34px 1fr; column-gap: 6px; row-gap: 16px; align-items: center;
+  margin-bottom: 10px; padding: 24px; border-radius: 4px; background: var(--c-blue-100);
+}
+.callout__icon {
+  display: flex; align-items: center; justify-content: center; width: 34px; height: 34px; padding: 6px;
+  border-radius: 30px; background: var(--c-blue-200); color: var(--c-blue-link);
+}
+.callout__title { font-size: 16px; line-height: 16px; font-weight: 600; color: var(--c-blue-link); }
+.callout__sub { margin-top: 5px; font-size: 16px; line-height: 22px; color: var(--c-blue-link); }
+.callout__btn { display: block; grid-column: 1 / -1; height: 36px; width: 100%; font-size: 16px; line-height: 22px; color: #636466; }
+
+.hero-form__panel { padding: 24px; background: #fff; border-top: 1px solid var(--c-blue-300); border-bottom: 1px solid var(--c-blue-300); }
+.hero-form__panel-title { display: none; font-size: 24px; line-height: 28px; font-weight: 600; color: var(--c-ink); text-align: center; margin-bottom: 20px; }
+.signup { display: grid; grid-template-columns: 1fr; column-gap: 20px; row-gap: 20px; margin-top: 10px; }
+.signup__field { display: flex; flex-direction: column; min-width: 0; }
+.signup__field--full, .signup__captcha, .signup__submit, .signup__legal { grid-column: 1 / -1; }
+.signup label {
+  margin: 0 12px 8px 0; font-size: 12px; line-height: 16px; font-weight: 400; color: #636d79; text-transform: capitalize;
+}
+.signup__req { margin-left: 4px; color: #c64e1b; }
+.signup input, .signup select {
+  width: 100%; height: 54px; padding: 8px 8px 8px 15px; font: 16px/1 var(--font-sans); color: var(--c-ink);
+  background: #fff; border: 1px solid rgba(99,109,121,.47); border-radius: 5px; -webkit-appearance: none; appearance: none;
+}
+.signup select { padding: 0 32px 0 16px; font-size: 16px; }
+.signup__select { position: relative; display: block; }
+.signup__chev { position: absolute; right: 8px; top: 15px; width: 24px; height: 24px; color: var(--c-blue-link); pointer-events: none; }
+.signup__combo { display: flex; }
+.signup__select--id { width: 85px; flex: none; }
+.signup__combo select { border-radius: 5px 0 0 5px; }
+.signup__select--id .signup__chev { right: 4px; }
+.signup__combo input { flex: 1; border-left: 0; border-radius: 0 5px 5px 0; }
+/* Cloudflare Turnstile widget (third-party iframe) — static placeholder of its idle frame. */
+.signup__captcha {
+  position: relative; width: 300px; height: 65px; margin-bottom: 21px;
+  background: #fafafa; border: 1px solid #e0e0e0; border-radius: 0;
+}
+.signup__captcha::before {
+  content: "Verify you are human"; position: absolute; left: 14px; top: 22px; padding-left: 30px;
+  font: 14px/20px -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #232323;
+  background: no-repeat left center / 20px 20px url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3crect x='1' y='1' width='18' height='18' rx='2' fill='%23fff' stroke='%23666' stroke-width='2'/%3e%3c/svg%3e");
+}
+.signup__captcha::after {
+  content: "CLOUDFLARE"; position: absolute; right: 12px; top: 26px;
+  font: 700 7px/8px Arial, sans-serif; letter-spacing: .5px; color: #232323;
+}
+.signup__submit {
+  height: 36px; margin-bottom: 15px; padding: 10px 24px; border: 0; border-radius: 50px; cursor: pointer;
+  background: var(--c-blue); color: #fff; font-size: 14px; line-height: 16px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase;
+}
+.signup__legal { margin-top: -8px; font: 14px/22px CentraNo2, sans-serif; color: var(--c-ink); }
+.signup__legal a { color: var(--c-ink); font-family: var(--font-sans); }
+
+/* ---- personas: three persona cards ---- */
+.personas { background: var(--c-mist); padding: 40px 0 20px; }
+.personas__title { padding: 0 10px; margin-bottom: 60px; font-size: 29px; line-height: 36px; font-weight: 600; color: var(--c-ink-2); text-align: center; }
+.personas__grid { display: flex; flex-direction: column; }
+.persona {
+  display: flex; flex-direction: column; align-items: stretch; margin: 0 10px 30px; padding-top: 20px;
+  background: #fff; box-shadow: rgba(0,0,0,.2) 0 1px 10px 3px; text-align: center;
+}
+.persona:last-child { margin-bottom: 20px; }
+.persona__eyebrow { padding-bottom: 10px; font-size: 22px; line-height: 25px; font-weight: 500; color: var(--c-gray-600); }
+.persona__name { font-size: 26px; line-height: 22px; font-weight: 600; color: var(--c-blue); margin-bottom: 20px; }
+.persona .btn { align-self: center; margin-bottom: 20px; }
+.persona__img { width: 100%; height: auto; }
+.persona__text { margin: 18px 12px; font-size: 12px; line-height: 16px; color: var(--c-gray-450); }
+
+/* ---- intro: centred blue headline + lede ---- */
+.intro { padding: 10px; text-align: center; }
+.intro__title { margin: 30px 0 24px; font-size: 25.632px; line-height: 30px; font-weight: 600; color: var(--c-blue); }
+.intro__text { margin-bottom: 30px; font-size: 16px; line-height: 22px; color: var(--c-gray-500); }
+
+/* ---- awards: black band, badge row (desktop) / marquee (mobile) ---- */
+.awards { padding: 30px 15px; background: #000; text-align: center; }
+.awards__title { font-size: 22.784px; line-height: 25.0624px; font-weight: 600; color: #fff; margin-bottom: 40px; }
+.awards__row { display: none; }
+.awards__clip { overflow: hidden; height: 78px; }
+.awards__track { display: flex; width: max-content; transform: translateX(-262.5px); }
+.awards__slide { flex: none; width: 87.5px; display: flex; justify-content: center; }
+.awards__slide figure { margin: 0; }
+.awards__slide img { width: 67px; height: 78px; object-fit: contain; }
+
+/* ---- stats: photo band + translucent counter panel ---- */
+.stats {
+  padding: 40px 30px;
+  background: #333 center / cover no-repeat url("https://www.dat.com/wp-content/uploads/2025/04/DAT_Analytics.png");
+}
+.stats__panel { display: flex; flex-direction: column; padding: 30px 0; background: rgba(0,0,0,.565); }
+.stat { padding: 10px; color: #fff; text-align: center; }
+.stat + .stat { margin-top: 30px; }
+.stat__num { display: flex; width: 280px; margin: 0 auto 5px; font-size: 45px; line-height: 45px; font-weight: 600; }
+.stat__pre { flex-grow: 1; text-align: end; }
+.stat__suf { flex-grow: 1; text-align: start; }
+.stat__label { font-size: 20px; line-height: normal; font-weight: 500; text-transform: uppercase; max-width: 280px; margin: 0 auto; }
+
+/* ---- prow: product row = logo tile + image carousel + text carousel ---- */
+.prow { padding: 50px 20px; }
+.prow--one { padding-top: 60px; }
+.prow--iq { padding: 0 20px; }
+.prow__grid { display: flex; flex-direction: column; }
+.prow__tile {
+  position: relative; display: flex; flex-direction: column; align-items: center;
+  margin-bottom: 10px; padding: 50px 10px; background: #000; text-align: center;
+}
+.prow__cover { position: absolute; inset: 0; z-index: 1; }
+.prow__tile .btn { position: relative; z-index: 2; }
+.prow__logo { width: 96px; height: auto; margin-bottom: 40px; }
+.prow__title { margin-bottom: 35px; font-size: 20px; line-height: 22px; font-weight: 600; color: #fff; }
+.carousel { position: relative; min-width: 0; }
+.carousel__clip { overflow: hidden; height: 100%; }
+.carousel__track { display: flex; height: 100%; transform: translateX(-400%); transition: transform .7s ease; } /* loop clones: 4 before, 4 originals, 4 after; slide 1 at rest */
+.carousel__slide { position: relative; flex: 0 0 100%; min-width: 0; }
+.prow__media { height: 300px; }
+.prow__img { position: absolute; inset: 0; background: center / cover no-repeat; }
+.prow__img-link { position: absolute; inset: 0; }
+.prow__text { background: var(--c-tile); }
+.prow__text .carousel__slide { display: flex; }
+.prow__slide {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%;
+  min-height: 320px; padding: 20px; text-align: center; color: var(--c-gray-600);
+}
+.prow__slide-heading { margin-bottom: 30px; font-size: 21px; line-height: 21px; font-weight: 600; }
+.prow__slide-text { margin-bottom: 50px; font-size: 14px; line-height: 19.6px; }
+.prow__slide .btn { white-space: nowrap; }
+.carousel__dots { position: absolute; left: 0; right: 0; bottom: 10px; display: flex; justify-content: center; }
+.carousel__dot { display: block; width: 6px; height: 6px; margin: 0 6px; border-radius: 50%; background: #000; opacity: .2; cursor: pointer; }
+.carousel__dot.is-active { opacity: 1; }
+.carousel__arrow {
+  position: absolute; top: -4px; z-index: 3; width: 24px; height: 36px; cursor: pointer;
+}
+.carousel__arrow::before {
+  content: ""; position: absolute; top: 9px; left: 9px; width: 16px; height: 16px;
+  border-left: 3px solid #555; border-bottom: 3px solid #555; transform: rotate(45deg);
+}
+.carousel__arrow--prev { left: -14px; }
+.carousel__arrow--next { right: -14px; }
+.carousel__arrow--next::before { transform: rotate(-135deg); left: -2px; }
+
+
+/* ---- about: heritage photo banner + slate statement ---- */
+.about__hero {
+  display: flex; align-items: flex-end; justify-content: center; min-height: 375px; padding: 80px 20px 0;
+  background: #444 0 0 / cover no-repeat url("https://www.dat.com/wp-content/uploads/2025/04/DAT-Historic-vintage-photo-at-Jubtiz-truck-stop.-Man-on-phone-pointing-at-load-board-screen.png");
+}
+.about__box { width: 300px; margin: 10px 10px 90px; padding: 30px 20px; background: rgba(0,0,0,.565); }
+.about__title { font-size: 25px; line-height: 27px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #fff; text-align: center; }
+.about__body { padding: 30px 15px; background: var(--c-slate); }
+.about__text { padding: 5px 15px 5px 14px; font-size: 12px; line-height: 18px; color: #fff; text-align: center; }
+
+/* ---- partners: association logos strip ---- */
+.partners { padding: 10px 0; background: var(--c-ink-2); }
+.partners__row { display: grid; grid-template-columns: repeat(3, 1fr); align-items: center; justify-items: center; min-height: 87px; }
+.partners__row li:nth-child(1) img { width: 79px; }
+.partners__row li:nth-child(2) img { width: 69px; }
+.partners__row li:nth-child(3) img { width: 59px; }
+
+/* ---- fineprint ---- */
+.fineprint { padding: 24px; }
+.fineprint__text { font-family: var(--font-book); font-size: 14px; line-height: 22px; color: #000; }
+.fineprint__text a { font-family: var(--font-sans); font-size: 14px; line-height: 21px; color: var(--c-blue-link); }
+
+/* ==========================================================================
+   >= 768px
+   ========================================================================== */
+@media (min-width: 768px) {
+  .promo-bar { margin-top: 0; padding: 15px 0; font-size: 24px; line-height: 28px; }
+  .promo-bar__link { font-size: 24px; line-height: 28px; }
+  .promo-bar__link--d { display: inline; }
+  .promo-bar__link--m { display: none; }
+
+  .hero-form { padding: 48px 64px 32px; }
+  .hero-form__grid { display: flex; max-width: 1440px; margin: 0 auto; }
+  .hero-form__copy { flex: 0 0 50%; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 40px; }
+  .hero-form__logo { width: 452px; height: 70px; margin-bottom: 35px; }
+  .hero-form__title { padding-right: 59px; font-size: 48px; line-height: 62px; }
+  .hero-form__body { font-size: 18px; line-height: 22px; }
+  .hero-form__more { display: block; line-height: 27px; }
+  .callout { grid-template-columns: 34px 1fr auto; column-gap: 19px; margin-bottom: 0; }
+  .callout__btn { grid-column: auto; width: 195px; }
+  .hero-form__panel { flex: 1 1 auto; margin-left: 24px; border: 1px solid var(--c-blue-300); border-radius: 4px; }
+  .hero-form__panel-title { display: block; margin-bottom: 20px; }
+  .signup { grid-template-columns: 1fr 1fr; margin-top: 0; }
+  .signup__submit { font-size: 18px; }
+  .signup__legal { font-size: 16px; }
+
+  .personas { padding: 40px 0; }
+  .personas__title { font-size: 48px; line-height: 56px; margin-bottom: 60px; }
+  .personas__grid { flex-direction: row; justify-content: center; }
+  .persona, .persona:last-child { flex: 1 1 0; margin: 0 10px; }
+  .persona__name { font-size: 30px; }
+
+  .intro { position: relative; margin-top: -40px; padding: 10px 0; }
+  .intro__title { margin: 48px auto 24px; max-width: 710px; font-size: 36px; line-height: 36px; }
+  .intro__text { max-width: 710px; margin: 0 auto 48px; }
+
+  .awards { padding: 20px 0; }
+  .awards__title { font-size: 22px; line-height: 22px; }
+  .awards__marquee { display: none; }
+  .awards__row { display: grid; grid-template-columns: repeat(6, 1fr); max-width: 1140px; margin: 0 auto; padding: 10px 0; align-items: center; justify-items: center; }
+  .awards__row img { width: 80px; height: 92px; object-fit: contain; }
+
+  .stats {
+    display: flex; align-items: center; min-height: 380px; padding: 0 80px;
+    background-image: url("https://www.dat.com/wp-content/uploads/2025/03/DAT-Truck-on-road-as-background.avif");
+  }
+  .stats__panel { flex: 1; flex-direction: row; justify-content: center; align-items: center; min-height: 200px; padding: 0; }
+  .stat, .stat + .stat { width: 380px; margin: 0; }
+  .stat__num { width: 210px; margin-bottom: 15px; font-size: 64px; line-height: 64px; }
+  .stat__label { max-width: 260px; font-size: 26px; }
+  .stat--2 .stat__num { width: 211px; }
+  .stat--2 .stat__label, .stat--3 .stat__label { max-width: 210px; }
+  .stat--3 .stat__num { width: 185px; transform: translateX(13px); }
+
+  .prow, .prow--one, .prow--iq { padding: 0 0 80px; }
+  .prow--one { padding-top: 80px; }
+  .prow__grid { display: grid; height: 400px; }
+  .prow--a .prow__grid { grid-template-columns: 413fr 38fr 413fr 426fr; grid-template-areas: "tile . media text"; }
+  .prow--b .prow__grid { grid-template-columns: 426fr 413fr 38fr 413fr; grid-template-areas: "text media . tile"; }
+  .prow__tile { grid-area: tile; margin: 0; padding: 40px 10px 0; justify-content: flex-start; }
+  .prow__media { grid-area: media; }
+  .prow__text { grid-area: text; }
+  .prow__logo { width: 150px; margin-bottom: 20px; }
+  .prow--iq .prow__logo { margin-top: 10px; }
+  .prow__title { margin-bottom: 20px; font-size: 22px; }
+  .prow__media { height: 400px; }
+  .prow__text, .prow__text .carousel__track { height: 400px; }
+  .prow__slide { min-height: 400px; padding: 50px; }
+  .prow__slide-heading { margin-bottom: 20px; font-size: 30px; line-height: 30px; font-weight: 600; }
+  .prow__slide-text { margin-bottom: 10px; font-size: 17px; line-height: 23.8px; }
+  .prow__slide .btn { margin-top: 0; }
+  .carousel__dots { bottom: 7px; }
+  .carousel__arrow { display: none; }
+
+  .about__hero {
+    min-height: 460px; padding: 0 120px; align-items: center; background-position: center center;
+    background-image: url("https://www.dat.com/wp-content/uploads/2025/08/hp-about-img.png");
+  }
+  .about__box { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 1200px; min-height: 314px; margin: 0; padding: 10px; background: rgba(0,0,0,.39); }
+  .about__title { max-width: 800px; font-size: 49px; line-height: 58px; letter-spacing: normal; }
+  .about__body { display: flex; align-items: center; min-height: 358px; padding: 10px; }
+  .about__text { max-width: 1120px; margin: 0 auto; padding: 25px 0; font-size: 24px; line-height: 32px; }
+
+  .partners { padding: 15px 0; }
+  .partners__row { grid-template-columns: repeat(3, 250px); justify-content: center; min-height: 104px; }
+  .partners__row li:nth-child(1) img { width: 101px; }
+  .partners__row li:nth-child(2) img { width: 101px; }
+  .partners__row li:nth-child(3) img { width: 74px; }
+  .partners__row li:nth-child(3) { transform: translateX(-13px); }
+
+  .fineprint { padding: 24px 74px; }
+}
+
+/* hidden desktop copies keep the live computed sizes at mobile (elementor tablet/mobile kit values) */
+@media (max-width: 767px) {
+  .prow.is-desk .prow__title { font-size: 18px; }
+  .about.is-desk .about__title { font-size: 23px; }
+}
+
+/* ---- content-cap model (cap-probe): live elementor boxed containers = min(1450px, 100% - 150px) ---- */
+@media (min-width: 768px) {
+  .promo-bar__inner, .partners__row, .fineprint__text, .stats__panel { max-width: 1450px; margin-left: auto; margin-right: auto; }
+  .personas__grid, .prow__grid, .intro__inner { width: calc(100% - 150px); max-width: 1450px; margin-left: auto; margin-right: auto; }
+  .about__box { max-width: 1290px; }
+}

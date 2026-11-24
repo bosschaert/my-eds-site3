@@ -1,0 +1,232 @@
+{
+  "a": "stardust/replica/gates/help-360/live.png",
+  "b": "stardust/replica/gates/help-360/build.png",
+  "compared": {
+    "width": 360,
+    "height": 6200,
+    "mode": "overlap"
+  },
+  "heightDelta": 40,
+  "differingPixels": 136917,
+  "pct": 6.13,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/help-360/diff-iter1.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 12.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 5.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 21.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6200,
+      "pct": 3.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.8,
+    "differingPixels": 40496,
+    "compared": {
+      "width": 360,
+      "height": 6243,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1016,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 3435,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 3627,
+        "shift": -20,
+        "cumulative": -20
+      },
+      {
+        "y": 3782,
+        "shift": -20,
+        "cumulative": -40
+      },
+      {
+        "y": 4549,
+        "shift": -1,
+        "cumulative": -41
+      },
+      {
+        "y": 4728,
+        "shift": 1,
+        "cumulative": -40
+      },
+      {
+        "y": 4928,
+        "shift": -1,
+        "cumulative": -41
+      },
+      {
+        "y": 5131,
+        "shift": 1,
+        "cumulative": -40
+      }
+    ],
+    "maxOffset": 41,
+    "totalShift": 46,
+    "insertedRows": 3,
+    "deletedRows": 43,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.7,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.4,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.8,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.4,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 9.2,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.5,
+        "unaligned": 12.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.6,
+        "unaligned": 4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.8,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 21.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6240,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/help-360/diff-iter1-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 46,
+    "pass": false
+  },
+  "reason": "offsets: 8 step(s), 46px total — +1px at y=1016, −1px at y=3435, −20px at y=3627, −20px at y=3782, −1px at y=4549, +1px at y=4728, … 2 more (bound 8px)"
+}

@@ -1,0 +1,117 @@
+{
+  "a": "stardust/replica/gates/all-360/blog-category/origin.png",
+  "b": "stardust/replica/gates/all-360/blog-category/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1949,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 6162,
+  "pct": 0.88,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/blog-category/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 3.99,
+  "textBoxes": 34,
+  "textPixels": 41310,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.6
+    },
+    {
+      "y0": 1500,
+      "y1": 1949,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.66,
+    "differingPixels": 4603,
+    "compared": {
+      "width": 360,
+      "height": 1951,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 258,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 437,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 637,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 840,
+        "shift": 1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 4,
+    "insertedRows": 2,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.4,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.5,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 1500,
+        "y1": 1949,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/blog-category/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 19,
+    "totalShift": 4,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--7ccb8694--aemcoder.aem.page/blog-category/"
+  }
+}

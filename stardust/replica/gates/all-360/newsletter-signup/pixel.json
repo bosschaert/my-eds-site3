@@ -1,0 +1,91 @@
+{
+  "a": "stardust/replica/gates/all-360/newsletter-signup/origin.png",
+  "b": "stardust/replica/gates/all-360/newsletter-signup/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1438,
+    "mode": "overlap"
+  },
+  "heightDelta": -2,
+  "differingPixels": 3828,
+  "pct": 0.74,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/newsletter-signup/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 0.52,
+  "textBoxes": 36,
+  "textPixels": 83122,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1438,
+      "pct": 0.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.65,
+    "differingPixels": 3349,
+    "compared": {
+      "width": 360,
+      "height": 1440,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1379,
+        "shift": 2,
+        "cumulative": 2
+      }
+    ],
+    "maxOffset": 2,
+    "totalShift": 2,
+    "insertedRows": 2,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1438,
+        "pct": 0.5,
+        "unaligned": 0.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/newsletter-signup/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 14,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--7ccb8694--aemcoder.aem.page/newsletter-signup/"
+  }
+}

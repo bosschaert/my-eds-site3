@@ -1,0 +1,15 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.dat.com/support
+  shell     1440px  max-width #support-pg-container > div.elementor-container.elementor-column-gap-default  (tier 4, holds 100% of the text)
+  modules  2 sections: capped 425 ×1 · full-bleed ×1
+  contentMaxWidth 1440px (shell) · shellMaxWidth 1440px · root body.wp-singular.page-template-default > main.site-main.page
+build  http://localhost:8791/help-proposed.html
+  shell     1440px  max-width body.page-support > main.site-main > div.s-page > div.s-page__inner  (tier 2, holds 100% of the text)
+  modules  6 sections: capped 346 ×2, 250 ×1 · full-bleed ×3
+  contentMaxWidth 1440px (shell) · shellMaxWidth 1440px · root body.page-support > main.site-main
+rows
+  ✓ wrapper cap: live 1440px = build 1440px (±20)
+  ⚠ sections: live 2 vs build 6 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ✓ module 1/2: full-bleed on both
+  ⚠ module 2/2: live 425px (div.elementor-element.elementor-widget > div.elementor-widget-container > div.dat-grid-2 > cg-button.dat-item) → build full-bleed (main.site-main > div.s-page > div.s-page__inner > form.s-search)
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/help-2560/cap-iter.json)

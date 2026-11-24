@@ -1,0 +1,344 @@
+/* p-feature — program feature rows (prototype drug-testing.css § p-feature, mobile-first,
+   768 = desktop columns). Variants: .text-right (head above, photo left) / .text-left. */
+
+main .p-feature {
+  max-width: 1450px;
+  margin: 0 auto;
+  overflow: hidden;
+  color: var(--c-gray-450);
+  line-height: 22px;
+}
+
+.p-feature .p-feature-head {
+  padding: 84px 58px 0;
+  text-align: center;
+}
+
+.p-feature .p-feature-title :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--c-gray-500);
+  font-size: 25.632px;
+  font-weight: 700;
+  line-height: 36px;
+}
+
+.p-feature .p-feature-head .p-feature-title {
+  margin-bottom: 20px;
+}
+
+.p-feature .p-feature-lead {
+  margin-bottom: 24px;
+  color: var(--c-gray-450);
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.p-feature .p-feature-row {
+  display: flex;
+  flex-direction: column;
+  padding-top: 35px;
+}
+
+.p-feature .p-feature-media picture {
+  display: block;
+}
+
+.p-feature .p-feature-media img {
+  width: calc(100% + 2px);
+  max-width: none;
+  margin-left: -1px;
+}
+
+.p-feature .p-feature-copy {
+  display: flex;
+  flex-direction: column;
+  margin: 0 15px;
+  padding: 60px 20px 45px;
+}
+
+.p-feature.text-right .p-feature-media {
+  margin-bottom: 20px;
+}
+
+.p-feature.text-right .p-feature-copy {
+  margin-top: 36px;
+}
+
+.p-feature.text-left .p-feature-media {
+  order: -1;
+}
+
+.p-feature.text-left .p-feature-copy {
+  margin-top: 45px;
+}
+
+.p-feature.text-left .p-feature-title {
+  margin-bottom: 40px;
+}
+
+.p-feature .p-item {
+  display: flex;
+  margin-top: 5px;
+}
+
+.p-feature .p-item-icon {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 3px 20px 0 0;
+  background: url("grey-check.png") center / 20px 20px no-repeat;
+}
+
+.p-feature .p-item-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.p-feature .p-item-title {
+  margin-bottom: 8px;
+}
+
+.p-feature .p-item-title :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--c-gray-500);
+  font-family: "Sequel Sans Boldbody", var(--font-sans);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+}
+
+.p-feature .p-item-body {
+  margin-bottom: 18px;
+  color: var(--c-gray-450);
+  font-size: 12px;
+  line-height: 22px;
+}
+
+.p-feature .p-item-body:empty {
+  display: none;
+}
+
+/* CTAs below the items (live .button-container): stacked 240px pills */
+.p-feature .p-feature-ctas {
+  margin: 0 25px;
+}
+
+.p-feature .p-feature-ctas p {
+  margin: 0;
+}
+
+.p-feature .p-feature-ctas a.button {
+  display: block;
+  width: 240px;
+  margin-bottom: 15px;
+}
+
+.p-feature .p-feature-ctas a.button.secondary {
+  padding: 8px 25px;
+  border: 2px solid var(--c-blue);
+  border-radius: 25px;
+  background: var(--c-white);
+  color: var(--c-blue);
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: normal;
+}
+
+/* photo / report: photo (or cover picture) left, copy right */
+.p-feature:is(.photo, .report) .p-feature-row {
+  padding-top: 0;
+}
+
+.p-feature:is(.photo, .report) .p-feature-media {
+  margin: 0 -1px;
+  padding: 35px 0;
+}
+
+.p-feature:is(.photo, .report) .p-feature-media img {
+  width: 100%;
+  margin-left: 0;
+}
+
+.p-feature:is(.photo, .report) .p-feature-copy {
+  padding-top: 70px;
+}
+
+.p-feature:is(.photo, .report) .p-feature-title {
+  margin-bottom: 40px;
+}
+
+.p-feature.report .p-feature-title {
+  margin-bottom: 77px;
+}
+
+.p-feature.report .p-feature-media {
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+}
+
+.p-feature.report .p-feature-media picture {
+  position: absolute;
+  inset: 0;
+}
+
+.p-feature.report .p-feature-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.p-feature.report .p-feature-shape {
+  display: none;
+}
+
+.p-feature.report .p-item {
+  margin-top: 0;
+}
+
+.p-feature.report .p-feature-ctas {
+  margin: 0;
+}
+
+.p-feature.tight-top .p-feature-head {
+  padding-top: 13px;
+}
+
+.p-feature:is(.photo, .report) .p-feature-lead:empty {
+  display: none;
+}
+
+/* an item without body copy: the title keeps the theme's 20px h5 margin */
+.p-feature .p-item-text:has(> .p-item-body:empty) .p-item-title {
+  margin-bottom: 20px;
+}
+
+.p-feature.report .p-item-text:has(> .p-item-body:empty) .p-item-title {
+  margin-bottom: 8px;
+}
+
+@media (width >= 768px) {
+  .p-feature .p-feature-head {
+    width: 83.3333%;
+    margin-left: 8.3333%;
+    padding: 84px 250px 0;
+  }
+
+  .p-feature .p-feature-title :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 36px;
+  }
+
+  .p-feature .p-feature-row {
+    display: grid;
+    grid-template-columns: 58.3333% 41.6667%;
+    align-items: start;
+    padding: 35px 0;
+  }
+
+  .p-feature .p-feature-media img {
+    width: 620px;
+  }
+
+  .p-feature.text-right .p-feature-media {
+    align-self: start;
+    margin-bottom: 0;
+    padding: 35px 0;
+  }
+
+  .p-feature.text-right .p-feature-media img {
+    margin-bottom: 20px;
+  }
+
+  .p-feature.text-right .p-feature-copy {
+    margin: 0 0 0 15px;
+    padding: 60px 135px 90px 51px;
+  }
+
+  .p-feature.text-left .p-feature-media {
+    order: 0;
+    padding-left: 15px;
+  }
+
+  .p-feature.text-left .p-feature-media img {
+    height: auto;
+    margin-left: 0;
+    padding-top: 122px;
+  }
+
+  .p-feature.text-left .p-feature-copy {
+    margin: 107px 0 0 15px;
+    padding: 60px 91px 90px 135px;
+  }
+
+  .p-feature .p-feature-ctas {
+    margin: 20px 0 0 35px;
+  }
+
+  .p-feature:is(.photo, .report) .p-feature-row {
+    padding: 0;
+  }
+
+  .p-feature.photo .p-feature-row {
+    grid-template-columns: 41.6667% 58.3333%;
+    align-items: center;
+  }
+
+  .p-feature.photo .p-feature-media img {
+    width: 100%;
+    margin-bottom: 60px;
+    padding-top: 122px;
+  }
+
+  .p-feature:is(.photo, .report) .p-feature-copy {
+    margin: 0 15px;
+    padding: 110px 135px 90px 51px;
+  }
+
+  .p-feature.report .p-feature-row {
+    grid-template-columns: 33.3333% 66.6667%;
+    align-items: stretch;
+  }
+
+  .p-feature.report .p-feature-media {
+    height: auto;
+    margin: 0 -1px 0 -65px;
+  }
+
+  .p-feature.report .p-feature-shape {
+    display: block;
+    position: absolute;
+    bottom: 0;
+    left: 65px;
+    width: 180px;
+    height: 220px;
+    background: url("shapes.png") -510px -530px;
+  }
+
+  .p-feature.report .p-feature-copy {
+    padding: 110px 135px 90px 125px;
+  }
+
+  .p-feature.report .p-feature-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .p-feature.report .p-item {
+    margin-bottom: 25px;
+    padding-right: 35px;
+  }
+
+  .p-feature.report .p-feature-ctas {
+    margin: 0 0 0 35px;
+  }
+
+  .p-feature.tight-top .p-feature-head {
+    padding-top: 13px;
+  }
+
+  /* text-right: the copy is centred against the photo column (live d-flex
+     align-items-center); a copy taller than the photo sets the row height */
+  .p-feature.text-right .p-feature-row {
+    align-items: center;
+    padding: 0;
+  }
+}

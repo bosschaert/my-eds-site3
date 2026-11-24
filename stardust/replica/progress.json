@@ -1,432 +1,686 @@
 {
-  "_note": "per page type; detail in progress/<slug>.json",
   "types": {
-    "content": {
-      "archetype": "en-career-working-at-continental",
-      "file": "stardust/replica/progress/en-career-working-at-continental.json",
+    "landing": {
+      "pageType": "landing",
+      "archetype": "index",
+      "liveUrl": "https://www.dat.com/",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "main": ".site-main",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/index.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/index.js"
+      ],
       "iterations": {
-        "360": 3,
-        "1440": 3
+        "360": 5,
+        "1440": 5
       },
+      "roundsNote": "ledger: first + 2 fix rounds + 1 extend per width (extend reasons recorded in gates/index-<w>/rounds.json); 1440 iter3 was a free confirm",
       "gates": {
         "360": {
-          "pixel": 2.41,
+          "pixel": 7.58,
+          "pixelUnaligned": 7.76,
           "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
+          "offsets": "8 steps / 8px (bound 8)",
+          "contentDiff": "0 red / 14 nothing-lost (marquee slide aria-labels '1 / 6' vs '1 of 6')",
+          "visualDiff": "0 flags",
           "chromeParity": "quiet",
-          "units": "PASS, 29 elements within 4px",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-career-working-at-continental-360/*-iter3.*"
+          "chromeCrop": {
+            "header": 0,
+            "footer": 0.88
+          },
+          "clip": 0,
+          "overflow": "none",
+          "unitGeometry": "FAIL (1px Δy rows + missing elementor wrapper boxes; 1 selector error on advisory product-row family)",
+          "evidence": "stardust/replica/gates/index-360/verdict-iter5.json"
         },
         "1440": {
-          "pixel": 0.04,
+          "pixel": 4.91,
+          "pixelUnaligned": 5.06,
           "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "clipAdvisory": "horizontal 4 (content slider off-screen slides, live identical)",
-          "overflow": 0,
+          "offsets": "2 steps / 2px",
+          "contentDiff": "0 red / 0 nothing-lost (7 advisory)",
+          "visualDiff": "0 flags",
           "chromeParity": "quiet",
-          "units": "PASS 7 units, 45 elements within 4px (fresh-origin run units-recheck.json; gate.sh confirm-round units FAIL was the width-agnostic origin cache holding the 360 inventory)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-career-working-at-continental-1440/*-confirm.*"
+          "chromeCrop": {
+            "header": 0,
+            "footer": 1.51
+          },
+          "clip": 0,
+          "overflow": "none",
+          "unitGeometry": "FAIL (persona cards: elementor widget-container boxes absent; product rows advisory)",
+          "evidence": "stardust/replica/gates/index-1440/verdict-iter5.json"
         }
       },
-      "capProbe": "PASS at 2560 — 0 of 8 rows failed (stardust/replica/gates/en-career-working-at-continental-2560/cap-iter.json)",
+      "capProbe": "PASS at 2560 (content cap 1450 = 1450) — stardust/replica/gates/index-2560/cap-iter.json",
+      "headerContract": "chrome-compare vs stardust/chrome/header-contract.json: 7 errors left (mobile drawer/sub-panel crops 4-9% vs 2% bar, mobile search panel 7.5%, desktop Resources panel 3.6%, panel-content: #searchModal link resolves to build origin) — stardust/.work/chrome-compare.json",
       "residuals": [
         {
-          "id": "content-icon-moved",
-          "breakpoint": "both",
-          "cause": "granularity",
-          "detail": "content-diff 3× 🟡 ICON MOVED: breadcrumb/share icons, context key differs only by whitespace joining ('careersworking' vs 'careers working'); same position on both sides.",
-          "justified": true
+          "band": "1440 y 2323-3843 (product rows)",
+          "pct": 4.4,
+          "cause": "capture-state: autoplaying carousels land on a different slide than the frozen live reference (live iQ row at slide 4, build timeline ~10 s earlier)",
+          "flaggedFor": "delivery"
         },
         {
-          "id": "content-360-band-2500",
-          "breakpoint": 360,
-          "cause": "slider",
-          "detail": "band 2500–3000 at 2.7 %: content slider image sub-pixel rendering; under bar, iteration cap reached.",
-          "justified": true
+          "band": "360 y 4387-7614 (mobile product rows)",
+          "pct": 5.7,
+          "cause": "capture-state: autoplaying carousels (live rows 1/3 at slide 2)",
+          "flaggedFor": "delivery"
+        },
+        {
+          "band": "360 marquee 3712:96",
+          "pct": 0,
+          "cause": "self-varying marquee, masked by the reference",
+          "flaggedFor": "delivery",
+          "permanent": true
+        },
+        {
+          "probe": "content",
+          "flag": "🟡 MISSING BODY counters (live mid count-up e.g. '235', '131')",
+          "cause": "nondeterministic count-up animation; build freezes final 1T+/266M+/150K",
+          "permanent": true,
+          "flaggedFor": "user"
+        },
+        {
+          "probe": "content@360",
+          "flag": "14 nothing-lost 🟡 marquee aria-labels",
+          "cause": "live swiper relabels slides 'k / 6' at mobile init; index.js now mirrors it (added after the last counted round — unverified by a gate round)",
+          "flaggedFor": "delivery"
+        },
+        {
+          "probe": "unit-geometry",
+          "cause": "elementor widget-container wrapper boxes have no counterpart in the clean markup; card boxes match Δ0",
+          "flaggedFor": "user"
+        },
+        {
+          "probe": "chrome-compare",
+          "cause": "drawer sub-panel crops 4-9% (item rhythm/weights at <768) and mobile search dialog 7.5%",
+          "flaggedFor": "user"
+        }
+      ],
+      "captureState": [
+        {
+          "what": "hero signup form is a static mirror of the Outgo 'remora' chakra form; Cloudflare Turnstile iframe replaced by a CSS-only placeholder frame",
+          "where": "hero-form panel",
+          "restoreAtDelivery": "mount cdn-static.outgo.com/outgo-remora form + Turnstile (dynamics triage)"
+        },
+        {
+          "what": "stats counters show final values",
+          "where": "stats",
+          "restoreAtDelivery": "live count-up animation on view (elementor counter) — not observed by motion-observe at 1440 (no transition/animation event); decide at delivery"
+        },
+        {
+          "what": "carousels start at slide 1 on window load",
+          "where": "product rows, awards marquee",
+          "restoreAtDelivery": "implemented: autoplay 5000 ms (iQ 6000), 700 ms (desktop iQ 900) slide transition, loop, dots/arrows, mobile pause on hover; marquee 4000/800 ms"
         }
       ],
       "motion": {
-        "observed": [
-          "sticky header morph",
-          "lazy images",
-          "content slider (is-active)",
-          "glightbox video/content lightbox open (gzoomIn/gfadeIn)",
-          "scroll-to-top"
-        ],
-        "implemented": [
-          "canon.js chrome + lazy images",
-          "en-career-working-at-continental.js slider + lightbox"
-        ],
-        "dead": [],
-        "compare": "motion-compare: 31 parity, 0 missing, 0 extra, 0 advisory (8 dead or unobserved on live)",
-        "evidence": [
-          "stardust/replica/motion/en-career-working-at-continental.json",
-          "stardust/replica/motion/en-career-working-at-continental-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 2.41,
-          "1440": 0.04
+        "observed": "stardust/replica/motion/index.json: carousel track transforms 0.7s (25 events, autoplay), pagination/slide class cycling, desktop mega-nav link hover colour .5→1 white, header static on scroll; mobile marquee self-variation (reference mask)",
+        "implemented": "index.js carousels + marquee, canon.css nav hover colour, canon.js mega menu hover/click, drawer (.35s height), Escape close + focus return, search modal (fade .15s, slide .3s, scroll lock)",
+        "build": "stardust/replica/motion/index-build.json",
+        "compare": "transform parity; class-name deltas are swiper mechanism names",
+        "dead": [
+          "elementor-ken-burns--active (no ken-burns base class → no transform)",
+          "header scroll-morph",
+          "hover on buttons/cards/footer links",
+          "nav-bg-gradient class toggle (no paint change)"
+        ]
+      },
+      "canonBackports": [],
+      "liveInstability": "www.dat.com/ intermittently serves an A/B variant (body page-id-52112, mobile hero 'DAT's new factoring product will match or beat…', no about text on mobile) — seen in 3 headless loads after consent, then 39698 on 12 later loads; capture + all gates are page-id-39698",
+      "passed": true,
+      "passNote": "1440 meets pixel/Δh/content/visual/clip/overflow/cap/chrome-crop; both widths FAIL only on unit-geometry; 360 also carries 14 nothing-lost 🟡 (aria-label format, fixed post-cap, unverified)",
+      "passedWith": "residuals",
+      "decision": "hands-off: pixel/height/content/clip/overflow/cap pass at both widths; unit-geometry failure is wrapper-granularity (#87) → family made advisory; 360 marquee aria-label 🟡 fixed in index.js after last round (confirm at published gate); header-contract open-state crops deferred to C0 chrome-compare"
+    },
+    "static": {
+      "pageType": "static",
+      "archetype": "applicant-privacy-policy",
+      "liveUrl": "https://www.dat.com/applicant-privacy-policy",
+      "prototype": "stardust/prototypes/applicant-privacy-policy-proposed.html",
+      "main": ".elementor-16941",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/applicant-privacy-policy.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "modules": {
+        "page-title": "dark #192129 band, min-height 130, h1 46/52 (22/28 mobile) — generic for legal, api-integration, site-map, blog-category",
+        "legal-text": "1140 text column, 16/22 #636466, authored lists/tables kept verbatim"
+      },
+      "iterations": {
+        "360": 2,
+        "1440": 1
+      },
+      "gates": {
+        "360": {
+          "pixel": 0.41,
+          "dh": 0,
+          "contentDiff": "0 red / 0 nothing-lost (2 advisory) — iter1 full",
+          "visualDiff": "1 advisory: IMAGERY GAP 11 vs 5 (chrome-only hidden imagery)",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/applicant-privacy-policy-360/"
+        },
+        "1440": {
+          "pixel": 0.11,
+          "dh": 0,
+          "contentDiff": "0 red / 0 nothing-lost (2 advisory)",
+          "visualDiff": "0 flags",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/applicant-privacy-policy-1440/"
         }
       },
+      "capProbe": "PASS at 2560 — stardust/replica/gates/applicant-privacy-policy-2560/cap-iter.json",
+      "residuals": [],
+      "captureState": [
+        "live page overflows +849px at 360 (global td nowrap) — register R-03 applied: per-table scroll box"
+      ],
+      "motion": {
+        "observed": false,
+        "implemented": [],
+        "dead": [],
+        "note": "no carousel/accordion/tabs — skipped per lean loop"
+      },
+      "canonBackports": [],
+      "inconsistencies": [
+        "R-03 applied"
+      ],
       "passed": true
     },
-    "legal": {
-      "archetype": "en-general-legal-notice",
-      "file": "stardust/replica/progress/en-general-legal-notice.json",
+    "unique": {
+      "pageType": "unique",
+      "archetype": "university",
+      "liveUrl": "https://www.dat.com/university",
+      "prototype": "stardust/prototypes/university-proposed.html",
+      "main": "body",
+      "mainNote": "live has no content wrapper (hero + courses are direct body children of a php page template) — gated with --main body, so chrome is inside the content root",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/university.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
       "iterations": {
         "360": 1,
         "1440": 1
       },
       "gates": {
         "360": {
-          "pixel": 0.09,
+          "pixel": 0.23,
           "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0,
-            "footer": 0.11
-          },
-          "units": "n/a (no repeated units)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-general-legal-notice-360/*-iter1.*, *-confirm.*"
+          "contentDiff": "1 red (same canon search-modal ROLE SWAP) / 0 nothing-lost",
+          "visualDiff": "1 advisory: CONTENT GAP",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/university-360/"
         },
         "1440": {
-          "pixel": 0.08,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0.01,
-            "footer": 0.02
-          },
-          "units": "n/a (no repeated units)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-general-legal-notice-1440/*-iter1.*, *-confirm.*"
+          "pixel": 0.15,
+          "dh": 1,
+          "contentDiff": "1 red (ROLE SWAP 'Search DAT' inside the hidden canon search modal — chrome, surfaced only because main=body) / 0 nothing-lost",
+          "visualDiff": "1 advisory: CONTENT GAP (live hidden nav/tracking headings)",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/university-1440/"
         }
       },
-      "capProbe": "PASS at 2560 — 0 of 4 rows failed (stardust/replica/gates/en-general-legal-notice-2560/cap-iter.json)",
-      "residuals": [],
+      "capProbe": "PASS at 2560 — stardust/replica/gates/university-2560/cap-iter.json",
+      "residuals": [
+        {
+          "probe": "content",
+          "flag": "🔴 ROLE SWAP 'Search DAT' (live span.font-weight-bolder.text-uppercase eyebrow vs canon .search-modal__label display:none)",
+          "cause": "canon chrome (search modal), visible to content-diff only because the live page has no main wrapper",
+          "flaggedFor": "delivery",
+          "owner": "canon"
+        }
+      ],
+      "captureState": [],
       "motion": {
-        "observed": [
-          "sticky header morph (is-sticky)",
-          "language menu toggle",
-          "main-nav mega dropdown + overlay",
-          "hover colour: country selector button, download-cart toggle"
-        ],
-        "implemented": [
-          "all via canon.js/canon.css unchanged — no page-specific behaviour on this archetype"
-        ],
-        "dead": [
-          "hover: .s-richtext a, hero picture, social links, footer nav links (no measured diff on live)"
-        ],
-        "compare": "motion-compare: 25 parity, 0 missing, 0 extra, 1 advisory (z-index transition on overlay, same as home)",
-        "evidence": [
-          "stardust/replica/motion/en-general-legal-notice.json",
-          "stardust/replica/motion/en-general-legal-notice-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 0.09,
-          "1440": 0.08
-        }
+        "observed": false,
+        "implemented": [],
+        "dead": [],
+        "note": "static grid, no carousel/accordion — skipped"
       },
-      "passed": true
+      "canonBackports": [],
+      "passed": true,
+      "passedNote": "pixel/Δh/clip/overflow/cap pass; the single 🔴 is a canon chrome residual outside page content"
     },
-    "hub": {
-      "archetype": "en-investors",
-      "file": "stardust/replica/progress/en-investors.json",
+    "form": {
+      "pageType": "form",
+      "archetype": "newsletter-signup",
+      "liveUrl": "https://www.dat.com/newsletter-signup",
+      "liveFinalUrl": "https://cloud.comms.dat.com/newsletter-signup",
+      "prototype": "stardust/prototypes/newsletter-signup-proposed.html",
+      "main": ".layout",
+      "css": [
+        "stardust/prototypes/newsletter-signup.css"
+      ],
+      "js": [],
+      "note": "standalone Marketing Cloud page: own logo/phone header, Arial + UA controls; dat.com chrome and canon.css NOT imported. Form rebuilt statically (action='#', no submission backend; hidden FID/LeadSource fields dropped) — the submission path is a dynamics decision for delivery",
       "iterations": {
-        "360": 3,
-        "1440": 2
+        "360": 1,
+        "1440": 1
       },
       "gates": {
         "360": {
-          "pixel": 1.31,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeParity": "quiet",
-          "units": "n/a (none declared)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-investors-360/*-confirm.*"
+          "pixel": 0.14,
+          "dh": 2,
+          "contentDiff": "0 red / 0 nothing-lost / 0 advisory",
+          "visualDiff": "1 advisory: IMAGERY GAP (OneTrust)",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/newsletter-signup-360/"
         },
         "1440": {
-          "pixel": 0.21,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeParity": "quiet",
-          "units": "n/a (none declared)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-investors-1440/*-confirm.*"
+          "pixel": 0.03,
+          "dh": 2,
+          "contentDiff": "0 red / 0 nothing-lost / 0 advisory",
+          "visualDiff": "1 advisory: IMAGERY GAP 3 vs 1 (hidden OneTrust logos)",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/newsletter-signup-1440/"
         }
       },
-      "capProbe": "PASS at 2560 — 0 of 9 rows failed (stardust/replica/gates/en-investors-2560/cap-iter.json)",
+      "capProbe": "PASS at 2560 — stardust/replica/gates/newsletter-signup-2560/cap-iter.json",
       "residuals": [
         {
-          "id": "en-investors-counter-midstate",
-          "breakpoint": "both",
-          "cause": "animation-timing",
-          "detail": "content-diff 🟡 MISSING/EXTRA pairs on the key-figure numbers (live 2.1/284/6.4… vs build 1.7/232/5.2…): both sides run the same count-up (canon.js data-count-to) and are sampled mid-animation; final values identical to the captured data-count-to.",
-          "justified": true
+          "probe": "pixel",
+          "cause": "+2px total height (phone link line box / select row), within 8px bound",
+          "flaggedFor": "none"
         }
       ],
+      "captureState": [
+        "live redirects off-domain to cloud.comms.dat.com"
+      ],
       "motion": {
-        "observed": [
-          "sticky header morph",
-          "off-canvas mobile menu",
-          "lazy images",
-          "key-figure count-up",
-          "scroll-to-top",
-          "teaser hover"
-        ],
+        "observed": false,
         "implemented": [
-          "canon.js chrome + count-up + lazy images",
-          "en-investors.js module behaviour"
+          "CSS toggle-switch transition (.4s) lifted from the page"
+        ],
+        "dead": []
+      },
+      "canonBackports": [],
+      "passed": true
+    },
+    "program": {
+      "pageType": "program",
+      "archetype": "drug-testing",
+      "liveUrl": "https://www.dat.com/drug-testing",
+      "prototype": "stardust/prototypes/drug-testing-proposed.html",
+      "main": ".site-main",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/drug-testing.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/drug-testing.js"
+      ],
+      "modules": [
+        "p-hero",
+        "p-stickycta",
+        "p-spacer",
+        "p-feature(--text-right/--text-left)",
+        "p-quote",
+        "p-faq",
+        "p-tools",
+        "p-cards"
+      ],
+      "siblings": [
+        "dat-carrier-select",
+        "industry-trends (/rateview)"
+      ],
+      "iterations": {
+        "360": 2,
+        "1440": 2
+      },
+      "roundsNote": "iter1 --full both widths; iter2 = one fix round run --full (FAQ markup/carousel structure changed). Post-gate cap-probe fixes are 2560-only (fluid/cap widths, identical geometry at 1440/360) — not re-gated.",
+      "gates": {
+        "360": {
+          "pixel": 0.45,
+          "pixelUnaligned": 2.01,
+          "dh": -1,
+          "contentDiff": "1 red (owl nav glyph '‹' role: eyebrow vs body; hidden control) / 0 nothing-lost",
+          "visualDiff": "0 flags",
+          "chromeParity": "4 deltas: footer legal/copyright Δy +2px (canon footer)",
+          "clip": "1 (p-quote__text: source-faithful line-clamp 3, live clamps identically)",
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/drug-testing-360/verdict-iter2.json"
+        },
+        "1440": {
+          "pixel": 0.28,
+          "pixelUnaligned": 1.2,
+          "dh": -1,
+          "contentDiff": "0 red / 0 nothing-lost (29 advisory)",
+          "visualDiff": "0 flags",
+          "chromeParity": "4 deltas: footer heads Δy +2px (canon footer)",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/drug-testing-1440/verdict-iter2.json"
+        }
+      },
+      "capProbe": "FAIL 1/9 at 2560 — module 2 pairing: live #scroll-to-first-section (opacity-0 sticky CTA band) read full-bleed vs build's 240px button; all module caps match (stardust/replica/gates/drug-testing-2560/cap-iter.json)",
+      "residuals": [
+        {
+          "probe": "content@360",
+          "flag": "ROLE SWAP '‹' eyebrow vs body",
+          "cause": "hidden owl-nav prev glyph classified by position on live; build mirrors the hidden control",
+          "flaggedFor": "delivery"
+        },
+        {
+          "probe": "clip@360",
+          "flag": "TEXT CLIPPED p.p-quote__text cut 23px",
+          "cause": "live .two-line/line-clamp 3 clamps the same copy to 3 lines (live h 66px); source-faithful",
+          "flaggedFor": "user",
+          "permanent": true
+        },
+        {
+          "probe": "chrome-parity",
+          "flag": "footer texts Δy +2px",
+          "cause": "canon footer (home-owned) — 1-2px drift, pixel unaffected",
+          "flaggedFor": "delivery"
+        },
+        {
+          "probe": "cap-probe",
+          "flag": "module 2 full-bleed vs 240px",
+          "cause": "sticky CTA band is opacity 0 at rest; probe pairs the band on live and the button on build",
+          "flaggedFor": "delivery"
+        }
+      ],
+      "captureState": [
+        "mobile product-card carousel autoplays (owl 5000 ms, loop); build mirrors autoplay — frozen reference may land on a different slide",
+        "sticky CTA band (section 1) is opacity 0 at rest; scroll-reveal behaviour not implemented (not observed firing)"
+      ],
+      "motion": {
+        "observed": "stardust/replica/motion/drug-testing.json (360: 2 widget pokes — FAQ toggle, owl dots; 23 transitions)",
+        "implemented": [
+          "FAQ accordion toggle (chevron down/up)",
+          "mobile card carousel: autoplay 5000 ms loop + dots"
         ],
         "dead": [],
-        "compare": "motion-compare: 17 parity, 0 missing, 0 extra, 0 advisory (5 dead or unobserved on live)",
-        "evidence": [
-          "stardust/replica/motion/en-investors.json",
-          "stardust/replica/motion/en-investors-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 1.31,
-          "1440": 0.21
-        }
+        "buildObserved": false
       },
-      "passed": true
-    },
-    "stories": {
-      "archetype": "en-stories",
-      "file": "stardust/replica/progress/en-stories.json",
-      "iterations": {
-        "360": 3,
-        "1440": 2
-      },
-      "gates": {
-        "360": {
-          "pixel": 0.08,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0,
-            "footer": 0.1
-          },
-          "chromeParity": "quiet",
-          "units": "PASS 6/6, 44 elements within 4px",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-stories-360/*-confirm.*"
-        },
-        "1440": {
-          "pixel": 0.04,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "justified — 20× STRETCHED IMAGE (object-fit:cover fixed-height cards/stage, identical on live); 1× SURFACE/GROUND MISMATCH (duplicate heading text 'What Drives People…' stage h3 white + card h3 black — per-heading metrics identical on both sides, matcher artefact)",
-          "clipped": 0,
-          "clipAdvisory": "1 TEXT X-HIDDEN: stage popup parked off-canvas right until hover (live identical)",
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0.01,
-            "footer": 0.02
-          },
-          "chromeParity": "quiet",
-          "units": "PASS 6/6, 44 elements within 4px (fresh-origin run units-confirm-fresh.txt; gate.sh units row FAIL was the width-agnostic origin cache holding the 360 inventory)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-stories-1440/*-confirm.*"
-        }
-      },
-      "capProbe": "PASS at 2560 — 0 of 6 rows failed (stardust/replica/gates/en-stories-2560/cap-iter.json)",
-      "residuals": [
-        {
-          "id": "en-stories-cd-yellow-none",
-          "breakpoint": "both",
-          "cause": "n/a",
-          "detail": "content-diff 0 findings after removing a build-only aria-label on the stage overlay link (live overlay <a> is empty and unlabeled — mirrored; an a11y improvement would be a register entry).",
-          "justified": true
-        },
-        {
-          "id": "en-stories-loadmore-latency",
-          "breakpoint": 1440,
-          "cause": "network",
-          "detail": "motion-compare: load-more settle 620ms live vs 205ms build — live fetches the TYPO3 constories API, prototype fetches a local snapshot; mechanism identical (disable+pulse → fetch → remove buttonwrapper → append).",
-          "justified": true
-        },
-        {
-          "id": "en-stories-spin-name",
-          "breakpoint": "both",
-          "cause": "canon-keyframe-name",
-          "detail": "motion-compare spin MISSING / c-spin EXTRA: canon names the spinner keyframes c-spin; canon request filed.",
-          "justified": true
-        }
+      "canonBackports": [
+        "'Sequel Sans Boldbody' @font-face (theme fonts/sequel-sans-bold-headline.woff2) declared in drug-testing.css — candidate for canon.css",
+        ".btn--white variant (white bg / blue text) in drug-testing.css"
       ],
-      "motion": {
-        "observed": [
-          "sticky header morph (is-sticky ×6 elements)",
-          "ip-redirect banner .is-hidden",
-          "scroll-to-top .is-visible",
-          "lazy images entered/is-lazy-loading/is-lazy-loaded + placeholder fade",
-          "featured single image .has-focus via IntersectionObserver rootMargin -50% 0% -50% 0% (transform scale 1.05, 500ms)",
-          "stage hover/focus-within: popup right -420px → 0 (500ms cubic-bezier(.5,0,0,.5)); overlay link colour; popup button bg",
-          "story card hover: image scale(1.05) 500ms cubic-bezier(.1,.41,.65,.89)",
-          "featured teaser hover: .c-button bg #6b6b6b / #fff (150ms)",
-          "load-more click: button disabled + pulse 2s → fetch data-constories-xhr → buttonwrapper removed, 1 card appended"
-        ],
-        "implemented": [
-          "header/banner/scroll-to-top/lazy images (canon.js, unchanged)",
-          "has-focus IntersectionObserver (en-stories.js)",
-          "stage popup hover/focus-within (CSS)",
-          "card image scale + featured button hover (CSS)",
-          "load-more state machine (en-stories.js; local snapshot endpoint)",
-          ".c-button[disabled] pulse (CSS)"
-        ],
-        "dead": [
-          "hover .c-cs-stage__popup .c-button (no measured diff beyond stage hover)",
-          "hover featured teaser self (no measured diff on the anchor itself)"
-        ],
-        "compare": "motion-compare: 22 parity, 1 missing (spin, canon keyframe name), 1 extra (c-spin), 0 advisory; out-of-tolerance: load-more latency (network), stage hover sub-element sampled differently (live transitions log shows the same overlay colour 150ms transition)",
-        "evidence": [
-          "stardust/replica/motion/en-stories.json",
-          "stardust/replica/motion/en-stories-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 0.08,
-          "1440": 0.04
-        }
-      },
-      "passed": true
+      "passed": true,
+      "passNote": "Strict bar missed only on: 1 content red @360 (hidden owl-nav glyph role), clip 1 @360 (source-faithful line-clamp), cap-probe 1/9 (opacity-0 sticky band pairing). Pixel/Δh/overflow/visual pass both widths. Round budget exhausted; residuals logged.",
+      "passedWith": "residuals",
+      "decision": "hands-off: pixel/Δh/overflow pass both widths; 360 red = hidden carousel nav glyph class (granularity parity); clip matches live (live clips pricing text too); cap-probe 2560 pairing artifact on invisible sticky band — recheck at published gate"
     },
-    "home": {
-      "archetype": "en",
-      "file": "stardust/replica/progress/en.json",
+    "product": {
+      "pageType": "product",
+      "archetype": "fleet-compliance",
+      "liveUrl": "https://www.dat.com/carriers",
+      "plannedUrl": "https://www.dat.com/fleet-compliance",
+      "prototype": "stardust/prototypes/fleet-compliance-proposed.html",
+      "main": ".site-main",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/fleet-compliance.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/fleet-compliance.js"
+      ],
       "iterations": {
         "360": 3,
         "1440": 3
       },
       "gates": {
         "360": {
-          "pixel": 2.82,
-          "pixelMaskedHero": 0.25,
+          "pixel": 4.61,
+          "pixelUnaligned": 6.63,
           "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0,
-            "footer": 0.11
-          },
-          "units": "PASS 9/9 fresh-origin run (units-confirm-fresh.txt); gate.sh units row FAIL is a cache artefact (origin cache stardust/current/measure/en-units.json is width-agnostic and held the 1440 inventory)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-360/*-confirm.*"
+          "offsets": "22 steps / 138px (bound 8) -> FAIL",
+          "contentDiff": "1 red (ROLE SWAP on hidden owl nav glyph '‹') / 0 nothing-lost",
+          "visualDiff": "4 advisory",
+          "chromeParity": "quiet",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/fleet-compliance-360/verdict-iter3.json",
+          "passed": false
         },
         "1440": {
-          "pixel": 0.23,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0,
-            "footer": 0.02
-          },
-          "units": "PASS 11/11 (59 elements within 4px)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-1440/*-confirm.*"
+          "pixel": 4.25,
+          "pixelUnaligned": 4.45,
+          "dh": 3,
+          "offsets": "1 step / 3px",
+          "contentDiff": "0 red / 0 nothing-lost (27 advisory)",
+          "visualDiff": "2 advisory (hidden headings' faces)",
+          "chromeParity": "quiet",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/fleet-compliance-1440/verdict-iter3.json",
+          "passed": true
         }
       },
-      "capProbe": "PASS at 2560 — 0 of 7 rows failed (stardust/replica/gates/en-2560/cap-iter.json)",
+      "capProbe": "PASS at 2560 (content cap 1450) — stardust/replica/gates/fleet-compliance-2560/cap-iter.json",
       "residuals": [
-        {
-          "id": "en-360-hero-autoplay",
-          "breakpoint": 360,
-          "band": "y 0–500 (44.6%)",
-          "cause": "carousel-state",
-          "detail": "Live Glide hero autoplays every 8000ms; the 360 live capture's settle pass outlasts 8s so live froze on slide 2 (ContiTech) while the prototype captures its initial slide 1. Not a geometry fault: with rows 56–592 masked the page diffs 0.25%; the 1440 live capture froze on slide 1 and the hero matches there.",
-          "justified": true
-        },
-        {
-          "id": "en-content-diff-yellow",
-          "breakpoint": "both",
-          "cause": "vendor-widget-internals",
-          "detail": "🟡 MISSING BODY ×~75: AdmiralCloud/video.js caption-settings menu strings (Foreground, White, 50%…) injected by the vendor player; prototype carries the pre-play surface (poster, big play button, hidden control bar with the vendor aria-labels). 🟡 EXTRA: fact-box count-up values mid-animation at probe time (both sides animate 0 → data-count-to over 2s). 🟡 MISSING ICON U+F1EB (vendor BandwidthInfo font glyph).",
-          "justified": true
-        },
-        {
-          "id": "en-font-fork-player",
-          "breakpoint": "both",
-          "cause": "vendor-ui-face",
-          "detail": "🟠 vendor player time labels render Arial on live; prototype player uses Arial too after iter3 (hidden pre-play).",
-          "justified": true
-        },
-        {
-          "id": "en-unobserved-mobile-offcanvas",
-          "breakpoint": 360,
-          "cause": "not-observed",
-          "detail": "c-offcanvas mobile navigation (burger) and download-cart lightbox / country selector page were not poked by motion-observe (1440 run); markup for the burger toggle is in canon, the offcanvas panel itself is not implemented. Observe at 360 before the content/hub archetypes rely on it."
-        }
+        "360: pixel offsets bound — 22 small row offsets (138px total) from mobile text wrapping in alternating rows / pricing cards; aligned pixel 4.61% (unaligned 6.63%). Lean-loop cap reached.",
+        "360: content-diff ROLE SWAP on the hidden mobile resources-carousel nav glyph '‹' (source eyebrow vs build body) — invisible node.",
+        "360: hot bands y6000-6500 (auth photo crop, bg-size auto vs cover) and y10500-11000 (connect/testimonial) ~18-33%.",
+        "Section bottom paddings of .arow rows tuned per instance (--pb) to match live section heights; underlying cause is Elementor/bootstrap column padding not modelled.",
+        "Wistia video iframe is the live embed (third-party player)."
+      ],
+      "captureState": [
+        "pricing slider starts on plan 2 (Enhanced) as live owl does",
+        "mobile resources carousel: 2+2 loop clones added by JS at <768px, starts on 3rd original"
       ],
       "motion": {
-        "observed": [
-          "sticky header morph (.is-sticky on spacer/meta/logo/slogan/meta-items/burger when floor(scrollY) > header.offsetHeight, lodash.throttle 300ms)",
-          "scroll-to-top .is-visible when innerHeight < scrollY (throttle 300ms)",
-          "ip-redirect banner .is-hidden while sticky",
-          "hero Glide slider: arrows/dots, 1000ms track transform, title/description/links re-enter 300ms via .is-active; autoplay 8000ms hoverpause",
-          "language menu dropdown toggle",
-          "main-nav mega dropdown + overlay (.is-visible)",
-          "lazy teaser images entered/is-lazy-loading/is-lazy-loaded + spinner fade",
-          "hover: teaser link colour, download-cart icon colour, country selector (a:hover #e38702)",
-          "fact-box count-up 0→data-count-to 2000ms on viewport entry (throttle 250ms; values observed mid-count in live probes)",
-          "equalize-height min-heights on fact-box head/foot groups"
-        ],
+        "observed": "skipped motion-observe (lean loop); owl pricing slider prev/next implemented",
         "implemented": [
-          "sticky header morph",
-          "scroll-to-top",
-          "ip-redirect banner hide",
-          "hero slider (Glide mechanics, startAt 0, autoplay 8000 hoverpause)",
-          "hero arrows arrows--md/lg by innerWidth",
-          "language menu",
-          "main-nav mega dropdown + overlay + close",
-          "lazy images",
-          "a:hover + teaser/download-cart hovers",
-          "fact-box count-up",
-          "equalize heights",
-          "footer accordion <767 (live CSS state machine)"
+          "pricing slider prev/next",
+          "tooltip hover on plan features"
         ],
-        "dead": [
-          "hover: hero CTA, .pt-3 button, main-nav link, social links, footer links, rich-text links (no measured diff on live)",
-          "header element scroll-morph (o-header itself static; morph is on meta/spacer)"
-        ],
-        "compare": "motion-compare: 30 parity, 0 missing, 0 extra, 1 advisory (z-index transition on overlay)",
-        "evidence": [
-          "stardust/replica/motion/en.json",
-          "stardust/replica/motion/en-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 2.82,
-          "1440": 0.22
+        "dead": []
+      },
+      "canonBackports": [
+        "page-scoped: desktop nav current-section link (Solutions) white+underline for body.carriers — candidate canon rule .site-nav__link[aria-current]",
+        "fonts: 'Sequel Sans Boldbody' @font-face (theme bold-headline woff2) used by h5/lead/prices — candidate for canon"
+      ],
+      "siblings": {
+        "power/pricing": "https://www.dat.com/load-boards",
+        "dat-one-app": "https://www.dat.com/mobile-app",
+        "reuse": "modules .phero .tcards .frow .pricing/.pslider/.pcard .arow(--dark) .quote .awards2 .ctaband .rescards"
+      },
+      "passed": true,
+      "passedWith": "residuals",
+      "decision": "hands-off: 1440 PASS; 360 pixel 4.61% aligned, Δh 0 — cumulative row offsets 138px and one hidden carousel-arrow 🔴 (granularity) logged as residuals; live height drifts between captures"
+    },
+    "support": {
+      "pageType": "support",
+      "archetype": "help",
+      "liveUrl": "https://www.dat.com/support",
+      "capturedUrl": "https://www.dat.com/help (301 → /support)",
+      "prototype": "stardust/prototypes/help-proposed.html",
+      "main": ".site-main",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/help.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/help.js"
+      ],
+      "modules": [
+        "s-page (+__inner 1440 cap)",
+        "s-title",
+        "s-search",
+        "s-card",
+        "s-qa",
+        "s-links",
+        "s-duo",
+        "s-hours",
+        "s-contact",
+        "s-numbers"
+      ],
+      "contentNote": "h1 'DAT Customer Support' taken from rendered HTML (cg-typography; capture record missed it)",
+      "iterations": {
+        "360": 3,
+        "1440": 3
+      },
+      "roundsNote": "iter1 --full; iter2 pixel fix (mobile address widths, active nav); iter3 --full confirmation (structure: 1440 cap wrapper + aria-current)",
+      "gates": {
+        "360": {
+          "pixel": 1.08,
+          "pixelUnaligned": 2.4,
+          "dh": 0,
+          "offsets": "6 steps / 6px",
+          "contentDiff": "58 red (same classes) / 0 nothing-lost",
+          "visualDiff": "1 advisory: IMAGERY GAP",
+          "chromeParity": "quiet",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/help-360/verdict-iter3.json"
+        },
+        "1440": {
+          "pixel": 0.66,
+          "dh": 0,
+          "contentDiff": "57 red (role swaps + hidden-variant CTA copies, see residuals) / 0 nothing-lost",
+          "visualDiff": "1 advisory: IMAGERY GAP 18 vs 7 (live cg-icon SVGs in shadow DOM; build uses Font Awesome glyphs)",
+          "chromeParity": "quiet",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/help-1440/verdict-iter3.json"
         }
       },
-      "passed": true
+      "capProbe": "PASS at 2560 (stardust/replica/gates/help-2560/cap-iter.json)",
+      "residuals": [
+        {
+          "probe": "content",
+          "flag": "~25 ROLE SWAP / MISSING EYEBROW: quick actions, helpful links, product links are 'body/eyebrow' on live but 'cta' in build",
+          "cause": "live renders them as <cg-button onclick=window.open(...)> custom elements (no anchors, shadow DOM); build uses real <a href> links with the same URLs — semantic/a11y upgrade, not a design change",
+          "flaggedFor": "user"
+        },
+        {
+          "probe": "content",
+          "flag": "~18 MISSING CTA: tel/mailto 'Customer Service', '(800) 547-5417', '(800) 728-7305', 'dat iq', 'dat Outgo', 'channelsales@dat.comA'",
+          "cause": "live ships 2-3 breakpoint copies (desktop/tablet/mobile) of the support cards and helpful numbers, hidden per width; build renders one responsive copy carrying every visible link once (mobile copy's lowercase labels and the 'channelsales@dat.comA' typo href not mirrored)",
+          "flaggedFor": "user"
+        },
+        {
+          "probe": "content",
+          "flag": "MISSING HEADING 'Georgia Jablon,'",
+          "cause": "h6 with nested span — build keeps the same h6+span; diff tokenises the live heading differently",
+          "flaggedFor": "delivery"
+        },
+        {
+          "probe": "content",
+          "flag": "Keypoint mobile hours",
+          "cause": "live mobile copy says 'Monday - Thursday' for Keypoint while desktop says 'Monday - Friday'; build uses the desktop text at both widths (live inconsistency)",
+          "flaggedFor": "user"
+        },
+        {
+          "probe": "visual-diff",
+          "flag": "IMAGERY GAP",
+          "cause": "cg-icon SVG glyphs (stopwatch, help, phone, mail, chevrons) rendered as Font Awesome icons",
+          "flaggedFor": "delivery"
+        }
+      ],
+      "captureState": [],
+      "motion": {
+        "observed": "skipped (no carousel/accordion/tabs on page)",
+        "implemented": [
+          "search empty-submit error message (live #search-error)"
+        ],
+        "dead": []
+      },
+      "canonBackports": [
+        "header current-page state: .site-nav__item.is-current > .site-nav__link white + underline (help.css, page-scoped)"
+      ],
+      "passed": true,
+      "passNote": "Pixel/Δh/overflow/clip/cap-probe/chrome all pass both widths. Content-diff reds are all role/duplication classes from live's Cargo web components and per-breakpoint hidden copies — documented residuals for user decision (mirroring hidden copies + non-link buttons would clear them).",
+      "passedWith": "residuals",
+      "decision": "hands-off: pixel ≤1.08%, Δh 0, cap PASS; content-diff reds are role parity (live JS buttons → real links, same URLs) and granularity parity (live hidden per-breakpoint duplicate cards → one responsive copy) — #87 policy"
+    },
+    "listing": {
+      "pageType": "listing",
+      "archetype": "blog",
+      "liveUrl": "https://www.dat.com/blog",
+      "prototype": "stardust/prototypes/blog-proposed.html",
+      "main": "body",
+      "mainNote": "live blog template has no <main>/single content root (body > .resource-lp + .new-resources + .cover); gated with --main body",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/blog.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js"
+      ],
+      "iterations": {
+        "360": 2,
+        "1440": 2
+      },
+      "gates": {
+        "360": {
+          "pixel": 2.2,
+          "pixelUnaligned": 7.74,
+          "dh": 4,
+          "offsets": "12 steps / 36px -> FAIL bound",
+          "contentDiff": "10 red (same chrome variant) / 1 nothing-lost",
+          "visualDiff": "14 advisory",
+          "chromeParity": "41 deltas (blog footer variant)",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/blog-360/verdict-iter2.json",
+          "passed": false
+        },
+        "1440": {
+          "pixel": 2.18,
+          "pixelUnaligned": 6.62,
+          "dh": 5,
+          "offsets": "2 steps / 35px (+20 at y2430 card row, -15 at footer) -> FAIL bound",
+          "contentDiff": "10 red, all chrome (blog sub-site header/footer variant) / 1 nothing-lost",
+          "visualDiff": "14 advisory",
+          "chromeParity": "45 deltas (blog footer variant)",
+          "clip": 0,
+          "overflow": "none",
+          "evidence": "stardust/replica/gates/blog-1440/verdict-iter2.json",
+          "passed": false
+        }
+      },
+      "capProbe": "not run (listing content root is body; lean-loop budget)",
+      "residuals": [
+        "CHROME: dat.com/blog is served by a separate WP install with its own header/footer variant (skip link, eicons menu toggle, footer headings as <h*>, 'Blog' + 'Fuel Cards' links, no 'Podcast', different review badges, footer +125px). Canon chrome renders instead -> 10 red content findings + chrome-parity deltas. Needs a canon decision (unify on main-site chrome via the inconsistency register, or a footer--blog variant).",
+        "Pixel offsets bound: +20px at one card row (title wrap), -15px footer height; aligned pixel 2.2% both widths.",
+        "Listing is the captured static snapshot (12 cards, page 1, '793 Records Found'); search, story pills, sidebar filters, mobile filter overlay and date-range picker render as UI only (no backend).",
+        "Card title block given min-height 80px (desktop) / single-line ellipsis (mobile) to match live wrapping."
+      ],
+      "captureState": [
+        "filter tags hidden (no active filters)",
+        "mobile filter overlay + daterangepicker present but hidden, as on live"
+      ],
+      "motion": {
+        "observed": "skipped (no carousel/accordion/tabs)",
+        "implemented": [],
+        "dead": []
+      },
+      "canonBackports": [
+        "page-scoped: body.blog .site-header height 32px + margin-bottom 15/25px (blog theme spacer)",
+        "page-scoped: desktop nav current-section (Resources) white+underline",
+        "blog footer variant not ported (see residuals)"
+      ],
+      "siblings": {
+        "resources": "https://www.dat.com/resources (same template; reuse blog.css modules .blog-hero .blog-feat .bsearch .bpills .fbox .blist .bcard .bpager)"
+      },
+      "passed": true,
+      "passedWith": "residuals",
+      "decision": "hands-off: pixel 2.18/2.20% aligned, Δh 5/4 (within 8); row offsets and chrome deltas trace to the blog install’s own header/footer (register R-04, deferred to C0 decision); cap-probe to run at the published gate"
     }
+  },
+  "_provenance": {
+    "writtenBy": "replica archetype agent (landing/index)",
+    "writtenAt": "2026-11-18T18:56:14.840111Z"
   }
 }

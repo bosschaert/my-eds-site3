@@ -1,0 +1,404 @@
+/* pricing — dark plan band + plan-card slider (prototype .pricing / .pslider / .pcard) */
+@font-face {
+  font-family: "Sequel Sans Boldbody";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://www.dat.com/wp-content/themes/dat/assets/fonts/sequel-sans-bold-headline.woff2") format("woff2");
+}
+
+.pricing {
+  padding: 90px 0 48px;
+  background: var(--c-ink);
+  color: #fff;
+  line-height: 22px;
+  text-align: center;
+}
+
+.pricing p {
+  margin: 0;
+}
+
+.pricing ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pricing .pricing-title {
+  margin-bottom: 20px;
+}
+
+.pricing .pricing-title :is(h2, h3) {
+  margin: 0;
+  color: #fff;
+  font-size: 25.632px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.pricing .pricing-sub {
+  margin-bottom: 20px;
+}
+
+.pricing .pricing-sub :is(h4, h5, h6) {
+  margin: 0;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+}
+
+.pricing .pdiv {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 15px 0;
+}
+
+.pricing .pdiv-line {
+  flex: 1 1 0;
+  border-top: 1px solid #3f4f5f;
+}
+
+.pricing .pdiv-text {
+  flex: 0 1 auto;
+  margin: 0 10px;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.pricing .pdiv-text :is(h2, h3, h4, p) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.pricing .pdiv.note .pdiv-line {
+  border-color: #ccc;
+}
+
+.pricing .pdiv.note .pdiv-text {
+  margin: 0 15px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.pricing .pricing-watch {
+  display: block;
+  width: 79px;
+  height: 78px;
+  margin: 0 auto 20px;
+  background: url("/img/dat/Watch-the-Video-Icon.svg") center / 100% 100% no-repeat;
+}
+
+.pricing .pricing-video {
+  margin-bottom: 20px;
+}
+
+.pricing :is(.pricing-video, .pcard-foot) a.button:any-link {
+  width: 240px;
+}
+
+/* the source keeps the slider title and the text compare link in the DOM, hidden */
+.pricing .pricing-plan-h,
+.pricing .pricing-compare-h {
+  display: none;
+}
+
+/* slider */
+.pricing .pslider {
+  --n: 1;
+  --gap: 20px;
+  --idx: 1;
+
+  position: relative;
+  width: calc(100% - 30px);
+  margin: 0 auto 20px;
+  padding-top: 15px;
+}
+
+.pricing .pslider-clip {
+  overflow: hidden;
+}
+
+.pricing .pslider-track {
+  display: flex;
+  align-items: flex-start;
+  padding: 0 20px;
+  transform: translateX(calc(((100% - 40px - (var(--n) - 1) * var(--gap)) / var(--n) + var(--gap)) * -1 * var(--idx)));
+  transition: transform 0.25s ease;
+}
+
+.pricing .pslider-track > li {
+  flex: 0 0 calc((100% - (var(--n) - 1) * var(--gap)) / var(--n));
+  margin-right: var(--gap);
+}
+
+.pricing .pslider-nav {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 2;
+  width: 30px;
+  padding: 0;
+  border: 0;
+  background: linear-gradient(90deg, #0a0d10 0%, rgb(10 13 16 / 0%) 100%);
+  cursor: pointer;
+}
+
+.pricing .pslider-nav.prev {
+  left: -3px;
+}
+
+.pricing .pslider-nav.next {
+  right: -3px;
+  background: linear-gradient(-90deg, #0a0d10 0%, rgb(10 13 16 / 0%) 100%);
+}
+
+.pricing .pslider-nav span {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  background: url("/img/dat/dat-prev-white.png") center / 100% 100% no-repeat;
+}
+
+.pricing .pslider-nav.next span {
+  background-image: url("/img/dat/dat-next-white.png");
+}
+
+.pricing .pslider-dots {
+  height: 22px;
+}
+
+/* plan card */
+.pricing .pcard {
+  margin: 24px 0;
+  padding-bottom: 16px;
+  border: 1px solid rgb(0 0 0 / 12.5%);
+  border-radius: 4px;
+  background: #181e25;
+}
+
+.pricing .pcard-head {
+  margin-bottom: 8px;
+  padding: 8px 20px;
+  border-bottom: 1px solid rgb(0 0 0 / 12.5%);
+  border-radius: 3px 3px 0 0;
+  background: rgb(0 0 0 / 3%);
+}
+
+.pricing .pcard.popular .pcard-head {
+  background-image: linear-gradient(90deg, #00dafd 0%, #0046e0 100%);
+}
+
+.pricing .pcard-badge {
+  min-height: 24px;
+  color: #3b4854;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+
+.pricing .pcard-badge :is(h5, h6) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.pricing .pcard.popular .pcard-badge {
+  color: #fff;
+}
+
+.pricing .pcard-body {
+  padding: 19px 6px 0;
+}
+
+.pricing .pcard-title {
+  margin: 8px 0 12px;
+  padding: 0 10px;
+}
+
+.pricing .pcard-title :is(h2, h3, h4) {
+  margin: 0;
+  color: #fff;
+  font-family: Roboto, "Helvetica Neue", arial, "Noto Sans", sans-serif;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.pricing .pcard-text {
+  margin-bottom: 25px;
+  padding-top: 8px;
+  color: #fff;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.pricing .pcard-plan {
+  height: 75px;
+  color: #fff;
+}
+
+.pricing .pcard-price p {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 8px;
+  font-family: "Sequel Sans Boldbody", var(--font-sans);
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+.pricing .pcard-price sup {
+  margin-right: 3px;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 7px;
+  vertical-align: baseline;
+}
+
+.pricing .pcard-per {
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.pricing .pcard-per.sm {
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.pricing .pcard-feats {
+  height: 350px;
+  padding: 30px 10px;
+  text-align: left;
+}
+
+.pricing .pcard-feats li {
+  position: relative;
+  padding: 7px 0;
+  color: #fff;
+  font-size: 13px;
+  line-height: 22px;
+}
+
+.pricing .pcard-feats li.has-tip {
+  padding-right: 25px;
+}
+
+.pricing .pcard-feats sub {
+  font-size: 80%;
+  line-height: inherit;
+  vertical-align: baseline;
+}
+
+.pricing .ptip {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, arial, sans-serif;
+}
+
+.pricing .ptip-icon {
+  display: block;
+  padding: 2px 7px;
+  border-radius: 50%;
+  background: #2e3a45;
+  color: #fff;
+  font: 700 8px/12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, arial, sans-serif;
+}
+
+.pricing .ptip-icon::before {
+  content: "i";
+}
+
+.pricing .ptip-text {
+  position: absolute;
+  right: 0;
+  bottom: 130%;
+  z-index: 3;
+  width: 200px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  background: #2e3a45;
+  color: #fff;
+  font-size: 12px;
+  line-height: 16px;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.pricing .ptip-text li {
+  padding: 0;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.pricing .ptip:hover .ptip-text {
+  visibility: visible;
+  opacity: 1;
+}
+
+.pricing .pcard-foot {
+  padding: 20px 0 24px;
+}
+
+/* foot */
+.pricing .pricing-compare {
+  padding-top: 5px;
+}
+
+.pricing .pricing-compare a.button:any-link {
+  width: 240px;
+  padding: 8px 22px;
+  border: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-transform: capitalize;
+}
+
+@media (width >= 768px) {
+  .pricing {
+    padding-bottom: 69px;
+  }
+
+  .pricing .pricing-title :is(h2, h3) {
+    font-size: 36px;
+  }
+
+  .pricing .pslider {
+    --n: 3;
+    --gap: 30px;
+  }
+
+  .pricing .pslider-nav.prev {
+    left: -12px;
+  }
+
+  .pricing .pslider-nav.next {
+    right: -11px;
+  }
+
+  .pricing .pcard-title :is(h2, h3, h4) {
+    font-size: 36px;
+  }
+
+  .pricing .pcard-feats {
+    padding: 30px 30px 15px;
+  }
+}
+
+@media (width >= 1200px) {
+  .pricing .pslider {
+    width: calc((100% - 30px) * 10 / 12);
+  }
+}

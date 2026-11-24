@@ -1,0 +1,4242 @@
+{
+  "slug": "site-map",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "applicant-privacy-policy",
+  "modules": [
+    "link-index"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "link-index"
+  ],
+  "canonShas": {
+    "header": "f62b8a00faff",
+    "footer": "fe0b42f7e16a",
+    "css": "0f0d161148bf"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "collapsed-groups",
+      "items": [
+        "News Releases",
+        "In The News",
+        "Blogs"
+      ],
+      "how": "third block row; sub-page lists kept in the document, display none like live li#*_sec ul.children"
+    }
+  ],
+  "metadata": {
+    "title": "Site Map - DAT",
+    "description": "The DAT load board is trucking&#x27;s super-database for freight and truckload capacity.",
+    "canonical": null,
+    "lang": "en-US"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Site Map - DAT",
+    "description": "The DAT load board is trucking&#x27;s super-database for freight and truckload capacity.",
+    "url": "https://www.dat.com/site-map"
+  },
+  "migratedAt": "2026-11-18T22:21:12Z",
+  "designMdSha": "bafa170116ce",
+  "designJsonSha": "af51d483f743",
+  "sourceCurrentSha": "1a41a7294bd3",
+  "sourceProposedSha": "4a114bbef900",
+  "fidelityTier": "sibling",
+  "archetypeSource": "applicant-privacy-policy",
+  "archetypeSha": "ca2a853503ec",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity",
+    "variance-probe",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "content-count": "content-diff capture vs render @1440: looks-same 0 / nothing-lost 0 (stardust/.work/migrate/cd-site-map.txt)",
+    "content-fidelity": "verbatim from stardust/current/pages/site-map.html; deviations logged",
+    "variance-probe": "stardust/rollout/units/static-variance.json (exit 2; deltas -> variants/new blocks)",
+    "pixel-gate-1440": "gate-all --only (published) stardust/replica/gates/all-1440/site-map PASS",
+    "pixel-gate-360": "gate-all --only (published) stardust/replica/gates/all-360/site-map PASS",
+    "delivery-lint": "0 P0/P1/P2",
+    "media-reconcile": "no media"
+  },
+  "contentDeviations": [
+    {
+      "kind": "composition",
+      "source": "WordPress page template: grey page-header h1 + .sitemap-wrapper nested page list (105 top items, 976 links)",
+      "target": "new block link-index (heading + nested link list)",
+      "reason": "variance probe SECTIONS + hero colour white->grey: not the archetype's title band/legal text; content verbatim"
+    }
+  ],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.dat.com/one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/iq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/contract-bid",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/fuel-card",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/broker-tms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/dat-solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/carriers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/carriers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/trendlines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/trendlines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards#pricing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/2024-dat-freight-focus",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/fuel-card",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/acceptable-use-policy-2026",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/acceptable-use-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/trucking-bookkeeping",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/mobile-app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/broker-bond",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/brokergearupterms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/broker-tms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/broker-training",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/cargo-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/carrier-management-suite",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/carrier-resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/carrier-tms",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/carrierwatch",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/values",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/partner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/partner/affinity-partners",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/partner/partners-list",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/partner/reseller-guidelines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/contract-bid",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/cookie-list",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/create-free-account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/cross-border-emanifest",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/dat-one-app",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/home-1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/dat-freight-focus-2025",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/iq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/hmmnosub",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/news-events/trade-shows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/onboard",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/datcon",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/newsletter-signup/unsubscribe",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/newsletter-signup/update-info",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/express",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/find-trucks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/find-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/find-truck-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/find-truck-service",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/fraud-protection",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/free-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/getting-started-truckersedge",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/broker-startup",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/industry-trends/2020-freight-focus",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/industry-trends/covid-19",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards/dat-assurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards/dat-directory",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards/lanemakers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards/market-condition-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards/priority-booking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards/private-network",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards/upgrade",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards/upgrade/te-standard-upgrade",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/carrier-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/manage-transportation-spending",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/campaign",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/campaign/freight-insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/maximizing-your-profits-on-the-road-a-guide-for-truckers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/network-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/podcast/iqmarketupdate",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/podcast/freightvine",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/press-room",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/pricing",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/privacy-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/product-and-delivery-schedule-2026",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/product-and-delivery-schedule",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/profit-like-a-pro-the-ultimate-freight-broker-playbook",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/promotions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/promotions/factoring-bundle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/rateview/ratecast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/report-a-bad-player",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/resources/8-steps-to-get-your-freight-broker-license",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/guide-to-interstate-vs-intrastate",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/guide-to-owner-operator-lease-agreements",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/independent-contractors-ab5-law-california",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/best-apps-for-truckers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/best-factoring-companies-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/best-fuel-cards-guide",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/establish-relationship-with-direct-shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/a-simple-guide-to-search-for-dot-number",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/choosing-a-freight-factoring-company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/dat-load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/diesel-trucks-vs-gasoline-trucks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/differences-between-cdl-vs-non-cdl-licenses",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/all-about-gooseneck-cargo-trailers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/all-about-mcs-150",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/guide-to-truck-route-planning",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/factoring-benefits",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/guide-to-factoring-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/find-shippers-as-a-freight-broker",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/faq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/commercial-truck-driver-safety-training",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/guide-to-commercial-truck-leasing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/guide-to-drop-and-hook-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/guide-to-hauling-hazardous-materials",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/guide-to-truck-fleet-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-become-a-successful-freight-broker",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-start-run-a-successful-trucking-company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-switch-factoring-companies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/guides",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/hot-shot-trucking-startup-guide",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-female-truckers-are-changing-the-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-much-does-a-truck-driver-make",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-avoid-deadhead-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/become-a-commercial-truck-driver",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/become-a-heavy-haul-truck-driver",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-become-a-truck-driver",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-become-an-owner-operator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-calculate-ltl-freight-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/choose-the-right-trucking-factoring-company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-create-a-trucking-business-plan",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/find-heavy-haul-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-find-loads-for-trucks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-get-a-dot-number",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-get-cargo-van-contracts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-start-a-cargo-van-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-start-a-sprinter-van-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/start-a-transportation-business-with-one-van",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/carrier-startup-guide",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/is-freight-factoring-right-for-me",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/is-the-trucking-industry-growing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-load-matching-helps-brokers-and-shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/podcasts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/mc-authority-101",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/preparing-for-the-arrival-of-self-driving-trucks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/recourse-vs-non-recourse-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/reducing-expenses-and-expanding-your-trucking-enterprise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/reefer-trucking-101",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/reefer-vs-dry-van",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/how-to-become-a-truck-dispatcher",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/supply-chain-trucking-101",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/shipper-iq-overview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/the-ultimate-fuel-card-for-truckers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/all-about-load-securement",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/all-about-personal-conveyance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/tips-for-passing-roadside-inspections",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/50-best-tools-for-the-ultimate-trucker-tool-kit",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/truck-driver-safety-tips",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/trucker-terms-you-should-know",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/the-10-best-trucking-fuel-cards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/trucking-industry-glossary",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/what-does-otr-mean-in-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/what-is-a-freight-forwarder-vs-broker",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/what-is-a-live-load-in-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/what-is-freight-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/what-is-hot-shot-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/resources/what-is-the-average-long-haul-trucker-salary",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/road-ready-preparing-for-a-successful-truck-driving-career",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/road-to-success-how-route-planning-drives-profit",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/shipper-partner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/shipper-partner/otm",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/cross-docking-on-demand",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/dat-solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/26ft-box-truck-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-forwarders-success-guide",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/accounts-receivable-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/act-research-freight-forecast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/affordable-commercial-truck-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/apply-for-dot-number",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/backhaul-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/backhaul-vs-headhaul",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/best-commercial-truck-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/owner-operator-freight-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/best-fuel-rewards-program",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/best-gas-credit-card",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/best-gas-rewards-program",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/best-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/best-trucking-companies-for-owner-operators",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/bid-on-shipping-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/book-truck-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/box-truck-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/box-truck-dispatch-service",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/box-truck-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/box-truck-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/box-truck-owner-operator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/broker-for-freight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/broker-for-truck-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/broker-for-truckers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/broker-tms-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/brokers-for-truck-drivers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/new-authority-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/bulk-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/business-fuel-cards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/can-i-get-a-dot-number-without-a-truck",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cargo-coverage-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cargo-insurance-for-cargo-van",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cargo-insurance-for-carriers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cargo-insurance-for-freight-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cargo-liability-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cargo-van-dispatch-service",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cargo-van-expediting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cargo-van-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cargo-van-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cargo-van-owner-operator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/carrier-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/carrier-registration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/clearinghouse-driver-registration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cloud-tms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/commercial-cargo-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/commercial-semi-truck-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/commercial-truck-insurance-california",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/commercial-truck-insurance-cost",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/commercial-truck-insurance-florida",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/commercial-truck-insurance-georgia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/commercial-truck-insurance-new-jersey",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/commercial-truck-insurance-quote",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/commercial-truck-insurance-requirements",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/commercial-truck-insurance-texas",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/commercial-truck-parking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/container-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cross-border-shipping",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cross-docking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/cross-border-trucking-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/dat-express",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/dat-power",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/dat-truckersedge",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/diesel-fuel-cards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-jobs-and-how-to-choose",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/discount-gas-cards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/dispatch-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/owner-operator-dispatchers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/owner-operator-dispatch-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/dot-and-mc-number",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/dot-registration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/driver-compliance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/driver-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/drop-and-hook-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/dry-van-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/dry-van-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/dry-van-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/emergency-freight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/expedited-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-factoring-company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/owner-operator-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/factoring-for-trucking-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/find-load-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/find-loads-for-pickup-trucks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/find-logistics-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/find-shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/find-the-nearest-trailer-washout",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/find-transportation-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/companies-in-need-of-freight-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/flatbed-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/flatbed-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/flatbed-trucking-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/fleet-compliance-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/fmcsa-authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/fmcsa-carrier-search",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/clearinghouse-registration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/fmcsa-registration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/free-load-board-for-pickup-trucks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/free-load-board-for-truckers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/free-tms-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/free-trucking-dispatch-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-bid-management-tool",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-bidding",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-bill-invoice-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/broker-authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-companies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-license",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-license-cost",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-license-florida",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-license-illinois",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-license-california",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-license-north-carolina",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-license-texas",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-tools",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-broker-training",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-brokerage-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-dispatcher",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/factoring-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-management-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-matching",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-platforms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-shipping-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-tms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-transport-management-system",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/freight-transportation-companies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/fuel-card-for-owner-operators",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/fuel-card-for-small-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/fuel-cards-for-fleets",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/fuel-cards-for-truckers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/gas-cards-for-bad-credit",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/fuel-cards-for-trucking-companies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/full-truckload-freight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/gas-cards-for-small-businesses",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/gas-stations-with-showers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/get-loads-for-truckers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/how-to-get-a-dot-number",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/gooseneck-trucking-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/heavy-haul-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/heavy-haul-transportation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/heavy-haul-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hopper-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hot-shot-broker",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hot-shot-freight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hot-shot-gooseneck",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hot-shot-hauling",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hot-shot-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hot-shot-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hot-shot-loads-for-pickup-trucks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hot-shot-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hot-shot-trucking-companies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hot-shot-trucking-dot-regulations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hotels-with-truck-parking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hotshot-cargo-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hotshot-cdl-requirements",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/hotshot-dispatch",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/become-a-broker-for-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/become-a-broker-with-no-experience",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/become-a-truck-broker",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/become-an-owner-operator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/successful-shipping-strategy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/how-to-find-long-haul-trucking-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/finding-highest-paying-truck-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/find-loads-as-an-owner-operator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/how-to-get-loads-for-trucks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/how-to-get-trucking-authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/how-to-start-a-box-truck-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/how-to-start-a-hotshot-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/intermodal-trucking-benefits",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/invoice-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/invoice-factoring-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/invoice-factoring-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/invoice-funding",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/irp-registration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/less-than-truck-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/licensed-freight-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-board-app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-board-for-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-board-for-carriers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-board-for-owner-operators",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-board-for-pickup-trucks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-board-for-semi-truck",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-board-for-shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-board-for-straight-trucks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-board-for-truck-drivers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-board-for-truckers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-board-with-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-factoring-companies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/load-finder",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/loads-for-trucks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/logistic-broker-license",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/logistics-tms-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/long-haul-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/long-haul-trucking-companies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/ltl-freight-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/ltl-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/ltl-reefer-carriers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/mc-authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/mc-number-lookup",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/motor-carrier-authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/motor-truck-cargo-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/nearest-truck-stop",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/new-authority-truck-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/non-recourse-debt-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/non-recourse-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/otr-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/otr-trucking-companies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/overnight-truck-parking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/oversize-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/owner-operator-authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/owner-operator-flatbed-companies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/owner-operator-insurance-coverage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-loads-for-owner-operators",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/owner-operator-truckers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/owner-operator-trucking-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/partial-truck-load",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/power-only-carriers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/power-only-freight-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/power-only-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/power-only-loads-for-pickup-trucks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/power-only-own-authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/power-only-owner-operator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/power-only-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/power-only-trucking-companies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/quick-pay-for-truckers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/refrigerated-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/routing-guides",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/search-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/self-dispatch-owner-operator-companies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/semi-truck-load-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/semi-truck-parking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/semi-truck-wash",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/semi-tractor-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/small-business-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/small-fleet-trucking-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/spot-freight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/sprinter-van-cargo-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/sprinter-van-expediting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/sprinter-van-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/sprinter-van-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/sprinter-van-owner-operator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/step-deck-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/straight-truck-dispatch-service",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/supply-chain-network-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/supply-chain-network-optimization",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/supply-chain-planning",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/supply-chain-tms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/supply-chain-transportation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/the-best-truck-route-app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/flatbed-trucking-guide",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/tms-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/tms-software-for-carriers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/top-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/transportation-broker-license",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/transportation-dispatch-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/transportation-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/transportation-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/transportation-management-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/transportation-management-solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/transportation-management-system",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/transportation-management-system-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/transportation-procurement",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/transportation-tms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-broker-license",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-broker-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-dispatch-companies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-dispatch-from-home",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-dispatch-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-dispatcher-license",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-freight-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-gas-station",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-gps-app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-load-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-loads",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-loads-app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-loads-available",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-parking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-parking-for-rent",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truck-weigh-station",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/truckers-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-authority-cost",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-authority-packages",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-back-office-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-cargo-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-company-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-cost-per-mile",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-dispatch-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-fuel-cards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-insurance-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-liability-insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-rates-per-mile",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/trucking-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/ucr-registration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/temperature-controlled-ltl-guide",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/usdot-and-mc-number-requirements",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/usdot-number-lookup",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/what-is-a-freight-broker",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/what-is-a-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/what-is-eld-for-truckers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/what-is-factoring-in-trucking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions/what-is-ltl-freight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/terms-and-conditions-2026",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/terms-and-conditions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/trendlines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/truck-parking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/tracking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/tracking-new",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/trucking-101-how-to-start-a-trucking-company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/carriers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/trendlines-legacy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/trendlines-legacy/flatbed",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/trendlines-legacy/flatbed/demand-and-capacity",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/trendlines-legacy/flatbed/national-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/trendlines-legacy/reefer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/trendlines-legacy/reefer/national-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/trendlines-legacy/reefer/demand-and-capacity",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/trendlines-legacy/van",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/trendlines-legacy/van/national-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/trendlines-legacy/van/demand-and-capacity",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/vehicle-titling",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.dat.com/freight-rates/benchmarking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/freight-rates/brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/freight-rates/carriers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/web/terms-and-conditions-shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/sales-inquiry/membersedge-demo",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/sales-inquiry/fmic-pulse-signal-report",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/sales-inquiry/ratecast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/owner-operators/truck-driver-apps",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/news-releases",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-helps-fuel-wreaths-across-americas-2026-mission-to-honor-veterans-at-more-than-6000-locations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-van-spot-rate-rises-to-3-05-a-mile-highest-since-early-2022",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-rates-rise-in-september-as-diesel-tops-6-a-gallon",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-spot-van-rate-falls-20-cents-in-steepest-august-pullback-on-record",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-aligns-leadership-around-customer-segments-and-shared-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-contract-van-and-reefer-rates-make-record-june-to-july-gains",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dats-convoy-platform-integrates-with-tai-tms-to-automate-carrier-matching-to-freight-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-dry-van-spot-rates-top-contract-for-first-time-since-february-2022-flatbed-rates-hit-record-high",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-introduces-load-recommendations-to-help-carriers-find-freight-faster-in-dat-one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-named-workplace-of-the-year-at-2026-geekwire-awards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-spot-truckload-rates-rise-in-may-on-capacity-pressure-across-the-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dats-convoy-platform-now-shows-reload-options-before-carriers-book",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-higher-fuel-costs-lifted-april-truckload-rates-freight-volumes-eased",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-brings-shipper-focused-freight-intelligence-to-gartner-supply-chain-symposium-xpo",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-brings-focus-on-workflow-automation-and-market-intelligence-to-2026-tia-capital-ideas-conference",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-freight-rates-hit-two-year-highs-as-diesel-costs-surge",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-brings-new-business-tools-expertise-to-mats-2026",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-spot-rates-post-seventh-straight-monthly-gain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-introduces-widget-for-iphone-to-help-owner-operators-find-loads-faster",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-january-truckload-freight-rates-show-resilience-amid-winter-disruptions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-brings-freight-analytics-and-automation-solutions-to-manifest-vegas-2026",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/kary-jablonski-wins-2026-rock-stars-of-the-supply-chain-award",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-analytics-named-a-best-place-to-work-in-colorado-and-seattle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/convoy-platform-now-free-to-dat-and-brokerpro-tms-customers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-spot-truckload-rates-surged-in-december-despite-small-gains-in-freight-volume",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-fully-integrates-convoy-platform-with-ascendtms-to-supercharge-broker-workflows",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/us-bank-dat-freight-analytics-launch-joint-freight-rates-research",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-november-truckload-volumes-fall-to-years-lowest-levels",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-2026-freight-focus-gradual-recovery-expected-for-transportation-providers-as-ai-reshapes-industry-operations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-analytics-named-representative-vendor-in-2025",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volumes-fell-for-the-fourth-straight-month-in-october",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/convoy-platform-named-certified-digital-freight-matching-partner-with-mcleod-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/3pl-systems-brokerware-tms-now-integrates-with-the-convoy-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-introduces-carrier-management-suite-integrating-carrier-vetting-into-dat-one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-spot-rates-rose-despite-softer-september-volumes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-one-adds-faster-searches-and-fresher-rate-data-for-carriers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volumes-spot-rates-dipped-in-august",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/trucker-tools-adds-automated-running-late-alerts-for-freight-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-thanks-truck-drivers-with-free-bbq-and-giveaways-sept-15-16",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dats-kary-jablonski-named-2025-women-in-supply-chain-award-honoree",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/port-tms-integrates-with-the-convoy-platform-bringing-automation-and-vetted-carriers-to-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-adds-cargo-van-box-truck-and-power-only-categories-to-dat-one",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-adds-shipper-spot-rate-to-the-dat-iq-platform-for-better-broker-pricing-insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volumes-held-steady-in-july-as-summer-seasonality-peaks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-to-acquire-convoy-platform-from-flexport",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volumes-retreated-in-june-amid-weak-seasonal-demand",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-to-showcase-new-services-at-the-walcott-truckers-jamboree",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-parade-integration-automates-broker-carrier-communications",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-typical-may-truckload-rates-volumes-masked-tariff-turmoil",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/otr-dismisses-lawsuit-against-dat-outgo-services-continue-for-carriers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-redefines-freight-payments-with-outgo-acquisition",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volumes-rates-slipped-in-april-amid-freight-market-uncertainty",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-introduces-lanemakers-for-dat-iq-benchmark-to-help-shippers-find-capacity-for-underserved-lanes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-spot-flatbed-volumes-surged-in-march",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-will-showcase-the-latest-fraud-fighting-tools-at-tia-2025",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-expands-business-services-with-copilot-dat-university",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/supply-demand-chain-executive-names-dats-ken-adamo-as-recipient-of-2025-pros-to-know-award",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-spot-truckload-volumes-declined-rates-fell-sharply-in-february",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-experts-headline-the-2025-mid-america-trucking-show",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-names-jana-galbraith-as-chief-people-officer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-uncertainty-looms-despite-a-steady-january-for-truckload-freight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-iq-heads-to-manifest-vegas-to-help-shippers-and-brokers-prep-for-a-volatile-year",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-spot-truckload-volumes-end-december-on-a-positive-trend",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-november-truckload-volumes-lagged-robust-october",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-acquires-trucker-tools-an-innovator-in-real-time-load-tracking-and-visibility",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-2025-freight-focus-report-shippers-brace-for-higher-truckload-rates-tighter-capacity-as-the-covid-era-freight-cycle-ends",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-spot-truckload-rates-extended-their-positive-run-in-october",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-iq-surpasses-1-trillion-in-freight-transaction-data",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-september-firmly-into-a-new-truckload-freight-cycle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volumes-and-rates-diverged-in-august",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dats-dr-erika-voss-named-recipient-of-2024-women-in-supply-chain-award",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-adds-john-xiao-catherine-schulz-to-technology-leadership-team",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-analytics-wins-silver-stevie-award-in-2024-stevie-awards-for-sales-customer-service",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-releases-agenda-for-datcon24-in-kansas-city",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volumes-rose-in-july-as-spot-van-rates-hit-parity-year-over-year",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-analytics-partners-with-orderful-to-enhance-supply-chain-intelligence",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-analytics-named-2024-top-food-chain-technology-by-food-chain-digest",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-after-a-robust-may-truckload-volumes-slipped-in-june",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dats-gear-up-promotion-gives-truckers-automatic-upgrades-to-their-dat-one-subscription-for-a-limited-time",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-appoints-industry-veteran-jeff-clementz-as-ceo-and-expands-tony-salazars-role-as-coo-cfo",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-spot-rates-gained-in-may-on-robust-van-and-reefer-volumes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-april-truckload-rates-unmoved-by-higher-volumes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-analytics-named-a-top-logistics-supply-chain-technology-provider-by-inbound-logistics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-unveils-dat-iq-benchmark-an-enhanced-transportation-rate-and-performance-benchmarking-tool-for-shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-march-spot-rates-drop-on-modest-volumes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-february-spot-rates-dropped-sharply-contract-rates-increased",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-january-cold-snap-leads-to-spot-market-surge",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-to-preview-new-ai-powered-dat-iq-platform-at-manifest-vegas-2024",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-strengthens-leadership-team-with-two-key-executive-appointments-furthering-its-commitment-to-innovation-and-information-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-gap-between-spot-and-contract-rates-narrowed-in-december",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-freight-volumes-closed-strong-in-november",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-2024-freight-focus-report-outlines-the-issues-that-will-shape-the-year-ahead",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-freight-volumes-rose-in-october",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-appoints-brian-gill-as-chief-technology-officer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-freight-volumes-cooled-in-september",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dats-new-risk-assessment-engine-enables-unprecedented-industry-trust-and-transparency",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-announces-industrys-first-ai-powered-identity-verification-solution-to-combat-fraud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-freight-volumes-bounced-back-in-august",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/analytics-ai-and-fighting-fraud-at-datcon23",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/75-of-truck-drivers-say-their-job-is-mentally-and-physically-stressful",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-july-freight-volumes-and-rates-chilled-by-seasonality",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-and-convoy-reach-amicable-settlement-of-pending-litigation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-june-signals-that-spot-rates-have-hit-bottom",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-introduces-new-tools-to-help-the-freight-industry-fight-fraud",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/carriers-can-now-find-more-profitable-loads-using-dats-new-profit-estimator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-truckload-volumes-rebounded-in-may-spot-pricing-held-steady",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/shipwell-tms-adopts-dynamic-rating-and-enhances-load-board-access-through-integration-with-dat-freight-analytics-solutions-to-expand-options-for-shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-april-declines-make-may-a-pivotal-month-for-truckload-freight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/smarthop-reports-that-dat-integration-helps-fleets-boost-earnings-in-challenging-times",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-to-exhibit-dat-iq-analytics-solutions-for-shippers-at-the-2023-gartner-supply-chain-symposium-xpo",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-spot-rates-slipped-further-in-march",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-spot-market-slumps-in-february",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-volume-sets-january-record",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-sponsors-the-friday-night-concert-at-mats-featuring-elvie-shane",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-spot-rates-ended-2022-on-an-upswing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/built-in-colorado-honors-dat-freight-analytics-in-its-esteemed-2023-best-places-to-work-awards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-releases-2023-freight-focus-report",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-rail-strike-threat-seasonality-boost-spot-freight-volumes-in-november",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/food-logistics-names-dat-freight-analytics-2022-top-software-technology-provider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/turvo-and-dat-partnership-combines-best-in-class-tms-with-the-largest-load-board-in-the-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-freight-volumes-rates-fell-in-october",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/parade-partners-with-dat-to-launch-a-capacity-based-pricing-tool-to-help-brokers-win-business-and-improve-their-margins",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-for-van-freight-fell-13-7-in-september",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-unveils-new-advisory-board-to-increase-customer-collaboration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-spot-truckload-rates-slipped-volumes-rose-in-august",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-analytics-recognized-as-a-leader-in-snowflakes-modern-marketing-data-stack-report",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/act-research-dat-and-act-team-up-to-boost-analytics-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/emerge-announces-dat-to-provide-branded-rate-benchmarking-for-the-emerge-freight-procurement-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/women-in-trucking-association-announces-new-gold-level-partnership-with-dat-freight-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/new-industry-survey-reveals-us-truckers-do-not-feel-appreciated-by-the-general-public-ahead-of-national-truck-driver-appreciation-week",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-rates-crested-in-july-as-volumes-eased",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-opens-registration-for-datcon22",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-introduces-the-dat-one-app-providing-expanded-mobile-access-to-the-industrys-largest-load-board",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volumes-held-firm-in-june-contract-rates-hit-monthly-highs",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-freight-data-added-to-the-bloomberg-terminal",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-van-reefer-volumes-slipped-in-may-spot-van-rate-hit-22-month-low",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volumes-slipped-in-april-spot-van-reefer-rates-dive",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volumes-remain-strong-in-march-spot-rates-decline",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-and-fourkites-bring-real-time-supply-chain-visibility-to-north-americas-largest-freight-marketplace",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-fuel-prices-keep-truckload-rates-elevated-in-february",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-sponsors-the-friday-night-concert-at-mats-featuring-clay-walker",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-spot-truckload-rates-hit-new-highs-in-january",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-expands-digital-freight-match-partnership-with-parade",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-to-integrate-piers-import-export-data-into-rateview-and-benchmark-analytics-reporting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-ceo-claude-pumilia-announces-partnership-with-nest-health-connections-to-create-employee-wellness-program",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-picks-new-chief-technology-officer-to-drive-technological-innovation-through-accelerated-period-of-growth",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-van-rate-hits-3-milestone-in-december-up-54-cents-year-over-year",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/truckload-rates-jump-in-november",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/truckload-volume-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-gains-2-in-august-shippers-on-the-precipice-of-their-most-challenging-peak-season-yet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-and-loadsure-bring-fast-affordable-all-risk-per-load-insurance-to-the-industrys-largest-spot-truckload-freight-network",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-fell-8-in-july-as-congestion-gripped-supply-chains",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-jumped-to-all-time-high",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/truckload-rates-soared-in-may-despite-lower-freight-volumes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-fourkites-partnership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-slips-5-in-april-falling-from-all-time-high-in-march",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-both-spot-van-and-reefer-rates-set-records-in-march",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-introduces-multilane-rates-in-ratecast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/ken-adamo-dat-chief-of-analytics-named-2021-pro-to-know-by-supply-demand-chain-executive",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-partners-with-olimp-for-on-demand-warehousing-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-truckload-prices-jumped-in-february-as-weather-stressed-fragile-supply-chains",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-offers-suite-of-atbs-rumblestrip-services-at-discounted-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-mixed-results-across-equipment-types-while-rates-volumes-plateau",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-unveils-broker-pulse-market-based-intelligence-for-freight-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-and-axele-announce-strategic-partnership-expanded-integration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-joins-snowflake-data-marketplace-as-first-freight-data-provider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-december-solidifies-q4-as-highest-spot-volume-quarter-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/ascendtms-integrates-dat-rateview-into-tms-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-november-spot-market-rates-continue-rewriting-records",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-changes-name-to-dat-freight-analytics-to-better-reflect-company-focus",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-october-spot-market-rates-again-break-all-time-records",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-adds-3-day-average-rates-to-rateview-the-industry-standard-in-truckload-pricing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-offers-drug-and-alcohol-compliance-services-through-partnership-with-cleanfleet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/freight-brokers-now-able-to-price-and-book-loads-through-dats-book-now-on-parade-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-september-spot-market-rates-highest-in-history-for-van-and-reefer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-integrates-into-freight-trans-manager-leading-tms-on-salesforce",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-spot-market-rates-near-all-time-highs-in-august",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-bucking-seasonal-trends-the-surge-continues-in-spot-market-rates-across-all-equipment-types",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-spot-market-rates-surge-across-all-equipment-types-as-economic-demand-returns",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-launches-new-all-in-one-mobile-app-to-make-life-easier-for-truck-drivers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-spot-market-stabilizes-to-pre-covid-levels-largely-returning-to-seasonal-patterns",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-rateview-integrates-into-parade",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-announces-acquisition-of-freight-intelligence-business-from-chainalytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-spot-market-plunges-shows-signs-of-bottoming-out-in-april",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-launches-three-new-products-to-help-customers-navigate-uncertainty-of-freight-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/trinity-logistics-joins-dat-pilot-to-streamline-freight-transactions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-loads-and-rates-integrated-into-loadstop-smart-dispatcher",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-spot-freight-market-reflects-supply-chain-volatility-in-march",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/worldwide-express-integrates-dat-rate-forecasting-data-and-market-conditions-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/megacorp-joins-dat-pilot-program-for-predictive-truckload-rate-data",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/schneider-to-pilot-dat-truckload-rate-prediction-tools",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/automated-booking-added-to-dat-load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/choptank-transport-tests-rate-forecasting-tools-from-dat-for-transaction-speed-and-transparency",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/rwi-brings-refrigerated-freight-expertise-to-dat-pilot-program",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/reliable-transportation-solutions-joins-dat-pilot-program-for-truckload-pricing-and-market-analytics-tools",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/arrive-logistics-joins-dat-pilot-program-for-new-truckload-rate-prediction-tools",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/kingsgate-logistics-enters-dat-pilot-program-for-full-suite-of-predictive-pricing-and-analytics-tools",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/knight-swift-first-to-pilot-dat-book-now-freight-tendering-solution",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/leonards-express-using-dat-rate-prediction-tool-to-stay-ahead-of-pricing-trends",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/freight-forecast-signals-strong-truckload-rates-in-q1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/knight-swift-and-dat-announce-pilot-program-for-advanced-predictive-rate-forecasting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-announced-as-major-sponsor-for-bg-strategic-advisors-supply-chain-2020-conference",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-names-former-fedex-data-scientist-ken-adamo-as-chief-of-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/truckload-rates-on-pace-for-end-of-year-peak",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/truckload-volumes-hit-5-year-high-in-october",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/fewer-trucks-meant-higher-rates-in-september",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/freight-recession-august-truckload-volumes-suggest-otherwise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-announces-executive-appointments",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/truckload-spot-rates-slip-seasonally-but-uncertainty-looms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/truckload-rates-heat-up-in-june-as-spot-market-volumes-beat-2018-levels",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-truckload-volumes-disappoint-in-may",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-volume-index-spot-freight-volume-and-rates-slip-seasonally-in-april",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-truckload-volumes-rise-in-march-while-rates-decline",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-mobile-app-earns-top-ranking-in-spot-freight-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-adds-integrations-to-support-thousands-of-tms-users",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-february-freight-rates-slip-seasonally",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/background-dat-revamps-key-trucking-industry-report",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-volume-remains-strong-as-seasonal-rates-decline",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-volume-drops-nearly-a-third-from-december-2017",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-broker-tms-hits-all-time-high-for-new-customers-in-2018",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-spot-market-volumes-and-rates-slip-lower-in-november",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-hurricanes-cause-a-delay-in-october-freight-surge",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-adds-haulfox-strategy-systems-four-others-to-tms-integration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-september-spot-freight-volume-slips-14-in-seasonal-trend",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-august-spot-freight-falls-below-2017-levels-as-rates-remain-20-higher",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-july-spot-truckload-volume-and-rates-return-to-earth",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-broker-tms-adds-new-load-tracking-module",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-record-demand-boosts-spot-truckload-rates-to-new-heights-in-june",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-seasonal-demand-boosts-freight-rates-in-may",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-spot-market-truckload-volume-dips-seasonally-in-april",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-spot-market-truckload-volume-sets-record-in-march-driven-by-demand-for-flatbeds",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-freight-marketplace-expands-services-with-load-visibility-platform",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-unveils-upgrades-to-popular-load-board-at-mid-america-trucking-show",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-february-spot-market-truckload-rates-and-volume-dip-seasonally",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-wins-silver-stevie-award-for-customer-service",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-spot-market-truckload-rates-soar-in-january",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-spot-market-truckload-demand-outpaces-capacity-in-december",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-november-rates-break-3-year-record-for-dry-and-refrigerated-vans",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-keypoint-integrates-hubtran-to-automate-freight-brokers-back-office-operations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-retail-imports-boost-spot-market-volume-in-october",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-joins-trucking-focused-blockchain-group",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transrisk-nodal-exchange-and-dat-solutions-join-forces-to-introduce-the-first-trucking-freight-futures-contracts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-hits-all-time-high-in-september",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-adds-5-tms-integration-partners",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-provides-resources-and-funds-for-hurricane-relief",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-gains-6-4-in-august-truckload-rates-rise-before-and-after-hurricanes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/second-annual-dat-user-conference-addresses-truckings-opportunities-and-threats",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-july-freight-volume-remains-unusually-strong",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-june-caps-off-hot-stretch-for-spot-tl-freight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-names-new-product-vp",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/ascendtms-now-free-to-dat-carrier-customers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-spot-tl-freight-activity-signals-economic-growth",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/broughton-capital-unveils-dat-freight-barometers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-wins-prestigious-international-customer-service-award",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-truckload-volume-dips-in-april-but-rates-higher-than-expected",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-march-truckload-volume-rises-rates-lag",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-a-finalist-in-the-2017-icmi-global-contact-center-awards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-introduces-new-broker-benchmarking-service",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-strong-february-spot-truckload-volumes-rates-rise-at-months-end",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-strong-january-spot-truckloads-with-seasonal-easing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/atlanta-tops-dat-list-of-top-10-places-to-find-spot-freight-in-2016",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-consolidates-getloaded-load-board-into-one-super-database",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-freight-index-spot-market-demand-increases-for-sixth-straight-month-in-december",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/e-commerce-boosts-november-truckload-volume-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dats-accelerated-freight-matching-launches-with-new-load-board-app-for-carriers-and-paperless-onboarding-service-for-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-onboard-first-secure-mobile-technology-for-brokers-to-bring-on-new-carriers-speedily-and-accurately",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/october-spot-market-strongest-since-june-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/september-van-freight-volume-drives-spot-market-growth-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-freight-volume-rises-11-percent-in-august-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/mcleod-powerbroker-adds-dat-carrierwatch-and-onboarding-enhancements",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-freight-levels-bounce-back-for-vans-and-reefers-in-july-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/63-percent-of-drivers-are-detained-for-more-than-3-hours-per-stop-dat-solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/june-seasonal-freight-boosts-spot-market-volume-by-28-percent-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-to-hold-first-user-conference-for-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/may-van-reefer-freight-up-19-on-spot-market-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-launches-streamlined-tms-for-new-freight-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/april-freight-edges-down-seasonally-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/seasonal-freight-up-linehaul-rates-dip-fuel-surcharge-plummets-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/new-dat-mobile-technology-debuts-at-mats-offering-drivers-safe-parking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-power-load-board-expands-truckfinder-and-loadfinder-capabilities",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-freight-and-rates-slip-lower-in-february-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-freight-declines-in-typical-january-trend-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-load-boards-and-getloaded-combine-back-office-and-expand-operations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-keypoint-tms-interfaces-with-quickbooks-to-support-freight-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/mercurygate-integrates-dats-carrier-onboarding",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/freight-rebounds-15-in-december-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/in-seasonal-pattern-spot-freight-drops-15-in-november-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-releases-dynamic-truckload-contract-rate-benchmarking-tool",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/october-spot-freight-declines-seasonally-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-launches-inview-fleet-services-for-small-carriers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/september-spot-freight-volume-holds-steady-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-freight-volume-and-rates-drop-in-august-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-launches-freight-market-analytics-service",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-freight-rates-down-in-july-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/strong-freight-volume-adds-9-in-june-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-freight-volume-seasonally-strong-in-may-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-truck-freight-and-rates-dip-seasonally-in-april-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-keypoint-software-adds-powerful-new-reporting-feature",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-keypoint-software-integrates-alk-maps",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/ebe-technologies-integrates-dat-carrierwatch-to-streamline-access-to-motor-carrier-insurance-data",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spring-surge-begins-for-truckload-freight-and-rates-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-power-load-board-unprecedented-speed-and-efficiency",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/truckload-freight-and-rates-dip-seasonally-in-february-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/truckload-freight-and-rates-begin-seasonal-decline-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/truckload-freight-and-rates-increase-in-the-off-season-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/truckload-freight-plentiful-rates-up-november-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/macropoint-load-tracking-software-integrated-with-dat-keypoint-broker-tms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/demand-remains-strong-shows-seasonal-trends-october-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-stays-strong-september-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-adds-truckload-capacity-for-record-high-spot-market-freight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-continues-record-setting-volume-august-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-stays-strong-july-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/freight-and-rates-surge-on-the-spot-market-june-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/spot-market-freight-volume-remains-high-in-may-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/april-spot-market-freight-volume-slips-8-8-from-q1-highs-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-integrates-carrier-onboarding-capability-with-aljex-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/kllm-transport-services-taps-dat-keypoint-logistics-software-for-growing-brokerage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/record-freight-drives-record-rates-march-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-solutions-introduces-full-featured-web-based-broker-tms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/weather-drives-up-spot-market-freight-and-rates-in-february-dat-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-dat-changes-name-to-dat-solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/extreme-weather-drives-up-dat-north-american-freight-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-sees-atypical-year-end-rise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-delivers-for-wreaths-across-america",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-shows-continued-strength",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-rises-1-9-percent-to-atypical-october-high",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-tracks-change-in-q3-seasonal-patterns",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-maintains-late-season-strength",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-exceeds-june-levels-in-july",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-introduces-real-time-rate-tools-for-carriers-with-highest-paying-route-options",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-rises-seasonally-in-june",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-rises-seasonally-in-may",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-reports-spot-market-decline-weather-a-factor",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-up-7-7-percent-in-q1-despite-march-dip",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-load-boards-expand-equipment-types-listed-on-spot-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/mydat-trucker-services-to-add-hotels4truckers-and-find-truck-service",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-returns-to-typical-february-freight-volumes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-reports-unusual-strength-in-january-spot-market-volume",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-and-4-state-trucks-announce-a-strategic-marketing-agreement",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-reports-record-december-volume-in-spot-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-reports-spot-market-volume-rises-an-unseasonal-3-6-percent-in-november",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-reports-spot-market-volume-up-0-8-in-october-due-to-rise-in-canada",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/aljex-integrates-with-dat-direct",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-reports-september-freight-volume-softens-on-the-spot-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-onboarding-expedites-truckload-freight-movements",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-august-freight-volume-rises-on-the-spot-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-dat-load-boards-and-truckload-rate-index-integrate-pcmiler-for-mileage-and-routing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-remains-strong-and-seasonal-in-july",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-north-american-freight-index-june-freight-volume-increases-year-over-year-dips-slightly-from-may",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-dat-north-american-freight-index-climbs-again-in-may-single-month-freight-volume-sets-new-high",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/dat-truckload-rate-index-adds-regional-and-lane-specific-benchmarking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-dat-north-american-freight-index-sets-single-month-freight-volume-record-in-april",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-dat-spot-market-freight-volume-and-rates-up-in-march",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-dat-spot-market-freight-up-24-percent-in-february",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-shows-strength-in-freight-volume-and-rates-continued-in-january",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-records-highest-december-freight-volumes-since-2005",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-rises-36-percent",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-holiday-rush-for-refrigerated-food-products-sees-reefer-rates-rise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-brokers-pay-more-than-shippers-in-13-percent-of-van-lanes-in-q3",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/mercurygate-integrates-transcores-dat-load-boards-and-services-with-tms-and-carma-carrier-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-my-dat-trucker-services-launches-on-iphone-truck-stop-locations-fuel-prices-and-nearby-loads-free",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-shows-continued-strength-up-39-percent",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/mcleod-software-integrates-transcores-truckload-rate-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-weekly-spot-market-rate-review-best-and-worst-lanes-in-america",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-climbs-again-in-september-rates-for-all-truck-types-increase",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-reports-spot-market-rates-up-for-dry-vans-and-reefers-in-september",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-2011-carrier-benchmark-survey-finds-monthly-revenue-per-truck-climbs",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-reflects-continued-strength-in-truckload-spot-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-van-rates-decline-slowly-reefer-rates-stabilize",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-special-report-broker-rates-exceed-shippers-in-24-percent-of-u-s-lanes-in-q2",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-sees-reefer-rates-pick-up-while-dry-van-rates-follow-seasonal-trends",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-launches-carrierwatch-insurance-monitoring-center",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-sets-same-month-record-in-july",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-releases-second-produce-report-tracking-refrigerated-freight-activity-in-five-key-market-areas",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-dat-network-of-load-boards-sees-van-rates-dip-and-capacity-improve",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/van-and-reefer-spot-market-rates-cool-as-flatbed-rates-rebound-on-transcores-dat-network-of-load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/another-record-month-for-transcores-north-american-freight-index-in-june-truckload-rates-climb",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-sees-spot-market-rates-dip-but-retain-seasonal-strength-as-truckload-freight-volume-remains-stable",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-first-produce-report-tracks-rising-reefer-rates-in-key-market-areas-and-lanes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-sets-another-record-in-may-as-truckload-rates-improve",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-truckload-rate-index-van-rates-show-month-end-surge",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-truckload-rate-index-shows-overdue-produce-season-driving-up-reefer-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-shows-steady-dry-van-and-flatbed-freight-availability-with-refrigerated-freight-up-seven-percent",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/truck-capacity-hits-highest-levels-in-six-months-on-transcores-dat-load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-truckload-rate-index-dry-van-rates-steady-nationwide-reefers-show-seasonal-regional-fluctuations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-dips-in-april-due-to-extreme-weather",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-sees-freight-capacity-double-dip-on-spot-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-reports-van-and-reefer-capacity-rising-on-the-spot-freight-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-truckload-rate-index-shows-van-rates-leveling-off",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/aim-logistics-selects-transcores-keypoint-transportation-management-software",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-truckload-rate-index-shows-dry-van-rates-up-led-by-west-coast-markets",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-sees-third-straight-month-of-record-volume",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-new-keypoint-transportation-software-offers-rates-carrier-validation-and-agent-financials",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-annual-broker-survey-shows-freight-volume-increases-in-2010-while-margins-slip",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-truckload-rate-index-reports-upward-trend-in-march-for-reefers-vans-and-flatbeds",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-reports-truckload-freight-holding-steady-as-capacity-improves",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-reports-spot-market-van-rates-up-in-38-percent-of-nations-key-lanes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-reports-flatbed-demand-continues-to-outpace-capacity",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-reports-increase-in-weekly-truckload-capacity-on-spot-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-reports-california-truckload-freight-rates-make-modest-gains-on-the-spot-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-reports-record-truckload-volume-for-the-month-of-february",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-reports-highest-single-week-of-truckload-freight-volume-on-spot-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-truckload-rate-trends-vans-stable-as-flatbed-and-reefers-rose-in-february",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-reports-7-6-percent-jump-in-spot-market-freight-led-by-flatbeds",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-weekly-truckload-rate-trend-van-and-flatbed-rates-continue-up",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-weekly-truckload-rate-trend-van-and-reefer-rates-rise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-reports-record-spot-market-freight-volume",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-weekly-truckload-rate-trend-van-rates-up-1-1-percent-after-month-long-decline",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-reports-highest-truckload-freight-volume-since-october-on-spot-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-weekly-truckload-rate-trend-flatbed-rates-rising-vans-falling",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-carrierwatch-csa-industry-report-finds-significant-differences-among-states-csa-2010-scores",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-truckload-trendlines-flatbeds-up-reefers-and-dry-vans-stable",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-weekly-truckload-rate-trend-van-rates-rising",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-reports-truck-load-freight-and-truck-capacity-up-for-second-consecutive-week-on-spot-market",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-spot-market-freight-index-for-fourth-quarter-2010-strongest-since-2005",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-truckload-rate-trend-of-the-week-winter-storms-drop-reefer-rates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-trendlines-shows-unseasonably-strong-truck-load-and-truck-capacity-on-the-spot-market-last-week",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-reports-fourth-consecutive-month-of-near-record-spot-market-truckload-freight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-offers-csa-2010-carrier-audit-to-brokers-3pls-and-shippers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-enhanced-carrierwatch-first-to-deliver-csa-2010-scores-to-brokers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-industry-roundtables-address-capacity-issues-brokers-as-truckers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-reports-third-consecutive-month-of-record-spot-freight-availability",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-remains-strong",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-north-american-freight-index-reports-highest-august-spot-market-truck-freight-since-2005",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-carrier-survey-finds-frequent-load-board-users-have-fewer-empty-miles",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-2010-carrier-survey-finds-frequent-load-board-users-have-higher-revenue-and-profit-per-truck",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-july-freight-index-up-122-percent-from-last-year",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-june-freight-index-more-than-doubles-2009-levels",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-canadian-loadlink-service-enhances-logistics-freight-and-equipment-matching-tools-with-google-maps",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/major-southeast-electric-company-adopts-transcores-tracking-and-asset-visibility-solutions-for-rail",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/icmi-announces-the-2010-global-call-center-of-the-year-award-winners-selected-for-embodying-the-principles-of-effective-call-center-management-customer-advocacy-and-employee-engagement",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-teams-with-vigillo-to-offer-discounted-csa-2010-scorecards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-load-it-track-it-load-board-in-cab-communication-offering-debuts-at-great-west-truck-show",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-may-north-american-freight-index-more-than-triples-2009-levels",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-spot-market-freight-up-almost-300-percent-from-a-year-ago-strongest-month-since-2005",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-announces-truckload-rate-exchange-for-spot-market-freight",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-unveils-new-freight-services-website-for-product-and-spot-market-freight-information",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-named-semi-finalist-for-icmi-global-customer-support-award",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-march-freight-index-jumps-259-compared-to-one-year-ago",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-logistics-software-4-0-adds-carrier-module-for-brokers-with-assets",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-carrierwatch-2010-monitors-csa-2010-compliance-scores",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-annual-survey-shows-stability-in-freight-broker-benchmarks-despite-rough-2009",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-february-freight-index-up-215-percent-compared-to-one-year-ago",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/cookson-carriers-corp-adopts-transcores-logistics-software-a-broker-transportation-management-system",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcores-logistics-software-dispatch-control-screen-speeds-operations-and-improves-brokers-3pls-and-agent-efficiency",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/company/news-events/news-releases/transcore-offers-50-percent-off-first-month-on-top-truck-load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/company",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/partner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/news-events",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/company/partner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/load-boards",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/rateview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/benchmark-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/authority",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/factoring",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/resources/faq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/press-room",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources/faq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/press-room",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/podcast",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/fraud-protection",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/fraud-protection",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/privacy-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.dat.com/privacy-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/load-boards#pricing",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "site-map/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "site-map/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,112 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/index-360/diff-iter1.png",
+    "json": "stardust/replica/gates/index-360/pixel-iter1.json",
+    "pct": 8.75,
+    "alignedPct": 6.75,
+    "alignedUsed": true,
+    "totalShift": 53,
+    "steps": [
+      {
+        "y": 106,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 142,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 2244,
+        "shift": -1,
+        "cumulative": 1
+      },
+      {
+        "y": 3137,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 3380,
+        "shift": -10,
+        "cumulative": -10
+      },
+      {
+        "y": 3606,
+        "shift": 11,
+        "cumulative": 1
+      },
+      {
+        "y": 5136,
+        "shift": -11,
+        "cumulative": -10
+      },
+      {
+        "y": 5506,
+        "shift": 10,
+        "cumulative": 0
+      },
+      {
+        "y": 9154,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 9557,
+        "shift": -2,
+        "cumulative": -4
+      },
+      {
+        "y": 9955,
+        "shift": -2,
+        "cumulative": -6
+      },
+      {
+        "y": 10524,
+        "shift": 1,
+        "cumulative": -5
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 96,
+    "noiseFloor": 0.32,
+    "reason": "offsets: 12 step(s), 53px total — +1px at y=106, +1px at y=142, −1px at y=2244, −1px at y=3137, −10px at y=3380, +11px at y=3606, … 6 more (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-11-18T18:12:26.984Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "3712:96"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/index-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/clip-iter1.txt"
+    },
+    "unit-geometry": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/index-360/units-iter1.txt"
+    }
+  },
+  "structural": 98,
+  "nothingLost": 176,
+  "at": "2026-11-18T18:14:44.243Z"
+}

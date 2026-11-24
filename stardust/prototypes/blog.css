@@ -1,0 +1,114 @@
+/* DAT replica — listing archetype (blog → live /blog; sibling /resources shares the template).
+   Static snapshot of the listing: featured hero + 3 featured cards, search, story pills, filter
+   sidebar (UI only), 3-column card grid, pagination. Filtering/search have no live backend here. */
+
+/* BACK-PORT (page-scoped chrome): the blog theme's in-flow header carries a bottom margin
+   (15px desktop / 25px mobile) before the dark top band. */
+body.blog { background: #fff; }
+body.blog .site-header { margin-bottom: 25px; }
+@media (min-width: 768px) { body.blog .site-header { height: 32px; margin-bottom: 15px; } }
+
+.blog { --c-band: #192229; --c-card: #212830; --c-meta: #2d3943; --c-muted: #7b8793; color: #636466; line-height: 22px; }
+
+/* ---- Top band ---- */
+.blog-top { padding: 80px 0 60px; background: var(--c-band); }
+.blog-top__inner { max-width: 1200px; margin: 0 auto; padding: 20px 5px; }
+.blog-hero { display: flex; align-items: center; margin: 40px 0; background: var(--c-card); }
+.blog-hero__img { flex: 0 0 60%; width: 60%; height: 357px; object-fit: cover; }
+.blog-hero__body { flex: 1; padding: 20px; }
+.blog-hero__title { margin: 0 30px 60px; font-size: 24px; line-height: 30px; font-weight: 700; color: #fff; }
+.blog-hero__body .btn { margin: 10px 0 0 20px; }
+.blog-feat { display: flex; gap: 20px; margin-top: 80px; align-items: stretch; }
+.blog-feat__card { flex: 1; display: flex; flex-direction: column; align-items: center; overflow: hidden; background: var(--c-card); border: 1px solid rgba(0, 0, 0, .125); border-radius: 4px; }
+.blog-feat__img { width: 100%; height: auto; }
+.blog-feat__img--cap { max-height: 190px; }
+.blog-feat__body { padding: 20px; text-align: center; }
+.blog-feat__link p { min-height: 50px; margin-bottom: 24px; font-size: 16px; line-height: 24px; font-weight: 600; color: #fff; }
+
+.bsearch { display: flex; max-width: 1200px; margin: 25px auto 10px; }
+.bsearch__form { position: relative; flex: 1; min-width: 0; display: flex; }
+.bsearch__form > .fa-search { position: absolute; left: 14px; top: 13px; color: #fff; font-size: 15px; }
+.bsearch__input { width: 100%; height: 42px; padding: 11px 38px; background: transparent; border: 1px solid #f4f4f4; border-radius: 5px; color: #fff; font: 400 15px/12.28px var(--font-sans); }
+.bsearch__input::placeholder { color: #fff; opacity: .7; }
+.bsearch__clear { position: absolute; right: 0; top: 4px; width: 20px; height: 16px; padding: 0; border: 0; background: transparent; color: #fff; }
+.bsearch__go { margin-left: 15px; }
+.bsearch__btn { width: 171px; height: 38px; padding: 10px 60px; border: 0; border-radius: 4px; background: var(--c-blue); color: #fff; font: 500 12px/18px var(--font-sans); text-transform: uppercase; cursor: pointer; }
+.bsearch-sticky[hidden] { display: none; }
+
+.bpills { padding: 0 15px; }
+.bpills__inner { display: flex; align-items: flex-start; justify-content: center; margin-top: 50px; }
+.bpills__title { margin: 8px 0 16px; font-size: 22px; line-height: 31px; font-weight: 600; color: #fff; }
+.bpills__list { margin-bottom: 24px; padding-left: 40px; }
+.bpills__list li { display: inline-block; margin-right: 30px; padding: 10px 0 12px; border-radius: 10px; background: #2d3a43; }
+.bpills__list li.is-active { background: var(--c-blue); }
+.bpills__list a { padding: 10px 15px; color: #fff; font-size: 20px; line-height: 30px; font-weight: 500; letter-spacing: .5px; text-transform: uppercase; }
+
+/* ---- Listing ---- */
+.blist { display: flex; align-items: flex-start; padding: 60px 40px 0 0; }
+.blist__side { flex: 0 0 350px; }
+.fbox { margin: -60px 40px 0 0; padding: 20px; background: #fff; box-shadow: 4px 0 10px rgba(0, 0, 0, .18); }
+.fgroup__head { display: flex; justify-content: space-between; align-items: flex-start; }
+.fbox__title { display: inline-grid; width: 120px; margin: 8px 0 16px; font-size: 20px; line-height: 25px; font-weight: 500; color: #4e5a65; }
+.fbox__clear { display: block; max-width: 80px; text-decoration: underline; margin-top: 3px; font-size: 12px; line-height: 18px; color: var(--c-blue-link); cursor: pointer; }
+.fhint { position: relative; margin-top: 20px; }
+.fhint__icon { display: block; padding: 2px 7px; border-radius: 50%; background: #2e3a45; color: #fff; font-size: 8px; line-height: 12px; }
+.fhint__text { position: absolute; right: 0; bottom: 130%; z-index: 3; width: 200px; padding: 6px 8px; border-radius: 4px; background: #2e3a45; color: #fff; font-size: 12px; line-height: 16px; visibility: hidden; opacity: 0; }
+.fhint:hover .fhint__text { visibility: visible; opacity: 1; }
+.ftag { display: none; }
+.fbox hr { margin: 16px 0; border: 0; border-top: 1px solid rgba(0, 0, 0, .1); }
+.fgroup__title { margin: 20px 0 10px 12px; font-size: 18px; line-height: 23px; font-weight: 500; color: #4e5a65; }
+.fcheck { position: relative; min-height: 23px; margin-bottom: 8px; padding-left: 36px; }
+.fcheck input { position: absolute; left: 16px; top: 5px; width: 13px; height: 13px; margin: 0; }
+.fcheck label { display: inline-block; font-size: 14px; line-height: 21px; color: #000; }
+.fcustom[hidden], .drp[hidden] { display: none; }
+.fcustom__btn, .drp button { font-size: 12px; text-transform: uppercase; }
+
+.blist__main { flex: 1; min-width: 0; padding: 0 15px; }
+.blist__count { margin: -30px 0 40px; font-size: 16px; line-height: 22px; color: var(--c-muted); }
+.blist__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; }
+.bcard { margin-bottom: 40px; }
+.bcard__media img { width: 100%; height: 220px; object-fit: cover; }
+.bcard__meta { display: flex; justify-content: space-between; align-items: center; padding: 10px 15px; background: var(--c-meta); }
+.bcard__date { font-size: 12px; line-height: 22px; color: var(--c-muted); }
+.bcard__cat img { width: 20px; height: 20px; }
+.bcard__body { padding: 20px; background: var(--c-card); }
+.bcard__title { min-height: 80px; margin-bottom: 10px; font-size: 16px; line-height: 26px; font-weight: 400; }
+.bcard__title a { color: #fff; font-weight: 600; letter-spacing: .8px; }
+.bcard__text { margin-bottom: 18px; font-size: 12px; line-height: 20px; color: var(--c-muted); }
+.bcard__more { display: block; margin: 43px 28px 22px; padding: 8px; border-radius: 50px; background: var(--c-blue); color: #fff; font-size: 12px; line-height: 18px; font-weight: 500; letter-spacing: .8px; text-transform: uppercase; text-align: center; }
+.bpager { padding: 38px 0 41px; text-align: center; color: #636466; }
+.bpager__link { padding: 0 10px; line-height: 24px; color: var(--c-blue-link); }
+.foverlay[hidden] { display: none; }
+
+@media (max-width: 767px) {
+  .blog-top { padding: 30px 0 40px; }
+  .blog-top__inner { padding: 20px 15px; }
+  .blog-hero { flex-direction: column; align-items: stretch; margin: 40px 0; }
+  .blog-hero__img { width: 100%; height: 165px; flex: none; }
+  .blog-hero__body { text-align: center; }
+  .blog-hero__title { margin: 20px 0 40px; text-align: left; }
+  .blog-hero__body .btn { margin: 0; }
+  .blog-feat { display: grid; margin-top: 0; }
+  .bsearch { margin: -5px 0 -20px; padding: 20px; }
+  .bsearch__btn { width: 81px; padding: 10px 15px; }
+  .bpills__inner { flex-direction: column; align-items: stretch; margin: 10px 2px 12px; }
+  .bpills__title { font-size: 22.784px; }
+  .bpills__list { padding-left: 3px; }
+  .bpills__list li { margin-right: 7px; padding: 4px 0 6px; }
+  .bpills__list a { font-size: 10px; line-height: 15px; }
+  .blist { display: block; padding: 40px 0 0; }
+  .blist__side { display: none; }
+  .blist__count { margin: 0 0 40px; padding: 0 15px 20px 0; }
+  .blist__main { padding: 0 15px; }
+  .blist__grid { grid-template-columns: minmax(0, 1fr); }
+  .bcard__title { min-height: 0; font-size: 14px; line-height: 34px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bpager { padding: 35px 0 28px; }
+  .bcard__more { margin: 38.5px 29px 22px; }
+  .bcard__text { margin-bottom: 16.5px; font-size: 11px; }
+  .bcard__more { margin: 22px 29px; font-size: 11px; line-height: 16.5px; }
+}
+
+/* BACK-PORT (page-scoped chrome): current top-level section (blog → Resources) white + underlined. */
+@media (min-width: 768px) {
+  body.blog .site-nav__item:nth-child(3) > .site-nav__link { color: #fff; text-decoration: underline; }
+}

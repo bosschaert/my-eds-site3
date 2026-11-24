@@ -1,0 +1,126 @@
+[live-session] waiting to pace live navigations to www.dat.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 116 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/newsletter-signup-360/vdiff-iter1/
+
+build red flags (advisory): 
+  • IMAGERY GAP: source renders 3 images, build renders 1. The build renders far fewer images than the source — confirm intended (CSS backgrounds) vs missing assets.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1418,
+  "textLen": 720,
+  "images": [
+   {
+    "src": "DAT_F_A_LOGO_LIGHT.BG.png",
+    "natural": "2271x387",
+    "rendered": "200x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ot_company_logo.png",
+    "natural": "2042x280",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Email Subscription Center",
+    "color": "rgb(59, 72, 84)",
+    "fontSize": "39.2px",
+    "family": "Segoe UI",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "top",
+    "width": 320,
+    "left": 40
+   },
+   {
+    "sel": "containertext",
+    "width": 260,
+    "left": 50
+   },
+   {
+    "sel": "containertext",
+    "width": 260,
+    "left": 50
+   },
+   {
+    "sel": "smartcapture-controls",
+    "width": 273,
+    "left": 17
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1420,
+  "textLen": 722,
+  "images": [
+   {
+    "src": "DAT_F_A_LOGO_LIGHT.BG.png",
+    "natural": "2271x387",
+    "rendered": "200x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Email Subscription Center",
+    "color": "rgb(59, 72, 84)",
+    "fontSize": "39.2px",
+    "family": "Segoe UI",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "nl-title",
+    "width": 320,
+    "left": 40
+   },
+   {
+    "sel": "nl-aside__text",
+    "width": 260,
+    "left": 50
+   },
+   {
+    "sel": "nl-aside__text",
+    "width": 260,
+    "left": 50
+   },
+   {
+    "sel": "nl-consent__control",
+    "width": 273,
+    "left": 17
+   }
+  ]
+ }
+}

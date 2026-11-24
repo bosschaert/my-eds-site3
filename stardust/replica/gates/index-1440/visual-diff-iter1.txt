@@ -1,0 +1,993 @@
+[live-session] waiting to pace live navigations to www.dat.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/index-1440/vdiff-iter1/
+
+build red flags (advisory): 
+  • CONTENT GAP: source 16 headings / 8 content-boxes / main 4871px vs build 11 / 9 / 4914px. Heading/box/height shortfall vs the source — likely dropped or duplicated content.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4871,
+  "textLen": 9382,
+  "images": [
+   {
+    "src": "dat-tm-logo.svg",
+    "natural": "206x35",
+    "rendered": "206x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_Outgo-Logo_light_BG-1.svg",
+    "natural": "582x90",
+    "rendered": "452x70",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Broker-looking-at-the-monitor-while-working.png",
+    "natural": "440x240",
+    "rendered": "410x224",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Carrier-looking-from-the-truck-window.png",
+    "natural": "440x240",
+    "rendered": "410x224",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Shippers-looking-at-the-laptop-screen.png",
+    "natural": "440x240",
+    "rendered": "410x224",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Best-Software_2025.svg",
+    "natural": "81x92",
+    "rendered": "80x91",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grid.svg",
+    "natural": "130x150",
+    "rendered": "80x92",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "FreightManagement_MomentumLeader_Leader-2.svg",
+    "natural": "80x92",
+    "rendered": "80x92",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "FreightManagement_Leader_Leader-2.svg",
+    "natural": "80x92",
+    "rendered": "80x92",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "FreightManagement_FastestImplementation_GoLiveTime-2.svg",
+    "natural": "80x92",
+    "rendered": "80x92",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "FreightManagement_BestEstimatedROI_Roi-1.svg",
+    "natural": "80x92",
+    "rendered": "80x92",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Load-Board-Leader-Winter-2025.svg",
+    "natural": "83x92",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-iQ-Leader-Winter-2025.svg",
+    "natural": "82x92",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Best-Software_2025.svg",
+    "natural": "81x92",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "roi.svg",
+    "natural": "130x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fastest.svg",
+    "natural": "130x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grid.svg",
+    "natural": "130x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Load-Board-Leader-Winter-2025.svg",
+    "natural": "83x92",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-iQ-Leader-Winter-2025.svg",
+    "natural": "82x92",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Best-Software_2025.svg",
+    "natural": "81x92",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "roi.svg",
+    "natural": "130x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fastest.svg",
+    "natural": "130x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grid.svg",
+    "natural": "130x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-One-Freight-logo.svg",
+    "natural": "200x299",
+    "rendered": "150x224",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-One-Freight-logo.svg",
+    "natural": "200x299",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-iQ-Analytics-logo.png",
+    "natural": "201x290",
+    "rendered": "150x216",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-iQ-Analytics-logo.png",
+    "natural": "201x290",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Outgo-Logo.svg",
+    "natural": "120x174",
+    "rendered": "150x218",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Outgo-Logo.svg",
+    "natural": "120x174",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "TIA-Logo.png",
+    "natural": "101x42",
+    "rendered": "101x42",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MATS_logo.png",
+    "natural": "101x84",
+    "rendered": "101x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CSCMP-Logo.png",
+    "natural": "74x84",
+    "rendered": "74x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.5-DAT-Load-board.svg",
+    "natural": "184x60",
+    "rendered": "175x57",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Loadboard-1.svg",
+    "natural": "130x65",
+    "rendered": "130x65",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-review-DAT-iQ.svg",
+    "natural": "130x65",
+    "rendered": "130x65",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.6-iQ.svg",
+    "natural": "175x58",
+    "rendered": "175x58",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ot_company_logo.png",
+    "natural": "2042x280",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=92a4683a-bfb0-4a28-83be-603189cb5be2&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bcc4ee50-34be-497f-8e92-19b788520352&tw_document_href=https%3A%2F%2Fwww.dat.com%2F&tw_engaged_ms=7&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1795024108186-314562463&twpid=tw.1795024108186.514300383452111524&txn_id=o8ux3&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=92a4683a-bfb0-4a28-83be-603189cb5be2&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bcc4ee50-34be-497f-8e92-19b788520352&tw_document_href=https%3A%2F%2Fwww.dat.com%2F&tw_engaged_ms=7&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1795024108186-314562463&twpid=tw.1795024108186.514300383452111524&txn_id=o8ux3&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=f12c7ca0-10eb-419f-91d9-b04e851221bc&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bcc4ee50-34be-497f-8e92-19b788520352&tw_document_href=https%3A%2F%2Fwww.dat.com%2F&tw_engaged_ms=10002&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1795024108186-314562463&twpid=tw.1795024108186.514300383452111524&txn_id=o8ux3&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=f12c7ca0-10eb-419f-91d9-b04e851221bc&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bcc4ee50-34be-497f-8e92-19b788520352&tw_document_href=https%3A%2F%2Fwww.dat.com%2F&tw_engaged_ms=10002&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1795024108186-314562463&twpid=tw.1795024108186.514300383452111524&txn_id=o8ux3&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Free factoring for 3 months* whe",
+    "color": "rgb(25, 33, 41)",
+    "fontSize": "48px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Interested in other DAT Products",
+    "color": "rgb(25, 33, 41)",
+    "fontSize": "48px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Interested in other DAT Products",
+    "color": "rgb(25, 33, 41)",
+    "fontSize": "48px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Broker",
+    "color": "rgb(0, 70, 224)",
+    "fontSize": "30px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Carrier",
+    "color": "rgb(0, 70, 224)",
+    "fontSize": "30px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shipper",
+    "color": "rgb(0, 70, 224)",
+    "fontSize": "30px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Grow your business for the long ",
+    "color": "rgb(0, 70, 224)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Award-winning freight technology",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "End-to-End Solutions",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "End-to-End Solutions",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Most Accurate Insights",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Most Accurate Insights",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Get paid faster",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Get paid faster",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "We've been taking the uncertaint",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "49px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "We've been taking the uncertaint",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "49px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Search DAT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Learn More",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Learn More",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Learn More",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Learn More",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Learn More",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Learn More",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Learn More",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "elementor-container",
+    "width": 1312,
+    "left": 64
+   },
+   {
+    "sel": "elementor-widget-container",
+    "width": 1420,
+    "left": 10
+   },
+   {
+    "sel": "elementor-container",
+    "width": 1290,
+    "left": 75
+   },
+   {
+    "sel": "elementor-widget-container",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "elementor-container",
+    "width": 1290,
+    "left": 75
+   },
+   {
+    "sel": "elementor-container",
+    "width": 1290,
+    "left": 75
+   },
+   {
+    "sel": "elementor-container",
+    "width": 1290,
+    "left": 75
+   },
+   {
+    "sel": "elementor-widget-container",
+    "width": 1120,
+    "left": 160
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4914,
+  "textLen": 5227,
+  "images": [
+   {
+    "src": "dat-tm-logo.svg",
+    "natural": "206x35",
+    "rendered": "206x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_Outgo-Logo_light_BG-1.svg",
+    "natural": "582x90",
+    "rendered": "452x70",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Broker-looking-at-the-monitor-while-working.png",
+    "natural": "440x240",
+    "rendered": "410x224",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Carrier-looking-from-the-truck-window.png",
+    "natural": "440x240",
+    "rendered": "410x224",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Shippers-looking-at-the-laptop-screen.png",
+    "natural": "440x240",
+    "rendered": "410x224",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Best-Software_2025.svg",
+    "natural": "81x92",
+    "rendered": "80x92",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grid.svg",
+    "natural": "130x150",
+    "rendered": "80x92",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "FreightManagement_MomentumLeader_Leader-2.svg",
+    "natural": "80x92",
+    "rendered": "80x92",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "FreightManagement_Leader_Leader-2.svg",
+    "natural": "80x92",
+    "rendered": "80x92",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "FreightManagement_FastestImplementation_GoLiveTime-2.svg",
+    "natural": "80x92",
+    "rendered": "80x92",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "FreightManagement_BestEstimatedROI_Roi-1.svg",
+    "natural": "80x92",
+    "rendered": "80x92",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grid.svg",
+    "natural": "130x150",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Load-Board-Leader-Winter-2025.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-iQ-Leader-Winter-2025.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Best-Software_2025.svg",
+    "natural": "81x92",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "roi.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fastest.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grid.svg",
+    "natural": "130x150",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Load-Board-Leader-Winter-2025.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-iQ-Leader-Winter-2025.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Best-Software_2025.svg",
+    "natural": "81x92",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "roi.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fastest.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-One-Freight-logo.svg",
+    "natural": "200x299",
+    "rendered": "150x224",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-iQ-Analytics-logo.png",
+    "natural": "201x290",
+    "rendered": "150x216",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-Outgo-Logo.svg",
+    "natural": "120x174",
+    "rendered": "150x218",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "TIA-Logo.png",
+    "natural": "101x42",
+    "rendered": "101x42",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "MATS_logo.png",
+    "natural": "101x84",
+    "rendered": "101x84",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CSCMP-Logo.png",
+    "natural": "74x84",
+    "rendered": "48x54",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.5-DAT-Load-board.svg",
+    "natural": "184x60",
+    "rendered": "175x57",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Loadboard-1.svg",
+    "natural": "130x65",
+    "rendered": "130x65",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-review-DAT-iQ.svg",
+    "natural": "130x65",
+    "rendered": "130x65",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.6-iQ.svg",
+    "natural": "175x58",
+    "rendered": "175x58",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Free factoring for 3 months* whe",
+    "color": "rgb(25, 33, 41)",
+    "fontSize": "48px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Interested in other DAT Products",
+    "color": "rgb(25, 33, 41)",
+    "fontSize": "48px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Broker",
+    "color": "rgb(0, 70, 224)",
+    "fontSize": "30px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Carrier",
+    "color": "rgb(0, 70, 224)",
+    "fontSize": "30px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Shipper",
+    "color": "rgb(0, 70, 224)",
+    "fontSize": "30px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Grow your business for the long ",
+    "color": "rgb(0, 70, 224)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Award-winning freight technology",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "End-to-End Solutions",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Most Accurate Insights",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Get paid faster",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "We've been taking the uncertaint",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "49px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Facebook",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "X",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "LinkedIn",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Youtube",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Instagram",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero-form__grid",
+    "width": 1312,
+    "left": 64
+   },
+   {
+    "sel": "personas__grid",
+    "width": 1290,
+    "left": 75
+   },
+   {
+    "sel": "intro",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "awards",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "prow__grid",
+    "width": 1290,
+    "left": 75
+   },
+   {
+    "sel": "prow__grid",
+    "width": 1290,
+    "left": 75
+   },
+   {
+    "sel": "prow__grid",
+    "width": 1290,
+    "left": 75
+   },
+   {
+    "sel": "about__box",
+    "width": 1200,
+    "left": 120
+   },
+   {
+    "sel": "about__body",
+    "width": 1440,
+    "left": 0
+   }
+  ]
+ }
+}

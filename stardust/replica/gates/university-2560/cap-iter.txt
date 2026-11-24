@@ -1,0 +1,13 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.dat.com/university
+  modules  5 sections: capped 1450 ×1, 628 ×1 · full-bleed ×3
+  contentMaxWidth 1450px (module) · shellMaxWidth fluid · root body.wp-singular.page-template
+build  http://localhost:8791/university-proposed.html
+  modules  2 sections: capped 1450 ×1, 628 ×1 · full-bleed ×0
+  contentMaxWidth 1450px (module) · shellMaxWidth fluid · root body.page-university > main.site-main
+rows
+  ✓ content cap: live 1450px = build 1450px (±20, shared module cap)
+  ⚠ sections: live 5 vs build 2 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ⚠ module 1/5: live full-bleed (body.wp-singular.page-template > header.site-header) → build 628px (main.site-main > section.uni-hero > div.uni-hero__content > p)
+  ⚠ module 2/5: live 628px → build 1450px, Δ822px (body.page-university > main.site-main > section.course-grid)
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/university-2560/cap-iter.json)

@@ -1,0 +1,12 @@
+
+Content diff @ 1440px (profile "generic", roots: .layout, header, footer)
+root ".layout"
+  source: 33 text nodes — 1 headings, 0 eyebrows, 7 CTAs, 25 body; 1 img
+  build: 33 text nodes — 1 headings, 0 eyebrows, 7 CTAs, 25 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 7
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 0 / build 0
+root "header": absent on both sides (no <header> / [role="banner"] outside the main root(s)) — not compared
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: none — content + roles match
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0

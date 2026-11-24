@@ -1,0 +1,138 @@
+/* s-search — support search bar (prototype help.css .s-search), plus the support page ground
+   (prototype .s-page: mist + two blue radial glows) painted on the section that hosts it. */
+
+/* ---- page ground: the section carrying this block (EDS adds .s-search-container) ---- */
+main > .section.s-search-container {
+  padding: 60px 10px 20px;
+  background-color: var(--c-mist);
+  background-image:
+    radial-gradient(600px 500px at 0% 5%, #c7d7fa 0%, rgb(0 0 0 / 0%) 70%),
+    radial-gradient(600px 500px at 100% 25%, #c7d7fa 0%, rgb(0 0 0 / 0%) 70%);
+  color: var(--c-gray-450);
+  line-height: 22px;
+}
+
+main > .section.s-search-container > div {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+/* page title: default content of the same section (prototype .s-title) */
+main > .section.s-search-container > .default-content-wrapper h1 {
+  padding: 0 14px;
+  color: #000;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36px;
+  text-align: center;
+}
+
+.s-search .s-search-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.s-search .s-search-field {
+  position: relative;
+  width: 100%;
+  border-radius: 4px;
+  background: var(--c-white);
+}
+
+.s-search .s-search-field input {
+  display: block;
+  width: 100%;
+  height: 46px;
+  padding: 11px 16px;
+  border: 2px solid #7b8793;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--c-ink-2);
+  font: inherit;
+  font-size: 12px;
+}
+
+.s-search .s-search-field input::placeholder {
+  color: #636d79;
+}
+
+.s-search .s-search-glyph {
+  position: absolute;
+  top: 13px;
+  right: 15px;
+  width: 20px;
+  height: 20px;
+  background-color: var(--c-ink-2);
+  mask: url("/icons/search.svg") center / contain no-repeat;
+}
+
+.s-search .s-search-error[hidden] {
+  display: none;
+}
+
+.s-search .s-search-error {
+  margin-top: 12px;
+  color: #c00;
+  font-size: 14px;
+}
+
+.s-search .s-search-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 101px;
+  height: 36px;
+  margin-top: 20px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--c-blue);
+  color: var(--c-white);
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 12px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+@media (width >= 768px) {
+  main > .section.s-search-container {
+    padding: 60px 20px 50px;
+  }
+
+  main > .section.s-search-container > .default-content-wrapper h1 {
+    margin-top: 10px;
+    padding: 0;
+    font-size: 48px;
+    line-height: 56px;
+  }
+
+  .s-search .s-search-form {
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 0 15px;
+  }
+
+  .s-search .s-search-field {
+    width: 555px;
+  }
+
+  .s-search .s-search-field input {
+    padding: 11px 20px;
+  }
+
+  .s-search .s-search-submit {
+    order: 1;
+    margin-top: 0;
+  }
+
+  .s-search .s-search-error {
+    order: 2;
+    flex-basis: 100%;
+    text-align: center;
+  }
+}

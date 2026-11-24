@@ -1,0 +1,246 @@
+/* s-contact — support duo (prototype help.css .s-duo, .s-card--support, .s-grid, .s-hours,
+   .s-rule, .s-contact, .s-row). Column 1 = card + photo, column 2 = photo + card. */
+.s-contact {
+  display: flex;
+  flex-direction: column;
+  margin-top: 48px;
+}
+
+.s-contact .s-contact-card {
+  padding: 20px;
+  border: 1px solid #c7cfd6;
+  border-radius: 4px;
+  background: var(--c-white);
+}
+
+.s-contact .s-contact-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 16px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+}
+
+.s-contact .s-contact-row a:any-link {
+  color: #000;
+  text-decoration: none;
+}
+
+.s-contact .s-contact-icon {
+  flex: none;
+  width: 18px;
+  height: 14px;
+  background-color: var(--c-blue);
+  mask: url("phone.svg") center / contain no-repeat;
+}
+
+.s-contact .s-contact-icon.is-mail {
+  mask-image: url("envelope.svg");
+}
+
+.s-contact .s-contact-col {
+  display: contents;
+}
+
+.s-contact .s-contact-col:first-child .s-contact-card {
+  order: 1;
+}
+
+.s-contact .s-contact-col:first-child .s-contact-photo {
+  order: 2;
+  margin-top: 40px;
+}
+
+.s-contact .s-contact-col + .s-contact-col .s-contact-card {
+  order: 3;
+  margin-top: 50px;
+}
+
+.s-contact .s-contact-col + .s-contact-col .s-contact-photo {
+  order: 4;
+  margin-top: 40px;
+}
+
+.s-contact .s-contact-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.s-contact .s-contact-head :is(h1, h2, h3, h4, h5, h6) {
+  color: #000;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 36px;
+}
+
+.s-contact .s-contact-links {
+  display: grid;
+  grid-template-columns: 152px 1fr;
+  gap: 20px 0;
+  margin-top: 30px;
+}
+
+.s-contact .s-contact-links.is-one {
+  grid-template-columns: 1fr;
+  margin-top: 20px;
+}
+
+.s-contact .s-contact-link {
+  justify-self: start;
+}
+
+.s-contact .s-contact-link a:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 36px;
+  padding: 0 2px;
+  color: var(--c-blue);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 12px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.s-contact .s-contact-links.is-one .s-contact-link a:any-link {
+  height: auto;
+  min-height: 36px;
+}
+
+.s-contact .s-contact-chevron {
+  flex: none;
+  width: 5px;
+  height: 8px;
+  background-color: currentcolor;
+  mask: url("/icons/chevron-right.svg") center / contain no-repeat;
+}
+
+.s-contact .s-contact-rule {
+  margin: 30px 0 0;
+  border: 0;
+  border-top: 1px solid #9ca5af;
+}
+
+.s-contact .s-contact-hours {
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 20px;
+  margin: 30px 0 0;
+}
+
+.s-contact .s-contact-day {
+  display: contents;
+}
+
+.s-contact .s-contact-day p {
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+}
+
+.s-contact .s-contact-day p.s-contact-label {
+  color: var(--c-gray-500);
+}
+
+.s-contact .s-contact-day em {
+  margin-left: 4px;
+  color: var(--c-gray-500);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.s-contact .s-contact-hours + .s-contact-rule {
+  margin-top: 20px;
+}
+
+.s-contact .s-contact-rows {
+  margin-top: 30px;
+}
+
+.s-contact .s-contact-col + .s-contact-col .s-contact-hours + .s-contact-rule {
+  margin-top: 16px;
+}
+
+.s-contact .s-contact-col + .s-contact-col .s-contact-rows {
+  margin-top: 26px;
+}
+
+@media (width >= 768px) {
+  .s-contact {
+    flex-direction: row;
+    gap: 48px;
+  }
+
+  .s-contact .s-contact-col {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .s-contact .s-contact-col:first-child .s-contact-card,
+  .s-contact .s-contact-col:first-child .s-contact-photo,
+  .s-contact .s-contact-col + .s-contact-col .s-contact-card,
+  .s-contact .s-contact-col + .s-contact-col .s-contact-photo {
+    order: 0;
+    margin-top: 0;
+  }
+
+  .s-contact .s-contact-col:first-child .s-contact-photo {
+    margin-top: 48px;
+  }
+
+  .s-contact .s-contact-col + .s-contact-col .s-contact-card {
+    margin-top: 57px;
+    padding: 24px;
+  }
+
+  .s-contact .s-contact-col:first-child .s-contact-card {
+    padding: 24px 28px;
+  }
+
+  .s-contact .s-contact-head :is(h1, h2, h3, h4, h5, h6) {
+    line-height: 28px;
+  }
+
+  .s-contact .s-contact-links {
+    grid-template-columns: 346px 1fr;
+    row-gap: 10px;
+    margin-top: 20px;
+  }
+
+  .s-contact .s-contact-links.is-one {
+    grid-template-columns: 1fr;
+  }
+
+  .s-contact .s-contact-rule {
+    margin-top: 20px;
+  }
+
+  .s-contact .s-contact-hours {
+    grid-template-columns: 346px 1fr;
+    margin-top: 21px;
+  }
+
+  .s-contact .s-contact-hours + .s-contact-rule {
+    margin-top: 19px;
+  }
+
+  .s-contact .s-contact-col + .s-contact-col .s-contact-hours {
+    margin-top: 18px;
+  }
+
+  .s-contact .s-contact-col + .s-contact-col .s-contact-hours + .s-contact-rule {
+    margin-top: 18px;
+  }
+
+  .s-contact .s-contact-col + .s-contact-col .s-contact-links.is-one + .s-contact-rule {
+    margin-top: 30px;
+  }
+}

@@ -1,0 +1,202 @@
+/* p-cards — product cards (prototype drug-testing.css § p-cards, mobile-first, 768 = desktop:
+   centred card row; phones: owl-style carousel of clones with dots). */
+main .p-cards {
+  padding: 78px 15px 0;
+  overflow: hidden;
+  background: var(--c-ink);
+  color: var(--c-gray-450);
+  line-height: 22px;
+  text-align: center;
+}
+
+.p-cards .is-desk {
+  display: none;
+}
+
+.p-cards .p-cards-title {
+  margin: 0 auto 16px;
+  padding: 0 33px;
+}
+
+.p-cards .p-cards-title :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--c-white);
+  font-size: 25.632px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.p-cards .p-cards-sub {
+  padding: 0 33px;
+}
+
+.p-cards .p-cards-sub :is(h1, h2, h3, h4, h5, h6, p) {
+  color: var(--c-white);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 23px;
+}
+
+.p-cards .p-card {
+  display: flex;
+  flex-direction: column;
+  width: 264px;
+  margin: 32px 0 8px;
+  border: 1px solid rgb(0 0 0 / 12.5%);
+  border-radius: 4px;
+  background: #11161a;
+  color: var(--c-white);
+}
+
+.p-cards .p-card-body {
+  height: 296px;
+  padding: 48px 37px;
+}
+
+.p-cards .p-card-logo picture {
+  display: block;
+}
+
+.p-cards .p-card-logo img {
+  width: 48px;
+  height: 58px;
+  margin: 0 auto 4px;
+}
+
+.p-cards .p-card-title {
+  margin: 16px 0;
+}
+
+.p-cards .p-card-title :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--c-white);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 25px;
+}
+
+.p-cards .p-card-text {
+  font-size: 12px;
+  line-height: 22px;
+}
+
+.p-cards .p-card-foot {
+  padding: 12px 37px 37px;
+  border-top: 1px solid rgb(0 0 0 / 12.5%);
+  background: rgb(0 0 0 / 3%);
+}
+
+.p-cards .p-card-foot p {
+  display: contents;
+}
+
+.p-cards .p-card-foot a.button {
+  display: flex;
+  width: 100%;
+  padding: 8px 25px;
+}
+
+.p-cards .p-cards-carousel {
+  position: relative;
+  margin: 96px -15px 0;
+  padding: 48px 0 78px;
+}
+
+.p-cards .p-cards-clip {
+  overflow: hidden;
+}
+
+.p-cards .p-cards-track {
+  display: flex;
+  gap: 25px;
+  padding-left: 50px;
+  transform: translateX(-1425px);
+  transition: transform 0.25s ease;
+}
+
+.p-cards .p-cards-track .p-card {
+  flex: none;
+  width: 260px;
+  height: 386px;
+  margin: 0 0 8px;
+  border: 0;
+  box-shadow: 2px 6px 8px 0 rgb(22 22 26 / 18%);
+}
+
+.p-cards .p-cards-nav {
+  display: none;
+}
+
+.p-cards .p-cards-dots {
+  position: absolute;
+  right: 0;
+  bottom: 40px;
+  left: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.p-cards .p-cards-dot {
+  margin: 5px 7px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-white);
+  line-height: 1;
+  opacity: 0.75;
+  cursor: pointer;
+}
+
+.p-cards .p-cards-dot::after {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: currentcolor;
+  mask: url("circle.svg") center / 8px 8px no-repeat;
+}
+
+.p-cards .p-cards-dot.is-active {
+  opacity: 1;
+}
+
+.p-cards .p-cards-dot.is-active::after {
+  mask-image: url("circle-solid.svg");
+}
+
+@media (width >= 768px) {
+  main .p-cards {
+    padding: 78px 15px 48px;
+  }
+
+  .p-cards .is-desk {
+    display: flex;
+  }
+
+  .p-cards .is-mob {
+    display: none;
+  }
+
+  .p-cards .p-cards-title {
+    width: calc((100% + 30px) / 2 - 32px);
+    padding: 0;
+  }
+
+  .p-cards .p-cards-title :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 36px;
+  }
+
+  .p-cards .p-cards-sub {
+    max-width: 458px;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .p-cards .p-cards-grid {
+    justify-content: center;
+    gap: 32px;
+    margin-top: 96px;
+  }
+
+  .p-cards .p-card-text {
+    line-height: 18px;
+  }
+}

@@ -1,0 +1,89 @@
+/* s-links — helpful-links card (prototype help.css .s-card--links + .s-links + .s-link) */
+.s-links {
+  margin-top: 40px;
+  padding: 28px 22px 0;
+  border: 1px solid #c7cfd6;
+  border-radius: 4px;
+  background: var(--c-white);
+}
+
+.s-links .s-links-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 34px;
+  margin-left: -8px;
+}
+
+.s-links .s-links-head :is(h1, h2, h3, h4, h5, h6) {
+  color: #000;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.s-links .s-links-icon {
+  flex: none;
+  width: 24px;
+  height: 20px;
+  background-color: #000;
+  mask: url("circle-question.svg") center / contain no-repeat;
+}
+
+.s-links .s-links-link a:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 36px;
+  padding: 0 2px;
+  color: var(--c-blue);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 12px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.s-links .s-links-chevron {
+  flex: none;
+  width: 5px;
+  height: 8px;
+  background-color: currentcolor;
+  mask: url("/icons/chevron-right.svg") center / contain no-repeat;
+}
+
+.s-links .s-links-item p:not(.s-links-link) {
+  margin: 20px 0 24px;
+  color: #000;
+}
+
+@media (width >= 768px) {
+  .s-links {
+    margin-top: 0;
+    padding: 54px 24px 0 32px;
+    border-top: 0;
+    border-radius: 0 0 4px 4px;
+  }
+
+  .s-links .s-links-head {
+    margin-bottom: 24px;
+  }
+
+  .s-links .s-links-list {
+    display: grid;
+    grid-template-columns: 325px 345px 333px 1fr;
+  }
+
+  .s-links .s-links-item p:not(.s-links-link) {
+    max-width: 240px;
+  }
+
+  .s-links .s-links-item:nth-child(1) p:not(.s-links-link) {
+    max-width: 245px;
+  }
+
+  .s-links .s-links-item:nth-child(2) p:not(.s-links-link) {
+    max-width: 253px;
+  }
+}

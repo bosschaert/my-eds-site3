@@ -1,0 +1,194 @@
+{
+  "a": "stardust/replica/gates/all-360/university/origin.png",
+  "b": "stardust/replica/gates/all-360/university/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5273,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 6163,
+  "pct": 0.32,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/university/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 0.72,
+  "textBoxes": 78,
+  "textPixels": 224852,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5273,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.24,
+    "differingPixels": 4594,
+    "compared": {
+      "width": 360,
+      "height": 5275,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3582,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 3762,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 3961,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4165,
+        "shift": 1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 4,
+    "insertedRows": 2,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.6,
+        "unaligned": 1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.6,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5273,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/university/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 53,
+    "totalShift": 4,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--7ccb8694--aemcoder.aem.page/university/"
+  }
+}

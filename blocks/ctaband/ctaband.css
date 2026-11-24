@@ -1,0 +1,111 @@
+/* ctaband — CTA band (prototype .ctaband) */
+.ctaband {
+  padding: 10px 0;
+  background: var(--c-ink);
+  color: #636466;
+  line-height: 22px;
+}
+
+.ctaband p {
+  margin: 0;
+}
+
+.ctaband .ctaband-box,
+.ctaband .ctaband-btns {
+  max-width: 1120px;
+}
+
+.ctaband .ctaband-box {
+  min-height: 404px;
+  margin: 0 10px 10px;
+  padding: 64px 10px 0;
+  background: #fff;
+  text-align: center;
+}
+
+.ctaband .ctaband-title {
+  margin-bottom: 20px;
+}
+
+.ctaband .ctaband-title :is(h2, h3) {
+  margin: 0;
+  color: #636466;
+  font-size: 25.632px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.ctaband .ctaband-text {
+  margin-bottom: 24px;
+}
+
+.ctaband .ctaband-btns {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 145px;
+  margin: -155px 10px 0;
+}
+
+.ctaband .ctaband-col {
+  flex: none;
+  padding: 10px 0 0;
+  text-align: center;
+}
+
+.ctaband .ctaband-col.right {
+  padding-top: 20px;
+}
+
+.ctaband .ctaband-col a.button:any-link {
+  width: 240px;
+}
+
+.ctaband .ctaband-col a.button.secondary {
+  padding: 8px 22px;
+  border: 2px solid var(--c-blue);
+  border-radius: 25px;
+  background: #fff;
+  color: var(--c-blue);
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: normal;
+}
+
+@media (width >= 768px) {
+  .ctaband {
+    padding: 50px 0;
+  }
+
+  .ctaband .ctaband-box {
+    min-height: 323px;
+    margin: 10px auto;
+  }
+
+  .ctaband .ctaband-title :is(h2, h3) {
+    font-size: 36px;
+  }
+
+  .ctaband .ctaband-btns {
+    flex-direction: row;
+    align-items: normal;
+    margin: -155px auto 10px;
+  }
+
+  .ctaband .ctaband-col {
+    flex: 1;
+    padding: 10px;
+  }
+
+  .ctaband .ctaband-col.left {
+    padding: 10px 35px 10px 10px;
+    text-align: right;
+  }
+
+  .ctaband .ctaband-col.right {
+    padding: 10px 10px 10px 35px;
+    text-align: left;
+  }
+}

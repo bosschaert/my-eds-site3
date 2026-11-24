@@ -1,0 +1,29 @@
+/* fineprint — offer small print (index.css § fineprint) */
+.fineprint {
+  padding: 24px;
+}
+
+.fineprint .fineprint-text p {
+  color: #000;
+  font-family: var(--font-book);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.fineprint .fineprint-text a:any-link {
+  color: var(--c-blue-link);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 21px;
+}
+
+@media (width >= 768px) {
+  .fineprint {
+    padding: 24px 74px;
+  }
+
+  .fineprint .fineprint-text {
+    max-width: 1450px;
+    margin: 0 auto;
+  }
+}

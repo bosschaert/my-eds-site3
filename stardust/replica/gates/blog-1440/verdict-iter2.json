@@ -1,0 +1,62 @@
+{
+  "round": "iter2",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/blog-1440/diff-iter2.png",
+    "json": "stardust/replica/gates/blog-1440/pixel-iter2.json",
+    "pct": 6.62,
+    "alignedPct": 2.18,
+    "alignedUsed": true,
+    "totalShift": 35,
+    "steps": [
+      {
+        "y": 2430,
+        "shift": 20,
+        "cumulative": 20
+      },
+      {
+        "y": 4406,
+        "shift": -15,
+        "cumulative": 5
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": "offsets: 2 step(s), 35px total — +20px at y=2430, −15px at y=4406 (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-11-18T19:31:18.634Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/blog-1440/content-diff-iter2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/blog-1440/visual-diff-iter2.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/blog-1440/chrome-parity-iter2.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/blog-1440/clip-iter2.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/blog-1440/units-iter2.txt"
+    }
+  },
+  "structural": 10,
+  "nothingLost": 1,
+  "at": "2026-11-18T19:35:23.311Z"
+}

@@ -1,0 +1,124 @@
+/* p-faq — program FAQ accordion (prototype drug-testing.css § p-faq, mobile-first,
+   768 = desktop columns). */
+main .p-faq {
+  padding: 50px 0;
+  background: var(--c-slate);
+  color: var(--c-gray-450);
+  line-height: 22px;
+}
+
+.p-faq .p-faq-grid {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.p-faq .p-faq-intro,
+.p-faq .p-faq-list {
+  padding: 10px;
+}
+
+.p-faq .p-faq-eyebrow {
+  margin-bottom: 44px;
+  color: var(--c-white);
+}
+
+.p-faq .p-faq-title :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--c-white);
+  font-size: 25.632px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.p-faq .p-faq-q {
+  display: block;
+  padding: 12px;
+  border-bottom: 1px solid #6b6b6b;
+  color: var(--c-white);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 16px;
+  cursor: pointer;
+}
+
+.p-faq .p-faq-q:focus-visible {
+  outline: 2px solid var(--c-white);
+  outline-offset: -2px;
+}
+
+.p-faq .p-faq-q-text {
+  color: var(--c-white);
+  line-height: 22px;
+  cursor: pointer;
+}
+
+.p-faq .p-faq-q-text :is(p, strong) {
+  display: inline;
+  font-weight: inherit;
+}
+
+.p-faq .p-faq-icon {
+  float: right;
+  width: 16px;
+  color: var(--c-white);
+  font-size: 16px;
+  line-height: 16px;
+  text-align: right;
+}
+
+.p-faq .p-faq-icon i {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  vertical-align: -0.125em;
+  background: currentcolor;
+  mask: url("chevron-down.svg") center / 16px 16px no-repeat;
+}
+
+.p-faq .p-faq-icon .p-faq-opened {
+  display: none;
+  mask-image: url("chevron-up.svg");
+}
+
+.p-faq .p-faq-q[aria-expanded="true"] .p-faq-closed {
+  display: none;
+}
+
+.p-faq .p-faq-q[aria-expanded="true"] .p-faq-opened {
+  display: inline-block;
+}
+
+.p-faq .p-faq-a {
+  padding: 12px 10px;
+  border-bottom: 1px solid #6b6b6b;
+  color: var(--c-white);
+}
+
+.p-faq .p-faq-a[hidden] {
+  display: none;
+}
+
+.p-faq .p-faq-a p + p {
+  margin-top: 10px;
+}
+
+@media (width >= 768px) {
+  .p-faq .p-faq-grid {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    max-width: 1450px;
+    padding: 0 150px;
+  }
+
+  .p-faq .p-faq-list {
+    padding-top: 10px;
+  }
+
+  .p-faq .p-faq-q,
+  .p-faq .p-faq-a {
+    padding: 15px;
+  }
+
+  .p-faq .p-faq-title :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 36px;
+  }
+}

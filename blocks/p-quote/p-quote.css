@@ -1,0 +1,89 @@
+/* p-quote — program pricing band (prototype drug-testing.css § p-quote, mobile-first,
+   768 = desktop). */
+
+/* 1px top margin = the prototype's p-spacer between the feature rows and the band */
+main .p-quote {
+  display: flow-root;
+  margin-top: 1px;
+  padding: 0 15px;
+  background: var(--c-ink-2);
+  color: var(--c-gray-450);
+  line-height: 22px;
+}
+
+.p-quote .p-quote-bar {
+  height: 29px;
+  margin: 0 -16px;
+  border-bottom: 1px solid rgb(0 0 0 / 12.5%);
+  border-radius: 3px 3px 0 0;
+  background: linear-gradient(90deg, #00dafd 0%, #0046e0 100%);
+}
+
+.p-quote .p-quote-card {
+  height: 408px;
+  margin: 32px 0;
+  padding: 80px 20px;
+  border: 1px solid rgb(0 0 0 / 12.5%);
+  border-radius: 4px;
+  text-align: center;
+}
+
+.p-quote .p-quote-eyebrow {
+  margin-bottom: 30px;
+}
+
+.p-quote .p-quote-eyebrow :is(h1, h2, h3, h4, h5, h6, p) {
+  color: var(--c-blue);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+  text-transform: uppercase;
+}
+
+.p-quote .p-quote-title {
+  margin-bottom: 30px;
+}
+
+.p-quote .p-quote-title :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--c-white);
+  font-size: 25.632px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+/* live .two-line + line-clamp 3 */
+.p-quote .p-quote-text p {
+  display: -webkit-box;
+  margin-bottom: 70px;
+  overflow: hidden;
+  color: var(--c-white);
+  font-family: "Sequel Sans Boldbody", var(--font-sans);
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 22px;
+  letter-spacing: 0.656px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.p-quote .p-quote-cta p {
+  display: contents;
+}
+
+.p-quote .p-quote-cta a.button {
+  display: flex;
+  width: 240px;
+  margin: 0 auto;
+  padding: 8px 25px;
+}
+
+@media (width >= 768px) {
+  .p-quote .p-quote-card {
+    width: 622px;
+    margin: 0 auto;
+  }
+
+  .p-quote .p-quote-title :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 36px;
+  }
+}

@@ -1,0 +1,124 @@
+/* page-intro — measured on live www.dat.com/api-integration: a nested inner-section title band
+   (166px at 1440 = 32 margin + 30 padding + 10 widget + h1 52 + 10 + 32; on phones the band is
+   pulled up under the header and shows 86px below it) over the intro copy (16px inset inside the
+   1140 container, 32px section margins around 70px spacers). Phone first; desktop from 768px. */
+.page-intro {
+  color: var(--c-gray-450);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 18px;
+}
+
+.page-intro .page-intro-band {
+  padding: 6px 16px 24px 41px;
+  background: var(--c-ink-2);
+}
+
+.page-intro .page-intro-band :is(h1, h2, h3, h4, h5, h6) {
+  max-width: var(--container-narrow);
+  margin: 0 auto;
+  color: var(--c-white);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.page-intro .page-intro-body {
+  max-width: var(--container-narrow);
+  margin: 0 auto;
+  padding: 88px 46px 128px;
+}
+
+.page-intro .page-intro-body p {
+  margin: 0 0 24px;
+}
+
+.page-intro .page-intro-body a:any-link {
+  line-height: 24px;
+}
+
+/* variant compact (legal): the archetype's 130px band with the theme's default phone h1
+   (28.832/52, 10px inset) over a short copy column (70px spacers + 10px widget padding;
+   phone line-height 20px, <br><br> blank lines = 20px gaps) */
+.page-intro.compact .page-intro-band {
+  padding: 39px 10px;
+}
+
+.page-intro.compact .page-intro-band :is(h1, h2, h3, h4, h5, h6) {
+  font-size: 28.832px;
+  line-height: 52px;
+}
+
+.page-intro.compact .page-intro-body {
+  padding: 80px 30px 60px;
+  line-height: 20px;
+}
+
+.page-intro.compact .page-intro-body p {
+  margin-bottom: 20px;
+}
+
+/* live api-integration renders its phone footer looser than the other pages (+72px above the
+   link columns, +24px between columns and between review badges) — scoped override of the
+   frozen footer block, filed in stardust/rollout/foundation-requests.md */
+body:has(.page-intro:not(.compact)) footer .footer-top {
+  padding-top: 172px;
+}
+
+body:has(.page-intro:not(.compact)) footer .footer-col + .footer-col :is(h1, h2, h3, h4, h5, h6) {
+  margin-top: 44px;
+}
+
+body:has(.page-intro:not(.compact)) footer .footer-reviews li + li {
+  margin-top: 24px;
+}
+
+@media (width >= 768px) {
+  .page-intro {
+    line-height: 22px;
+  }
+
+  .page-intro .page-intro-band {
+    padding: 72px 26px 42px;
+  }
+
+  .page-intro .page-intro-band :is(h1, h2, h3, h4, h5, h6) {
+    max-width: calc(var(--container-narrow) - 52px);
+    font-size: 46px;
+    line-height: 52px;
+  }
+
+  .page-intro .page-intro-body {
+    padding: 144px 26px;
+  }
+
+  .page-intro.compact .page-intro-band {
+    padding: 39px 10px;
+  }
+
+  .page-intro.compact .page-intro-band :is(h1, h2, h3, h4, h5, h6) {
+    max-width: calc(var(--container-narrow) - 20px);
+    font-size: 46px;
+  }
+
+  .page-intro.compact .page-intro-body {
+    padding: 80px 10px 56px;
+    line-height: 22px;
+  }
+
+  .page-intro.compact .page-intro-body p {
+    margin-bottom: 24px;
+  }
+
+  body:has(.page-intro:not(.compact)) footer .footer-top {
+    padding-top: 96px;
+  }
+
+  body:has(.page-intro:not(.compact)) footer .footer-col + .footer-col :is(h1, h2, h3, h4, h5, h6) {
+    margin-top: 0;
+  }
+
+  body:has(.page-intro:not(.compact)) footer .footer-reviews li + li {
+    margin-top: 0;
+  }
+}

@@ -1,0 +1,45 @@
+[live-session] waiting to pace live navigations to www.dat.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.dat.com/
+  build: http://localhost:8791/index-proposed.html
+
+■ header: 6 delta(s) — 0 paired of 0/6 texts, 1/1 icons
+  EXTRA        "Products"  build <a> "Products" has no live source
+  EXTRA        "Solutions"  build <a> "Solutions" has no live source
+  EXTRA        "Resources"  build <a> "Resources" has no live source
+  EXTRA        "Contact"  build <a> "Contact" has no live source
+  EXTRA        "Login"  build <a> "Login" has no live source
+  EXTRA        "Signup"  build <a> "Signup" has no live source
+
+■ footer: 29 delta(s) — 32 paired of 32/32 texts, 7/7 icons
+  REGION BOX   Δh -6px (1855→1849)
+  PAIR         "Load Board"  Δy -2px (9151→9149)
+  PAIR         "RateView Analytics"  Δy -2px (9175→9173)
+  PAIR         "DAT iQ Benchmark"  Δy -2px (9199→9197)
+  PAIR         "Operating Authority"  Δy -2px (9223→9221)
+  PAIR         "Product Reviews"  Δy -2px (9247→9245)
+  PAIR         "DAT Outgo"  Δy -2px (9271→9269)
+  PAIR         "Resources"  Δy -2px (9316→9314)
+  PAIR         "FAQs"  Δy -2px (9352→9350)
+  PAIR         "Blog"  Δy -2px (9376→9374)
+  PAIR         "Press Room"  Δy -2px (9400→9398)
+  PAIR         "Guides"  Δy -2px (9424→9422)
+  PAIR         "Videos"  Δy -2px (9448→9446)
+  PAIR         "Podcast"  Δy -2px (9472→9470)
+  PAIR         "Support"  Δy -2px (9517→9515)
+  PAIR         "Product Login"  Δy -4px (9554→9550)
+  PAIR         "Fraud Protection"  Δy -4px (9578→9574)
+  PAIR         "Support Request"  Δy -4px (9602→9598)
+  PAIR         "Contact Us"  Δy -4px (9626→9622)
+  PAIR         "Download the DAT One mobile app"  Δy -4px (9753→9749)
+  PAIR         "Review Us"  Δy -6px (9980→9974)
+  PAIR         "Marketing Index"  Δx +34px (40→74); Δy -6px (10407→10401)
+  PAIR         "Site Map"  Δx +34px (165→199); Δy -6px (10407→10401)
+  PAIR         "Legal"  Δx -164px (251→87); Δy +37px (10407→10444)
+  PAIR         "Privacy Policy"  Δx +35px (122→157); Δy -5px (10449→10444)
+  PAIR         "Copyright © 2026 DAT Solutions, LLC. All"  Δy -6px (10492→10486)
+  ICON         "X"  icon #0 near "X": Δw +2px (8→10)
+  ICON         icon #1: Δw +5px (161→166); Δh +2px (60→62)
+  ICON         icon #2: Δw +5px (161→166); Δh +2px (60→62)
+
+✗ 35 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

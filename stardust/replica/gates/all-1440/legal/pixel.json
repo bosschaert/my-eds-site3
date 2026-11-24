@@ -1,0 +1,111 @@
+{
+  "a": "stardust/replica/gates/all-1440/legal/origin.png",
+  "b": "stardust/replica/gates/all-1440/legal/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1407,
+    "mode": "overlap"
+  },
+  "heightDelta": -6,
+  "differingPixels": 53018,
+  "pct": 2.62,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/legal/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.65,
+  "textBoxes": 52,
+  "textPixels": 113374,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1407,
+      "pct": 3.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.84,
+    "differingPixels": 17061,
+    "compared": {
+      "width": 1440,
+      "height": 1414,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 326,
+        "shift": 2,
+        "cumulative": 2
+      },
+      {
+        "y": 372,
+        "shift": 2,
+        "cumulative": 4
+      },
+      {
+        "y": 418,
+        "shift": 2,
+        "cumulative": 6
+      },
+      {
+        "y": 656,
+        "shift": -1,
+        "cumulative": 5
+      },
+      {
+        "y": 1261,
+        "shift": 1,
+        "cumulative": 6
+      }
+    ],
+    "maxOffset": 6,
+    "totalShift": 8,
+    "insertedRows": 7,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.2,
+        "unaligned": 1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.8,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1407,
+        "pct": 0.5,
+        "unaligned": 3.3
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/legal/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 14,
+    "totalShift": 8,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--7ccb8694--aemcoder.aem.page/legal/"
+  }
+}

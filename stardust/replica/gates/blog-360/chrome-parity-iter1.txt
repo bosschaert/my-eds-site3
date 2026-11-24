@@ -1,0 +1,50 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.dat.com/blog
+  build: http://localhost:8791/blog-proposed.html
+
+■ header: ✓ parity — 0 paired of 0/0 texts, 1/1 icons
+
+■ footer: 41 delta(s) — 30 paired of 31/32 texts, 6/7 icons
+  REGION BOX   Δy -6px (8022→8016), Δh -360px (2215→1855)
+  PAIR         "Company"  tag <h6> → <a>; lineHeight 22px → 17.5px; paddingBottom 6px → 0px; Δx +152px (0→152); Δy -4px (8142→8138); Δw -303px (360→57); Δh -17px (29→12)
+  PAIR         "Leadership"  Δx -134px (134→0); Δy -12px (8185→8173); Δw +269px (91→360)
+  PAIR         "History"  Δx -134px (134→0); Δy -12px (8209→8197); Δw +269px (91→360)
+  PAIR         "Careers"  Δx -134px (134→0); Δy -12px (8233→8221); Δw +269px (91→360)
+  PAIR         "News & Events"  Δx -134px (134→0); Δy -12px (8257→8245); Δw +269px (91→360)
+  PAIR         "Partner with Us"  Δx -134px (134→0); Δy -12px (8281→8269); Δw +269px (91→360)
+  PAIR         "Blog"  tag <h6> → <a>; fontSize 10px → 12px; fontWeight 500 → 400; letterSpacing 0.656px → normal; textTransform uppercase → none; color rgb(255, 255, 255) → rgb(138, 138, 138); paddingBottom 6px → 1px; Δy +252px (8324→8576); Δh -6px (29→23)
+  PAIR         "Load Board"  Δx -122px (122→0); Δy -15px (8367→8352); Δw +244px (116→360)
+  PAIR         "RateView Analytics"  Δx -122px (122→0); Δy -15px (8391→8376); Δw +244px (116→360)
+  PAIR         "DAT iQ Benchmark"  Δx -122px (122→0); Δy -15px (8415→8400); Δw +244px (116→360)
+  PAIR         "Operating Authority"  Δx -122px (122→0); Δy -15px (8439→8424); Δw +244px (116→360)
+  PAIR         "Product Reviews"  Δx -122px (122→0); Δy -15px (8463→8448); Δw +244px (116→360)
+  PAIR         "DAT Outgo"  Δx -122px (122→0); Δy -15px (8487→8472); Δw +244px (116→360)
+  PAIR         "Resources"  tag <h6> → <a>; lineHeight 22px → 17.5px; paddingBottom 6px → 0px; Δx +146px (0→146); Δy -13px (8530→8517); Δw -291px (360→69); Δh -17px (29→12)
+  PAIR         "FAQs"  Δx -144px (144→0); Δy -21px (8573→8552); Δw +289px (71→360)
+  PAIR         "Press Room"  Δx -144px (144→0); Δy -21px (8621→8600); Δw +289px (71→360)
+  PAIR         "Guides"  Δx -144px (144→0); Δy -21px (8645→8624); Δw +289px (71→360)
+  PAIR         "Videos"  Δx -144px (144→0); Δy -21px (8669→8648); Δw +289px (71→360)
+  PAIR         "Support"  tag <h6> → <a>; lineHeight 22px → 17.5px; paddingBottom 6px → 0px; Δx +153px (0→153); Δy -15px (8732→8717); Δw -306px (360→54); Δh -17px (29→12)
+  PAIR         "Product Login"  Δx -130px (130→0); Δy -20px (8775→8755); Δw +260px (100→360)
+  PAIR         "Fraud Protection"  Δx -130px (130→0); Δy -20px (8799→8779); Δw +260px (100→360)
+  PAIR         "Support Request"  Δx -130px (130→0); Δy -20px (8823→8803); Δw +260px (100→360)
+  PAIR         "Contact Us"  Δx -130px (130→0); Δy -20px (8847→8827); Δw +260px (100→360)
+  PAIR         "Download the DAT One mobile app"  Δy -20px (8974→8954)
+  PAIR         "Review Us"  Δy -20px (9201→9181)
+  PAIR         "Marketing Index"  lineHeight 22px → 16.5px; Δy -345px (9953→9608); Δh -5px (48→43)
+  PAIR         "Site Map"  lineHeight 22px → 16.5px; Δy -345px (9953→9608); Δh -5px (48→43)
+  PAIR         "Legal"  lineHeight 22px → 16.5px; Δy -345px (9953→9608); Δh -5px (48→43)
+  PAIR         "Privacy Policy"  lineHeight 22px → 16.5px; Δy -351px (10001→9650); Δh -5px (48→43)
+  PAIR         "Copyright © 2026 DAT Solutions, LLC. All"  Δy -366px (10059→9693)
+  MISSING      "Blog"  live <a> "Blog" has no build element with the same text
+  EXTRA        "Products"  build <a> "Products" has no live source
+  EXTRA        "Podcast"  build <a> "Podcast" has no live source
+  ICONS        6 live vs 7 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+  ICON         icon #0: Δw -153px (161→8); Δh -50px (60→10); signature "viewBox=0 0 166 62 paths=4" → "viewBox=0 0 10 10 paths=2"
+  ICON         icon #1: signature "viewBox=0 0 166 62 paths=12" → "viewBox=0 0 166 62 paths=4"
+  ICON         "<img width="184" height="60" s"  icon #2 near "<img width="184" height="60" s": Δw -14px (175→161); Δh -115px (175→60); signature "gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEAL" → "viewBox=0 0 166 62 paths=12"
+  ICON         "<img width="130" height="65" s"  icon #3 near "<img width="130" height="65" s": Δw +45px (130→175); Δh -63px (130→67); signature "gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEAL" → "Capterra-4.5-DAT-Load-board.svg"
+  ICON         "<img width="130" height="65" s"  icon #4 near "<img width="130" height="65" s": Δh -55px (130→75); signature "gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEAL" → "G2-Loadboard-1.svg"
+  ICON         "<img width="729" height="242" "  icon #5 near "<img width="729" height="242" ": Δw -45px (175→130); Δh -100px (175→75); signature "gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEAL" → "G2-review-DAT-iQ.svg"
+
+✗ 41 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

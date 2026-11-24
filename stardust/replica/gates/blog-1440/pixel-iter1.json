@@ -1,0 +1,169 @@
+{
+  "a": "stardust/replica/gates/blog-1440/live.png",
+  "b": "stardust/replica/gates/blog-1440/build.png",
+  "compared": {
+    "width": 1440,
+    "height": 4503,
+    "mode": "overlap"
+  },
+  "heightDelta": 79,
+  "differingPixels": 1714313,
+  "pct": 26.44,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/blog-1440/diff-iter1.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 19.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 28.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 37.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 55.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 53.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 32.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 10.3
+    },
+    {
+      "y0": 4500,
+      "y1": 4503,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 25.95,
+    "differingPixels": 1712029,
+    "compared": {
+      "width": 1440,
+      "height": 4582,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3648,
+        "shift": -64,
+        "cumulative": -64
+      },
+      {
+        "y": 4406,
+        "shift": -15,
+        "cumulative": -79
+      }
+    ],
+    "maxOffset": 79,
+    "totalShift": 79,
+    "insertedRows": 0,
+    "deletedRows": 79,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 19.9,
+        "unaligned": 19.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 28.4,
+        "unaligned": 28.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 37.6,
+        "unaligned": 37.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 55.6,
+        "unaligned": 55.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 53.7,
+        "unaligned": 53.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 38.7,
+        "unaligned": 32.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.7,
+        "unaligned": 10.3
+      },
+      {
+        "y0": 4500,
+        "y1": 4582,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/blog-1440/diff-iter1-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 79,
+    "pass": false
+  },
+  "reason": "pixel aligned 25.95% (unaligned 26.44%) > 10%"
+}

@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-11-18T18:14:05.727Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-11-18T18:20:21.288Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-11-18T18:23:17.900Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "iter4",
+          "at": "2026-11-18T18:24:41.046Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter5",
+          "at": "2026-11-18T18:53:18.384Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "units-iter4.txt: unit-geometry FAIL came from a mis-declared repeated-unit origin in units.json (landing-persona-card origin pointed at the elementor column, 430px incl. padding, instead of the card box .elementor-widget-wrap); declaration corrected — the round measured the wrong pair, pixel 0.50% Δh 0 and content-diff 0/0 passed",
+          "at": "2026-11-18T18:50:52.177Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-18T20-52-35-934Z",
+          "at": "2026-11-18T20:52:35.934Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-18T22-02-49-712Z",
+          "at": "2026-11-18T22:02:49.713Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-11-19T02-20-11-011Z",
+          "at": "2026-11-19T02:20:11.014Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-11-19T03-33-13-994Z",
+          "at": "2026-11-19T03:33:14.000Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-11-19T07-12-24-926Z",
+          "at": "2026-11-19T07:12:24.927Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

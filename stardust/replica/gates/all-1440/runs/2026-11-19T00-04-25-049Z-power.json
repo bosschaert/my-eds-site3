@@ -1,0 +1,557 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-19T00:04:25.048Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.dat.com",
+    "eds": "https://main--7ccb8694--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "power",
+      "pricing",
+      "dat-one-app",
+      "carriers",
+      "fleet-compliance"
+    ]
+  },
+  "totals": {
+    "pages": 5,
+    "pass": 2,
+    "pixelOnlyPass": 2,
+    "overridePass": 0,
+    "fail": 3,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 3,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 2,
+    "failUnits": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 3,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "carriers",
+      "path": "/carriers",
+      "template": "product",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.42,
+      "textPct": 11.66,
+      "heightDelta": -1,
+      "originH": 10876,
+      "edsH": 10877,
+      "alignedPct": 4.29,
+      "alignedUsed": true,
+      "totalShift": 3,
+      "steps": [
+        {
+          "y": 8959,
+          "shift": 2,
+          "cumulative": 2
+        },
+        {
+          "y": 10086,
+          "shift": -1,
+          "cumulative": 1
+        }
+      ],
+      "offsetBound": 109,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "units": {
+        "units": 3,
+        "within": 15,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/carriers",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hotBands": [
+        "5000-5500:16.9%",
+        "7500-8000:16.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "dat-one-app",
+      "path": "/dat-one-app",
+      "template": "product",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 6.57,
+      "textPct": 16.83,
+      "heightDelta": 11,
+      "originH": 4803,
+      "edsH": 4792,
+      "alignedPct": 4.28,
+      "alignedUsed": true,
+      "totalShift": 55,
+      "steps": [
+        {
+          "y": 1403,
+          "shift": -32,
+          "cumulative": -32
+        },
+        {
+          "y": 2746,
+          "shift": 22,
+          "cumulative": -10
+        },
+        {
+          "y": 4655,
+          "shift": -1,
+          "cumulative": -11
+        }
+      ],
+      "offsetBound": 48,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 3 step(s), 55px total — −32px at y=1403, +22px at y=2746, −1px at y=4655 (bound 48px)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": []
+      },
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 3,
+        "requiredOff": 0
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/dat-one-app",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "fleet-compliance",
+      "path": "/fleet-compliance",
+      "template": "fleet-compliance",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.42,
+      "textPct": 11.66,
+      "heightDelta": -1,
+      "originH": 10876,
+      "edsH": 10877,
+      "alignedPct": 4.29,
+      "alignedUsed": true,
+      "totalShift": 3,
+      "steps": [
+        {
+          "y": 8959,
+          "shift": 2,
+          "cumulative": 2
+        },
+        {
+          "y": 10086,
+          "shift": -1,
+          "cumulative": 1
+        }
+      ],
+      "offsetBound": 109,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "units": {
+        "units": 3,
+        "within": 15,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/fleet-compliance",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hotBands": [
+        "5000-5500:16.9%",
+        "7500-8000:16.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "power",
+      "path": "/power",
+      "template": "product",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.62,
+      "textPct": 18.23,
+      "heightDelta": -53,
+      "originH": 9779,
+      "edsH": 9832,
+      "alignedPct": 5.66,
+      "alignedUsed": true,
+      "totalShift": 109,
+      "steps": [
+        {
+          "y": 712,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 2771,
+          "shift": -12,
+          "cumulative": -14
+        },
+        {
+          "y": 3733,
+          "shift": 4,
+          "cumulative": -10
+        },
+        {
+          "y": 4444,
+          "shift": -12,
+          "cumulative": -22
+        },
+        {
+          "y": 5554,
+          "shift": 20,
+          "cumulative": -2
+        },
+        {
+          "y": 6221,
+          "shift": 57,
+          "cumulative": 55
+        },
+        {
+          "y": 8368,
+          "shift": -1,
+          "cumulative": 54
+        },
+        {
+          "y": 9027,
+          "shift": -1,
+          "cumulative": 53
+        }
+      ],
+      "offsetBound": 98,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content"
+      ],
+      "unwaived": [
+        "pixel",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 8 step(s), 109px total — −2px at y=712, −12px at y=2771, +4px at y=3733, −12px at y=4444, +20px at y=5554, +57px at y=6221, … 2 more (bound 98px)",
+        "content MISSING 2 / HIDDEN 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": []
+      },
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 3,
+        "requiredOff": 0
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/power",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hotBands": [
+        "2500-3000:16.3%",
+        "4000-4500:20.8%",
+        "4500-5000:30.4%",
+        "8000-8500:49.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "pricing",
+      "path": "/pricing",
+      "template": "product",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.62,
+      "textPct": 18.31,
+      "heightDelta": -53,
+      "originH": 9779,
+      "edsH": 9832,
+      "alignedPct": 5.66,
+      "alignedUsed": true,
+      "totalShift": 109,
+      "steps": [
+        {
+          "y": 712,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 2771,
+          "shift": -12,
+          "cumulative": -14
+        },
+        {
+          "y": 3733,
+          "shift": 4,
+          "cumulative": -10
+        },
+        {
+          "y": 4444,
+          "shift": -12,
+          "cumulative": -22
+        },
+        {
+          "y": 5554,
+          "shift": 20,
+          "cumulative": -2
+        },
+        {
+          "y": 6221,
+          "shift": 57,
+          "cumulative": 55
+        },
+        {
+          "y": 8368,
+          "shift": -1,
+          "cumulative": 54
+        },
+        {
+          "y": 9027,
+          "shift": -1,
+          "cumulative": 53
+        }
+      ],
+      "offsetBound": 98,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content"
+      ],
+      "unwaived": [
+        "pixel",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 8 step(s), 109px total — −2px at y=712, −12px at y=2771, +4px at y=3733, −12px at y=4444, +20px at y=5554, +57px at y=6221, … 2 more (bound 98px)",
+        "content MISSING 2 / HIDDEN 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 13,
+        "variable": []
+      },
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 3,
+        "requiredOff": 0
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/pricing",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hotBands": [
+        "2500-3000:16.3%",
+        "4000-4500:20.8%",
+        "4500-5000:30.4%",
+        "8000-8500:49.5%"
+      ],
+      "error": null
+    }
+  ]
+}

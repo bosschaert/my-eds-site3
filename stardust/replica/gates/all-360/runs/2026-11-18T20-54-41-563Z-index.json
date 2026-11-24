@@ -1,0 +1,168 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-18T20:54:41.562Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.dat.com",
+    "eds": "https://main--7ccb8694--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "index"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 1,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "index",
+      "path": "/",
+      "template": "index",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 6.96,
+      "textPct": 2.59,
+      "heightDelta": 0,
+      "originH": 10669,
+      "edsH": 10669,
+      "alignedPct": 6.79,
+      "alignedUsed": true,
+      "totalShift": 8,
+      "steps": [
+        {
+          "y": 80,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 104,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 2244,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 2693,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 8978,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 9158,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 9357,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 9561,
+          "shift": 1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 107,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "units": {
+        "units": 3,
+        "within": 12,
+        "off": 3,
+        "hidden": 0,
+        "missing": 6,
+        "errors": 2,
+        "requiredOff": 9
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 96,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.32%)",
+      "reference": "stardust/replica/gates/index-360",
+      "noiseFloor": 0.32,
+      "variableRows": 96,
+      "hotBands": [
+        "4500-5000:27.1%",
+        "5000-5500:22%",
+        "5500-6000:17.2%",
+        "6000-6500:30.4%",
+        "7000-7500:23.6%"
+      ],
+      "error": null
+    }
+  ]
+}

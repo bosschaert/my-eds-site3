@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-11-18T18:14:44.283Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-11-18T18:20:23.226Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-11-18T18:23:22.045Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter5",
+          "at": "2026-11-18T18:53:39.736Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "pixel-iter3.json: the offset bound failed at 9px total, 1px of which is a +1px step at y=3713 inside the masked self-varying rows 3712:96 (marquee, excluded as authored-volatile by the reference) — an offset counted inside an excluded mask; outside it the total is 8px (bound 8px), pixel aligned 1.91%",
+          "at": "2026-11-18T18:50:52.218Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-18T20-54-41-561Z",
+          "at": "2026-11-18T20:54:41.561Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-18T22-12-05-633Z",
+          "at": "2026-11-18T22:12:05.634Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-11-19T02-34-34-509Z",
+          "at": "2026-11-19T02:34:34.512Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-11-19T04-55-00-856Z",
+          "at": "2026-11-19T04:55:00.862Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-11-19T07-14-26-296Z",
+          "at": "2026-11-19T07:14:26.297Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

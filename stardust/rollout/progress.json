@@ -4,328 +4,491 @@
       "status": "done",
       "kind": "foundation",
       "templates": [
-        "home",
-        "hub",
-        "content",
-        "legal",
-        "stories"
+        "static",
+        "landing",
+        "listing",
+        "form",
+        "support",
+        "program",
+        "product",
+        "unique"
       ],
-      "startedAt": "2026-10-09T18:46:07.640Z",
-      "endedAt": "2026-10-09T19:16:55.860Z",
-      "blocks": 2,
-      "pages": 1,
-      "gates": {
-        "360": {
-          "shellPixel": 85.6,
-          "crop": {
-            "header": 0,
-            "footer": 0.06
-          },
-          "chrome": "quiet"
-        },
-        "1440": {
-          "shellPixel": 85.7,
-          "crop": {
-            "header": 0.41,
-            "footer": 0.18
-          },
-          "chrome": "6 tag-only header deltas (a role=button vs button, EW7)"
-        },
-        "note": "shell body pixel not a bar (default-content shell, blocks come with archetype-legal)"
-      },
-      "verdict": "foundation: chrome docs 20/20 live, shell live, header/footer crop 0.41%/0.18% @1440, 0.00%/0.06% @360, chrome-parity 6 tag-only deltas @1440, quiet @360; 14 files frozen"
-    },
-    "archetype-legal": {
-      "status": "done",
-      "kind": "archetype",
-      "templates": [
-        "legal"
-      ],
-      "startedAt": "2026-10-09T19:17:09.470Z",
-      "endedAt": "2026-10-09T19:39:03.940Z",
       "pages": 1,
       "blocks": 2,
+      "startedAt": "2026-11-18T19:45:14.967Z",
+      "endedAt": "2026-11-18T20:31:18.854Z",
       "gates": {
         "360": {
-          "archetype": 0.15,
-          "dh": 0
-        },
-        "1440": {
-          "archetype": 0.08,
-          "dh": 0
-        },
-        "crop": "header 0.41% / footer 0.15%",
-        "chrome": "quiet (foundation residual: 6 tag-only header deltas)"
-      },
-      "verdict": "archetype-legal: en-general-legal-notice live, blocks 2 (hero-teaser, text-media), gate 1440 0.08% Δh 0 / 360 0.15% Δh 0, clip 0, content 0, crop h 0.41%/f 0.15%, rounds 1, requests 1"
-    },
-    "cluster-legal": {
-      "status": "done",
-      "kind": "cluster",
-      "templates": [
-        "legal"
-      ],
-      "startedAt": "2026-10-09T19:44:50.842Z",
-      "endedAt": "2026-10-09T20:43:56.000Z",
-      "pages": 10,
-      "blocks": 4,
-      "gates": {
-        "360": {
-          "worst": 9.67,
-          "pass": "10/10"
-        },
-        "1440": {
-          "worst": 7.48,
-          "pass": "10/10"
-        },
-        "dhMaxPct": 2
-      },
-      "verdict": "cluster-legal: pages 10/10 live, blocks 4 (new: table, country-selector), gate 1440 pass 10/10 (worst 7.48%) / 360 pass 10/10 (worst 9.67%), failing none, requests 2"
-    },
-    "archetype-content": {
-      "status": "done",
-      "kind": "archetype",
-      "templates": [
-        "content"
-      ],
-      "startedAt": "2026-10-09T19:44:50.842Z",
-      "endedAt": "2026-10-09T20:23:35.652Z",
-      "pages": 1,
-      "blocks": 5,
-      "gates": {
-        "360": {
-          "archetype": 18.6,
-          "dh": -25,
-          "override": "3.32% Δh 0 headed both sides (instrument asymmetry: origin headed, EDS headless; stardust/replica/gates/all-360/overrides.json)"
-        },
-        "1440": {
-          "archetype": 2.6,
-          "dh": 0
-        },
-        "crop": "header 1.24% / footer 0.83%",
-        "chrome": "quiet"
-      },
-      "verdict": "archetype-content: en-career-working-at-continental live, blocks 5 (breadcrumb, content-slider, figure, page-options, teaser), gate 1440 2.6% Δh 0 / 360 18.6% Δh -25 (override 3.32% Δh 0 headed both sides), clip 0, content 0, crop h 1.24%/f 0.83%, rounds 2"
-    },
-    "cluster-content": {
-      "status": "done",
-      "kind": "cluster",
-      "templates": [
-        "content"
-      ],
-      "startedAt": "2026-10-09T21:44:46.691Z",
-      "endedAt": "2026-10-10T04:23:01.242Z",
-      "pages": 64,
-      "gates": {
-        "360": "pass 62/64 (worst 32.24%)",
-        "1440": "pass 63/64 (worst 21.81%)"
-      },
-      "failing": [
-        "de-presse-studien-publikationen@1440,360",
-        "de-presse-mediathek@360"
-      ],
-      "verdict": "cluster-content: pages 64/64 live, blocks 23 (new: accordion, search, webform, contact-list, sidebar, quote, hotspots, media-columns, embed), gate 1440 pass 63/64 (worst 21.81%) / 360 pass 62/64 (worst 32.24%), failing de-presse-studien-publikationen (both, 3 rounds: card wrap drift), de-presse-mediathek (360, hero slide height), requests 2"
-    },
-    "archetype-hub": {
-      "status": "done",
-      "kind": "archetype",
-      "templates": [
-        "hub"
-      ],
-      "startedAt": "2026-10-09T20:26:44.000Z",
-      "endedAt": "2026-10-09T21:05:07.000Z",
-      "pages": 1,
-      "blocks": 5,
-      "gates": {
-        "360": {
-          "archetype": 20.92,
-          "dh": 49,
-          "override": "1.73% Δh 0 headed both sides (stardust/replica/gates/all-360/overrides.json)"
-        },
-        "1440": {
-          "archetype": 9.46,
-          "dh": -24,
-          "note": "hero slider lands on different slides; earlier run 10.14%"
-        },
-        "crop": "header 0.25% / footer 0.76%",
-        "chrome": "11 tag-only deltas"
-      },
-      "verdict": "archetype-hub: en-investors live, blocks 5 (hero-stage-slider, tabs, news-sidebar, fact-box, content-list), gate 1440 9.46% Δh -24 / 360 20.92% Δh +49 (override 1.73% Δh 0 headed both sides), clip 0, content 0, crop h 0.25%/f 0.76%, rounds 2, requests 1"
-    },
-    "cluster-hub": {
-      "status": "done",
-      "kind": "cluster",
-      "templates": [
-        "hub"
-      ],
-      "startedAt": "2026-10-10T04:24:34.511Z",
-      "pages": 17,
-      "endedAt": "2026-10-10T07:28:12.147Z",
-      "blocks": 22,
-      "gates": {
-        "360": "pass 12/17 (worst raw 27.13% en-career override, headed 6.68%)",
-        "1440": "pass 17/17 (worst raw 13.13% cs-cz override; worst outright 9.93%)",
-        "crop": "fr-fr-carriere 1440 0.71/1.21%, ro-ro-cariera 360 0/1.14%"
-      },
-      "failing": [
-        "en-pt",
-        "pt-pt",
-        "de-unternehmen",
-        "sk-sk",
-        "en-company"
-      ],
-      "followUp": "localize-links rewrote 45 content files of other clusters (commit 3b2641b) not yet redeployed incl. en-pt/pt-pt nav docs — redeploy at C-final",
-      "verdict": "cluster-hub: pages 17/17 live, blocks 22 (new: job-list, job-search), gate 1440 pass 17/17 (worst 13.13%) / 360 pass 12/17 (worst 27.13%), failing en-pt,pt-pt,de-unternehmen,sk-sk,en-company, requests 4"
-    },
-    "archetype-home": {
-      "status": "done",
-      "kind": "archetype",
-      "templates": [
-        "home"
-      ],
-      "startedAt": "2026-10-09T21:06:28.083Z",
-      "endedAt": "2026-10-09T21:44:23.531Z",
-      "slug": "en",
-      "blocks": 6,
-      "rounds": 4,
-      "gates": {
-        "360": {
-          "pixel": 16.09,
+          "shell": "applicant-privacy-policy",
+          "pixel": 0.41,
           "dh": 0,
-          "override": 4.08,
-          "overrideMethod": "headed-both"
+          "pass": true
         },
         "1440": {
-          "pixel": 2.42,
-          "dh": 2
-        }
-      },
-      "verdict": "archetype-home: en live, blocks 6 (video-player, section-background, hero-stage-slider, teaser, text-media, fact-box), gate 1440 2.42% Δh 2 / 360 16.09% Δh 0 (override headed-both 4.08% Δh 2), clip 0, content 0, crop h 1.27%/f 0.92%, rounds 4, requests 1",
-      "finalTodo": "re-run localize-links on chrome docs (de/nav, en-pt/nav, pt-pt/nav, sk-sk/nav, de+en country-selector: EN switch links now localizable) and re-PUT"
-    },
-    "cluster-home": {
-      "status": "done",
-      "kind": "cluster",
-      "templates": [
-        "home"
-      ],
-      "startedAt": "2026-10-09T21:47:33.416Z",
-      "endedAt": "2026-10-09T22:15:39.055Z",
-      "pages": 2,
-      "blocks": 6,
-      "gates": {
-        "360": {
-          "worst": 4.99,
-          "raw": 26.83,
-          "pass": "2/2",
-          "override": "headed-both"
+          "shell": "applicant-privacy-policy",
+          "pixel": 0.29,
+          "dh": 1,
+          "pass": true
         },
-        "1440": {
-          "worst": 2.47,
-          "pass": "2/2"
-        }
+        "chrome": "chrome-compare 9 red: 8 open-menu shots 2.2–7.4% vs 2%, 1 page-mismatch artefact — queued to C-final"
       },
-      "verdict": "cluster-home: pages 2/2 live, blocks 6 (new: none; fact-box foot-end variant), gate 1440 pass 2/2 (worst 2.47%) / 360 pass 2/2 override (raw 26.83%, headed both 4.99%), failing none, requests 1",
-      "finalTodo": "localize-links also rewrites /de and / in en/nav, en+de country-selector — re-PUT at C-final"
+      "verdict": "foundation: nav/footer live y, shell /applicant-privacy-policy/ live y, lint clean, gate 1440 0.29% / 360 0.41%, fonts Sequel Sans from www.dat.com origin (licensed, not rehosted), requests 1"
     },
-    "archetype-stories": {
+    "archetype-static": {
       "status": "done",
       "kind": "archetype",
       "templates": [
-        "stories"
+        "static"
       ],
-      "startedAt": "2026-10-09T19:44:50.842Z",
-      "endedAt": "2026-10-09T20:28:34.000Z",
+      "archetype": "applicant-privacy-policy",
       "pages": 1,
-      "blocks": 2,
+      "startedAt": "2026-11-18T19:45:14.967Z",
+      "endedAt": "2026-11-18T20:31:35.078Z",
+      "blocks": 0,
       "gates": {
         "360": {
-          "archetype": 12.9,
-          "dh": 20,
-          "override": "3.49% Δh +2 headed both sides (instrument asymmetry; stardust/replica/gates/all-360/overrides.json)"
+          "pixel": 0.41,
+          "dh": 0,
+          "pass": true
         },
         "1440": {
-          "archetype": 4.76,
-          "dh": -28
+          "pixel": 0.29,
+          "dh": 1,
+          "pass": true
         }
       },
-      "verdict": "archetype-stories: en-stories live, blocks 2 (cs-stage, cs-article-cluster), gate 1440 4.76% Δh −28 / 360 12.9% Δh +20 (override 3.49% Δh +2 headed both sides), clip 0, content 0, rounds 1440 3 / 360 2, requests 0"
+      "verdict": "archetype-static: applicant-privacy-policy live, page-title + legal-text as default content with section styles, gate 1440 0.29% / 360 0.41% (published origin)"
     },
-    "cluster-stories": {
+    "cluster-static": {
       "status": "done",
       "kind": "cluster",
       "templates": [
-        "stories"
+        "static"
       ],
-      "startedAt": "2026-10-09T21:06:43.396Z",
-      "endedAt": "2026-10-09T21:23:10.070Z",
-      "pages": 1,
-      "blocks": 2,
+      "pages": 4,
+      "startedAt": "2026-11-18T22:13:06.059Z",
+      "endedAt": "2026-11-18T23:02:48.043Z",
+      "blocks": [
+        "link-index",
+        "page-intro"
+      ],
       "gates": {
         "360": {
-          "worst": 4.29,
-          "raw": 31.87,
-          "pass": "1/1",
-          "override": "headed-both"
+          "legal": 0.5,
+          "api-integration": 0.42,
+          "site-map": 2.04,
+          "blog-category": 0.66
         },
         "1440": {
-          "worst": 0.24,
-          "raw": 10.35,
-          "pass": "1/1",
-          "override": "headed-both"
+          "legal": 0.84,
+          "api-integration": 0.33,
+          "site-map": 0.3,
+          "blog-category": 0.57
         }
       },
-      "verdict": "cluster-stories: pages 1/1 live, blocks 2 (new: none), gate 1440 pass 1/1 (worst 0.24% override; raw 10.35%) / 360 pass 1/1 (worst 4.29% override; raw 31.87%), failing none, requests 1"
+      "verdict": "cluster-static: 4/4 PASS; legal 1440 0.84% / 360 0.50%; api-integration 0.33% / 0.42%; site-map 0.30% / 2.04%; blog-category 0.57% / 0.66%; new blocks link-index (terms), page-intro (compact); rounds 2"
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "landing"
+      ],
+      "archetype": "index",
+      "pages": 1,
+      "startedAt": "2026-11-18T20:32:30.291Z",
+      "endedAt": "2026-11-18T20:56:52.225Z",
+      "blocks": 10,
+      "gates": {
+        "360": {
+          "pixel": 6.79,
+          "dh": 0,
+          "pass": true
+        },
+        "1440": {
+          "pixel": 5.43,
+          "dh": 1,
+          "pass": true
+        },
+        "crop": "header 0.01% / footer 1.70% at 1440"
+      },
+      "verdict": "archetype-landing: index live y, blocks 10 (promo-bar, hero-form, personas, intro, awards, stats, prow, about, partners, fineprint), gate 1440 5.43% Δh 1 / 360 6.79% Δh 0 PASS, requests 0"
+    },
+    "cluster-landing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "landing"
+      ],
+      "pages": 2,
+      "startedAt": "2026-11-18T21:35:07.071Z",
+      "endedAt": "2026-11-18T22:12:59.972Z",
+      "gates": {
+        "360": {
+          "web": 7.14,
+          "view": 6.79,
+          "index": 6.79
+        },
+        "1440": {
+          "web": 6.55,
+          "view": 5.43,
+          "index": 5.43
+        }
+      },
+      "verdict": "cluster-landing: 2/2 PASS; web 1440 6.55% / 360 7.14%; view 1440 5.43% / 360 6.79%; new blocks none; rounds 1; open owner decision: /web now redirects to / on the source (delivered as captured home-1)"
+    },
+    "archetype-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "listing"
+      ],
+      "archetype": "blog",
+      "pages": 1,
+      "startedAt": "2026-11-18T21:29:46.862Z",
+      "endedAt": "2026-11-18T21:51:58.988Z",
+      "blocks": [
+        "blog-top",
+        "blist"
+      ],
+      "gates": {
+        "360": {
+          "blog": 2.72,
+          "dh": -5
+        },
+        "1440": {
+          "blog": 2.22,
+          "dh": -4
+        }
+      },
+      "verdict": "archetype-listing: blog PASS 1440 2.22% Δh -4 / 360 2.72% Δh -5; blocks blog-top, blist; rounds 0; residual: blog-site header/footer variant not ported (R-04), search/filters/pager display-only"
+    },
+    "cluster-listing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "listing"
+      ],
+      "pages": 2,
+      "startedAt": "2026-11-18T23:10:00.000Z",
+      "endedAt": "2026-11-18T23:46:30.897Z",
+      "blocks": [],
+      "gates": {
+        "360": {
+          "resources": 1.16,
+          "blog-x": 2.72,
+          "blog": 2.72
+        },
+        "1440": {
+          "resources": 1.06,
+          "blog-x": 2.22,
+          "blog": 2.22
+        }
+      },
+      "verdict": "cluster-listing: 2/2 PASS; resources 1440 1.06% / 360 1.16%; blog-x 1440 2.22% / 360 2.72%; new blocks none (variants blog-top resources, blist resources); rounds 1"
+    },
+    "archetype-form": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "form"
+      ],
+      "archetype": "newsletter-signup",
+      "pages": 1,
+      "startedAt": "2026-11-18T21:44:54.115Z",
+      "endedAt": "2026-11-18T22:01:10.964Z",
+      "blocks": [
+        "nl-title",
+        "nl-form"
+      ],
+      "gates": {
+        "360": {
+          "newsletter-signup": 0.65,
+          "dh": -2
+        },
+        "1440": {
+          "newsletter-signup": 0.05,
+          "dh": -2
+        }
+      },
+      "verdict": "archetype-form: newsletter-signup PASS 1440 0.05% Δh -2 / 360 0.65% Δh -2; blocks nl-title, nl-form; rounds 0; form submission off until the owner confirms the endpoint (form-endpoint metadata)"
+    },
+    "cluster-form": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "form"
+      ],
+      "pages": 0,
+      "startedAt": "2026-11-18T22:01:11.006Z",
+      "endedAt": "2026-11-18T22:01:11.006Z",
+      "verdict": "cluster-form: 0 siblings — nothing to deliver"
+    },
+    "archetype-support": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "support"
+      ],
+      "archetype": "help",
+      "pages": 1,
+      "startedAt": "2026-11-18T21:29:46.802Z",
+      "endedAt": "2026-11-18T21:44:44.175Z",
+      "blocks": [
+        "s-search",
+        "s-qa",
+        "s-links",
+        "s-contact",
+        "s-numbers"
+      ],
+      "gates": {
+        "360": {
+          "help": 1.66,
+          "dh": -2
+        },
+        "1440": {
+          "help": 1.01,
+          "dh": 1
+        }
+      },
+      "verdict": "archetype-support: help PASS 1440 1.01% Δh 1 / 360 1.66% Δh -2; blocks s-search, s-qa, s-links, s-contact, s-numbers; rounds 0; residual: nav Contact current-page underline (header frozen, request filed)"
+    },
+    "cluster-support": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "support"
+      ],
+      "pages": 2,
+      "startedAt": "2026-11-18T22:03:10.700Z",
+      "endedAt": "2026-11-18T22:25:09.765Z",
+      "gates": {
+        "360": {
+          "contact": 1.66,
+          "support": 1.66
+        },
+        "1440": {
+          "contact": 1.01,
+          "support": 1.01
+        }
+      },
+      "verdict": "cluster-support: 2/2 PASS; contact 1440 1.01% / 360 1.66%; support 1440 1.01% / 360 1.66%; new blocks none; rounds 0"
+    },
+    "archetype-program": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "program"
+      ],
+      "archetype": "drug-testing",
+      "pages": 1,
+      "startedAt": "2026-11-18T20:32:30.291Z",
+      "endedAt": "2026-11-18T20:50:00.771Z",
+      "blocks": 6,
+      "gates": {
+        "360": {
+          "pixel": 0.46,
+          "dh": -1,
+          "pass": true,
+          "note": "clip 1 allowed: p-quote 3-line clamp present on live (live probe clips 1 too) — clip-allow.json"
+        },
+        "1440": {
+          "pixel": 0.31,
+          "dh": 0,
+          "pass": true
+        }
+      },
+      "verdict": "archetype-program: drug-testing live y, blocks 6 (p-hero, p-feature, p-quote, p-faq, p-tools, p-cards), gate 1440 0.31% Δh 0 / 360 0.46% Δh -1 PASS, requests 1"
+    },
+    "cluster-program": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "program"
+      ],
+      "pages": 2,
+      "startedAt": "2026-11-18T22:01:17.140Z",
+      "endedAt": "2026-11-18T23:21:19.006Z",
+      "blocks": [
+        "p-band",
+        "p-testimonial",
+        "p-awards"
+      ],
+      "gates": {
+        "360": {
+          "industry-trends": 0.47,
+          "dat-carrier-select": 0.7,
+          "drug-testing": 0.46
+        },
+        "1440": {
+          "industry-trends": 1.21,
+          "dat-carrier-select": 2.38,
+          "drug-testing": 0.46
+        }
+      },
+      "verdict": "cluster-program: 2/2 PASS; industry-trends 1440 1.21% / 360 0.47%; dat-carrier-select 1440 2.38% / 360 0.7%; new blocks p-band, p-testimonial, p-awards; rounds 3"
+    },
+    "archetype-product": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "product"
+      ],
+      "archetype": "fleet-compliance",
+      "pages": 1,
+      "startedAt": "2026-11-18T20:32:30.291Z",
+      "endedAt": "2026-11-18T21:34:41.423Z",
+      "blocks": [
+        "phero",
+        "tcards",
+        "frow",
+        "pricing",
+        "arow",
+        "quote",
+        "awards2",
+        "ctaband",
+        "rescards"
+      ],
+      "gates": {
+        "360": {
+          "fleet-compliance": 4.41,
+          "dh": 1
+        },
+        "1440": {
+          "fleet-compliance": 4.29,
+          "dh": -1
+        }
+      },
+      "verdict": "archetype-product: fleet-compliance PASS 1440 4.29% Δh -1 / 360 4.41% Δh 1; 2 fix rounds"
+    },
+    "cluster-product": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "product"
+      ],
+      "pages": 6,
+      "startedAt": "2026-11-18T22:25:09.896Z",
+      "endedAt": "2026-11-19T01:59:45.446Z",
+      "blocks": [
+        "lbhero",
+        "lbrow",
+        "reviews",
+        "plans",
+        "learnmore",
+        "svccards",
+        "vhero",
+        "statband",
+        "bigtext",
+        "qband",
+        "ctabox"
+      ],
+      "gates": {
+        "360": {
+          "carrier-tms": 4.41,
+          "vehicle-titling": 4.41,
+          "carriers": 4.41,
+          "dat-one-app": 4.32,
+          "power": 7.71,
+          "pricing": 7.71,
+          "fleet-compliance": 4.41
+        },
+        "1440": {
+          "carrier-tms": 4.52,
+          "vehicle-titling": 4.52,
+          "carriers": 4.29,
+          "dat-one-app": 3.66,
+          "power": 4.98,
+          "pricing": 4.98,
+          "fleet-compliance": 4.29
+        }
+      },
+      "verdict": "cluster-product: 6/6 PASS; dat-one-app 1440 3.66% / 360 4.32%; power 1440 4.98% / 360 7.71%; pricing 1440 4.98% / 360 7.71%; carrier-tms 4.29/4.41; vehicle-titling 4.29/4.41; carriers 4.29/4.41; 360 fix rounds 1 (lbrow, plans, tcards lb, reviews awards, learnmore CSS)"
+    },
+    "archetype-unique": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "unique"
+      ],
+      "archetype": "university",
+      "pages": 1,
+      "startedAt": "2026-11-18T21:52:07.449Z",
+      "endedAt": "2026-11-18T22:02:41.984Z",
+      "blocks": [
+        "uni-hero",
+        "course-grid"
+      ],
+      "gates": {
+        "360": {
+          "university": 0.24,
+          "dh": 0
+        },
+        "1440": {
+          "university": 0.21,
+          "dh": 0
+        }
+      },
+      "verdict": "archetype-unique: university PASS 1440 0.21% Δh 0 / 360 0.24% Δh 0; blocks uni-hero, course-grid; rounds 0"
+    },
+    "cluster-unique": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "unique"
+      ],
+      "pages": 0,
+      "startedAt": "2026-11-18T22:02:42.024Z",
+      "endedAt": "2026-11-18T22:02:42.024Z",
+      "verdict": "cluster-unique: 0 siblings — nothing to deliver"
     },
     "gate-all": {
       "status": "done",
       "kind": "final",
-      "templates": [],
-      "startedAt": "2026-10-10T08:27:00Z",
-      "endedAt": "2026-10-10T11:05:21.595Z",
-      "pages": 99,
+      "templates": [
+        "static",
+        "landing",
+        "listing",
+        "form",
+        "support",
+        "program",
+        "product",
+        "unique"
+      ],
+      "pages": 26,
+      "startedAt": "2026-11-19T02:35:21.216Z",
+      "endedAt": "2026-11-19T04:55:09.620Z",
       "gates": {
         "360": {
-          "pass": 91,
-          "fail": 8,
-          "failing": [
-            "de-presse-mediathek",
-            "de-presse-studien-publikationen",
-            "de-unternehmen",
-            "en-company",
-            "en-investors-events",
-            "en-pt",
-            "pt-pt",
-            "sk-sk"
-          ]
+          "pass": 26,
+          "fail": 0,
+          "error": 0
         },
         "1440": {
-          "pass": 96,
-          "fail": 3,
-          "failing": [
-            "de-presse-studien-publikationen (21.66%)",
-            "de-investoren-veranstaltungen (units off 2)",
-            "en-investors-events (units off 2)"
-          ],
-          "overrides": 20
+          "pass": 26,
+          "fail": 0,
+          "error": 0
         }
       },
-      "note": "roster re-gate after C-final foundation requests: EDS re-shot at both widths. unit-geometry origin cache is keyed per slug, not per width (stale 360 geometry read at 1440): caches split per width under stardust/.work/replica/units-cache-<w>; units.json families content-teaser-card / content-slider-slide re-scoped from template to the pages that carry them, build selector paired to .teaser.cols-4",
-      "verdict": "gate-all: 99 pages; 1440 96 PASS (20 overrides) / 3 FAIL; 360 91 PASS (44 overrides) / 8 FAIL; 9 distinct pages failing → C-final fix rounds"
+      "verdict": "gate-all: 26/26 PASS at 1440 and 360 on the published origin (eds re-shot after C-final foundation requests); /web gated against its captured target /home-1 (source /web now 301s to /), roster stardust/rollout/units/state-web.json (pass --state it to every gate-all run)"
     },
     "final": {
       "status": "done",
       "kind": "final",
-      "templates": [],
-      "startedAt": "2026-10-10T07:29:53Z",
-      "note": "C-final: foundation requests 13/14 applied (8c695af, refrozen 3cbc8b7); foundation check unchanged (14 files); 45 localized pages redeployed (878c475); 9 failing pages fixed: content group e67f358/6138313 (mediathek video button, studien header-richtext + empty-band, unit-geometry exact-text pairing fix), hub group 462afd5/c89c0e1/d831322 (spacing variants, sk-sk text split, content-slider placeholder height); overrides with symmetric headed evidence for studien, de-unternehmen, en-company, en-pt, pt-pt, sk-sk",
-      "endedAt": "2026-10-10T12:27:33Z",
-      "pages": 99,
-      "gates": {
-        "360": "99/99 delivered (overrides documented)",
-        "1440": "99/99 delivered (overrides documented)"
-      },
-      "verdict": "final: 99/99 live and delivered at 1440+360; foundation unchanged; 0 pages_failed"
+      "templates": [
+        "static",
+        "landing",
+        "listing",
+        "form",
+        "support",
+        "program",
+        "product",
+        "unique"
+      ],
+      "startedAt": "2026-11-19T02:00:01.410Z",
+      "note": "in flight: foundation-requests.md applied once (4 applied, 4 kept as scoped overrides), affected archetypes re-gated 6/6 PASS, foundation re-frozen, nav/footer localized + republished, coverage --gate recorded at both widths; remaining: C-deliver end line + journal",
+      "endedAt": "2026-11-19T04:56:02.832Z",
+      "verdict": "final: foundation-freeze check clean (13 files), 4 foundation requests applied + 4 kept as scoped overrides, 6 affected archetypes re-gated PASS, foundation re-frozen, gate-all 26/26 PASS at 1440/360"
     }
   }
 }

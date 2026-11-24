@@ -1,0 +1,400 @@
+/* hero-form — copy column + DAT Outgo signup panel (index.css § hero-form) */
+.hero-form {
+  padding: 10px 0 0;
+  background:
+    linear-gradient(to bottom, rgb(255 255 255 / 0%) 50%, #fff 100%),
+    linear-gradient(70deg, #c9d7f4 0%, #c9d7f4 10%, #fff 25%, #fff 70%, #c9d7f4 120%, #c9d7f4 100%);
+}
+
+.hero-form .hero-form-copy {
+  padding: 24px;
+}
+
+.hero-form .hero-form-logo img {
+  width: 100%;
+  height: 48px;
+  margin-bottom: 24px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.hero-form .hero-form-title h1 {
+  margin-bottom: 20px;
+  color: var(--c-ink-2);
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.hero-form .hero-form-body {
+  color: #000;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.hero-form .hero-form-body p {
+  margin-bottom: 20px;
+}
+
+.hero-form .hero-form-more {
+  display: none;
+  margin-bottom: 20px;
+  color: #000;
+  font-size: 18px;
+  line-height: 22px;
+}
+
+.hero-form .hero-form-more a:any-link {
+  color: var(--c-blue);
+  font-size: 18px;
+  line-height: 27px;
+  text-decoration: underline;
+}
+
+.hero-form .callout {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  align-items: center;
+  gap: 16px 6px;
+  margin-bottom: 10px;
+  padding: 24px;
+  border-radius: 4px;
+  background: var(--c-blue-100);
+}
+
+.hero-form .callout-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 6px;
+  border-radius: 30px;
+  background: var(--c-blue-200);
+  color: var(--c-blue-link);
+}
+
+.hero-form .callout-icon svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.hero-form .callout-title :is(h2, h3, h4, h5, h6, p) {
+  color: var(--c-blue-link);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.hero-form .callout-sub p {
+  margin-top: 5px;
+  color: var(--c-blue-link);
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.hero-form .callout-btn {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 36px;
+  padding: 0 16px;
+  border: 1px solid var(--c-blue-link);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--c-blue-link);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 12px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+/* the label paints uppercase like the source's cg-button shadow text */
+.hero-form .callout-btn p::first-line {
+  text-transform: uppercase;
+}
+
+.hero-form .hero-form-panel {
+  padding: 24px;
+  border-top: 1px solid var(--c-blue-300);
+  border-bottom: 1px solid var(--c-blue-300);
+  background: #fff;
+}
+
+.hero-form .hero-form-panel-title {
+  display: none;
+  margin-bottom: 20px;
+}
+
+.hero-form .hero-form-panel-title :is(h2, h3, h4, h5, h6, p) {
+  color: var(--c-ink);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 28px;
+  text-align: center;
+}
+
+.hero-form .signup {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.hero-form .signup-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.hero-form .signup-field-full,
+.hero-form .signup-captcha,
+.hero-form .signup-submit,
+.hero-form .signup-legal {
+  grid-column: 1 / -1;
+}
+
+.hero-form .signup label {
+  margin: 0 12px 8px 0;
+  color: #636d79;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  text-transform: capitalize;
+}
+
+.hero-form .signup-req {
+  margin-left: 4px;
+  color: #c64e1b;
+}
+
+.hero-form .signup input,
+.hero-form .signup select {
+  width: 100%;
+  height: 54px;
+  padding: 8px 8px 8px 15px;
+  border: 1px solid rgb(99 109 121 / 47%);
+  border-radius: 5px;
+  background: #fff;
+  color: var(--c-ink);
+  font: 16px/1 var(--font-sans);
+  appearance: none;
+}
+
+.hero-form .signup select {
+  padding: 0 32px 0 16px;
+  font-size: 16px;
+}
+
+.hero-form .signup-select {
+  position: relative;
+  display: block;
+}
+
+.hero-form .signup-chev {
+  position: absolute;
+  top: 15px;
+  right: 8px;
+  width: 24px;
+  height: 24px;
+  color: var(--c-blue-link);
+  pointer-events: none;
+}
+
+.hero-form .signup-combo {
+  display: flex;
+}
+
+.hero-form .signup-select-id {
+  flex: none;
+  width: 85px;
+}
+
+.hero-form .signup-combo select {
+  border-radius: 5px 0 0 5px;
+}
+
+.hero-form .signup-select-id .signup-chev {
+  right: 4px;
+}
+
+.hero-form .signup-combo input {
+  flex: 1;
+  border-left: 0;
+  border-radius: 0 5px 5px 0;
+}
+
+/* Cloudflare Turnstile widget (third-party iframe) — static placeholder of its idle frame */
+.hero-form .signup-captcha {
+  position: relative;
+  width: 300px;
+  height: 65px;
+  margin-bottom: 21px;
+  border: 1px solid #e0e0e0;
+  border-radius: 0;
+  background: #fafafa;
+}
+
+.hero-form .signup-captcha::before {
+  content: "Verify you are human";
+  position: absolute;
+  top: 22px;
+  left: 14px;
+  padding-left: 30px;
+  background: no-repeat left center / 20px 20px url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3crect x='1' y='1' width='18' height='18' rx='2' fill='%23fff' stroke='%23666' stroke-width='2'/%3e%3c/svg%3e");
+  color: #232323;
+  font: 14px/20px -apple-system, "Segoe UI", roboto, arial, sans-serif;
+}
+
+.hero-form .signup-captcha::after {
+  content: "CLOUDFLARE";
+  position: absolute;
+  top: 26px;
+  right: 12px;
+  color: #232323;
+  font: 700 7px/8px arial, sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.hero-form .signup-submit {
+  height: 36px;
+  margin-bottom: 15px;
+  padding: 10px 24px;
+  border: 0;
+  border-radius: 50px;
+  background: var(--c-blue);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.hero-form .signup-legal p {
+  margin-top: -8px;
+  color: var(--c-ink);
+  font: 14px/22px "CentraNo2", sans-serif;
+}
+
+.hero-form .signup-legal a:any-link {
+  color: var(--c-ink);
+  font-family: var(--font-sans);
+}
+
+/* h1 accent (sibling /web: "Guaranteed." in brand blue, same weight) */
+.hero-form .hero-form-title h1 strong {
+  color: var(--c-blue);
+  font-weight: inherit;
+}
+
+/* variant twins: phone copies of "learn more" and the panel title (below 768px only) */
+.hero-form.twins .hero-form-more-m,
+.hero-form.twins .hero-form-panel-title-m {
+  display: block;
+}
+
+/* the source's last lede paragraph keeps its 20px margin inside the twins' widget box */
+.hero-form.twins .hero-form-body {
+  padding-bottom: 20px;
+}
+
+.hero-form.twins .hero-form-more-m {
+  font-size: 16px;
+}
+
+.hero-form.twins .hero-form-more-m a:any-link {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@media (width >= 768px) {
+  .hero-form {
+    padding: 48px 64px 32px;
+  }
+
+  .hero-form .hero-form-grid {
+    display: flex;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+  .hero-form .hero-form-copy {
+    display: flex;
+    flex: 0 0 50%;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 40px;
+  }
+
+  .hero-form .hero-form-logo img {
+    width: 452px;
+    height: 70px;
+    margin-bottom: 35px;
+  }
+
+  .hero-form .hero-form-title h1 {
+    padding-right: 59px;
+    font-size: 48px;
+    line-height: 62px;
+  }
+
+  .hero-form .hero-form-body {
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  .hero-form .hero-form-more {
+    display: block;
+    line-height: 27px;
+  }
+
+  .hero-form .callout {
+    grid-template-columns: 34px 1fr auto;
+    column-gap: 19px;
+    margin-bottom: 0;
+  }
+
+  .hero-form .callout-btn {
+    grid-column: auto;
+    width: 195px;
+  }
+
+  .hero-form .hero-form-panel {
+    flex: 1 1 auto;
+    margin-left: 24px;
+    border: 1px solid var(--c-blue-300);
+    border-radius: 4px;
+  }
+
+  .hero-form .hero-form-panel-title {
+    display: block;
+  }
+
+  .hero-form .signup {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 0;
+  }
+
+  .hero-form .signup-submit {
+    font-size: 18px;
+  }
+
+  .hero-form .signup-legal p {
+    font-size: 16px;
+  }
+
+  .hero-form.twins .hero-form-more-m,
+  .hero-form.twins .hero-form-panel-title-m {
+    display: none;
+  }
+
+  .hero-form.twins .hero-form-body {
+    padding-bottom: 0;
+  }
+}

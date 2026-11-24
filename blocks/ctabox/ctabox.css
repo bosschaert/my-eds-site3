@@ -1,0 +1,86 @@
+/* ctabox — white CTA box on the ink ground */
+.ctabox {
+  padding: 76px 0;
+  background: #0a0d10;
+}
+
+.ctabox.gradient {
+  padding: 50px 23px;
+  background: linear-gradient(#192129 50%, #0a0d10 50%);
+}
+
+.ctabox .ctabox-box {
+  padding: 60px 20px 59px;
+  background: #fff;
+  text-align: center;
+}
+
+.ctabox.gradient .ctabox-box {
+  padding: 84px 20px 60px;
+}
+
+.ctabox h2 {
+  color: #636466;
+  font-size: 25.632px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.ctabox .ctabox-box > p {
+  margin-top: 20px;
+  color: #636466;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.ctabox .ctabox-btns {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-top: 64px;
+}
+
+.ctabox a.button:any-link {
+  width: 240px;
+}
+
+.ctabox a.button.secondary {
+  border: 2px solid var(--c-blue);
+  background: #fff;
+  color: var(--c-blue);
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: normal;
+}
+
+@media (width >= 768px) {
+  .ctabox .ctabox-box {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 96px 10px 95px;
+  }
+
+  .ctabox.gradient {
+    padding: 60px 0;
+  }
+
+  .ctabox.gradient .ctabox-box {
+    padding: 74px 10px 97px;
+  }
+
+  .ctabox h2 {
+    font-size: 36px;
+  }
+
+  .ctabox .ctabox-btns {
+    flex-direction: row;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 64px;
+  }
+
+  .ctabox.gradient .ctabox-btns {
+    margin-top: 36px;
+  }
+}

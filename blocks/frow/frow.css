@@ -1,0 +1,204 @@
+/* frow — feature row (prototype .frow) */
+.frow {
+  position: relative;
+  margin-bottom: 1px;
+  color: #636466;
+  line-height: 22px;
+}
+
+.frow .frow-head {
+  padding: 40px 58px 49px;
+  text-align: center;
+}
+
+.frow .frow-heading {
+  margin: 0 0 40px;
+}
+
+.frow .frow-heading :is(h2, h3) {
+  margin: 0;
+  color: #636d79;
+  font-size: 25.632px;
+  font-weight: 700;
+  line-height: 36px;
+}
+
+.frow .frow-lede {
+  margin-bottom: 24px;
+}
+
+.frow .frow-lede p,
+.frow .frow-intro p,
+.frow .fitem-text p {
+  margin: 0;
+}
+
+.frow .frow-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.frow .frow-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.frow .frow-copy {
+  padding: 0 35px 20px;
+}
+
+.frow .frow-title {
+  margin: 40px 0;
+}
+
+.frow .frow-title :is(h2, h3) {
+  margin: 0;
+  color: #636d79;
+  font-size: 25.632px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.frow .frow-intro {
+  margin-top: 20px;
+  color: #636466;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.frow .flist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.frow .fitem {
+  display: flex;
+  gap: 20px;
+}
+
+.frow .fitem::before {
+  content: "";
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 3px;
+  background: url("/img/dat/grey-check.png") center / contain no-repeat;
+}
+
+.frow .fitem-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.frow .fitem-title {
+  margin-bottom: 8px;
+}
+
+.frow .fitem-title :is(h4, h5, h6) {
+  margin: 0;
+  color: #636d79;
+  font-family: "Sequel Sans Boldbody", var(--font-sans);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+}
+
+.frow .fitem-text {
+  margin-bottom: 18px;
+  color: #636466;
+  font-size: 12px;
+  line-height: 22px;
+}
+
+.frow .fitem-text a:any-link {
+  color: var(--c-blue-link);
+}
+
+.frow .frow-btns {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 0 25px;
+}
+
+.frow .frow-btns p {
+  margin-bottom: 15px;
+}
+
+.frow .frow-btns a.button:any-link {
+  width: 240px;
+}
+
+.frow .frow-btns a.button.secondary {
+  padding: 8px 25px;
+  border: 2px solid var(--c-blue);
+  border-radius: 25px;
+  background: transparent;
+  color: var(--c-blue);
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: normal;
+}
+
+@media (width >= 768px) {
+  .frow.corner::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: 99;
+    border-style: solid;
+    border-width: 0 0 200px 100px;
+    border-color: rgb(0 70 224 / 80%) transparent;
+  }
+
+  .frow .frow-head {
+    width: 83.333%;
+    margin-left: 8.333%;
+    padding: 84px 250px 49px;
+  }
+
+  .frow .frow-heading {
+    margin: 0 0 40px;
+  }
+
+  .frow .frow-heading :is(h2, h3),
+  .frow .frow-title :is(h2, h3) {
+    font-size: 36px;
+  }
+
+  .frow .frow-grid {
+    flex-direction: row;
+  }
+
+  .frow .frow-media {
+    flex: 0 0 58.333%;
+  }
+
+  .frow .frow-copy {
+    flex: 0 0 41.667%;
+    padding: 0 150px 90px 66px;
+  }
+
+  .frow .frow-title {
+    margin: 0 0 40px;
+  }
+
+  .frow .frow-btns {
+    align-items: flex-start;
+    margin: 0 0 0 35px;
+  }
+}
+
+@media (width >= 1451px) {
+  .frow {
+    max-width: 1450px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

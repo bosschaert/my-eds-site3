@@ -1,0 +1,118 @@
+/* s-numbers — helpful-numbers card (prototype help.css .s-card--numbers + .s-num + .s-row) */
+.s-numbers {
+  margin-top: 39px;
+  padding: 24px 24px 40px;
+  border: 1px solid #c7cfd6;
+  border-radius: 4px;
+  background: var(--c-white);
+}
+
+.s-numbers .s-numbers-title :is(h1, h2, h3, h4, h5, h6) {
+  color: #000;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.s-numbers .s-numbers-list {
+  margin-top: 20px;
+}
+
+.s-numbers .s-numbers-col:nth-child(1) {
+  max-width: 215px;
+}
+
+.s-numbers .s-numbers-col:nth-child(2) {
+  max-width: 210px;
+}
+
+.s-numbers .s-numbers-head {
+  padding-bottom: 16px;
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+}
+
+.s-numbers .s-numbers-day {
+  padding-bottom: 16px;
+  color: var(--c-gray-500);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+}
+
+.s-numbers .s-numbers-addr {
+  margin-bottom: 16px;
+  color: #000;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.s-numbers .s-numbers-person {
+  margin-bottom: 24px;
+  color: #000;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.s-numbers :is(.s-numbers-head, .s-numbers-person) em {
+  color: var(--c-gray-500);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.s-numbers .s-numbers-head em {
+  margin-left: 4px;
+}
+
+.s-numbers .s-numbers-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 16px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+}
+
+.s-numbers .s-numbers-row a:any-link {
+  color: #000;
+  text-decoration: none;
+}
+
+.s-numbers .s-numbers-icon {
+  flex: none;
+  width: 18px;
+  height: 14px;
+  background-color: var(--c-blue);
+  mask: url("phone.svg") center / contain no-repeat;
+}
+
+.s-numbers .s-numbers-icon.is-mail {
+  mask-image: url("envelope.svg");
+}
+
+@media (width >= 768px) {
+  .s-numbers {
+    margin-top: 57px;
+    padding: 24px 0 30px 30px;
+  }
+
+  .s-numbers .s-numbers-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    column-gap: 30px;
+    margin-top: 24px;
+  }
+
+  .s-numbers .s-numbers-col:nth-child(1) {
+    max-width: 190px;
+  }
+
+  .s-numbers .s-numbers-col:nth-child(2) {
+    max-width: 186px;
+  }
+}

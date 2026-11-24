@@ -1,0 +1,448 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-18T19:06:46.555Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.dat.com/applicant-privacy-policy",
+      "http://localhost:8791/applicant-privacy-policy-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.dat.com/applicant-privacy-policy",
+    "http://localhost:8791/applicant-privacy-policy-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.wp-singular.page-template > div.elementor",
+      "isBody": false,
+      "leaves": 81,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1450,
+        "via": "max-width",
+        "selector": "div.elementor-container.elementor-column-gap-no > div.elementor-column.elementor-top-column > div.elementor-widget-wrap.elementor-element-populated > section.elementor-section.elementor-inner-section",
+        "tier": 5,
+        "share": 0.01,
+        "section": 0,
+        "w1": 1440,
+        "maxWidth": "1450px"
+      },
+      {
+        "kind": "module",
+        "px": 1140,
+        "via": "max-width",
+        "selector": "div.elementor-column.elementor-top-column > div.elementor-widget-wrap.elementor-element-populated > section.elementor-section.elementor-inner-section > div.elementor-container.elementor-column-gap-default",
+        "tier": 6,
+        "share": 0.01,
+        "section": 0,
+        "w1": 1140,
+        "maxWidth": "1140px"
+      },
+      {
+        "kind": "shell",
+        "px": 1140,
+        "via": "max-width",
+        "selector": "body.wp-singular.page-template > div.elementor > section.elementor-section.elementor-top-section > div.elementor-container.elementor-column-gap-default",
+        "tier": 2,
+        "share": 0.99,
+        "section": 2,
+        "w1": 1140,
+        "maxWidth": "1140px"
+      },
+      {
+        "kind": "module",
+        "px": 700,
+        "via": "fixed",
+        "selector": "ol > li > ul > table",
+        "tier": 10,
+        "share": 0.02,
+        "section": 2,
+        "w1": 700,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 314,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 13,
+        "share": 0.01,
+        "section": 2,
+        "w1": 314,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 13,
+        "share": 0.01,
+        "section": 2,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 700,
+        "via": "fixed",
+        "selector": "ol > li > ul > table",
+        "tier": 10,
+        "share": 0.06,
+        "section": 2,
+        "w1": 700,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 336,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 13,
+        "share": 0.04,
+        "section": 2,
+        "w1": 336,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 363,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 13,
+        "share": 0.02,
+        "section": 2,
+        "w1": 363,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 700,
+        "via": "fixed",
+        "selector": "ol > li > ul > table",
+        "tier": 10,
+        "share": 0.1,
+        "section": 2,
+        "w1": 700,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 367,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 13,
+        "share": 0.05,
+        "section": 2,
+        "w1": 367,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 332,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 13,
+        "share": 0.05,
+        "section": 2,
+        "w1": 332,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 700,
+        "via": "fixed",
+        "selector": "div.elementor-widget-container > ol > ul > table",
+        "tier": 9,
+        "share": 0.1,
+        "section": 2,
+        "w1": 700,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 316,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 12,
+        "share": 0.05,
+        "section": 2,
+        "w1": 316,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 383,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 12,
+        "share": 0.05,
+        "section": 2,
+        "w1": 383,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.wp-singular.page-template > div.elementor > section.elementor-nested-section.elementor-section",
+        "px": 1450,
+        "capSelector": "div.elementor-container.elementor-column-gap-no > div.elementor-column.elementor-top-column > div.elementor-widget-wrap.elementor-element-populated > section.elementor-section.elementor-inner-section"
+      },
+      {
+        "index": 1,
+        "selector": "body.wp-singular.page-template > div.elementor > section.elementor-section.elementor-top-section",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "body.wp-singular.page-template > div.elementor > section.elementor-section.elementor-top-section",
+        "px": 700,
+        "capSelector": "ol > li > ul > table"
+      },
+      {
+        "index": 3,
+        "selector": "body.wp-singular.page-template > div.elementor > section.elementor-section.elementor-top-section",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 1140,
+    "contentMaxWidth": 1140,
+    "contentFrom": "shell",
+    "maxCap": 1450,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 140
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.page-static > main.site-main",
+      "isBody": false,
+      "leaves": 81,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1140,
+        "via": "max-width",
+        "selector": "body.page-static > main.site-main > section.page-title > div.page-title__inner",
+        "tier": 2,
+        "share": 0.01,
+        "section": 0,
+        "w1": 1140,
+        "maxWidth": "1140px"
+      },
+      {
+        "kind": "shell",
+        "px": 1140,
+        "via": "max-width",
+        "selector": "body.page-static > main.site-main > section.legal-text > div.legal-text__body",
+        "tier": 2,
+        "share": 0.99,
+        "section": 1,
+        "w1": 1140,
+        "maxWidth": "1140px"
+      },
+      {
+        "kind": "module",
+        "px": 700,
+        "via": "fixed",
+        "selector": "li > ul > div.legal-text__table > table",
+        "tier": 7,
+        "share": 0.02,
+        "section": 1,
+        "w1": 700,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 314,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.01,
+        "section": 1,
+        "w1": 314,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.01,
+        "section": 1,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 700,
+        "via": "fixed",
+        "selector": "li > ul > div.legal-text__table > table",
+        "tier": 7,
+        "share": 0.06,
+        "section": 1,
+        "w1": 700,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 336,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.04,
+        "section": 1,
+        "w1": 336,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 363,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.02,
+        "section": 1,
+        "w1": 363,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 700,
+        "via": "fixed",
+        "selector": "li > ul > div.legal-text__table > table",
+        "tier": 7,
+        "share": 0.1,
+        "section": 1,
+        "w1": 700,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 367,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.05,
+        "section": 1,
+        "w1": 367,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 332,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.05,
+        "section": 1,
+        "w1": 332,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 700,
+        "via": "fixed",
+        "selector": "ol > ul > div.legal-text__table > table",
+        "tier": 6,
+        "share": 0.1,
+        "section": 1,
+        "w1": 700,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 316,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 9,
+        "share": 0.05,
+        "section": 1,
+        "w1": 316,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 383,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 9,
+        "share": 0.05,
+        "section": 1,
+        "w1": 383,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.page-static > main.site-main > section.page-title",
+        "px": 1140,
+        "capSelector": "body.page-static > main.site-main > section.page-title > div.page-title__inner"
+      },
+      {
+        "index": 1,
+        "selector": "body.page-static > main.site-main > section.legal-text",
+        "px": 700,
+        "capSelector": "li > ul > div.legal-text__table > table"
+      }
+    ],
+    "shellMaxWidth": 1140,
+    "contentMaxWidth": 1140,
+    "contentFrom": "shell",
+    "maxCap": 1140,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 89
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 1140px = build 1140px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 4 vs build 2 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/4",
+        "detail": "live 1450px → build 1140px, Δ-310px (body.page-static > main.site-main > section.page-title > div.page-title__inner)",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 2/4",
+        "detail": "live full-bleed (body.wp-singular.page-template > div.elementor > section.elementor-section.elementor-top-section) → build 700px (li > ul > div.legal-text__table > table)",
+        "advisory": true
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/applicant-privacy-policy-2560/cap-iter.json"
+}

@@ -1,0 +1,113 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-11-18T19:42:52.672Z",
+  "input": "stardust/.work/dynamics/b2/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.dat.com"
+ ],
+ "consent": {
+  "cmp": {
+   "vendor": "OneTrust",
+   "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+   "attrs": {
+    "data-domain-script": "c90198f9-8c07-4170-a966-f5b2eafce3c4"
+   },
+   "groups": "OnetrustActiveGroups",
+   "event": "OneTrustGroupsUpdated",
+   "viaTagManager": false,
+   "enabled": false
+  },
+  "model": "google-consent-mode",
+  "categories": [
+   {
+    "id": "1",
+    "name": "Strictly Necessary Cookies",
+    "status": "always active"
+   },
+   {
+    "id": "C0017",
+    "name": "Targeting Cookies",
+    "status": "always active"
+   },
+   {
+    "id": "3",
+    "name": "Functional Cookies",
+    "status": "always active"
+   },
+   {
+    "id": "2",
+    "name": "Performance Cookies",
+    "status": "always active"
+   },
+   {
+    "id": "4",
+    "name": "Marketing Cookies",
+    "status": "always active"
+   },
+   {
+    "id": "5",
+    "name": "Social Media Cookies",
+    "status": "always active"
+   },
+   {
+    "id": "SSPD_BG",
+    "name": "Optional Cookies",
+    "status": "always active"
+   }
+  ],
+  "ruleSets": 2,
+  "consentMode": {
+   "pages": 7,
+   "of": 8,
+   "libraries": [
+    "tags/www.googletagmanager.com-gtm-GTM-WMFJ379.js"
+   ]
+  }
+ },
+ "routes": [
+  {
+   "id": "google-tag-manager-1",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-TSBQMMD",
+   "boot": "gtm",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  },
+  {
+   "id": "google-tag-manager-2",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-WMFJ379",
+   "boot": "gtm",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  }
+ ],
+ "otherTags": [
+  "analytics: Google Analytics / Ads",
+  "analytics: session replay",
+  "marketing: HubSpot tracking",
+  "RUM: New Relic",
+  "marketing: ad / retargeting pixel"
+ ],
+ "tagManagers": [
+  "Google Tag Manager"
+ ],
+ "dataLayers": [
+  "dataLayer"
+ ],
+ "tagNotes": {},
+ "rewrite": {
+  "library": null,
+  "rules": [],
+  "dataElements": [],
+  "dataLayer": [],
+  "dataLayerPaths": []
+ },
+ "aemMartech": null,
+ "target": null
+}

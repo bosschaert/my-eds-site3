@@ -1,0 +1,82 @@
+/* p-tools — "Need more tools?" box (prototype drug-testing.css § p-tools, mobile-first,
+   768 = desktop). The white CTA (.btn--white) is the authored <em> link (button.secondary). */
+main .p-tools {
+  padding: 50px 23px;
+  background: linear-gradient(var(--c-slate) 50%, var(--c-ink) 50%);
+  color: var(--c-gray-450);
+  line-height: 22px;
+}
+
+.p-tools .p-tools-box {
+  max-width: 1120px;
+  margin: 10px;
+  padding: 74px 10px 39px;
+  background: var(--c-white);
+  text-align: center;
+}
+
+.p-tools .p-tools-title {
+  margin-bottom: 20px;
+}
+
+.p-tools .p-tools-title :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--c-gray-450);
+  font-size: 25.632px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.p-tools .p-tools-text {
+  color: var(--c-gray-450);
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.p-tools .p-tools-ctas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-top: 51px;
+}
+
+.p-tools .p-tools-ctas p {
+  display: contents;
+}
+
+.p-tools .p-tools-ctas a.button {
+  width: 240px;
+  padding: 8px 22px;
+}
+
+.p-tools .p-tools-ctas a.button.secondary {
+  border: 2px solid var(--c-blue);
+  border-radius: 25px;
+  background: var(--c-white);
+  color: var(--c-blue);
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: normal;
+}
+
+@media (width >= 768px) {
+  main .p-tools {
+    padding: 50px 0;
+  }
+
+  .p-tools .p-tools-box {
+    margin: 10px auto;
+    padding-bottom: 97px;
+  }
+
+  .p-tools .p-tools-title :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 36px;
+  }
+
+  .p-tools .p-tools-ctas {
+    flex-direction: row;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 36px;
+  }
+}

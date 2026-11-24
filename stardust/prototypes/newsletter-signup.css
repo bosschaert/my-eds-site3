@@ -1,0 +1,84 @@
+/* ==========================================================================
+   DAT replica — `form` template: newsletter-signup
+   Live /newsletter-signup redirects off-domain to the Marketing Cloud page
+   cloud.comms.dat.com/newsletter-signup: a standalone light page with its own
+   logo/phone header, Arial body and UA-default form controls. It does NOT use the
+   dat.com header/footer, so canon.css is not imported (its base layer would restyle
+   lists, headings and paragraphs). Values lifted from the page's inline <style>
+   blocks and measured computed styles. Breakpoints: 600 (submit full width), 480 (stack).
+   ========================================================================== */
+
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto; padding: 0; max-width: 2048px;
+  background-color: #e9ecf1; color: #808080;
+  font-family: Arial; font-size: 16px; line-height: 1;
+}
+.layout { width: 100%; padding: 0; background-color: #e9ecf1; overflow-wrap: break-word; }
+.layout > .nl-header { margin-top: 10px; }
+.layout > .nl-main { margin-bottom: 10px; }
+
+/* ---- header: logo left, phone right (td padding 0 60 0 40) ---- */
+.nl-header { display: flex; align-items: center; justify-content: space-between; padding: 0 60px 0 40px; }
+.nl-header__brand img { display: block; width: 200px; height: 34px; border: 0; }
+.nl-header__phone { color: #0000ee; }
+
+/* ---- title: .top / .bottom styles from the page (font size tracks the viewport) ---- */
+.nl-title {
+  margin: 0 0 16px 40px; padding: 0;
+  font-family: SequelSans-RomanBody, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  font-size: calc(1rem + 1vw); font-weight: bold; color: #3b4854; word-spacing: 0;
+  /* the live face SequelSans-RomanBody is never loaded there — the stack falls back; kept verbatim */
+}
+.nl-title h1 { margin: .67em 0; font-size: 2em; }
+
+/* ---- two columns 35 / 65 (outer td padding 10, cells pad 3) ---- */
+.nl-cols { display: grid; grid-template-columns: 35% 65%; padding: 10px; }
+.nl-aside { padding: 0 43px 0 40px; }     /* cell pad-right 3 + inner 0 40 */
+.nl-form-col { padding: 0 60px 0 10px; }  /* cell pad-left 3 + inner 0 60 0 7 */
+
+.nl-aside__text { width: 100%; color: #636466; font-size: 16px; font-weight: 400; line-height: 28px; }
+.nl-aside__text p { margin: 16px 0; }
+.nl-aside__social { margin: 0; padding: 0; list-style: disc outside; }
+.nl-aside a, .nl-form a { color: #0000ee; }
+
+/* ---- form (UA controls + the page's rules) ---- */
+.nl-legend { margin: 0; padding: 0 2px; }
+.nl-form { margin: 0; }
+.nl-form p { margin: 16px 0; }
+.nl-form label { display: inline-block; padding: 12px 12px 12px 0; }
+.nl-form input[type=email], .nl-form select {
+  width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; resize: vertical;
+}
+.nl-form input[type=submit] {
+  padding: 12px 20px; border: none; border-radius: 4px; cursor: pointer;
+  background-color: #0046e0; color: white;
+}
+.nl-consent__gap { font-size: 15px; }
+.nl-consent__legal { font-size: 14px; }
+
+/* toggle switch */
+.nl-form .switch { position: relative; display: inline-block; width: 60px; height: 34px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider {
+  position: absolute; inset: 0; cursor: pointer; background-color: #ccc; transition: .4s;
+}
+.slider::before {
+  position: absolute; content: ""; left: 4px; bottom: 4px; width: 26px; height: 26px;
+  background-color: white; transition: .4s;
+}
+input:checked + .slider { background-color: #2196f3; }
+input:focus + .slider { box-shadow: 0 0 1px #2196f3; }
+input:focus-visible + .slider { outline: 2px solid #2196f3; outline-offset: 2px; }
+input:checked + .slider::before { transform: translateX(26px); }
+.slider.round { border-radius: 40px; }
+.slider.round::before { border-radius: 50%; }
+
+@media screen and (max-width: 600px) {
+  .nl-form input[type=submit] { width: 100%; margin-top: 0; }
+}
+@media only screen and (max-width: 480px) {
+  .nl-cols { grid-template-columns: 100%; }
+  .nl-aside { padding: 0 40px; }
+  .nl-form-col { padding: 0 60px 0 7px; }
+}

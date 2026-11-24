@@ -1,0 +1,80 @@
+/* ==========================================================================
+   DAT replica — page modules for the `unique` template (university)
+   .uni-hero (dark hero: logo + intro) + .course-grid (course cards).
+   Values lifted from the page's inline <style> (page-template-university-template)
+   and measured computed styles on www.dat.com/university. Mobile-first; 767 / 1024 splits.
+   ========================================================================== */
+
+.site-main { display: block; }
+
+/* ---- uni-hero ---- */
+.uni-hero {
+  position: relative; display: flex; flex-direction: column; flex-wrap: nowrap;
+  justify-content: space-around; align-items: center;
+  margin-top: -35px; padding: 80px 0;
+  background: #0a0e11; color: var(--c-white);
+}
+.uni-hero::before { /* live: 50% black overlay */
+  content: ''; position: absolute; inset: 0; background: rgba(0, 0, 0, .5); z-index: 1;
+}
+.uni-hero__logo { position: relative; z-index: 2; }
+.uni-hero__logo img { width: 150px; }
+.uni-hero__content {
+  position: relative; z-index: 2;
+  width: 90%; max-width: 100%; margin: 40px 120px 0;
+}
+.uni-hero__title {
+  margin-bottom: 20px; font-size: 28.832px; font-weight: 600; line-height: 39px; color: var(--c-white);
+}
+.uni-hero__content p { margin-bottom: 1.5em; font-size: 16px; line-height: 25.2px; }
+
+/* ---- course-grid ---- */
+.course-grid {
+  max-width: 1450px; margin: 0 auto; padding: 20px;
+  color: var(--c-gray-450); font-size: 16px; line-height: 22px;
+}
+.course-grid__title {
+  position: relative; margin: 0 0 60px;
+  font-size: 22px; font-weight: 700; line-height: 22px; color: var(--c-gray-500);
+}
+.course-grid__title::after { /* gradient rule after the label */
+  content: ''; position: absolute; left: 125px; bottom: 30%;
+  width: 200px; max-width: 1200px; height: 4px;
+  background: linear-gradient(to right, #0046e0, #00000000);
+}
+.course-grid__list { display: flex; flex-direction: column; gap: 20px; }
+.course-card {
+  display: flex; flex-direction: column; width: 100%; margin: 0 auto 20px; overflow: hidden;
+  background: #212830; box-shadow: 2px 2px 26px 0 #00000033;
+}
+.course-card__img { width: 100%; height: auto; object-fit: cover; }
+.course-card__body {
+  display: flex; flex-direction: column; justify-content: space-between; flex-grow: 1; padding: 20px;
+}
+.course-card__head { min-height: 65px; }
+.course-card__title {
+  margin-bottom: 20px;
+  font-size: 22px; font-weight: 600; line-height: 32px; color: var(--c-white);
+}
+.course-card__desc {
+  margin: 14px 0 1.5em; font-size: 12px; line-height: 18px; color: var(--c-white);
+}
+.course-card__cta { display: flex; justify-content: center; align-items: center; margin: 20px 0; }
+
+@media (max-width: 344px) { .course-grid__title::after { width: 160px; } }
+@media (min-width: 376px) and (max-width: 766px) { .course-grid__title::after { width: 230px; } }
+
+@media (min-width: 767px) {
+  .uni-hero { flex-direction: row; justify-content: flex-end; margin-top: 0; }
+  .uni-hero__logo img { width: auto; }
+  .uni-hero__content { width: 53%; max-width: 70%; margin: 0 120px; }
+  .uni-hero__title { font-size: 46px; }
+  .uni-hero__content p { width: 628px; max-width: 1200px; }
+  .course-grid { padding: 60px; }
+  .course-grid__title { margin-left: 30px; }
+  .course-grid__title::after { width: 1100px; }
+  .course-grid__list { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 1440px; margin: 0 auto; }
+  .course-card { margin: 0 0 20px; }
+  .course-card__title { line-height: 24px; }
+  .course-card__desc { margin-top: 0; font-size: 14px; line-height: 22px; }
+}

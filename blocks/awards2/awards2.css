@@ -1,0 +1,53 @@
+/* awards2 — award badge band (prototype .awards2) */
+.awards2 {
+  position: relative;
+  z-index: 9;
+  margin-top: -170px;
+  padding-bottom: 10px;
+  line-height: 22px;
+  text-align: center;
+}
+
+.awards2 .awards2-title {
+  padding: 0 30px;
+}
+
+.awards2 .awards2-title :is(h2, h3, h4) {
+  margin: 0;
+  color: #fff;
+  font-size: 22.784px;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.awards2 .awards2-badge {
+  width: 80px;
+  margin: 31px auto 0;
+}
+
+.awards2 .awards2-badge p {
+  margin: 0;
+}
+
+.awards2 .awards2-badge a {
+  display: block;
+}
+
+.awards2 .awards2-badge img {
+  width: 80px;
+  height: 92px;
+}
+
+@media (width >= 768px) {
+  .awards2 .awards2-title {
+    padding: 0;
+  }
+
+  .awards2 .awards2-title :is(h2, h3, h4) {
+    font-size: 22px;
+  }
+
+  .awards2 .awards2-badge {
+    margin-top: 30px;
+  }
+}

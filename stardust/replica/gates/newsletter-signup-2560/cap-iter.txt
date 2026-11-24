@@ -1,0 +1,15 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.dat.com/newsletter-signup
+  shell     2048px  max-width body  (tier -1, holds 100% of the text)
+  modules  3 sections: capped 516 ×1 · full-bleed ×2
+  contentMaxWidth 2048px (shell) · shellMaxWidth 2048px · root body > div.layout.layout-canvas-g
+build  http://localhost:8791/newsletter-signup-proposed.html
+  shell     2048px  max-width body.nl-page  (tier -2, holds 100% of the text)
+  modules  2 sections: capped 516 ×1 · full-bleed ×1
+  contentMaxWidth 2048px (shell) · shellMaxWidth 2048px · root body.nl-page > div.layout > main.nl-main
+rows
+  ✓ wrapper cap: live 2048px = build 2048px (±20)
+  ⚠ sections: live 3 vs build 2 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ✓ module 1/3: full-bleed on both
+  ⚠ module 2/3: live full-bleed (div.layout.layout-canvas-g > div.section > div.columns.col1 > table.stylingblock-content-wrapper) → build 516px (form.nl-form > div.nl-consent > div.nl-consent__label > label)
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/newsletter-signup-2560/cap-iter.json)

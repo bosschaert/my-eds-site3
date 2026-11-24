@@ -1,0 +1,46 @@
+/* intro — centred blue headline + lede (index.css § intro) */
+.intro {
+  padding: 10px;
+  text-align: center;
+}
+
+.intro .intro-title :is(h1, h2, h3) {
+  margin: 30px 0 24px;
+  color: var(--c-blue);
+  font-size: 25.632px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.intro .intro-text p {
+  margin-bottom: 30px;
+  color: var(--c-gray-500);
+  font-size: 16px;
+  line-height: 22px;
+}
+
+@media (width >= 768px) {
+  .intro {
+    position: relative;
+    margin-top: -40px;
+    padding: 10px 0;
+  }
+
+  .intro .intro-inner {
+    width: calc(100% - 150px);
+    max-width: 1450px;
+    margin: 0 auto;
+  }
+
+  .intro .intro-title :is(h1, h2, h3) {
+    max-width: 710px;
+    margin: 48px auto 24px;
+    font-size: 36px;
+    line-height: 36px;
+  }
+
+  .intro .intro-text p {
+    max-width: 710px;
+    margin: 0 auto 48px;
+  }
+}

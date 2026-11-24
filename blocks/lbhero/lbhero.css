@@ -1,0 +1,108 @@
+/* lbhero — load-boards hero band */
+.lbhero {
+  position: relative;
+  min-height: 440px;
+  padding: 64px 15px 0;
+  overflow: hidden;
+  background: #1d232b;
+  color: #fff;
+  text-align: center;
+}
+
+.lbhero .lbhero-bg,
+.lbhero .lbhero-bg picture,
+.lbhero .lbhero-bg img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.lbhero .lbhero-bg img {
+  max-width: none;
+  object-fit: cover;
+  object-position: 50% 100%;
+}
+
+.lbhero .lbhero-desk {
+  display: none;
+}
+
+.lbhero .lbhero-copy {
+  position: relative;
+}
+
+.lbhero h1 {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 30px;
+  text-transform: uppercase;
+}
+
+.lbhero .lbhero-tag {
+  margin-top: 8px;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.lbhero p.button-wrapper {
+  margin-top: 30px;
+}
+
+.lbhero a.button:any-link {
+  width: 240px;
+  padding: 8px 10px;
+  font-size: 11px;
+  line-height: 16px;
+}
+
+.lbhero .lbhero-down {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .lbhero {
+    min-height: 463px;
+    padding: 32px 150px 0;
+  }
+
+  .lbhero .lbhero-desk {
+    display: block;
+  }
+
+  .lbhero .lbhero-mob {
+    display: none;
+  }
+
+  .lbhero .lbhero-bg img {
+    object-position: 50% 50%;
+  }
+
+  .lbhero h1 {
+    font-size: 46px;
+    line-height: 46px;
+  }
+
+  .lbhero .lbhero-tag {
+    margin-top: 10px;
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .lbhero p.button-wrapper {
+    margin-top: 53px;
+  }
+
+  .lbhero .lbhero-down {
+    display: flex;
+    justify-content: center;
+    margin-top: 19px;
+  }
+
+  .lbhero .lbhero-down img {
+    width: 40px;
+    height: 40px;
+  }
+}

@@ -1,0 +1,651 @@
+[live-session] waiting to pace live navigations to www.dat.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/drug-testing-1440/vdiff-iter1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4450,
+  "textLen": 2148,
+  "images": [
+   {
+    "src": "dat-tm-logo.svg",
+    "natural": "206x35",
+    "rendered": "206x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "drug-testing-1.3.png",
+    "natural": "583x457",
+    "rendered": "450x353",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "carrier-tms-drug-testing-truck-parking-2.5a.png",
+    "natural": "772x732",
+    "rendered": "620x588",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grey-check.png",
+    "natural": "22x22",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grey-check.png",
+    "natural": "22x22",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grey-check.png",
+    "natural": "22x22",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grey-check.png",
+    "natural": "22x22",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grey-check.png",
+    "natural": "22x22",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "drug-testing-2.5b.png",
+    "natural": "772x732",
+    "rendered": "620x710",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-One-Card-Logo.png",
+    "natural": "645x774",
+    "rendered": "48x58",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-One-Card-Logo.png",
+    "natural": "645x774",
+    "rendered": "48x58",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d070e6e7-636d-42d5-a71e-24bc0b341e52.png",
+    "natural": "645x774",
+    "rendered": "48x58",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-One-Card-Logo.png",
+    "natural": "645x774",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-One-Card-Logo.png",
+    "natural": "645x774",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "d070e6e7-636d-42d5-a71e-24bc0b341e52.png",
+    "natural": "645x774",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.5-DAT-Load-board.svg",
+    "natural": "184x60",
+    "rendered": "175x57",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Loadboard-1.svg",
+    "natural": "130x65",
+    "rendered": "130x65",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-review-DAT-iQ.svg",
+    "natural": "130x65",
+    "rendered": "130x65",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.6-iQ.svg",
+    "natural": "175x58",
+    "rendered": "175x58",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ot_company_logo.png",
+    "natural": "2042x280",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=1194dd8c-6f76-4a79-803d-72b648222158&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0f1b8886-a0ba-4ece-89bf-a70d60ebcedc&tw_document_href=https%3A%2F%2Fwww.dat.com%2Fdrug-testing&tw_engaged_ms=25&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=2&tw_session_id=1795028100019-708404208&twpid=tw.1795024108186.514300383452111524&txn_id=o8ux3&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=1194dd8c-6f76-4a79-803d-72b648222158&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0f1b8886-a0ba-4ece-89bf-a70d60ebcedc&tw_document_href=https%3A%2F%2Fwww.dat.com%2Fdrug-testing&tw_engaged_ms=25&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=2&tw_session_id=1795028100019-708404208&twpid=tw.1795024108186.514300383452111524&txn_id=o8ux3&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=35aeeeb5-3993-416f-b871-02fc31f1b717&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0f1b8886-a0ba-4ece-89bf-a70d60ebcedc&tw_document_href=https%3A%2F%2Fwww.dat.com%2Fdrug-testing&tw_engaged_ms=10002&tw_iframe_status=0&tw_pid_src=2&tw_session_count=2&tw_session_id=1795028100019-708404208&twpid=tw.1795024108186.514300383452111524&txn_id=o8ux3&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=3&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=35aeeeb5-3993-416f-b871-02fc31f1b717&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0f1b8886-a0ba-4ece-89bf-a70d60ebcedc&tw_document_href=https%3A%2F%2Fwww.dat.com%2Fdrug-testing&tw_engaged_ms=10002&tw_iframe_status=0&tw_pid_src=2&tw_session_count=2&tw_session_id=1795028100019-708404208&twpid=tw.1795024108186.514300383452111524&txn_id=o8ux3&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Drug Testing & FMCSA Clearinghou",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "46px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Meet drug testing requirements w",
+    "color": "rgb(99, 109, 121)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Develop workplace training progr",
+    "color": "rgb(99, 109, 121)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Drug Testing & FMCSA Clearinghou",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "A few things you might be asking",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Need more tools?",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Need more fleet services?",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Search DAT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "LeARN More",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Get Started",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "PRODUCT FINDER",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "CONTACT US",
+    "color": "rgb(0, 70, 224)"
+   },
+   {
+    "text": "Facebook",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "X",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "LinkedIn",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "elementor-container",
+    "width": 1140,
+    "left": 150
+   },
+   {
+    "sel": "row",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "row",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "row",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "col-12",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "elementor-container",
+    "width": 1140,
+    "left": 150
+   },
+   {
+    "sel": "elementor-widget-container",
+    "width": 1100,
+    "left": 170
+   },
+   {
+    "sel": "d-none",
+    "width": 1170,
+    "left": 135
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4451,
+  "textLen": 2162,
+  "images": [
+   {
+    "src": "dat-tm-logo.svg",
+    "natural": "206x35",
+    "rendered": "206x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "drug-testing-1.3.png",
+    "natural": "583x457",
+    "rendered": "450x353",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "carrier-tms-drug-testing-truck-parking-2.5a.png",
+    "natural": "772x732",
+    "rendered": "620x588",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grey-check.png",
+    "natural": "22x22",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grey-check.png",
+    "natural": "22x22",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grey-check.png",
+    "natural": "22x22",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grey-check.png",
+    "natural": "22x22",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "grey-check.png",
+    "natural": "22x22",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "drug-testing-2.5b.png",
+    "natural": "772x732",
+    "rendered": "620x710",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-One-Card-Logo.png",
+    "natural": "645x774",
+    "rendered": "48x58",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-One-Card-Logo.png",
+    "natural": "645x774",
+    "rendered": "48x58",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d070e6e7-636d-42d5-a71e-24bc0b341e52.png",
+    "natural": "645x774",
+    "rendered": "48x58",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d070e6e7-636d-42d5-a71e-24bc0b341e52.png",
+    "natural": "645x774",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-One-Card-Logo.png",
+    "natural": "645x774",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-One-Card-Logo.png",
+    "natural": "645x774",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "d070e6e7-636d-42d5-a71e-24bc0b341e52.png",
+    "natural": "645x774",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT-One-Card-Logo.png",
+    "natural": "645x774",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.5-DAT-Load-board.svg",
+    "natural": "184x60",
+    "rendered": "175x57",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Loadboard-1.svg",
+    "natural": "130x65",
+    "rendered": "130x65",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-review-DAT-iQ.svg",
+    "natural": "130x65",
+    "rendered": "130x65",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.6-iQ.svg",
+    "natural": "175x58",
+    "rendered": "175x58",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Drug Testing & FMCSA Clearinghou",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "46px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Meet drug testing requirements w",
+    "color": "rgb(99, 109, 121)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Develop workplace training progr",
+    "color": "rgb(99, 109, 121)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Drug Testing & FMCSA Clearinghou",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "A few things you might be asking",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Need more tools?",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Need more fleet services?",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "36px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Facebook",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "X",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "LinkedIn",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Youtube",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Instagram",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "p-hero__grid",
+    "width": 1140,
+    "left": 150
+   },
+   {
+    "sel": "p-feature__head",
+    "width": 1200,
+    "left": 120
+   },
+   {
+    "sel": "p-feature__row",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "p-feature__row",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "p-quote",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "p-faq__grid",
+    "width": 1140,
+    "left": 150
+   },
+   {
+    "sel": "p-tools__box",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "p-cards__grid",
+    "width": 1410,
+    "left": 15
+   }
+  ]
+ }
+}

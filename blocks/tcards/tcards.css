@@ -1,0 +1,121 @@
+/* tcards — three image cards (prototype .tcards) */
+.tcards {
+  padding-top: 50px;
+  color: #636466;
+  line-height: 22px;
+}
+
+.tcards .tcards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.tcards .tcard {
+  padding: 10px 3px;
+  text-align: center;
+}
+
+.tcards .tcard:nth-child(2) {
+  margin-bottom: 30px;
+}
+
+.tcards .tcard-title {
+  padding: 30px 0;
+  background: #202830;
+  color: #fff;
+}
+
+.tcards .tcard-title :is(h2, h3, h4) {
+  margin: 0;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.tcards .tcard-cta {
+  padding: 0 0 30px;
+  background: #202830;
+}
+
+.tcards .tcard-cta a.button:any-link {
+  width: 240px;
+}
+
+.tcards .tcard-img :is(p, picture) {
+  margin: 0;
+}
+
+.tcards .tcard-img img {
+  width: 100%;
+  height: auto;
+}
+
+@media (width >= 768px) {
+  .tcards {
+    padding-top: 60px;
+  }
+
+  .tcards .tcards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .tcards .tcard {
+    padding: 10px;
+  }
+
+  .tcards .tcard:nth-child(2) {
+    margin-bottom: 0;
+  }
+
+  .tcards .tcard-title :is(h2, h3, h4) {
+    font-size: 22px;
+  }
+}
+
+/* lb (load-boards persona cards): deeper top band; flip = the source's flip-box copy,
+   display:none at every width on the source page (kept for content parity) */
+.tcards.lb {
+  padding: 30px 0;
+}
+
+/* phone metrics of the source at 360: 162 px title band, 40 px below the last card */
+.tcards.lb .tcard-title {
+  padding: 30px 0 39px;
+}
+
+.tcards.lb .tcard-title :is(h2, h3, h4) {
+  font-size: 22px;
+}
+
+.tcards.lb .tcard-cta {
+  padding-bottom: 33px;
+}
+
+.tcards.lb .tcard {
+  padding: 10px;
+}
+
+.tcards.lb .tcard:nth-child(2) {
+  margin-bottom: 0;
+}
+
+.tcards.flip {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .tcards.lb {
+    padding: 90px 0 0;
+  }
+
+  .tcards.lb .tcard-title {
+    padding: 30px 0;
+  }
+
+  .tcards.lb .tcard-cta {
+    padding-bottom: 30px;
+  }
+}

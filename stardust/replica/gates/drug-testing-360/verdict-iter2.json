@@ -1,0 +1,77 @@
+{
+  "round": "iter2",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/drug-testing-360/diff-iter2.png",
+    "json": "stardust/replica/gates/drug-testing-360/pixel-iter2.json",
+    "pct": 2.01,
+    "alignedPct": 0.45,
+    "alignedUsed": true,
+    "totalShift": 5,
+    "steps": [
+      {
+        "y": 943,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1381,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 1676,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 6867,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 7272,
+        "shift": -1,
+        "cumulative": 1
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-11-18T19:05:14.264Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/drug-testing-360/content-diff-iter2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/drug-testing-360/visual-diff-iter2.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/drug-testing-360/chrome-parity-iter2.txt"
+    },
+    "clip-probe": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/drug-testing-360/clip-iter2.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/drug-testing-360/units-iter2.txt"
+    }
+  },
+  "structural": 1,
+  "nothingLost": 0,
+  "at": "2026-11-18T19:09:55.629Z"
+}

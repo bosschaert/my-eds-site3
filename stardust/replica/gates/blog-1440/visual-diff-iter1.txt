@@ -1,0 +1,999 @@
+[live-session] waiting to pace live navigations to www.dat.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/blog-1440/vdiff-iter1/
+
+build red flags (advisory): 
+  • CONTENT GAP: source 21 headings / 9 content-boxes / main 4582px vs build 15 / 5 / 4503px. Heading/box/height shortfall vs the source — likely dropped or duplicated content.
+  • SURFACE/GROUND MISMATCH: heading "Reefer Report: Rates edge up ahe" is rgb(99, 100, 102) in build vs rgb(255, 255, 255) in source (luminance 100 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • SURFACE/GROUND MISMATCH: heading "Flatbed Report: Rates hold at $2" is rgb(99, 100, 102) in build vs rgb(255, 255, 255) in source (luminance 100 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • SURFACE/GROUND MISMATCH: heading "Dry Van Report: October imports " is rgb(99, 100, 102) in build vs rgb(255, 255, 255) in source (luminance 100 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • SURFACE/GROUND MISMATCH: heading "Reefer Produce Report: Produce v" is rgb(99, 100, 102) in build vs rgb(255, 255, 255) in source (luminance 100 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • SURFACE/GROUND MISMATCH: heading "Rigs Without Cigs: Free Help for" is rgb(99, 100, 102) in build vs rgb(255, 255, 255) in source (luminance 100 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • SURFACE/GROUND MISMATCH: heading "Reefer Report: Load-to-truck rat" is rgb(99, 100, 102) in build vs rgb(255, 255, 255) in source (luminance 100 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • SURFACE/GROUND MISMATCH: heading "Flatbed Report: Houston flatbed " is rgb(99, 100, 102) in build vs rgb(255, 255, 255) in source (luminance 100 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • SURFACE/GROUND MISMATCH: heading "Dry Van Report: Intermodal is a " is rgb(99, 100, 102) in build vs rgb(255, 255, 255) in source (luminance 100 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • SURFACE/GROUND MISMATCH: heading "Reefer Produce Report: Produce v" is rgb(99, 100, 102) in build vs rgb(255, 255, 255) in source (luminance 100 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • SURFACE/GROUND MISMATCH: heading "Reefer Report: Rates firm as tru" is rgb(99, 100, 102) in build vs rgb(255, 255, 255) in source (luminance 100 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • SURFACE/GROUND MISMATCH: heading "Flatbed Report: Tightest board g" is rgb(99, 100, 102) in build vs rgb(255, 255, 255) in source (luminance 100 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • SURFACE/GROUND MISMATCH: heading "Dry Van Report: Spot rates climb" is rgb(99, 100, 102) in build vs rgb(255, 255, 255) in source (luminance 100 vs 255). A matched heading renders on a different ground (dark vs light) — check the section background.
+  • HEADING FACE: <h1> "DAT Blog" is 32px Sequel Sans in build vs 46px Sequel Sans in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4582,
+  "textLen": 3556,
+  "images": [
+   {
+    "src": "dat-tm-logo.svg",
+    "natural": "206x35",
+    "rendered": "206x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Convoy-platform-A-DAT-Product-Logo-e1755792699814.jpg",
+    "natural": "538x269",
+    "rendered": "714x357",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dat_week32_2026_reefer_spot-vs-seasonal_1.png",
+    "natural": "1563x595",
+    "rendered": "381x145",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dat_week32_2026_dryvan_spot-vs-seasonal.png",
+    "natural": "1563x595",
+    "rendered": "381x145",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dat_week32_2026_flatbed_spot-vs-seasonal.png",
+    "natural": "1563x595",
+    "rendered": "381x145",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "18d1ca84-8130-4eb6-bb5f-978ffe38ebbc.png",
+    "natural": "1200x630",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "download.png",
+    "natural": "1200x630",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "593ee041-05aa-4f4d-bb61-788e3d921617.png",
+    "natural": "1200x630",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "51087644-dfea-4968-ae89-b392b7d6f76f.png",
+    "natural": "2340x1120",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trucks-in-a-row.png",
+    "natural": "1200x628",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "b6054ae5-d633-4f6f-8978-34ad5b83425b.png",
+    "natural": "1800x919",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "147791cb-fa00-4984-8265-99cf06e4ad4f.png",
+    "natural": "1800x919",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "a204f2ee-26a9-464f-aabd-b895f07916d5.png",
+    "natural": "1800x919",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_people_produce_lettuce_pallet_1200x628.jpg",
+    "natural": "1200x628",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "80c9c320-24d9-468e-9817-6d3e47a1b5f5.png",
+    "natural": "1430x825",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "e00d58c1-8de6-4b83-8cce-9290f430fcc9.png",
+    "natural": "1430x825",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "037812eb-1664-4256-a3eb-4b4120b069db.png",
+    "natural": "1430x825",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.5-DAT-Load-board.svg",
+    "natural": "184x60",
+    "rendered": "175x57",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Loadboard-1.svg",
+    "natural": "130x65",
+    "rendered": "130x65",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-review-DAT-iQ.svg",
+    "natural": "130x65",
+    "rendered": "130x65",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.6-iQ.png",
+    "natural": "729x242",
+    "rendered": "175x58",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ot_company_logo.png",
+    "natural": "2042x280",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "DAT Blog",
+    "color": "rgb(99, 109, 121)",
+    "fontSize": "46px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DAT + The Convoy Platform: A new",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Stories for:",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reefer Report: Rates edge up ahe",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Flatbed Report: Rates hold at $2",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dry Van Report: October imports ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reefer Produce Report: Produce v",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Rigs Without Cigs: Free Help for",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reefer Report: Load-to-truck rat",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Flatbed Report: Houston flatbed ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dry Van Report: Intermodal is a ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reefer Produce Report: Produce v",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reefer Report: Rates firm as tru",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Flatbed Report: Tightest board g",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dry Van Report: Spot rates climb",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Manage Consent Preferences",
+    "color": "rgb(38, 38, 38)",
+    "fontSize": "21.92px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Manage Consent Preferences",
+    "color": "rgb(38, 38, 38)",
+    "fontSize": "24px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Your Privacy",
+    "color": "rgb(38, 38, 38)",
+    "fontSize": "14px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Strictly Necessary Cookies",
+    "color": "rgb(38, 38, 38)",
+    "fontSize": "14px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Optional Cookies",
+    "color": "rgb(38, 38, 38)",
+    "fontSize": "14px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cookie List",
+    "color": "rgb(38, 38, 38)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Search DAT",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Facebook",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "X",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "LinkedIn",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Youtube",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Instagram",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "col-md-12",
+    "width": 1190,
+    "left": 125
+   },
+   {
+    "sel": "main-card",
+    "width": 1190,
+    "left": 125
+   },
+   {
+    "sel": "cards-container",
+    "width": 1190,
+    "left": 125
+   },
+   {
+    "sel": "sogment",
+    "width": 1410,
+    "left": 15
+   },
+   {
+    "sel": "col-md-12",
+    "width": 1050,
+    "left": 350
+   },
+   {
+    "sel": "row",
+    "width": 1050,
+    "left": 350
+   },
+   {
+    "sel": "elementor-widget-container",
+    "width": 978,
+    "left": 231
+   },
+   {
+    "sel": "elementor-widget-container",
+    "width": 978,
+    "left": 231
+   },
+   {
+    "sel": "elementor-widget-container",
+    "width": 978,
+    "left": 231
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4503,
+  "textLen": 3546,
+  "images": [
+   {
+    "src": "dat-tm-logo.svg",
+    "natural": "206x35",
+    "rendered": "206x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Convoy-platform-A-DAT-Product-Logo-e1755792699814.jpg",
+    "natural": "538x269",
+    "rendered": "714x357",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dat_week32_2026_reefer_spot-vs-seasonal_1.png",
+    "natural": "1563x595",
+    "rendered": "381x145",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dat_week32_2026_dryvan_spot-vs-seasonal.png",
+    "natural": "1563x595",
+    "rendered": "381x145",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dat_week32_2026_flatbed_spot-vs-seasonal.png",
+    "natural": "1563x595",
+    "rendered": "381x145",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "18d1ca84-8130-4eb6-bb5f-978ffe38ebbc.png",
+    "natural": "1200x630",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "download.png",
+    "natural": "1200x630",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "593ee041-05aa-4f4d-bb61-788e3d921617.png",
+    "natural": "1200x630",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "51087644-dfea-4968-ae89-b392b7d6f76f.png",
+    "natural": "2340x1120",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "trucks-in-a-row.png",
+    "natural": "1200x628",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "b6054ae5-d633-4f6f-8978-34ad5b83425b.png",
+    "natural": "1800x919",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "147791cb-fa00-4984-8265-99cf06e4ad4f.png",
+    "natural": "1800x919",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "a204f2ee-26a9-464f-aabd-b895f07916d5.png",
+    "natural": "1800x919",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DAT_people_produce_lettuce_pallet_1200x628.jpg",
+    "natural": "1200x628",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "80c9c320-24d9-468e-9817-6d3e47a1b5f5.png",
+    "natural": "1430x825",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "e00d58c1-8de6-4b83-8cce-9290f430fcc9.png",
+    "natural": "1430x825",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "037812eb-1664-4256-a3eb-4b4120b069db.png",
+    "natural": "1430x825",
+    "rendered": "320x220",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "startup-guide-icon.svg",
+    "natural": "20x20",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.5-DAT-Load-board.svg",
+    "natural": "184x60",
+    "rendered": "175x57",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-Loadboard-1.svg",
+    "natural": "130x65",
+    "rendered": "130x65",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "G2-review-DAT-iQ.svg",
+    "natural": "130x65",
+    "rendered": "130x65",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Capterra-4.6-iQ.svg",
+    "natural": "175x58",
+    "rendered": "175x58",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "DAT Blog",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "32px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DAT + The Convoy Platform: A new",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Stories for:",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reefer Report: Rates edge up ahe",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Flatbed Report: Rates hold at $2",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dry Van Report: October imports ",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reefer Produce Report: Produce v",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Rigs Without Cigs: Free Help for",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reefer Report: Load-to-truck rat",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Flatbed Report: Houston flatbed ",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dry Van Report: Intermodal is a ",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reefer Produce Report: Produce v",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reefer Report: Rates firm as tru",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Flatbed Report: Tightest board g",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dry Van Report: Spot rates climb",
+    "color": "rgb(99, 100, 102)",
+    "fontSize": "16px",
+    "family": "Sequel Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Facebook",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "X",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "LinkedIn",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Youtube",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Instagram",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "blog-hero",
+    "width": 1190,
+    "left": 125
+   },
+   {
+    "sel": "blog-feat",
+    "width": 1190,
+    "left": 125
+   },
+   {
+    "sel": "bpills__inner",
+    "width": 1410,
+    "left": 15
+   },
+   {
+    "sel": "blist__grid",
+    "width": 1020,
+    "left": 365
+   },
+   {
+    "sel": "footer__apps-sep",
+    "width": 978,
+    "left": 231
+   }
+  ]
+ }
+}

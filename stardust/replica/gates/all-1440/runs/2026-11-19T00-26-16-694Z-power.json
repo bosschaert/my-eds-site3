@@ -1,0 +1,276 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-19T00:26:16.694Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.dat.com",
+    "eds": "https://main--7ccb8694--aemcoder.aem.page",
+    "edsHostOverride": null,
+    "only": [
+      "power",
+      "pricing"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 2,
+    "pixelOnlyPass": 2,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "power",
+      "path": "/power",
+      "template": "product",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.83,
+      "textPct": 16.03,
+      "heightDelta": 4,
+      "originH": 9779,
+      "edsH": 9775,
+      "alignedPct": 4.98,
+      "alignedUsed": true,
+      "totalShift": 50,
+      "steps": [
+        {
+          "y": 712,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 2771,
+          "shift": -12,
+          "cumulative": -14
+        },
+        {
+          "y": 3733,
+          "shift": 4,
+          "cumulative": -10
+        },
+        {
+          "y": 4444,
+          "shift": -12,
+          "cumulative": -22
+        },
+        {
+          "y": 5060,
+          "shift": 15,
+          "cumulative": -7
+        },
+        {
+          "y": 8369,
+          "shift": 4,
+          "cumulative": -3
+        },
+        {
+          "y": 9027,
+          "shift": -1,
+          "cumulative": -4
+        }
+      ],
+      "offsetBound": 98,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 9,
+        "variable": [
+          ".elementor-widget-testimonial-carousel=.reviews-viewport"
+        ]
+      },
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 3,
+        "requiredOff": 0
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/power",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hotBands": [
+        "2500-3000:16.3%",
+        "4000-4500:20.8%",
+        "4500-5000:30.4%",
+        "8000-8500:29.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "pricing",
+      "path": "/pricing",
+      "template": "product",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.83,
+      "textPct": 16.03,
+      "heightDelta": 4,
+      "originH": 9779,
+      "edsH": 9775,
+      "alignedPct": 4.98,
+      "alignedUsed": true,
+      "totalShift": 50,
+      "steps": [
+        {
+          "y": 712,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 2771,
+          "shift": -12,
+          "cumulative": -14
+        },
+        {
+          "y": 3733,
+          "shift": 4,
+          "cumulative": -10
+        },
+        {
+          "y": 4444,
+          "shift": -12,
+          "cumulative": -22
+        },
+        {
+          "y": 5060,
+          "shift": 15,
+          "cumulative": -7
+        },
+        {
+          "y": 8369,
+          "shift": 4,
+          "cumulative": -3
+        },
+        {
+          "y": 9027,
+          "shift": -1,
+          "cumulative": -4
+        }
+      ],
+      "offsetBound": 98,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 9,
+        "variable": [
+          ".elementor-widget-testimonial-carousel=.reviews-viewport"
+        ]
+      },
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 3,
+        "requiredOff": 0
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/pricing",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hotBands": [
+        "2500-3000:16.3%",
+        "4000-4500:20.8%",
+        "4500-5000:30.4%",
+        "8000-8500:29.9%"
+      ],
+      "error": null
+    }
+  ]
+}

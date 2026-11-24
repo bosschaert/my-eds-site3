@@ -1,0 +1,75 @@
+/* statband — stat band on a photo */
+.statband {
+  position: relative;
+  min-height: 415px;
+  overflow: hidden;
+  color: #fff;
+}
+
+.statband .statband-bg,
+.statband .statband-bg :is(p, picture),
+.statband .statband-bg img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.statband .statband-bg img {
+  max-width: none;
+  object-fit: cover;
+}
+
+.statband .statband-box {
+  position: relative;
+  padding: 45px 25px 30px 50px;
+}
+
+.statband h2 {
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.statband .statband-main {
+  font-size: 27px;
+  line-height: 27px;
+}
+
+.statband .statband-side {
+  width: 112px;
+  margin: 80px 0 0 5px;
+  font-size: 18px;
+  line-height: 19px;
+}
+
+@media (width >= 768px) {
+  .statband {
+    min-height: 525px;
+    padding: 82px 150px 0;
+  }
+
+  .statband .statband-box {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1140px;
+    height: 360px;
+    margin: 0 auto;
+    padding: 26px 30px 0 25px;
+    background: rgb(0 0 0 / 50%);
+  }
+
+  .statband .statband-main {
+    width: 717px;
+    font-size: 75px;
+    line-height: 75px;
+  }
+
+  .statband .statband-side {
+    width: 313px;
+    margin: 5px 0 0;
+    font-size: 45px;
+    line-height: 50px;
+  }
+}

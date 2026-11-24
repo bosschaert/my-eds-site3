@@ -1,0 +1,56 @@
+/* p-awards — program award badges (live elementor sections 1e3239c5 / 748c768f: pulled up
+   over the testimonial ground by 175 → 170 px, title 21/26 → 22/22 600 white, badges 68×78;
+   phones: start-aligned wrap, 51 / 20 gaps; desktop: centred row, 190 px step). */
+main .p-awards {
+  position: relative;
+  margin-top: -175px;
+  text-align: center;
+}
+
+.p-awards .p-awards-title {
+  padding: 0 15px;
+}
+
+.p-awards .p-awards-title :is(h1, h2, h3, h4, h5, h6, p) {
+  margin: 0;
+  color: var(--c-white);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.p-awards .p-awards-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 20px 51px;
+  margin-top: 20px;
+  padding: 11px 25px 10px;
+}
+
+.p-awards .p-awards-badge {
+  display: block;
+  width: 68px;
+}
+
+.p-awards .p-awards-badge img {
+  width: 68px;
+  height: auto;
+}
+
+@media (width >= 768px) {
+  main .p-awards {
+    margin-top: -170px;
+  }
+
+  .p-awards .p-awards-title :is(h1, h2, h3, h4, h5, h6, p) {
+    font-size: 22px;
+    line-height: 22px;
+  }
+
+  .p-awards .p-awards-list {
+    justify-content: center;
+    gap: 20px 122px;
+    padding: 10px 0;
+  }
+}

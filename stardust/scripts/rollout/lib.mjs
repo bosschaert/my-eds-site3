@@ -1,10 +1,20 @@
 /**
  * rollout/lib.mjs — shared IO + roll-up helpers so every script derives the same
  * counts from the same per-unit truth (counts are always recomputed, never
- * incremented).
+ * incremented). The EDS rules (names, kinds, paths) come from the master skill's
+ * contracts.mjs (skills/stardust/scripts/lib/README.md), resolved here once and
+ * re-exported, so the rollout scripts keep importing them from ./lib.mjs.
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync, renameSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+
+// The shared rules live beside browser.mjs in the master skill's scripts dir: the plugin tree or the Setup step 7 copy.
+const CONTRACTS = ['../../stardust/scripts/contracts.mjs', '../stardust/contracts.mjs']
+  .map((p) => new URL(p, import.meta.url)).find((u) => existsSync(u));
+if (!CONTRACTS) throw Object.assign(new Error('rollout/lib.mjs: contracts.mjs not found (looked in ../../stardust/scripts/ and ../stardust/). Copy the master skill\'s scripts dir to stardust/scripts/stardust/ (skills/stardust/SKILL.md § Setup).'), { code: 'FRONT_DOOR_MISSING' });
+const C = await import(CONTRACTS.href);
+export const { RESERVED, edsName, reservedStem, widgetCodePath, pageWidgets, widgetStem, CHROME_IDS, kindOf, DEFAULT_CONTENT, documentKind } = C;
+export const { pathKey, safePath, sidecarName, treePath, rosterPath, pathSlug, sitemapKey, servedPath, isFolderIndexFile } = C;
 
 export function readJSON(path, fallback = null) {
   try { return JSON.parse(readFileSync(path, 'utf8')); } catch { return fallback; }
@@ -80,7 +90,6 @@ export function pageCounts(pages) {
  * build, so such a row is never pending whatever its status. A recorded hands-off run left four of
  * them at `status: pending` and the block roll-up read a finished, verified site as unfinished.
  */
-export const DEFAULT_CONTENT = 'default-content';
 export const isDefaultContent = (b) => !!(b && b.delivery && b.delivery.edsBlockName === DEFAULT_CONTENT);
 
 /** Block conversion counts from coverage/blocks.json rows; a default-content mapping counts as converted. */
@@ -119,21 +128,14 @@ export function rollupConfig(config, pages, blocks, now) {
   };
 }
 
-/** EDS block name from a block id: kebab + guard against reserved EDS classes (#15). */
-const RESERVED = new Set(['section', 'block', 'wrap', 'button']);
-export function edsName(id) {
-  let n = String(id).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  if (!n) n = 'block';
-  if (RESERVED.has(n)) n = `blk-${n}`;
-  // decorateBlock derives .<name>-wrapper/.<name>-container classes, so a block
-  // NAMED with one of those suffixes collides with another block's derived class.
-  if (/-(wrapper|container)$/.test(n)) n = `${n}-block`;
-  return n;
+/**
+ * The URL EDS serves a page at: its path, plus `/` when the page is a folder index (its migrated file is
+ * `…/index.html`; `/a` 404s on a plain EDS site). `path` stays the page's key (lib/paths.mjs servedPath). Pure.
+ */
+export function publicUrl(page) {
+  const p = page.path || `/${page.slug}`;
+  return servedPath(p, { folderIndex: isFolderIndexFile((page.source && page.source.migratedHtml) || '') });
 }
-
-/** Chrome ids deliver as site-wide authored documents (/nav, /footer), not per-page blocks. */
-export const CHROME_IDS = new Set(['header', 'nav', 'footer']);
-export const kindOf = (id) => (CHROME_IDS.has(String(id).toLowerCase()) ? 'chrome' : 'module');
 
 /** Map a delivered (extensionless) path to a file under root (migrated-tree shape). */
 export function resolveLocalFile(root, p) {
@@ -150,7 +152,7 @@ export async function loadPageHTML(page, { root, base }) {
     return { ok: true, body: readFileSync(f, 'utf8') };
   }
   try {
-    const res = await fetch(`${base}${page.path}`);
+    const res = await fetch(`${base}${publicUrl(page)}`);
     const body = await res.text();
     if (!res.ok) return { ok: false, reason: `HTTP ${res.status}` };
     return { ok: true, body };
@@ -243,4 +245,18 @@ export function computeScorecard(findings, runId, now) {
     severity: { P1: sev(open, 'P1'), P2: sev(open, 'P2'), P3: sev(open, 'P3') },
     fixed: { P1: sev(fixed, 'P1'), P2: sev(fixed, 'P2'), P3: sev(fixed, 'P3') },
   };
+}
+
+/** The roster against the site: { pages, discovered, capped } from state.json's site block (extract writes
+ * totalDiscovered and pageCap), or null when the site was never counted. */
+export function scopeOf(pages, site) {
+  const discovered = site && Number.isFinite(site.totalDiscovered) ? site.totalDiscovered : null;
+  if (discovered === null) return null;
+  return { pages, discovered, capped: discovered > pages, pageCap: site.pageCap ?? null };
+}
+
+/** One report line: "94 of 2532 discovered pages in scope — …" (says so loudly when the roster is a subset). */
+export function scopeLine(scope) {
+  if (!scope.capped) return `${scope.pages} of ${scope.discovered} discovered pages in scope — the whole site`;
+  return `${scope.pages} of ${scope.discovered} discovered pages in scope — a SUBSET: the other ${scope.discovered - scope.pages} are not delivered by this rollout (capped roster, decided-out or app-routed — direction.md names which); widen the roster to deliver them`;
 }

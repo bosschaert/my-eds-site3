@@ -1,48 +1,50 @@
-/* ContinentalStagSansW is licensed: served from the owner's CDN (CORS *), never copied. */
+/*
+ * Brand faces — commercial (Sequel Sans, licensed by the site owner). Loaded from the owner
+ * origin www.dat.com (served with access-control-allow-origin: *), never rehosted in this repo.
+ * The metric-matched local fallbacks live in styles.css.
+ */
 @font-face {
-  font-family: ContinentalStagSansW;
-  src: url("https://cdn.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-Light-Web.woff2") format("woff2");
-  font-weight: 300;
+  font-family: "Sequel Sans";
   font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: ContinentalStagSansW;
-  src: url("https://cdn.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-LightItalic-Web.woff2") format("woff2");
-  font-weight: 300;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: ContinentalStagSansW;
-  src: url("https://cdn.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-Book-Web.woff2") format("woff2");
   font-weight: 400;
-  font-style: normal;
   font-display: swap;
+  src: url("https://www.dat.com/wp-content/uploads/2020/10/sequel-sans-roman-body-text.woff2")
+    format("woff2");
 }
 
 @font-face {
-  font-family: ContinentalStagSansW;
-  src: url("https://cdn.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-BookItalic-Web.woff2") format("woff2");
+  font-family: "Sequel Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://www.dat.com/wp-content/uploads/2020/10/sequel-sans-bold-headline.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: "Sequel Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://www.dat.com/wp-content/uploads/2020/10/sequel-sans-black-headline.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: "Sequel Sans Book Body";
+  font-style: normal;
   font-weight: 400;
-  font-style: italic;
   font-display: swap;
+  src: url("https://www.dat.com/wp-content/uploads/2025/12/sequel_sans_book_body-webfont.woff2")
+    format("woff2");
 }
 
+/* The theme's headline face (wp-content/themes/dat) — used by p-feature, p-quote, frow, quote. */
 @font-face {
-  font-family: ContinentalStagSansW;
-  src: url("https://cdn.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-Med-Web.woff2") format("woff2");
-  font-weight: 700;
+  font-family: "Sequel Sans Boldbody";
   font-style: normal;
+  font-weight: 500;
   font-display: swap;
-}
-
-@font-face {
-  font-family: ContinentalStagSansW;
-  src: url("https://cdn.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-MedItalic-Web.woff2") format("woff2");
-  font-weight: 700;
-  font-style: italic;
-  font-display: swap;
+  src: url("https://www.dat.com/wp-content/themes/dat/assets/fonts/sequel-sans-bold-headline.woff2")
+    format("woff2");
 }

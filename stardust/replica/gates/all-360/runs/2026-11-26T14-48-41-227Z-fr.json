@@ -1,0 +1,400 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-26T14:48:41.226Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.vwfs.ch",
+    "eds": "https://main--0d9f1b56--aemcoder.aem.page",
+    "edsHostOverride": "https://main--0d9f1b56--aemcoder.aem.page",
+    "only": [
+      "fr",
+      "it",
+      "index"
+    ]
+  },
+  "totals": {
+    "pages": 3,
+    "pass": 0,
+    "pixelOnlyPass": 3,
+    "overridePass": 3,
+    "fail": 3,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 3,
+    "failUnits": 0,
+    "unitsNotDeclared": 3,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 3
+  },
+  "rows": [
+    {
+      "slug": "fr",
+      "path": "/fr/",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.13,
+      "textPct": 2.82,
+      "heightDelta": 1,
+      "originH": 3646,
+      "edsH": 3645,
+      "alignedPct": 0.6,
+      "alignedUsed": true,
+      "totalShift": 7,
+      "steps": [
+        {
+          "y": 900,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1218,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 2432,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 3180,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 3300,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 3497,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 3592,
+          "shift": -1,
+          "cumulative": -1
+        }
+      ],
+      "offsetBound": 36,
+      "offsetTolerance": 182,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0 (+1 control state)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 1,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "waives": [
+          "content"
+        ],
+        "reason": "content MISSING 1 = the source's obfuscated e-mail link (javascript:sendEmail(...)) served as mailto:info@vwfs.ch with the same visible address — DA cannot store javascript: URLs; inconsistency register 'C-deliver archetype-landing — e-mail link href' + stardust/replica/accepted.json. No other content finding (cluster-landing)."
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/fr",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.03,
+      "textPct": 2.57,
+      "heightDelta": 1,
+      "originH": 3602,
+      "edsH": 3601,
+      "alignedPct": 0.57,
+      "alignedUsed": true,
+      "totalShift": 7,
+      "steps": [
+        {
+          "y": 900,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1196,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 2397,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 3136,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 3256,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 3453,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 3548,
+          "shift": -1,
+          "cumulative": -1
+        }
+      ],
+      "offsetBound": 36,
+      "offsetTolerance": 180,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0 (+1 control state)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 1,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "waives": [
+          "content"
+        ],
+        "reason": "content MISSING 1 = the source's obfuscated e-mail link (javascript:sendEmail(...)) served as mailto:info@vwfs.ch with the same visible address — DA cannot store javascript: URLs; inconsistency register 'C-deliver archetype-landing — e-mail link href' + stardust/replica/accepted.json. No other content finding (cluster-landing, index = / redirected to /de/ on both origins)."
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/index",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "it",
+      "path": "/it/",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.13,
+      "textPct": 2.74,
+      "heightDelta": 1,
+      "originH": 3675,
+      "edsH": 3674,
+      "alignedPct": 0.63,
+      "alignedUsed": true,
+      "totalShift": 7,
+      "steps": [
+        {
+          "y": 909,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1234,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 2617,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 3209,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 3329,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 3526,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 3621,
+          "shift": -1,
+          "cumulative": -1
+        }
+      ],
+      "offsetBound": 37,
+      "offsetTolerance": 183,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0 (+1 control state)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 1,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "waives": [
+          "content"
+        ],
+        "reason": "content MISSING 1 = the source's obfuscated e-mail link (javascript:sendEmail(...)) served as mailto:info@vwfs.ch with the same visible address — DA cannot store javascript: URLs; inconsistency register 'C-deliver archetype-landing — e-mail link href' + stardust/replica/accepted.json. No other content finding (cluster-landing)."
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/it",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

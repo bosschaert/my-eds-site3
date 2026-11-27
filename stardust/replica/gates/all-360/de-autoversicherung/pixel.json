@@ -1,0 +1,227 @@
+{
+  "a": "stardust/replica/gates/all-360/de-autoversicherung/origin.png",
+  "b": "stardust/replica/gates/all-360/de-autoversicherung/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2682,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 10809,
+  "pct": 1.12,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-autoversicherung/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 3.33,
+  "textBoxes": 46,
+  "textPixels": 206910,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.7
+    },
+    {
+      "y0": 2500,
+      "y1": 2682,
+      "pct": 2.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.5,
+    "differingPixels": 4854,
+    "compared": {
+      "width": 360,
+      "height": 2685,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 982,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1222,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 1860,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 2336,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 2500,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 2628,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 6,
+    "insertedRows": 3,
+    "deletedRows": 3,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.5,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.6,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 2500,
+        "y1": 2682,
+        "pct": 1.1,
+        "unaligned": 2.6
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-autoversicherung/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 27,
+    "totalShift": 6,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0d9f1b56--aemcoder.aem.live/de/autoversicherung",
+    "key": {
+      "v": 3,
+      "build": "https://main--0d9f1b56--aemcoder.aem.live/de/autoversicherung",
+      "source": "https://www.vwfs.ch/de/autoversicherung/",
+      "masks": "74234e98afe7498f",
+      "presence": "8edc077233bb8533",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "7ccf8b3e4f0b0c36",
+      "archetype": "c510c1178e35fbed",
+      "captures": "6d64c929ba652f7c",
+      "instruments": "eb81d8f0db728617",
+      "page content": "1bb77f990f596c6d",
+      "shared code": "4d50fcaa353f21ab",
+      "block hero": "2db66e5e1349f257",
+      "block logolist": "2d3efe335c1e7a3e",
+      "block text-columns": "2df6ecb2714f0cfb",
+      "block texticon": "3ed3c4a8e767195c"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 1,
+          "countDeltas": 0,
+          "findings": 2,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/<header>/<footer> landmarks: the default scope drops the build's chrome (inChrome) but keeps the origin's, an asymmetric 24 MISSING; body root on both sides compares like with like (archetype-program)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 34,
+          "controls": 23,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 28,
+          "controls": 23,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-11-26T16:22:59.703Z"
+  }
+}

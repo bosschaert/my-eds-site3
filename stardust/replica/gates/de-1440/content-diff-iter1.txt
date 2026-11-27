@@ -1,0 +1,61 @@
+[live-session] waiting to pace live navigations to www.vwfs.ch (15000 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 14682 ms
+
+Content diff @ 1440px (profile "generic", roots: body > div.module-theme:nth-of-type(1), body > div.module-theme:nth-of-type(2), body > div.module-theme:nth-of-type(3), body > div.module-theme:nth-of-type(4), body > div.module-theme:nth-of-type(5), body > div.module-theme:nth-of-type(6), body > div.module-theme:nth-of-type(7), header, footer)
+root "body > div.module-theme:nth-of-type(1)"
+  source: 2 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 1 body; 0 img
+  build: 2 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 1 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 2
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 2 / build 0
+root "body > div.module-theme:nth-of-type(2)"
+  source: 2 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 1 body; 0 img
+  build: 2 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 1 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 2
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+root "body > div.module-theme:nth-of-type(3)"
+  source: 4 text nodes — 2 headings, 0 eyebrows, 2 CTAs, 0 body; 2 img
+  build: 4 text nodes — 2 headings, 0 eyebrows, 2 CTAs, 0 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 2
+  attributes (placeholder/aria-label/title): source 4 / build 2; icons: source 0 / build 0
+root "body > div.module-theme:nth-of-type(4)"
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 6 img
+  build: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 6 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 0
+  attributes (placeholder/aria-label/title): source 12 / build 6; icons: source 0 / build 0
+root "body > div.module-theme:nth-of-type(5)"
+  source: 4 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 3 body; 1 img
+  build: 4 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 3 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 2
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 0 / build 0
+root "body > div.module-theme:nth-of-type(6)"
+  source: 11 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 10 body; 0 img
+  build: 11 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 10 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 2
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+root "body > div.module-theme:nth-of-type(7)"
+  source: 9 text nodes — 1 headings, 0 eyebrows, 4 CTAs, 4 body; 0 img
+  build: 9 text nodes — 1 headings, 0 eyebrows, 4 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 4 / build 0; icons: source 1 / build 1
+root "header": absent on both sides (no <header> / [role="banner"] outside the main root(s)) — not compared
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+⚠ one side has almost no content — a blank/failed render; fix that before trusting the diff.
+
+Findings: 16 (3 structural 🔴)
+Tiers: looks-same 🔴 3 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 13
+  🔴 MISSING ICON [body > div.module-theme:nth-of-type(1)]: source icon-font glyph U+F053 (FontAwesome, 0×0) at "button#1" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [body > div.module-theme:nth-of-type(1)]: source icon-font glyph U+F054 (FontAwesome, 0×0) at "button#2" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING CTA [body > div.module-theme:nth-of-type(7)]: source cta "info@ vwfs .ch" → javascript:if(typeof(sendEmail)=='function'){sendEmail('6D61696C746F3A696E666F40767766732E6368');} has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🟠 EXTRA [body > div.module-theme:nth-of-type(7)]: build cta "info@vwfs.ch" has no source source — Unexpected node with no source.
+  🟡 MISSING TITLE [body > div.module-theme:nth-of-type(3)]: source <a> title="Hier mehr erfahren" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [body > div.module-theme:nth-of-type(3)]: source <a> title="Hier mehr erfahren" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [body > div.module-theme:nth-of-type(4)]: source <a> title="Volkswagen Schweiz" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [body > div.module-theme:nth-of-type(4)]: source <a> title="VW Nutzfahrzeuge" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [body > div.module-theme:nth-of-type(4)]: source <a> title="Audi Schweiz" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [body > div.module-theme:nth-of-type(4)]: source <a> title="Skoda Schweiz" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [body > div.module-theme:nth-of-type(4)]: source <a> title="SEAT Schweiz" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [body > div.module-theme:nth-of-type(4)]: source <a> title="https://www.cupra-versicherung.ch/de/versicherun" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [body > div.module-theme:nth-of-type(7)]: source <a> title="Prämienrechner" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [body > div.module-theme:nth-of-type(7)]: source <a> title="043 233 6000" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [body > div.module-theme:nth-of-type(7)]: source <a> title="info@vwfs.ch" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [body > div.module-theme:nth-of-type(7)]: source <a> title="Kontakt" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.

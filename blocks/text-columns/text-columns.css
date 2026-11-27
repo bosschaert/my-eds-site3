@@ -1,0 +1,125 @@
+/* text-columns: the source .module.p-y-0 text module */
+.text-columns .text-columns-container {
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+}
+
+/* bootstrap .container clearfix: keeps the module margins inside the container */
+.text-columns .text-columns-container::before,
+.text-columns .text-columns-container::after {
+  content: " ";
+  display: table;
+}
+
+.text-columns .text-columns-container::after {
+  clear: both;
+}
+
+.text-columns .module-header,
+.text-columns .module-content {
+  margin-top: var(--module-gap);
+  margin-bottom: var(--module-gap);
+}
+
+/* an empty text module (program siblings): the source .text.-columns is a
+   multi-column box (column-count 1), a BFC, so the empty module keeps both
+   module-content margins (60px / 44px) instead of collapsing them */
+.text-columns .text:empty {
+  display: flow-root;
+}
+
+.text-columns .text ul,
+.text-columns .text ol {
+  padding-left: 20px;
+}
+
+/* advantages: .text-advantages.background-light-grey */
+.text-columns.advantages .text {
+  margin-bottom: 20px;
+  padding: 15px 30px;
+  background: var(--c-grey-light);
+  color: var(--c-text-dark);
+}
+
+.text-columns.advantages .text ul {
+  margin-top: 20px;
+  list-style-type: none;
+}
+
+.text-columns.advantages .text li {
+  margin-bottom: 15px;
+}
+
+.text-columns.advantages .text li::before {
+  padding-right: 5px;
+  content: "\f055";
+  color: var(--c-success);
+  font-family: var(--ff-icon);
+}
+
+/* title-band (static sibling sitemap): the source's grey title module
+   .module-theme.-primary > .module.m-b-30.text-center > .container > h2.text-uppercase;
+   the page's one <h1> wears the source h2 type */
+.text-columns.title-band {
+  margin-bottom: 30px;
+  padding-top: var(--module-pad);
+  padding-bottom: var(--module-pad);
+  background-color: var(--c-grey-light);
+  text-align: center;
+}
+
+.text-columns.title-band .module-header,
+.text-columns.title-band .module-content {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.text-columns.title-band .module-header :is(h1, h2) {
+  margin: 15px 0 20px;
+  font-size: 25px;
+  line-height: 27px;
+  text-transform: uppercase;
+}
+
+/* padded (static sibling sitemap): the source's plain .module > .container > .text
+   (module padding instead of module-content margins); nested lists keep
+   bootstrap's ul ul { margin-bottom: 0 } (foundation request) */
+.text-columns.padded .text-columns-container {
+  padding-top: var(--module-pad);
+  padding-bottom: var(--module-pad);
+}
+
+.text-columns.padded .module-content {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.text-columns.padded .text :is(ul, ol) :is(ul, ol) {
+  margin-bottom: 0;
+}
+
+/* the pipeline wraps the text of a list item that holds a nested list in a <p> */
+.text-columns.padded .text li > p {
+  margin: 0;
+  line-height: inherit;
+}
+
+@media (width >= 768px) {
+  .text-columns .text-columns-container {
+    width: var(--container-sm);
+  }
+}
+
+@media (width >= 992px) {
+  .text-columns .text-columns-container {
+    width: var(--container-md);
+  }
+}
+
+@media (width >= 1200px) {
+  .text-columns .text-columns-container {
+    width: var(--container);
+  }
+}

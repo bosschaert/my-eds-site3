@@ -1,0 +1,33 @@
+[live-session] waiting to pace live navigations to www.vwfs.ch (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.vwfs.ch/de/kooperationen/
+  build: https://main--0d9f1b56--aemcoder.aem.page/de/kooperationen
+
+■ header: 3 delta(s) — 9 paired of 9/11 texts, 1/1 icons
+  region live:  nav.navbar.navbar-default — auto-detected (no usable <header> landmark), box 0,-1 1440×131; selector body > nav:nth-of-type(1)
+  region build: header.header-wrapper — outermost <header>, box 0,0 1440×130; selector body > header
+  REGION STYLE position fixed → static (fixed/sticky chrome must stay fixed/sticky — seam symmetry)
+  EXTRA        "Prämien­rechner"  build <a> "Prämien­rechner" has no live source
+  EXTRA        "Kontakt"  build <a> "Kontakt" has no live source
+
+■ footer: 15 delta(s) — 9 paired of 9/13 texts, 0/0 icons
+  region live:  div.module-theme.-secondary — auto-detected (no usable <footer> landmark), box 0,1034 1440×151; selector body > div:nth-of-type(4)
+  region build: footer.footer-wrapper — outermost <footer>, box 0,924 1440×261; selector body > footer
+  REGION BOX   Δh +110px (151→261)
+  advisory     REGION OFFSET: page Δy -110px (1034→924) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+  REGION STYLE backgroundColor rgb(0, 70, 102) → rgb(255, 255, 255)
+  PAIR         "Prämien­rechner"  Δy +110px (45→155)
+  PAIR         "Impressum"  Δy +110px (45→155)
+  PAIR         "Datenschutz"  Δy +110px (45→155)
+  PAIR         "Art. 45 VAG"  Δy +110px (45→155)
+  PAIR         "Verhaltensgrundsätze"  Δy +110px (45→155)
+  PAIR         "Kontakt"  Δy +110px (45→155)
+  PAIR         "Sitemap"  Δy +110px (45→155)
+  PAIR         "Kooperationen"  Δy +110px (45→155)
+  PAIR         "© 2026 Volkswagen Financial Services Sch"  Δy +110px (84→194)
+  EXTRA        "VWFS auf Facebook"  build <span> "VWFS auf Facebook" has no live source
+  EXTRA        "VWFS auf Xing"  build <span> "VWFS auf Xing" has no live source
+  EXTRA        "VWFS auf LinkedIn"  build <span> "VWFS auf LinkedIn" has no live source
+  EXTRA        "VWFS auf Youtube"  build <span> "VWFS auf Youtube" has no live source
+
+✗ 18 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

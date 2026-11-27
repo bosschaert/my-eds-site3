@@ -9,8 +9,9 @@
  * depth-aware internal links via the page map, asset bundling with rewritten references
  * (six detection shapes, CSS files rewritten inside), provenance comment first in <head>,
  * canon `:root` first in the first <style>, default JSON-LD when the page has none,
- * data-template / data-section attributes, the _meta.json sidecar, strict validation
- * (refuse = nothing written), and the sha-based idempotent skip.
+ * data-template / data-section attributes, the _meta.json sidecar (modules[] from data-module,
+ * widgets[] {id, href} from `a[data-widget]` mounts — whose href stays verbatim, the one sanctioned
+ * .html link), strict validation (refuse = nothing written), and the sha-based idempotent skip.
  *
  * Usage:
  *   node migrate.mjs render <slug…|--all> [--force] [--state stardust/state.json]
@@ -68,6 +69,13 @@ import { createHash } from 'node:crypto';
 import { basename, dirname, isAbsolute, join, posix, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// Shared rules (skills/stardust/scripts/lib/README.md): the sidecar name and URL form of an output path, the widget contract.
+// They live beside browser.mjs in the master skill's scripts dir: the plugin tree or the Setup step 7 copy.
+const CONTRACTS = ['../../stardust/scripts/contracts.mjs', '../stardust/contracts.mjs']
+  .map((p) => new URL(p, import.meta.url)).find((u) => existsSync(u));
+if (!CONTRACTS) { console.error('migrate: contracts.mjs not found (looked in ../../stardust/scripts/ and ../stardust/). Copy the master skill\'s scripts dir to stardust/scripts/stardust/ (skills/stardust/SKILL.md § Setup).'); process.exit(1); }
+const { sidecarName, urlForm, widgetHref, widgetLinks } = await import(CONTRACTS.href);
+
 // --help prints this file's usage header, so an agent never reads the source to learn the flags.
 // Only the main-module check below calls it: importing this module never prints or exits.
 function help() {
@@ -82,7 +90,7 @@ export const RENDERABLE = new Set(['approved', 'migrated', 'directed']);
 // asset-bundling.md § Prefix resolution — the default set, longest first.
 export const ASSET_PREFIXES = ['../current/assets/', '../../../assets/', '../../assets/', '../assets/', './assets/', '/assets/', 'assets/'];
 const SKIP_SCHEMES = /^(#|mailto:|tel:|javascript:|data:)/i;
-const SIDECAR_KEYS = ['slug', 'type', 'renderBranch', 'template', 'modules', 'slotsFilled', 'canonShas', 'deviations', 'migrationDecisions', 'metadata', 'jsonLd', 'migratedAt', 'designMdSha', 'designJsonSha', 'sourceCurrentSha', 'sourceProposedSha',
+const SIDECAR_KEYS = ['slug', 'type', 'renderBranch', 'template', 'modules', 'widgets', 'slotsFilled', 'canonShas', 'deviations', 'migrationDecisions', 'metadata', 'jsonLd', 'migratedAt', 'designMdSha', 'designJsonSha', 'sourceCurrentSha', 'sourceProposedSha',
   'fidelityTier', 'archetypeSource', 'archetypeSha', 'variants', 'gatesPassed', 'gateEvidence', 'contentDeviations', 'assetsBundled', 'missingAssets', 'brokenInternalLinks', 'outputPath', 'outputPathDefault', 'sidecar', 'driverVersion'];
 const CARRIED = ['gatesPassed', 'gateEvidence', 'variants', 'contentDeviations', 'deviations'];
 const SELF = fileURLToPath(import.meta.url);
@@ -118,10 +126,10 @@ export function outputPathFor(urlOrPath) {
   if (/\.[a-z0-9]+$/i.test(leaf)) return { outputPath: bare, outputPathDefault: null, passthrough: true };
   return { outputPath: `${bare}/index.html`, outputPathDefault: 'trailing-slash', passthrough: false };
 }
-export const sidecarFor = (outputPath) => { const d = posix.dirname(outputPath); const b = posix.basename(outputPath); const s = b === 'index.html' ? '_meta.json' : `${b.replace(/\.html?$/i, '')}._meta.json`; return d === '.' ? s : `${d}/${s}`; };
+export const sidecarFor = (outputPath) => sidecarName(outputPath, { loose: true });
 export const depthOf = (outputPath) => outputPath.split('/').length - 1;
 export const relPrefix = (depth) => (depth === 0 ? './' : '../'.repeat(depth));
-export const urlFormOf = (outputPath) => outputPath.replace(/(^|\/)index\.html$/, '$1');
+export const urlFormOf = urlForm;
 // The AEM-Edge-safe form of an output path, as delivery-lint's path-safety normalises a DA path: lowercase,
 // per segment `_`, spaces and anything outside [a-z0-9.] → `-`, runs of `-` collapsed, no leading/trailing `-`.
 // Two pages whose folded paths coincide would overwrite each other once delivered, whatever their literal case.
@@ -166,7 +174,7 @@ export function rewriteLinks(html, ctx) {
   const prefix = relPrefix(ctx.depth); const broken = []; let links = 0;
   const out = html.replace(/<(a|area)\b([^>]*)>/gi, (m, tag, attrs) => {
     const hm = attrs.match(/(?<![\w-])href\s*=\s*(["'])(.*?)\1/s);
-    if (!hm) return m;
+    if (!hm || /(?<![\w-])data-widget\s*=/.test(attrs)) return m; // widget mounts keep /widgets/<path>/<name>.html
     const raw = hm[2]; const hadAmp = raw.includes('&amp;'); const href = raw.replace(/&amp;/g, '&').trim();
     const c = classifyHref(href, ctx);
     if (c.kind !== 'internal') return m;
@@ -211,6 +219,23 @@ export function tagSections(main, template) {
   return { html: `<main${attrs}>${out}${inner.slice(last)}</main>`, slots, sections: n };
 }
 export const modulesIn = (main) => [...new Set([...main.matchAll(/(?<![\w-])data-module\s*=\s*(["'])(.*?)\1/gs)].map((x) => x[2].trim()).filter(Boolean))];
+// widgets[]: one {id, href} per a[data-widget] mount whose href is a widget link (`/widgets/<path>/<name>.html`, the stem
+// is the id — lib/names.mjs widgetLinks; a data-widget mount pointing at a page is not a widget), first mount per id kept
+export { widgetHref };
+/** A `data-widget` mount that forgot its href gets it (the live auto-block keys on the href, never on data-widget); `warn` is told. Pure. */
+export function fixWidgetMounts(html, warn = () => {}) {
+  return html.replace(/<a\b([^>]*)>/gi, (tag, attrs) => {
+    const w = attrs.match(/(?<![\w-])data-widget\s*=\s*(["'])(.*?)\1/s);
+    if (!w || /(?<![\w-])href\s*=/.test(attrs)) return tag;
+    warn(`widget mount data-widget="${w[2]}" had no href — set to ${widgetHref(w[2])}`);
+    return `<a${attrs} href="${widgetHref(w[2])}">`;
+  });
+}
+export function widgetsIn(main) {
+  const out = new Map();
+  for (const { name, href, path } of widgetLinks(main, { mount: 'data-widget' })) if (path && !out.has(name)) out.set(name, { id: name, href });
+  return [...out.values()];
+}
 
 // ---- assets (asset-bundling.md § Detection / Prefix resolution / Copy / Rewrite / Edge cases) ------
 export const splitRef = (ref) => { const m = ref.match(/^([^?#]*)(.*)$/s); return { path: m[1], suffix: m[2] }; };
@@ -426,6 +451,7 @@ export function renderPage(run, page, entry) {
   if (mi < 0 || mj < mi) throw new Refusal(slug, 2, 'no <main> element', 'wrap the page content in <main>');
   const template = branch === 'A' ? slug : branch === "A'" ? archetype.slug : (page.type || 'unique');
   const tagged = tagSections(sourceHtml.slice(mi, mj + 7), template);
+  tagged.html = fixWidgetMounts(tagged.html, (msg) => console.warn(`${slug}: ${msg}`));
   let html = sourceHtml.slice(0, mi) + tagged.html + sourceHtml.slice(mj + 7);
   const modules = modulesIn(tagged.html); const modulesOut = modules.length ? modules : (old?.modules?.length ? old.modules : []);
   const depth = depthOf(outputPath); const prefix = relPrefix(depth);
@@ -448,7 +474,7 @@ export function renderPage(run, page, entry) {
   // sidecar: spec keys first, then the tier/judgment fields; recorded judgments are carried over
   const carried = (old?.migrationDecisions || []).filter((d) => !(d && d._driver));
   const driverDecisions = [...report.missing.map((m) => ({ kind: 'asset-missing', ref: m.ref, subpath: m.subpath, _driver: true })), ...report.traversal.map((ref) => ({ kind: 'asset-path-traversal', ref, _driver: true }))];
-  const meta = { slug, type: page.type ?? null, renderBranch: branch, template: archetype ? archetype.slug : null, modules: modulesOut, slotsFilled: tagged.slots, canonShas, migrationDecisions: [...carried, ...driverDecisions], metadata: head.metadata, jsonLd: head.jsonLd, migratedAt: at, ...keys,
+  const meta = { slug, type: page.type ?? null, renderBranch: branch, template: archetype ? archetype.slug : null, modules: modulesOut, widgets: widgetsIn(tagged.html), slotsFilled: tagged.slots, canonShas, migrationDecisions: [...carried, ...driverDecisions], metadata: head.metadata, jsonLd: head.jsonLd, migratedAt: at, ...keys,
     fidelityTier: tier, archetypeSource: archetype ? archetype.slug : null, assetsBundled: report.refs.size, missingAssets: report.missing, brokenInternalLinks: linked.broken, outputPath, outputPathDefault, sidecar: sideRel };
   const defaults = { gatesPassed: [], gateEvidence: {}, variants: [], contentDeviations: [], deviations: [] };
   for (const k of CARRIED) meta[k] = old?.[k] ?? defaults[k];

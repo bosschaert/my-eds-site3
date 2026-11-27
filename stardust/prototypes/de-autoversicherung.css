@@ -1,0 +1,30 @@
+/* ==========================================================================
+   vwfs.ch replica — page-only modules for the `program` archetype
+   (/de/autoversicherung/). Loaded after canon.css. Generic module classes
+   (garantie-, ratenversicherung, kundenversprechen, …) fork them as-is.
+   Values lifted from the source modules.min.css / main.min.css.
+   ========================================================================== */
+
+/* ---- Text-icon tiles (row of col-sm-4: illustration, h4 title, text) ---- */
+.text-title { font-size: 18px; font-weight: 600; margin-top: 0; margin-bottom: 15px; }
+.texticon-elements { margin-bottom: 30px; }
+.texticon-elements:last-child { margin-bottom: 0; }
+.circle { position: relative; width: 100%; padding-top: 100%; }
+.circle.-circ1 { width: 100%; height: 100%; padding-top: 0; margin: 0 auto; }
+.circle.-small.-circ1 { margin: 0 auto 15px; }
+@media only screen and (max-width: 767px) {
+  .texticon-elements { margin-bottom: 0; }
+  .texticon-element { margin-bottom: 30px; }
+}
+
+/* ---- Brand logo list (6 logos, greyscale at rest) — same rules as de.css ---- */
+.logolist-elements { margin: 0; }
+.logolist-element { padding: 0; margin-bottom: 0; background: transparent; transition: all .2s ease; }
+.logolist-link { position: relative; display: block; width: 100%; padding: 50% 0 0; overflow: hidden; }
+.logolist-logo {
+  position: absolute; top: 0; right: 0; bottom: 0; left: 0; opacity: .5;
+  filter: grayscale(100%); transition: all .2s ease;
+}
+.logolist-logo img { width: 100%; }
+.logolist-link:hover .logolist-logo, .logolist-link:focus .logolist-logo { filter: none; opacity: 1; }
+

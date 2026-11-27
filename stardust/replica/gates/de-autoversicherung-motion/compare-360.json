@@ -1,0 +1,68 @@
+{
+  "live": "stardust/replica/gates/de-autoversicherung-motion/live-360.json",
+  "build": "stardust/replica/gates/de-autoversicherung-motion/build-360.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 0,
+  "counts": {
+    "behaviors": 7,
+    "parity": 6,
+    "missing": 0,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 1,
+    "advisory": 0
+  },
+  "verdicts": [
+    {
+      "cls": "widget",
+      "name": ".navbar-toggle",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .navbar-toggle: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "transition",
+      "name": "height",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 350ms",
+      "line": "motion transition height: parity (1 event(s) on live, 1 on build, 350ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 200ms",
+      "line": "motion transition opacity: parity (1 event(s) on live, 1 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 200ms",
+      "line": "motion transition transform: parity (2 event(s) on live, 2 on build, 200ms)"
+    },
+    {
+      "cls": "class",
+      "name": "collapse",
+      "state": "parity",
+      "note": "added 2× on live, 2× on build",
+      "line": "motion class collapse: parity (added 2× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "collapsing",
+      "state": "parity",
+      "note": "added 2× on live, 2× on build",
+      "line": "motion class collapsing: parity (added 2× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "in",
+      "state": "parity",
+      "note": "added 2× on live, 3× on build",
+      "line": "motion class in: parity (added 2× on live, 3× on build)"
+    }
+  ]
+}

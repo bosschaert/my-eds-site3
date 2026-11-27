@@ -1,0 +1,172 @@
+{
+  "a": "stardust/replica/gates/all-360/index/origin.png",
+  "b": "stardust/replica/gates/all-360/index/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3601,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 13337,
+  "pct": 1.03,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/index/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 2.57,
+  "textBoxes": 78,
+  "textPixels": 285411,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.4
+    },
+    {
+      "y0": 3500,
+      "y1": 3601,
+      "pct": 0.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.57,
+    "differingPixels": 7347,
+    "compared": {
+      "width": 360,
+      "height": 3605,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 900,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1196,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 2397,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 3136,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 3256,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 3453,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 3548,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 7,
+    "insertedRows": 3,
+    "deletedRows": 4,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.6,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.8,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.3,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.6,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 3500,
+        "y1": 3602,
+        "pct": 1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/index/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 36,
+    "totalShift": 7,
+    "pass": true
+  },
+  "reason": null
+}

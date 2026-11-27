@@ -1,0 +1,36 @@
+[live-session] waiting to pace live navigations to main--0d9f1b56--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.vwfs.ch/de/ (live side from cache stardust/replica/gates/de-360/chrome-live.json, probed 2026-11-26T12:56:53.109Z — delete the file to re-probe)
+  build: https://main--0d9f1b56--aemcoder.aem.page/de/
+
+■ header: 5 delta(s) — 0 paired of 0/2 texts, 1/1 icons
+  region live:  nav.navbar.navbar-default — auto-detected (no usable <header> landmark), box 0,0 360×55; selector body > nav:nth-of-type(1)
+  region build: header.header-wrapper — outermost <header>, box 0,0 360×49; selector body > header
+  REGION BOX   Δh -6px (55→49)
+  REGION STYLE position fixed → static (fixed/sticky chrome must stay fixed/sticky — seam symmetry)
+  EXTRA        "Prämien­rechner"  build <a> "Prämien­rechner" has no live source
+  EXTRA        "Kontakt"  build <a> "Kontakt" has no live source
+  EXTRA        "Hauptnavigation"  build aria-label "Hauptnavigation" on <nav> has no live source in any channel
+  🟢 EXTRA        "Navigation öffnen"  build aria-label "Navigation öffnen" on <button> has no live source in any channel  — accepted: accessible name on the mobile menu toggle (aria-label, no visual change); the source button carries an empty sr-only span and no name (WCAG 4.1.2 button-name). Recorded in stardust/replica/inconsistency-register.md by the foundation unit.
+
+■ footer: 15 delta(s) — 9 paired of 9/13 texts, 0/0 icons
+  region live:  div.module-theme.-secondary — auto-detected (no usable <footer> landmark), box 0,3348 360×254; selector body > div:nth-of-type(9)
+  region build: footer.footer-wrapper — outermost <footer>, box 0,3138 360×464; selector body > footer
+  REGION BOX   Δh +210px (254→464)
+  advisory     REGION OFFSET: page Δy -210px (3348→3138) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+  REGION STYLE backgroundColor rgb(0, 70, 102) → rgb(255, 255, 255)
+  PAIR         "Prämien­rechner"  Δy +209px (38→247)
+  PAIR         "Impressum"  Δy +209px (38→247)
+  PAIR         "Datenschutz"  Δy +209px (71→280)
+  PAIR         "Art. 45 VAG"  Δy +209px (71→280)
+  PAIR         "Verhaltensgrundsätze"  Δy +210px (103→313)
+  PAIR         "Kontakt"  Δy +210px (103→313)
+  PAIR         "Sitemap"  Δy +210px (136→346)
+  PAIR         "Kooperationen"  Δy +210px (136→346)
+  PAIR         "© 2026 Volkswagen Financial Services Sch"  Δy +210px (176→386)
+  EXTRA        "VWFS auf Facebook"  build <span> "VWFS auf Facebook" has no live source
+  EXTRA        "VWFS auf Xing"  build <span> "VWFS auf Xing" has no live source
+  EXTRA        "VWFS auf LinkedIn"  build <span> "VWFS auf LinkedIn" has no live source
+  EXTRA        "VWFS auf Youtube"  build <span> "VWFS auf Youtube" has no live source
+
+✗ 20 delta(s), 1 advisory group(s), 1 accepted — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

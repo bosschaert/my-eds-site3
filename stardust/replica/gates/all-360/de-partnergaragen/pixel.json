@@ -1,0 +1,179 @@
+{
+  "a": "stardust/replica/gates/all-360/de-partnergaragen/origin.png",
+  "b": "stardust/replica/gates/all-360/de-partnergaragen/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1960,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 121,
+  "pct": 0.02,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-partnergaragen/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 0,
+  "textBoxes": 36,
+  "textPixels": 141795,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 1960,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.02,
+    "differingPixels": 121,
+    "compared": {
+      "width": 360,
+      "height": 1960,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 1960,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.02,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0d9f1b56--aemcoder.aem.live/de/partnergaragen",
+    "key": {
+      "v": 3,
+      "build": "https://main--0d9f1b56--aemcoder.aem.live/de/partnergaragen",
+      "source": "https://www.vwfs.ch/de/partnergaragen/",
+      "masks": "74234e98afe7498f",
+      "presence": "c5305482e7c10045",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "0503d0a4e5b81d37",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b9a5a2a8a38fb1d8",
+      "instruments": "eb81d8f0db728617",
+      "page content": "c6941334cb005036",
+      "shared code": "4d50fcaa353f21ab",
+      "block hero": "2db66e5e1349f257",
+      "block logolist": "2d3efe335c1e7a3e",
+      "block teaser-image": "78af88d3911f5d7b",
+      "block text-columns": "2df6ecb2714f0cfb"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 1,
+          "countDeltas": 0,
+          "findings": 2,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/<header>/<footer> landmarks: body root on both sides compares like with like (cluster-program, same as archetype-program)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 30,
+          "controls": 23,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 26,
+          "controls": 23,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-11-26T16:25:08.662Z"
+  }
+}

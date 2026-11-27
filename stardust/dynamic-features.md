@@ -1,53 +1,53 @@
-# Dynamic features — continental.com
+# Dynamic features — www.vwfs.ch
 
-Source: `stardust/current/_dynamics.json` (10 archetype probes + reach from 99 crawled pages),
-draft `stardust/dynamics/dynamic-features.generated-plan.json` (66 raw rows, curated here: video-js
-slots merged into the player row, solr forms merged into search, the "cart" commerce signal is the
-download cart, listing candidates that are sliders/tabs merged into the client-only row).
-Hands-off: every non-`self` row ships its interim tier; each owner decision is a named assumption.
+Curated from `stardust/dynamics/dynamic-features.generated-plan.md` (dynamics-detect on de, de-autoversicherung, de-kontakt, de-datenschutz, de-praemienrechner + crawl reach on all 18 pages). Hands-off: every non-`self` row ships its interim tier; each owner decision is a named assumption, never `decided-out`.
 
 ## Listings contract
-
-- `press-releases` (de-presse-pressemitteilungen, de-presse-mediathek, de-karriere-veranstaltungen,
-  hub "latest news" rails): source is a Solr-driven results list over a corpus that is NOT in this
-  run's scope. Interim: the captured first results page ships as authored teaser cards
-  (static-snapshot); pages emit `<meta name="template">`, `title`, `description`, `image` and
-  `publication-date` (when captured) so an index-backed listing can replace it later.
-- Stories (`en-stories`, `de-stories`): the article cluster is captured content — authored cards.
+none — no listing blocks, no search, no query index on the 18 planned pages.
 
 ## Features
-| # | id | feature | class | reach | disposition | reproducibility | status | pattern | decision / owner | evidence |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | header-search | header quick search (Solr, `tx-solr-search-form-pi-results-header`) + suggest box | S | 99/99 | index-backed | self | pending | search-index-backed over the migrated corpus (`/query-index.json`) | corpus smaller than source = parity note | f-form-tx-solr-search-form-pi-results-header* |
-| 2 | solr-listings | Solr results lists with facet tabs / date filter (press releases, media library, career events) | L / CR | 3/99 | static-snapshot | needs-business-decision | interim | captured first page as authored cards; facets static | owner: keep a live news feed? (assumed: snapshot until the press corpus migrates) | f-form-tx-solr-search-form-pi-results, cr-…c-search-facet-tab, f-…datesel |
-| 3 | download-cart | download cart (checkbox `tx_condownload`, header folder button, zip export) | F (client) | 9/99 | client-only | needs-backend | interim | per-file download links kept; cart UI rebuilt client-side, zip export links to files | owner: server-side zip endpoint (assumed: per-file links) | f-form-checkbox-…tx_condownload* |
-| 4 | lightbox | image/video lightbox (`data-lightbox`) | M | 83/99 | rebuild-native | self | pending | modal-loader in block JS | — | m-modal-trigger-data-lightbox |
-| 5 | language-menu | language menu dropdown + country-selector button | M / I18N | 99/99 | rebuild-native | self | pending | header chrome JS | — | m-modal-trigger-aria-haspopup |
-| 6 | locale-variants | hreflang alternates (de/en/x-default + country sites) | I18N | 99/99 | rebuild-native | self | pending | metadata `hreflang` per captured pair | out-of-scope twins keep source URLs | i18n-locale-variants-* |
-| 7 | stage-overlay | stories stage overlay (`c-cs-stage__overlay`) | M | 2/99 | rebuild-native | self | pending | block JS | — | m-modal-trigger-c-cs-stage-overlay |
-| 8 | client-widgets | hero slider, tabs, accordions, content slider, fact-box counters | L (false) / client | 70+/99 | client-only | self | pending | block JS, no network | — | l-listing-candidate-* (sliders/tabs) |
-| 9 | video-player | AdmiralCloud player (`player.admiralcloud.com/acplayer.js`, video-js UI) | V / T | ~20/99 | embed-passthrough | needs-business-decision | interim | poster + play opens the AdmiralCloud player iframe by media id | owner: allow the player on the new host (assumed yes, CSP is EDS-side) | t-…player-admiralcloud, cr-…vjs-*, a-…admiralcloud |
-| 10 | share-widget | share-price / IR charts (`charts3.equitystory.com` loader) | T | investors pages | embed-passthrough | needs-business-decision | interim | widget loader embed by container id | owner: EquityStory domain allowlist for the new host | a-unknown-third-party-host-charts3-equitystory |
-| 11 | job-widget | job search/list widgets (SmartRecruiters / Altru) | T | career pages | embed-passthrough | needs-business-decision | interim | embed kept by widget config | owner: widget allowlist | c-job-widget-* (DOM), CSP hosts |
-| 12 | contact-forms | contact forms (Portugal one-pager, sustainability `c-webforms`) | F | 3/99 | rebuild-native | needs-backend | interim | form UI rebuilt, submit shows "no backend connected" notice | owner: form handler endpoint (assumed: none yet) | f-form-portugalen-contactonepager, f-form-internationalen-contact-sustainab… |
-| 13 | caralegal-form | data-protection request form (caralegal iframe) | F / V | 1/99 | embed-passthrough | self | pending | iframe embed (webform.caralegal.de) | — | c-caralegal (DOM) |
-| 14 | ip-banner | IP-redirect banner data (`GET /<path>/api-dc/`) | A | 99/99 | data-fed | needs-business-decision | interim | banner not rendered (host-bound on the target) | owner: geo-redirect service for the new host | a-first-party-api-get-*-api-dc (host-bound 10/10) |
-| 15 | consent-tags | consentmanager.net CMP + Google Tag Manager + analytics hosts | T | 99/99 | embed-passthrough | needs-business-decision | scaffolded-awaiting-owner | martech off by default (not requested) | owner: tags + CMP on the new host | t-…consentmanager, t-tag-manager-google-tag-manager, a-cms-app-settings-object-* |
-| 16 | site-assets | first-party data files under `/_assets/{hash}/` (icon sprites, JS data) | D | 99/99 | data-fed | self | pending | icons self-hosted in code bus | — | d-first-party-data-file-get-assets |
-| 17 | external-links | sign-in / portal links | X | few | static-snapshot | self | done | links migrate as links (no account features on this site) | — | x-sign-in-account-links |
-| 18 | social-wall | Flockler social wall embed (`plugins.flockler.com`) on career hubs | E / T | 5/99 | embed-passthrough | needs-business-decision | interim | embed block loads the same Flockler script after consent (found at B2 re-verify) | owner: keep the Flockler feed on the new host | t-unknown-third-party-host-plugins-flockler-com |
+| # | id | feature | class | reach | disposition | target | reproducibility | status | pattern | decision / owner | evidence |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | hero-slick-single | hero "slider" (slick, ONE slide per page) | CR | 14/18 | static-snapshot | content | self | planned | settled-dom-snapshot | none — one slide; ships as a static hero block (unfreeze: an author adds a 2nd slide → carousel variant) | `.js-slick-full` with a single `.slick-slide` on every hero page |
+| 2 | contact-form | Kontaktformular (13 fields: Geschlecht, Vorname, Nachname, E-Mail, Telefon, Firma, Strasse, PLZ, Ort, Angebot, Ihre Nachricht; CSRF token) + reCAPTCHA v2 | F | 1/18 | rebuild-native | block | needs-backend | interim | forms | **owner:** production backend (endpoint + field mapping) and reCAPTCHA site key on the new host. Interim: form UI rebuilt verbatim; submission not connected (explicit message), no data captured | `/de/kontakt/` form posts to origin, `__RequestVerificationToken`, google.com/recaptcha iframe |
+| 3 | martech-launch | Adobe Launch property (10 rules, 44 data elements, `dataLayer`) | T | 18/18 | embed-passthrough | runtime | needs-business-decision | scaffolded-awaiting-owner | consent-gated-tags | **owner:** enable route in `stardust/martech-contract.json`; rewrite path/selector rules (`martech-handoff.md`) | assets.adobedtm.com |
+| 4 | martech-gtag | Google tag / GA4 (G-E1MCDC9FH6) | T | 18/18 | embed-passthrough | runtime | needs-business-decision | scaffolded-awaiting-owner | consent-gated-tags | **owner:** enable route | googletagmanager.com, google-analytics.com |
+| 5 | consent-civic | Civic Cookie Control CMP (bluelabel skin from cdn.bronson.vwfs.tools, key from apikeys.civiccomputing.com) | T | 18/18 | embed-passthrough | runtime | needs-business-decision | scaffolded-awaiting-owner | consent-gated-tags | **owner:** CMP is not in the vendor table → `consent.cmp` null, model `owner-decision`; owner confirms whether Launch injects it, else wires it with its API key | cc.cdn.civiccomputing.com, apikeys.civiccomputing.com, cdn.bronson.vwfs.tools |
+| 6 | locale-fr-it | fr / it locale trees | I18N | 18/18 | rebuild-native | runtime | needs-business-decision | interim | locale-tree | **owner:** scope of the fr/it trees. Interim: /fr/ and /it/ home pages migrated (in plan); their 14+14 subpages stay on the source (links point there) | hreflang/language switch DE/FR/IT |
+| 7 | maps-api-unused | Google Maps JS API loaded site-wide, no map rendered on any planned page | V | 18/18 | static-snapshot | content | self | planned | media-as-url | none — no consumer on the 18 pages; reason "nothing rendered", unfreeze if a page gains a map | maps.googleapis.com script, no map container in any capture |
+| 8 | accordion-topics | "Topics" accordion (click heading → panel opens, 0.35 s height transition, one open at a time) | M | static pages (datenschutz) | rebuild-native | block | self | planned | modal-accordion | none | `.panel-group.panel-accordion-elements` on /de/datenschutz/ (motion-observe) |
+
+Dropped as source-platform plumbing (not a feature on the new host): ajax.aspnetcdn.com (jQuery validation for the source form), bowercdn.net (source JS libraries), the source's slick/photoswipe CSS. The empty `iframe` on /de/kontakt/ is reCAPTCHA's helper frame (merged into row 2).
 
 ## Decision batch
-
 One message to the owner (hands-off: recorded, interim tiers ship):
-- **Backends:** form handler for contact forms (#12); server-side zip for the download cart (#3);
-  geo-redirect data for the IP banner (#14).
-- **Third-party allowlists on the new host:** AdmiralCloud player (#9), EquityStory IR widgets (#10),
-  job widgets (#11), consentmanager + GTM (#15).
-- **Business:** keep live Solr-backed news/media listings or snapshot until the press corpus is
-  migrated (#2).
+1. **Contact form backend** — where should submissions go (endpoint, field mapping) and which reCAPTCHA site key applies to the new host? Until then the form renders but does not submit.
+2. **Tags and consent** — enable Adobe Launch, the Google tag and the Civic Cookie Control CMP in `stardust/martech-contract.json` (all scaffolded off; see `stardust/martech-handoff.md`), and rewrite Launch rules that read old paths/selectors.
+3. **fr / it trees** — migrate the 28 French/Italian subpages, or keep them on the source.
 
 ## Register (decided-out)
 | feature | reason | production statement |
 |---|---|---|
-| — | none (no owner statement; hands-off never decides out) | — |
+| — | none (hands-off never writes decided-out) | — |
+
+## Verification — rollout B2 (2026-11-26)
+Fresh evidence: `dynamics-detect.mjs --from-state stardust/state.json --reach stardust/current` (4 probed
+pages: /, /de/autoversicherung/, /de/kontakt/, /de/impressum/; 15 findings) and `dynamics-plan.mjs
+--target-origin https://main--0d9f1b56--aemcoder.aem.page --migrated stardust/migrated` (output in
+`stardust/.work/rollout/dynamics-fresh/`). Every fresh finding maps to an existing row or to the
+dropped plumbing list; no new rows, no disposition changed; all 8 rows keep their disposition.
+
+| fresh finding | maps to |
+|---|---|
+| cdn.bronson.vwfs.tools, apikeys.civiccomputing.com, cc.cdn.civiccomputing.com | row 5 consent-civic |
+| dataLayer settings object, Adobe Launch | row 3 martech-launch |
+| Google Analytics / Ads, Google Tag Manager | row 4 martech-gtag |
+| slick client-rendered slot (3/4 pages) | row 1 hero-slick-single |
+| form (13 fields, `__RequestVerificationToken`), captcha, iframe without src | row 2 contact-form |
+| locale variants fr/it (plan: delivered-by-capture, links to the source) | row 6 locale-fr-it |
+| embedded map service | row 7 maps-api-unused |
+| ajax.aspnetcdn.com, bowercdn.net | dropped (source-platform plumbing) |
+
+Target probe: 0 first-party API paths recorded, so 0 host-bound. Row 8 (accordion-topics) comes
+from motion-observe on /de/datenschutz/ (not in this probe set), and the migrated archetype carries
+`.panel-accordion-elements`. Listings contract unchanged: none.

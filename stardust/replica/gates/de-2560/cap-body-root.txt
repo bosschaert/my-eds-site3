@@ -1,0 +1,21 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.vwfs.ch/de/
+  modules  11 sections: capped 1170 ×8, 542 ×1 · full-bleed ×2
+  contentMaxWidth 1170px (module) · shellMaxWidth fluid · root body
+build  http://localhost:8791/de-proposed.html
+  modules  11 sections: capped 1170 ×8, 542 ×1 · full-bleed ×2
+  contentMaxWidth 1170px (module) · shellMaxWidth fluid · root body
+rows
+  ✓ content cap: live 1170px = build 1170px (±20, shared module cap)
+  ✓ module 1/11: full-bleed on both
+  ✓ module 2/11: full-bleed on both
+  ✓ module 3/11: 542px = 542px
+  ✓ module 4/11: 1170px = 1170px
+  ✓ module 5/11: 1170px = 1170px
+  ✓ module 6/11: 1170px = 1170px
+  ✓ module 7/11: 1170px = 1170px
+  ✓ module 8/11: 1170px = 1170px
+  ✓ module 9/11: 1170px = 1170px
+  ✓ module 10/11: 1170px = 1170px
+  ✓ module 11/11: 1170px = 1170px
+cap-probe: PASS at 2560 — 0 of 12 rows failed (evidence stardust/replica/gates/de-2560/cap-body-root.json)

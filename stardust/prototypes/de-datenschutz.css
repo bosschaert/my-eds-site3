@@ -1,0 +1,35 @@
+/* ==========================================================================
+   vwfs.ch replica — page-only modules for the `static` archetype
+   (/de/datenschutz/; siblings impressum, art-45-vag, verhaltensgrundsaetze,
+   sitemap, kooperationen fork from here). Loaded after canon.css.
+   The long text module (.module-header h1 + .text.-columns, <p>/<strong>
+   paragraphs) is fully covered by the canon. This file adds the generic
+   accordion ("Topics": .panel-group.panel-accordion-elements).
+   Values lifted from bootstrap.min.css (panel/panel-group/panel-default),
+   main.min.css (panel-default overrides, .h3) and the measured spec.
+   ========================================================================== */
+
+.fa-chevron-down::before { content: "\f078"; }
+.pull-right { float: right !important; }
+.h3 { font-size: 20px; font-weight: 700; line-height: 20px; color: var(--c-text); }
+
+/* ---- Accordion: .panel-group > .panel.panel-default > a.panel-heading + .panel-collapse ---- */
+.panel-group { margin-bottom: 0; }                      /* main.min.css overrides bootstrap 22px */
+.panel-group::before, .panel-group::after { content: " "; display: table; }
+.panel-group::after { clear: both; }
+.panel {
+  margin-bottom: 0; background-color: var(--c-white);
+  border: 1px solid var(--c-rule); border-radius: 0; box-shadow: 0 1px 1px rgba(0,0,0,.05);
+}
+.panel-group .panel + .panel { margin-top: 15px; }      /* main.min.css (bootstrap: 5px) */
+.panel-default > .panel-heading {
+  display: block; padding: 20px 30px; border-bottom: 0;
+  color: var(--c-text); background-color: var(--c-rule);
+}
+.panel-default > .panel-heading:hover, .panel-default > .panel-heading:focus { text-decoration: none; }
+.panel-title { margin: 0; color: var(--c-brand); }
+.panel-heading[aria-expanded="true"] { background-color: var(--c-accent); }
+.panel-heading[aria-expanded="true"] .panel-title { color: var(--c-white); }
+.panel-heading[aria-expanded="true"] .fa { transform: rotate(180deg); }
+.panel-body { padding: 25px; }
+.panel-heading + .panel-collapse > .panel-body { border-top: 1px solid var(--c-rule); }

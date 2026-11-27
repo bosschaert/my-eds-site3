@@ -1,0 +1,15 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.vwfs.ch/de/
+  shell      542px  fixed     div.slick-track > div.slick-slide.slick-current > div.container > div.slick-slide-caption  (tier 10, holds 100% of the text)
+  other    5 capped box(es) outside the section tier (in the JSON) — e.g. 1170px div.module-background > div.module-overlay > div.text-columns.p-y-0 > div.container
+  modules  2 sections: capped 522 ×1 · full-bleed ×1
+  contentMaxWidth 542px (shell) · shellMaxWidth 542px · root body > div.module-theme
+build  http://localhost:8791/de-proposed.html
+  modules  11 sections: capped 1170 ×8, 542 ×1 · full-bleed ×2
+  contentMaxWidth 1170px (module) · shellMaxWidth fluid · root body
+rows
+  ✗ wrapper cap: live 542px (shell, div.slick-track > div.slick-slide.slick-current > div.container > div.slick-slide-caption) → build NONE: content runs 2560px wide at 2560 (module caps only: 1170px ×8, 542px ×1) — fix the sizing rule, not pixels — deploy Step 3 scaffold: main { max-width: 542px; margin: 0 auto }
+  ⚠ sections: live 2 vs build 11 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ✓ module 1/2: full-bleed on both
+  ⚠ module 2/2: live 522px (div.container > div.slick-slide-caption > div.slick-slide-caption-text > p) → build full-bleed (body > nav.sidebar-nav)
+cap-probe: FAIL at 2560 — 1 of 4 rows failed (evidence stardust/replica/gates/de-2560/cap-iter.json)

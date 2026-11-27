@@ -1,89 +1,170 @@
 /**
- * accordion — the source o-accordion (bordered items, label + orange plus/minus icon, panel
- * opens below).
+ * accordion — the source's generic "Topics" accordion
+ * (.module.p-y-0 > .container > .module-header + .module-content > .row >
+ * .col-xs-12 > .panel-group.panel-accordion-elements): a section heading over
+ * a stack of panels; each panel is a grey heading link (question + chevron)
+ * over a collapsible body.
  *
- * Content: one row per item — [label, panel]. The label cell's <p> is MOVED into the header
- * (EW1, no <button> hosts it — EW7: the header div carries role="button"); the panel cell's
- * nodes are MOVED into the content (rich text). Every item starts closed (source default).
- * Variant panels (cluster-hub accordion-panels.mjs): a row [label, <p>n</p>] takes the next n
- * wrappers after the accordion block (default-content runs and blocks of a panel that holds
- * blocks) as its panel, in item order. @ew-exempt the count cell is layout configuration.
- * Behaviour (live): click / Enter / Space on a header toggles .is-open on the item; the icon
- * gets .is-active. Re-entrant (EW9).
+ * Decode tier: reconstructive (stardust/eds-schema/de-datenschutz.json,
+ * section 3 — 4 × DIV.panel). Authoring, classified by content:
+ *   - a row holding only an h1–h6 → the module header (optional)
+ *   - every other row = one panel: the first text node-group (first cell, or
+ *     the first <p>/heading when the row has one cell) is the question, the
+ *     rest (p, ul, ol, CTA p, pictures) is the body, in authored order
+ *
+ * Interaction (replica motion record, bootstrap collapse with data-parent):
+ * one panel open at a time; the body animates its height over .35s
+ * (.collapsing) to .collapse.in; aria-expanded on the heading drives the
+ * open colours and the chevron rotation in accordion.css.
  */
-function el(tag, className, ...kids) {
-  const node = document.createElement(tag);
-  if (className) node.className = className;
-  node.append(...kids);
-  return node;
+
+let uid = 0;
+
+const TEXT = 'h1, h2, h3, h4, h5, h6, p, ul, ol, pre, blockquote, picture';
+
+function cellsOf(row) {
+  return [...row.children].filter((c) => c.tagName === 'DIV');
+}
+
+function nodesOf(cell) {
+  return [...cell.children];
+}
+
+function isHeaderRow(row) {
+  const nodes = cellsOf(row).flatMap(nodesOf);
+  return nodes.length === 1 && nodes[0].matches('h1, h2, h3, h4, h5, h6');
+}
+
+/* split one authored row into question node + body nodes */
+function splitRow(row) {
+  const cells = cellsOf(row).filter((c) => c.textContent.trim() || c.querySelector('img'));
+  if (cells.length >= 2) {
+    const qNodes = nodesOf(cells[0]);
+    const question = qNodes.find((n) => n.matches(TEXT)) || null;
+    const body = [...qNodes.filter((n) => n !== question), ...cells.slice(1).flatMap(nodesOf)];
+    return { question, body };
+  }
+  const nodes = cells.length ? nodesOf(cells[0]) : [];
+  const question = nodes.find((n) => n.matches('h1, h2, h3, h4, h5, h6, p')) || null;
+  return { question, body: nodes.filter((n) => n !== question) };
+}
+
+function settle(panel, open) {
+  panel.classList.remove('collapsing');
+  panel.classList.add('collapse');
+  panel.classList.toggle('in', open);
+  panel.style.height = '';
+}
+
+function toggle(heading, open) {
+  const panel = heading.nextElementSibling;
+  if (!panel || panel.classList.contains('collapsing')) return;
+  if (panel.classList.contains('in') === open) return;
+  heading.setAttribute('aria-expanded', String(open));
+  heading.classList.toggle('collapsed', !open);
+  if (open) {
+    panel.classList.remove('collapse');
+    panel.classList.add('collapsing');
+    panel.style.height = '0px';
+    panel.getBoundingClientRect();
+    panel.style.height = `${panel.scrollHeight}px`;
+  } else {
+    panel.style.height = `${panel.getBoundingClientRect().height}px`;
+    panel.getBoundingClientRect();
+    panel.classList.add('collapsing');
+    panel.classList.remove('collapse', 'in');
+    panel.style.height = '0px';
+  }
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) {
+    settle(panel, open);
+    return;
+  }
+  const end = (e) => {
+    if (e.target !== panel) return;
+    panel.removeEventListener('transitionend', end);
+    settle(panel, open);
+  };
+  panel.addEventListener('transitionend', end);
+}
+
+function buildPanel(row, idx, prefix) {
+  const { question, body } = splitRow(row);
+  const panel = document.createElement('div');
+  panel.className = 'panel';
+
+  const heading = document.createElement('a');
+  heading.className = 'panel-heading collapsed';
+  heading.id = `${prefix}-heading-${idx}`;
+  heading.href = `#${prefix}-collapse-${idx}`;
+  heading.setAttribute('aria-expanded', 'false');
+  heading.setAttribute('aria-controls', `${prefix}-collapse-${idx}`);
+  const title = document.createElement('span');
+  title.className = 'panel-title';
+  if (question) title.append(question);
+  const chevron = document.createElement('span');
+  chevron.className = 'accordion-icon';
+  chevron.setAttribute('aria-hidden', 'true');
+  title.append(' ', chevron);
+  heading.append(title);
+
+  const collapse = document.createElement('div');
+  collapse.className = 'panel-collapse collapse';
+  collapse.id = `${prefix}-collapse-${idx}`;
+  collapse.setAttribute('role', 'region');
+  collapse.setAttribute('aria-labelledby', heading.id);
+  const panelBody = document.createElement('div');
+  panelBody.className = 'panel-body';
+  panelBody.append(...body);
+  collapse.append(panelBody);
+
+  panel.append(heading, collapse);
+  return panel;
 }
 
 export default function decorate(block) {
-  if (block.querySelector('.accordion-item')) return;
-  const uid = `accordion-${Math.random().toString(36).slice(2, 8)}`;
-  const panels = block.classList.contains('panels');
-  let next = (block.closest('.accordion-wrapper') || block).nextElementSibling;
-  [...block.children].forEach((row, i) => {
-    const [labelCell, panelCell] = row.children;
-    if (!labelCell || !labelCell.textContent.trim()) {
-      row.remove();
+  if (block.querySelector(':scope > .accordion-container')) return;
+  uid += 1;
+  const prefix = `accordion-${uid}`;
+  const rows = [...block.children];
+
+  const container = document.createElement('div');
+  container.className = 'accordion-container';
+  const content = document.createElement('div');
+  content.className = 'module-content';
+  const grid = document.createElement('div');
+  grid.className = 'accordion-row';
+  const col = document.createElement('div');
+  col.className = 'accordion-col';
+  const group = document.createElement('div');
+  group.className = 'panel-group';
+
+  let header = null;
+  let idx = 0;
+  rows.forEach((row) => {
+    if (!header && !idx && isHeaderRow(row)) {
+      header = document.createElement('div');
+      header.className = 'module-header';
+      header.append(...cellsOf(row).flatMap(nodesOf));
       return;
     }
-    const icon = el('span', 'u-icon-plus-minus');
-    const header = el('div', 'accordion-header');
-    if (block.classList.contains('events')) {
-      // events: [logo p, date p, time p, title p, location p] → logo | text column
-      const ps = [...labelCell.children];
-      const logo = ps.find((p) => p.querySelector('img, picture'));
-      const text = el('div', 'accordion-event-text');
-      const lines = ps.filter((p) => p !== logo);
-      const titleIdx = lines.findIndex((p) => p.querySelector('strong'));
-      const when = el('div', 'accordion-event-when');
-      lines.forEach((p, k) => {
-        if (k < titleIdx) when.append(p);
-        else if (k === titleIdx) text.append(when, el('div', 'accordion-event-title', p));
-        else text.append(el('div', 'accordion-event-where', p));
-      });
-      if (titleIdx < 0) text.append(...lines);
-      const ev = el('div', 'accordion-event');
-      if (logo) ev.append(el('div', 'accordion-event-logo', logo));
-      ev.append(text);
-      header.append(ev);
-    } else {
-      header.append(...labelCell.childNodes);
-    }
-    header.append(el('span', 'u-icon has-bg is-link accordion-icon', icon));
-    header.setAttribute('role', 'button');
-    header.setAttribute('aria-expanded', 'false');
-    header.tabIndex = 0;
-    header.id = `${uid}-h-${i}`;
-    const inner = el('div', 'accordion-content-inner s-richtext');
-    const count = panels && panelCell && /^\d+$/.test(panelCell.textContent.trim())
-      ? parseInt(panelCell.textContent.trim(), 10) : 0;
-    if (count > 0) {
-      for (let k = 0; k < count && next; k += 1) {
-        const after = next.nextElementSibling;
-        inner.append(next);
-        next = after;
-      }
-    } else if (panelCell) inner.append(...panelCell.childNodes);
-    const content = el('div', 'accordion-content', inner);
-    content.setAttribute('role', 'region');
-    content.setAttribute('aria-labelledby', header.id);
-    const item = el('div', 'accordion-item', header, content);
-    const toggle = () => {
-      const open = !item.classList.contains('is-open');
-      item.classList.toggle('is-open', open);
-      icon.classList.toggle('is-active', open);
-      header.setAttribute('aria-expanded', open ? 'true' : 'false');
-    };
-    header.addEventListener('click', toggle);
-    header.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        toggle();
-      }
-    });
-    row.replaceWith(item);
+    if (!row.textContent.trim() && !row.querySelector('img')) return;
+    idx += 1;
+    group.append(buildPanel(row, idx, prefix));
   });
+
+  col.append(group);
+  grid.append(col);
+  content.append(grid);
+  if (header) container.append(header);
+  container.append(content);
+  block.replaceChildren(container);
+
+  const heads = [...group.querySelectorAll(':scope > .panel > .panel-heading')];
+  heads.forEach((h) => h.addEventListener('click', (e) => {
+    e.preventDefault();
+    const open = h.getAttribute('aria-expanded') !== 'true';
+    if (open) heads.forEach((o) => { if (o !== h) toggle(o, false); });
+    toggle(h, open);
+  }));
 }

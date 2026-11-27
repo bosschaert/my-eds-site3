@@ -1,0 +1,96 @@
+{
+  "live": "stardust/replica/gates/de-autoversicherung-motion/live-1440.json",
+  "build": "stardust/replica/gates/de-autoversicherung-motion/build-1440.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 0,
+  "counts": {
+    "behaviors": 11,
+    "parity": 8,
+    "missing": 0,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 3,
+    "advisory": 0
+  },
+  "verdicts": [
+    {
+      "cls": "hover",
+      "name": ".navbar-nav>li>a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .navbar-nav>li>a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".sidebar-nav a",
+      "state": "parity",
+      "note": "self.background, self.color; 500ms",
+      "line": "motion hover .sidebar-nav a: parity (self.background, self.color; 500ms)"
+    },
+    {
+      "cls": "hover",
+      "name": ".logolist-element a",
+      "state": "parity",
+      "note": "img.color, self.color; n/a",
+      "line": "motion hover .logolist-element a: parity (img.color, self.color; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": ".btn-success",
+      "state": "parity",
+      "note": "self.background; n/a",
+      "line": "motion hover .btn-success: parity (self.background; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": ".social-media-element a",
+      "state": "parity",
+      "note": "self.color, span.color; n/a",
+      "line": "motion hover .social-media-element a: parity (self.color, span.color; n/a)"
+    },
+    {
+      "cls": "hover",
+      "name": ".nav-divider a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .nav-divider a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".language a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .language a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 500ms",
+      "line": "motion transition background-color: parity (2 event(s) on live, 2 on build, 500ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "color",
+      "state": "parity",
+      "note": "4 event(s) on live, 4 on build, 500ms",
+      "line": "motion transition color: parity (4 event(s) on live, 4 on build, 500ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "filter",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 200ms",
+      "line": "motion transition filter: parity (2 event(s) on live, 2 on build, 200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 200ms",
+      "line": "motion transition opacity: parity (2 event(s) on live, 2 on build, 200ms)"
+    }
+  ]
+}

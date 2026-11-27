@@ -1,1151 +1,1428 @@
 {
   "_provenance": {
     "writtenBy": "stardust:extract",
-    "writtenAt": "2026-10-09T17:25:09.537Z",
-    "stardustVersion": "0.31.0",
+    "writtenAt": "2026-11-26T12:52:06.458Z",
     "readArtifacts": [
+      "https://www.vwfs.ch/",
       "stardust/current/_computed-styles.json",
-      "stardust/current/assets/css/site.css",
-      "stardust/current/pages/*.json (99)",
-      "stardust/current/pages/*.html (99)",
-      "stardust/current/_vision-check.json",
       "stardust/current/_crawl-log.json",
-      "stardust/current/assets/logo.svg",
-      "stardust/current/assets/slogan.svg",
-      "stardust/current/assets/favicon.ico"
+      "stardust/chrome/header-contract.json",
+      "stardust/current/pages/de.json",
+      "stardust/current/pages/de-art-45-vag.json",
+      "stardust/current/pages/de-autoversicherung.json",
+      "stardust/current/pages/de-datenschutz.json",
+      "stardust/current/pages/de-garantieversicherung.json",
+      "stardust/current/pages/de-impressum.json",
+      "stardust/current/pages/de-kontakt.json",
+      "stardust/current/pages/de-kooperationen.json",
+      "stardust/current/pages/de-kundenversprechen.json",
+      "stardust/current/pages/de-partnergaragen.json",
+      "stardust/current/pages/de-praemienrechner.json",
+      "stardust/current/pages/de-ratenversicherung.json",
+      "stardust/current/pages/de-sitemap.json",
+      "stardust/current/pages/de-unternehmen.json",
+      "stardust/current/pages/de-verhaltensgrundsaetze.json",
+      "stardust/current/pages/fr.json",
+      "stardust/current/pages/index.json",
+      "stardust/current/pages/it.json"
     ],
     "synthesizedInputs": [],
+    "stardustVersion": "0.46.8",
     "notes": [
-      "Palette capped at 8; dropped: #ffffff33 (white 20% overlay on teaser image placeholders, 501) — alpha overlay, not a brand color; #111111 (118, teaser text/link) — clusters with #000000 visually (ΔE≈5.6, kept out to respect the 8-cap); #ffc000 (48, legal-table cell backgrounds on data-protection pages only); #8080801a / #9696964d (lazyload placeholder gradient + scroll-hint tints); #969696 (26, tertiary-button hover + sticky-header shadow); #fe9a2e (4, brand-page table cells), #daebe6 (2, .o-container.is-pastel-green, 1 page), #e38702 kept as accent-1; Defined but not observed in the census: #ffe0e1 (.is-pastel-red), #e5edf7 (.is-pastel-blue)",
-      "Census role for #6b6b6b was \"accent\"; renamed \"secondary\" (nav link color, primary-button hover fill, tertiary button background).",
-      "site.css :root ships Bootstrap default --primary:#007bff, never applied — brand primary is #ffa500 (CSS keyword `orange`). pages/*.json#customProps is empty on every page (capture reads no document-level custom props), but site.css defines component-scoped tokens (--quote-*, --jobcard-*, --header-height-*, --breakpoint-*).",
-      "Radius: cross-page mode 28px (primary) is mostly icon circles (1.6rem .u-icon.has-bg, quicksearch submit); area mode 24px (secondary, 1.3714rem) is the CTA pill on 48px-tall buttons — componentStyle.buttons uses 24px. Home-only mode not separately computed.",
-      "Home h1 \"Welcome to Continental\" sits below the c-heroteaser-fixed slider stage; the stage leads with rotating news slides (Results Q2 2026). Vision-check marks en/de \"suspect\": consent modal covered hero in screenshots.",
-      "Logo: census aggregate.logo.source=none (logo is an inline svg inside span.t3js-icon, not <img>); taken from header a.o-header__logo → assets/logo.svg.",
-      "Hero medium: home video (video.js, blob: src) is a mid-page \"Continental Tires Garage\" feature, not the stage → heroMedium null.",
-      "Capture gaps: 25 census failures (see _computed-styles.json#_provenance.failed); 1 crawl 404 (/en/investors/api-events/); uncaptured first-level targets on country roots (_crawl-log.json#captureGaps)."
+      "All 18 page records are live Playwright renders (waitMode medium, 2500 ms); index is a redirect duplicate of de (https://www.vwfs.ch/ -> /de/) and is excluded from cross-page frequency tables.",
+      "Computed-style census (_computed-styles.json) covers 16 URLs x {1440,360}; 4 page/width combos timed out (page.goto 20 s): de/impressum@360, de/kontakt@1440, de/kontakt@360, de/kooperationen@1440. de/kontakt has NO census data at either width; its tokens are inferred from shared chrome only.",
+      "Census tagged #95a946 as role \"primary\" (button-background). This file assigns role \"accent\" (CTA) to #95a946 and \"primary\" to #004666, which carries the brand across headings (104), footer/caption backgrounds (94) and 5.38 Mpx² of surface area; the CTA green is limited to 16 button instances.",
+      "Palette capped at 8. Dropped: #888888 (hamburger icon-bar fill, 45, 1px radius bars), rgba(255,255,255,0.7) #ffffffb3 (translucent hero subtitle strip, 31) — recorded under motifs.",
+      "Radius: census mode by count is 1px (hamburger icon bars only, 1980 px² area); area mode is 5px (buttons, language toggle). motifs.borderRadius.primary uses 5px; the 1px entry is decorative chrome.",
+      "Font weight 600 is computed on all h4 (44 occurrences) but the Google Fonts request loads only 300/400/700/800; the browser resolves 600 to the 700 face.",
+      "A second @font-face \"vwfs-sans\" is declared (Bronson VWFS UI-extension stylesheet https://cdn.bronson.vwfs.tools/3rd-party-ui-extensions/civic/latest/v9/bluelabel/styles.css) but status \"unloaded\" on every page — not used in rendering; not captured.",
+      "Logo: census aggregate.logo is source \"none\" because the <img> is lazy-swapped (data: placeholder in rendered HTML); census pages[...].logoCandidates and pages/de.json media.imgs[0] give the real URL, downloaded to assets/logo.png.",
+      "Spacing scale not measured by the census (no padding/gap histogram); spacing fields left null rather than invented. containerMaxWidth is owned by cap-probe (extensions.breakpoints)."
     ]
   },
   "site": {
-    "name": "Continental",
-    "legalName": "Continental AG",
-    "tagline": "The Future in Motion",
-    "taglineSource": "stardust/current/assets/slogan.svg (header .o-header__slogan)",
-    "metaDescription": "Our Goal: Healthy Mobility - clean, safe and connected. Our heart beats for this. Learn more about it on our homepage.",
-    "originUrl": "https://www.continental.com",
+    "name": "Volkswagen Financial Services Schweiz AG",
+    "shortName": "VWFS Schweiz",
+    "tagline": "Wir versichern, was Sie bewegt.",
+    "originUrl": "https://www.vwfs.ch",
     "locales": [
-      "en",
       "de",
-      "cs-cz",
-      "en-pt/pt-pt",
-      "en-us",
-      "es-mx",
-      "fr-fr",
-      "ro-ro",
-      "sk-sk"
-    ]
+      "fr",
+      "it"
+    ],
+    "cms": "Umbraco (media paths /media/<id>/, Umbraco Forms on /de/kontakt/), Bootstrap 3 grid + slick-carousel"
   },
   "origins": [
     {
-      "origin": "https://www.continental.com",
+      "origin": "https://www.vwfs.ch",
       "role": "primary",
-      "pagesCaptured": 99,
-      "censusPages": 85,
+      "pagesCaptured": 18,
       "contributedSignals": []
     }
   ],
   "logo": {
-    "source": "inline-svg",
-    "sourceSelector": "header .o-header__logo .icon-con-logo svg",
-    "localPath": "stardust/current/assets/logo.svg",
-    "format": "svg",
-    "intrinsicWidth": 220,
-    "intrinsicHeight": 41,
-    "fill": "currentColor (rendered #000 on orange #ffa500 flag)",
+    "source": "img",
+    "sourceSelector": "nav.navbar > .container > .navbar-header > a.navbar-brand > picture > img.navbar-brand-img",
+    "url": "https://www.vwfs.ch/media/1096/vwfs_logo_schweiz.png?width=410",
+    "alt": "VVD Suisse",
+    "localPath": "stardust/current/assets/logo.png",
+    "format": "png",
+    "intrinsicWidth": 410,
+    "intrinsicHeight": 40,
+    "renderedRect": {
+      "x": 503,
+      "y": 28,
+      "w": 410,
+      "h": 40
+    },
     "synthesized": false,
     "synthesizedBasis": null,
-    "companion": {
-      "name": "slogan",
-      "localPath": "stardust/current/assets/slogan.svg",
-      "sourceSelector": "header .o-header__slogan .icon-con-slogan svg",
-      "intrinsicWidth": 140,
-      "intrinsicHeight": 11,
-      "text": "The Future in Motion"
-    },
-    "cite": "stardust/current/pages/en.html header > .o-header__meta-content > a.o-header__logo"
+    "citation": {
+      "url": "https://www.vwfs.ch/de/",
+      "selector": "nav > div:nth-of-type(1) > div > a > picture > img",
+      "prop": "logoCandidates"
+    }
   },
   "favicon": {
-    "localPath": "stardust/current/assets/favicon.ico",
-    "format": "ico",
-    "url": "https://www.continental.com/favicon.ico",
-    "cite": "stardust/current/_crawl-log.json#favicon"
+    "url": "https://www.vwfs.ch/media/1144/favicon.png",
+    "localPath": "stardust/current/assets/favicon.png",
+    "format": "png",
+    "intrinsicWidth": 32,
+    "intrinsicHeight": 32,
+    "note": "single source PNG served at 16-196 px via Umbraco image-processor query params; also used as og:image and apple-touch-icon"
   },
   "palette": [
     {
       "role": "background",
       "value": "#ffffff",
-      "occurrences": 985,
-      "bgArea": 779244829,
+      "occurrences": 801,
+      "bgArea": 58996765,
       "usedAs": [
+        "text",
         "background",
-        "border",
-        "text"
-      ],
-      "sourceSelectors": [
-        "body",
-        ".o-container.is-white",
-        ".c-button--secondary"
+        "border"
       ],
       "sources": [
-        "de-karriere",
-        "cs-cz",
-        "en-investors"
+        "de",
+        "fr",
+        "it"
       ],
-      "cite": "stardust/current/_computed-styles.json#aggregate.colors[hex=#ffffff] (body background, https://www.continental.com/de/karriere/)"
+      "sourceSelectors": [
+        "nav > ul > li:nth-of-type(1) > a",
+        "nav > ul > li:nth-of-type(2) > a"
+      ],
+      "citations": [
+        {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "nav > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.vwfs.ch/fr/",
+          "selector": "nav > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.vwfs.ch/it/",
+          "selector": "nav > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        }
+      ],
+      "description": "Page ground, header bar, nav text on navy footer, button text."
     },
     {
       "role": "text-primary",
-      "value": "#000000",
-      "occurrences": 13116,
+      "value": "#4c5356",
+      "occurrences": 392,
+      "bgArea": 0,
       "usedAs": [
         "text",
-        "border",
-        "background"
-      ],
-      "sourceSelectors": [
-        "body",
-        "header > h1",
-        "a",
-        ".c-button"
+        "border"
       ],
       "sources": [
-        "en-general-data-protection",
-        "de-nachhaltigkeit",
-        "en-investors"
+        "de-garantieversicherung",
+        "de-datenschutz",
+        "de-ratenversicherung"
       ],
-      "cite": "stardust/current/_computed-styles.json#aggregate.colors[hex=#000000] (text 10266, link 1640, heading 697, button-text 354); stardust/current/assets/css/site.css body{color:#000}"
+      "sourceSelectors": [
+        "#navbar > ul:nth-of-type(1) > li:nth-of-type(1) > a"
+      ],
+      "citations": [
+        {
+          "url": "https://www.vwfs.ch/de/garantieversicherung/",
+          "selector": "#navbar > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.vwfs.ch/de/datenschutz/",
+          "selector": "#navbar > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.vwfs.ch/de/ratenversicherung/",
+          "selector": "#navbar > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+          "prop": "text"
+        }
+      ],
+      "description": "Body copy (Merriweather Sans 300/16px), top-nav links."
     },
     {
       "role": "primary",
-      "value": "#ffa500",
-      "cssName": "orange",
-      "occurrences": 2985,
-      "bgArea": 9234769,
+      "value": "#004666",
+      "occurrences": 411,
+      "bgArea": 5382361,
       "usedAs": [
+        "text",
         "background",
-        "border",
-        "text"
-      ],
-      "sourceSelectors": [
-        ".o-header__logo",
-        ".o-header__meta (mobile)",
-        ".c-button",
-        ".c-button--hollow:hover",
-        ".o-container.is-yellow"
+        "border"
       ],
       "sources": [
-        "de-nachhaltigkeit",
-        "de-investoren-veranstaltungen",
-        "en-investors"
+        "de-ratenversicherung",
+        "de",
+        "de-kundenversprechen"
       ],
-      "cite": "stardust/current/_computed-styles.json#aggregate.colors[hex=#ffa500] role primary (header > div:nth-of-type(1) background); stardust/current/assets/css/site.css .c-button{background:orange}"
+      "sourceSelectors": [
+        "nav > div:nth-of-type(1) > div > ul > li:nth-of-type(1) > a",
+        "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div > p",
+        "nav > div:nth-of-type(1) > div > ul > li:nth-of-type(2) > a"
+      ],
+      "citations": [
+        {
+          "url": "https://www.vwfs.ch/de/ratenversicherung/",
+          "selector": "nav > div:nth-of-type(1) > div > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.vwfs.ch/de/ratenversicherung/",
+          "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div > p",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "nav > div:nth-of-type(1) > div > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        }
+      ],
+      "description": "Petrol navy: all headings, hero caption title box, footer band, sticky \"Kontakt\" button, hover target for links."
     },
     {
-      "role": "surface",
-      "value": "#f0f0f0",
-      "occurrences": 1196,
-      "bgArea": 143789201,
+      "role": "secondary",
+      "value": "#80b0c8",
+      "occurrences": 511,
+      "bgArea": 879611,
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ],
+      "sources": [
+        "de-sitemap",
+        "de"
+      ],
+      "sourceSelectors": [
+        "nav > div:nth-of-type(1) > div > ul > li:nth-of-type(2) > a",
+        "nav > ul > li:nth-of-type(1) > a",
+        "div > div > div > div > div > ul > li > a"
+      ],
+      "citations": [
+        {
+          "url": "https://www.vwfs.ch/de/sitemap/",
+          "selector": "nav > div:nth-of-type(1) > div > ul > li:nth-of-type(2) > a",
+          "prop": "link"
+        },
+        {
+          "url": "https://www.vwfs.ch/de/sitemap/",
+          "selector": "nav > div:nth-of-type(1) > div > ul > li:nth-of-type(2) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.vwfs.ch/de/sitemap/",
+          "selector": "nav > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        }
+      ],
+      "description": "Steel blue: links, language switch, sticky \"Prämienrechner\" button, PDF download boxes, nav hover."
+    },
+    {
+      "role": "accent",
+      "value": "#95a946",
+      "occurrences": 64,
+      "bgArea": 98934,
       "usedAs": [
         "background",
         "border"
       ],
-      "sourceSelectors": [
-        ".o-footer",
-        ".o-container.is-lightgray",
-        "#tx-solr-search-form-pi-results-header input"
-      ],
       "sources": [
-        "de-presse-pressemitteilungen",
-        "en-investors",
-        "de-investoren"
+        "de",
+        "it",
+        "fr"
       ],
-      "cite": "stardust/current/_computed-styles.json#aggregate.colors[hex=#f0f0f0] roles surface,border; stardust/current/assets/css/site.css .o-footer{background:#f0f0f0}"
+      "sourceSelectors": [
+        "div > div > div > div > div > div:nth-of-type(1) > div > a"
+      ],
+      "citations": [
+        {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "div > div > div > div > div > div:nth-of-type(1) > div > a",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.vwfs.ch/it/",
+          "selector": "div > div > div > div > div > div:nth-of-type(1) > div > a",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.vwfs.ch/fr/",
+          "selector": "div > div > div > div > div > div:nth-of-type(1) > div > a",
+          "prop": "background"
+        }
+      ],
+      "description": "Olive/lime green CTA button fill + border (btn-success); hover #758537 / border #6f7e34."
     },
     {
-      "role": "secondary",
-      "value": "#6b6b6b",
-      "occurrences": 1767,
+      "role": "surface",
+      "value": "#eeeff0",
+      "occurrences": 68,
+      "bgArea": 5273555,
       "usedAs": [
-        "text",
-        "background"
-      ],
-      "sourceSelectors": [
-        ".c-main-nav__link",
-        ".c-button:hover",
-        ".c-button--tertiary",
-        ".o-header__meta-item"
+        "background",
+        "border"
       ],
       "sources": [
-        "de-investoren-praesentationen",
-        "en-investors-presentations",
-        "de-karriere-veranstaltungen"
+        "it",
+        "de",
+        "fr"
       ],
-      "cite": "stardust/current/_computed-styles.json#aggregate.colors[hex=#6b6b6b] (census role \"accent\"; text 1626, button-text 84); stardust/current/assets/css/site.css .c-main-nav__link{color:#6b6b6b}, .c-button:hover{background:#6b6b6b}"
+      "sourceSelectors": [
+        "body > div:nth-of-type(6) > div > div > div > div > div > div",
+        "body > div:nth-of-type(1)",
+        "body > div:nth-of-type(2)"
+      ],
+      "citations": [
+        {
+          "url": "https://www.vwfs.ch/it/",
+          "selector": "body > div:nth-of-type(6) > div > div > div > div > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "body > div:nth-of-type(6) > div > div > div > div > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.vwfs.ch/fr/",
+          "selector": "body > div:nth-of-type(6) > div > div > div > div > div > div",
+          "prop": "background"
+        }
+      ],
+      "description": "Light-grey bands: social strip, advantages box, sitemap band."
     },
     {
       "role": "border",
-      "value": "#cdcdcd",
-      "occurrences": 241,
-      "bgArea": 23691494,
+      "value": "#cbcccc",
+      "occurrences": 113,
+      "bgArea": 398487,
       "usedAs": [
         "border",
         "background"
       ],
-      "sourceSelectors": [
-        ".o-container.is-gray",
-        "country-selector h2 border",
-        "fact-box dividers"
-      ],
       "sources": [
-        "en-investors-vitesco-technologies-spin-off",
-        "en-country-selector",
-        "de-nachhaltigkeit"
+        "de-datenschutz",
+        "de",
+        "fr"
       ],
-      "cite": "stardust/current/_computed-styles.json#aggregate.colors[hex=#cdcdcd]; stardust/current/assets/css/site.css .o-container.is-gray{background-color:#cdcdcd}"
+      "sourceSelectors": [
+        "#accordion > div:nth-of-type(1)",
+        "body > div:nth-of-type(3) > div > div > div > div > div > div:nth-of-type(1)",
+        "#heading-1"
+      ],
+      "citations": [
+        {
+          "url": "https://www.vwfs.ch/de/datenschutz/",
+          "selector": "#accordion > div:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "body > div:nth-of-type(3) > div > div > div > div > div > div:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.vwfs.ch/fr/",
+          "selector": "body > div:nth-of-type(3) > div > div > div > div > div > div:nth-of-type(1)",
+          "prop": "border"
+        }
+      ],
+      "description": "Hairline column dividers (col-border-horizontal), accordion rows, logo strip cells."
     },
     {
-      "role": "accent-1",
-      "name": "hover-amber",
-      "value": "#e38702",
-      "occurrences": 186,
+      "role": "text-secondary",
+      "value": "#333333",
+      "occurrences": 60,
+      "bgArea": 0,
       "usedAs": [
         "text"
       ],
-      "sourceSelectors": [
-        "a:hover",
-        ".c-main-nav__link:hover",
-        ".c-breadcrumb__link:hover"
-      ],
       "sources": [
         "de",
-        "de-investoren",
-        "en"
-      ],
-      "cite": "stardust/current/_computed-styles.json#aggregate.hover[0,2,3] (to.color rgb(227,135,2); 80+53+53 hover deltas); stardust/current/assets/css/site.css a:hover{color:#e38702}"
-    },
-    {
-      "role": "accent-2",
-      "name": "pastel-yellow",
-      "value": "#f4cf9b",
-      "occurrences": 7,
-      "bgArea": 5414271,
-      "usedAs": [
-        "background"
+        "fr",
+        "it"
       ],
       "sourceSelectors": [
-        ".o-container.is-pastel-yellow"
+        "div > div > div > div > div > div > ul > li:nth-of-type(1)"
       ],
-      "sources": [
-        "de",
-        "de-presse",
-        "en-press"
+      "citations": [
+        {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "div > div > div > div > div > div > ul > li:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.vwfs.ch/fr/",
+          "selector": "div > div > div > div > div > div > ul > li:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.vwfs.ch/it/",
+          "selector": "div > div > div > div > div > div > ul > li:nth-of-type(1)",
+          "prop": "text"
+        }
       ],
-      "cite": "stardust/current/_computed-styles.json#aggregate.colors[hex=#f4cf9b] (main > div:nth-of-type(3) background on https://www.continental.com/de/); stardust/current/assets/css/site.css .o-container.is-pastel-yellow"
+      "description": "Advantages list items on landing pages."
     }
   ],
   "type": {
     "headingFamily": {
-      "name": "ContinentalStagSansW",
-      "stack": "ContinentalStagSansW, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "name": "Merriweather Sans",
+      "stack": "\"Merriweather Sans\", Arial, sans-serif",
       "weights": [
-        500,
-        600,
-        300
-      ],
-      "sizes": [
-        "52.5px (3rem @≥1279; 2.5rem @≥767; 1.875rem mobile)",
-        "39.375px (2.25rem)",
-        "35px (2rem)",
-        "26.25px (1.5rem)"
-      ],
-      "lineHeights": [
-        "3.5rem (61.25px)",
-        "2.5rem",
-        "2.4rem",
-        "1.6rem"
-      ],
-      "letterSpacing": [
-        ".2px",
-        ".2px",
-        ".2px",
-        "1px (h4)"
-      ],
-      "sourceSelectors": [
-        "h1,.u-text-h1",
-        "h2,.u-text-h2",
-        "h3,.u-text-h3",
-        "h4,.u-text-h4",
-        ".c-heroteaser__title"
-      ],
-      "cite": "stardust/current/_computed-styles.json#aggregate.type.headingFamily; stardust/current/assets/css/site.css h1..h4 rules @83722–84639"
-    },
-    "bodyFamily": {
-      "name": "ContinentalStagSansW",
-      "stack": "ContinentalStagSansW, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
-      "weights": [
-        300,
         400,
-        600
+        600,
+        700
       ],
       "sizes": [
-        "17.5px (html/body font-size, 1rem)",
+        "28px",
+        "25px",
         "20px",
-        "16px",
-        "15px"
+        "18px"
       ],
       "lineHeights": [
-        1.4
+        "32px",
+        "27px",
+        "20px",
+        "20px"
       ],
       "letterSpacing": [
         "normal"
       ],
+      "textTransform": "none",
+      "color": "#004666",
+      "levels": {
+        "h1": {
+          "fontSize": "28px",
+          "fontWeight": 400,
+          "lineHeight": "32px",
+          "count": 26
+        },
+        "h2": {
+          "fontSize": "25px",
+          "fontWeight": 400,
+          "lineHeight": "27px",
+          "count": 39
+        },
+        "h3": {
+          "fontSize": "20px",
+          "fontWeight": 700,
+          "lineHeight": "20px",
+          "count": 14,
+          "note": "hero caption h3 is 20px/400/60px white on navy box"
+        },
+        "h4": {
+          "fontSize": "18px",
+          "fontWeight": 600,
+          "lineHeight": "20px",
+          "count": 44
+        }
+      },
       "sourceSelectors": [
-        "body",
-        "p",
-        ".c-button (600)",
-        ".c-main-nav__link (600, 16px)"
+        "#wir-versichern-was-sie-bewegt h1",
+        ".module-header h2",
+        ".texticon-element h4.text-title"
       ],
-      "cite": "stardust/current/_computed-styles.json#aggregate.type.bodyFamily + weights; stardust/current/assets/css/site.css body{font-size:1.09375rem;font-weight:300;line-height:1.4}, html,body{font-size:17.5px}"
+      "citations": [
+        {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "#wir-versichern-was-sie-bewegt > div > div:nth-of-type(1) > h1",
+          "prop": "font"
+        },
+        {
+          "url": "https://www.vwfs.ch/de/autoversicherung/",
+          "selector": ".module-header > h2",
+          "prop": "font"
+        }
+      ]
     },
-    "monoFamily": null,
-    "rootFontSize": "17.5px",
-    "levels": {
-      "h1": {
-        "fontSize": "52.5px",
-        "fontWeight": 500,
-        "count": 98,
-        "mobile": "32.8125px"
-      },
-      "h2": {
-        "fontSize": "39.375px",
-        "fontWeight": 500,
-        "count": 156,
-        "mobile": "26.25px"
-      },
-      "h3": {
+    "bodyFamily": {
+      "name": "Merriweather Sans",
+      "stack": "\"Merriweather Sans\", Arial, sans-serif",
+      "weights": [
+        300
+      ],
+      "sizes": [
+        "16px"
+      ],
+      "lineHeights": [
+        "22px"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "color": "#4c5356",
+      "sourceSelectors": [
+        "p",
+        "li",
+        ".nav a"
+      ],
+      "citations": [
+        {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "#wir-versichern-was-sie-bewegt > div > div:nth-of-type(2) > div > p",
+          "prop": "font"
+        }
+      ]
+    },
+    "displayText": [
+      {
+        "role": "hero-subtitle",
         "fontSize": "30px",
-        "fontWeight": 600,
-        "count": 22,
-        "cssBase": "35px / 300 (h3,.u-text-h3)",
-        "mobile": "26.25px"
+        "fontWeight": 300,
+        "lineHeight": "50px",
+        "color": "#004666",
+        "background": "rgba(255,255,255,0.7)",
+        "mobile": "30px/50px",
+        "citation": {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div > p",
+          "prop": "font"
+        }
       },
-      "h4": {
-        "fontSize": "26.25px",
-        "fontWeight": 500,
-        "count": 16,
-        "mobile": "21.875px"
-      },
-      "cite": "stardust/current/_computed-styles.json#aggregate.type.levels (weighted score pixelSize×weight/400×√count)"
-    },
-    "sizeRamp": [
-      56,
-      52.5,
-      40,
-      39.38,
-      35,
-      32.81,
-      30,
-      26.25,
-      21.88,
-      20,
-      17.5,
-      16,
-      15,
-      14.88
+      {
+        "role": "teaser-image-statement",
+        "fontSize": "35px",
+        "fontWeight": 300,
+        "lineHeight": "54px",
+        "color": "#004666",
+        "mobile": "20px/40px",
+        "citation": {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "#versicherungsdienstleistungen-nach-mass .teaser-image-content p",
+          "prop": "font"
+        }
+      }
     ],
-    "sizeRampCite": "stardust/current/_computed-styles.json#aggregate.type.sizes (px, both widths 1440+360)",
-    "weightCounts": {
-      "300": 845,
-      "400": 534,
-      "500": 544,
-      "600": 504
-    },
-    "weightNote": "Faces exist only for 300 (Light), 400 (Book), 700 (Med). Computed 600 (buttons, nav, teaser headers) renders the 700 \"Med\" face; computed 500 (headings) resolves to the 400 \"Book\" face per CSS font matching (no 500 face; ≤500 searches downward first).",
+    "monoFamily": null,
     "scaleRatio": null,
     "scaleAudit": {
       "kind": "ad-hoc",
-      "ratios": [
-        1.333,
-        1.313,
-        1.143
+      "sizesPx": [
+        28,
+        25,
+        20,
+        18
       ],
-      "matchedScale": null,
-      "basis": "levels h1 52.5 → h2 39.38 → h3 30 → h4 26.25; CSS base sizes are rem multiples of 17.5 (3, 2.25, 2, 1.5, 1.25, 1)"
+      "ratios": [
+        1.12,
+        1.25,
+        1.11
+      ],
+      "matchedScale": null
     },
-    "loadStrategy": "swap",
+    "mobile": {
+      "note": "At 360 h2 inside teaser-image drops 25px -> 18px; other heading sizes unchanged (census pages[de][360])."
+    },
+    "loadStrategy": "Google Fonts css v1 (no display param -> font-display auto)",
+    "familiesLoaded": [
+      {
+        "family": "Merriweather Sans",
+        "weights": [
+          300,
+          400,
+          700,
+          800
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "via": "//fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i"
+      },
+      {
+        "family": "FontAwesome",
+        "version": "4.5.0",
+        "via": "//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.5.0/css/font-awesome.min.css"
+      }
+    ],
     "files": [
       {
-        "url": "https://www.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-Light-Web.woff2",
-        "family": "ContinentalStagSansW",
-        "weight": 300,
-        "style": "normal",
-        "unicodeRange": null,
-        "localPath": null,
-        "sourceCssRule": "@font-face{font-family:ContinentalStagSansW;src:url('../../../_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-Light-Web.woff2') format(\"woff2\");font-weight:300;font-style:normal;font-display:swap}",
-        "licensingFlag": "private",
-        "licensing": "licensed, do not rehost"
-      },
-      {
-        "url": "https://www.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-LightItalic-Web.woff2",
-        "family": "ContinentalStagSansW",
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjnj9ytf.woff2",
+        "family": "Merriweather Sans",
         "weight": 300,
         "style": "italic",
-        "unicodeRange": null,
-        "localPath": null,
-        "sourceCssRule": "@font-face{font-family:ContinentalStagSansW;src:url('../../../_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-LightItalic-Web.woff2') format(\"woff2\");font-weight:300;font-style:italic;font-display:swap}",
-        "licensingFlag": "private",
-        "licensing": "licensed, do not rehost"
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+        "subset": "latin-ext",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-italic-latin-ext.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: italic; font-weight: 300; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjnj9ytf.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
       },
       {
-        "url": "https://www.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-Book-Web.woff2",
-        "family": "ContinentalStagSansW",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": null,
-        "localPath": null,
-        "sourceCssRule": "@font-face{font-family:ContinentalStagSansW;src:url('../../../_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-Book-Web.woff2') format(\"woff2\");font-weight:400;font-style:normal;font-display:swap}",
-        "licensingFlag": "private",
-        "licensing": "licensed, do not rehost"
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjfj9w.woff2",
+        "family": "Merriweather Sans",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "subset": "latin",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-italic-latin.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: italic; font-weight: 300; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjfj9w.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
       },
       {
-        "url": "https://www.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-BookItalic-Web.woff2",
-        "family": "ContinentalStagSansW",
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjnj9ytf.woff2",
+        "family": "Merriweather Sans",
         "weight": 400,
         "style": "italic",
-        "unicodeRange": null,
-        "localPath": null,
-        "sourceCssRule": "@font-face{font-family:ContinentalStagSansW;src:url('../../../_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-BookItalic-Web.woff2') format(\"woff2\");font-weight:400;font-style:italic;font-display:swap}",
-        "licensingFlag": "private",
-        "licensing": "licensed, do not rehost"
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+        "subset": "latin-ext",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-italic-latin-ext.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: italic; font-weight: 400; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjnj9ytf.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
       },
       {
-        "url": "https://www.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-Med-Web.woff2",
-        "family": "ContinentalStagSansW",
-        "weight": 700,
-        "style": "normal",
-        "unicodeRange": null,
-        "localPath": null,
-        "sourceCssRule": "@font-face{font-family:ContinentalStagSansW;src:url('../../../_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-Med-Web.woff2') format(\"woff2\");font-weight:700;font-style:normal;font-display:swap}",
-        "licensingFlag": "private",
-        "licensing": "licensed, do not rehost"
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjfj9w.woff2",
+        "family": "Merriweather Sans",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "subset": "latin",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-italic-latin.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: italic; font-weight: 400; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjfj9w.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
       },
       {
-        "url": "https://www.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-MedItalic-Web.woff2",
-        "family": "ContinentalStagSansW",
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjnj9ytf.woff2",
+        "family": "Merriweather Sans",
         "weight": 700,
         "style": "italic",
-        "unicodeRange": null,
-        "localPath": null,
-        "sourceCssRule": "@font-face{font-family:ContinentalStagSansW;src:url('../../../_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-MedItalic-Web.woff2') format(\"woff2\");font-weight:700;font-style:italic;font-display:swap}",
-        "licensingFlag": "private",
-        "licensing": "licensed, do not rehost"
-      }
-    ],
-    "secondaryFamilies": [
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+        "subset": "latin-ext",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-italic-latin-ext.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: italic; font-weight: 700; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjnj9ytf.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
+      },
       {
-        "name": "NanumBarunGothic / NanumGothic",
-        "use": "Korean locale fallback faces (@font-face in site.css)",
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjfj9w.woff2",
+        "family": "Merriweather Sans",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "subset": "latin",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-italic-latin.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: italic; font-weight: 700; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjfj9w.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjnj9ytf.woff2",
+        "family": "Merriweather Sans",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+        "subset": "latin-ext",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-italic-latin-ext.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: italic; font-weight: 800; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjnj9ytf.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjfj9w.woff2",
+        "family": "Merriweather Sans",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "subset": "latin",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-italic-latin.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: italic; font-weight: 800; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjfj9w.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX7QjX78w.woff2",
+        "family": "Merriweather Sans",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+        "subset": "latin-ext",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-normal-latin-ext.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: normal; font-weight: 300; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX7QjX78w.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX1QjU.woff2",
+        "family": "Merriweather Sans",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "subset": "latin",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-normal-latin.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: normal; font-weight: 300; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX1QjU.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX7QjX78w.woff2",
+        "family": "Merriweather Sans",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+        "subset": "latin-ext",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-normal-latin-ext.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: normal; font-weight: 400; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX7QjX78w.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX1QjU.woff2",
+        "family": "Merriweather Sans",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "subset": "latin",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-normal-latin.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: normal; font-weight: 400; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX1QjU.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX7QjX78w.woff2",
+        "family": "Merriweather Sans",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+        "subset": "latin-ext",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-normal-latin-ext.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: normal; font-weight: 700; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX7QjX78w.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX1QjU.woff2",
+        "family": "Merriweather Sans",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "subset": "latin",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-normal-latin.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: normal; font-weight: 700; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX1QjU.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX7QjX78w.woff2",
+        "family": "Merriweather Sans",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+        "subset": "latin-ext",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-normal-latin-ext.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: normal; font-weight: 800; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX7QjX78w.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX1QjU.woff2",
+        "family": "Merriweather Sans",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "subset": "latin",
+        "localPath": "stardust/current/assets/fonts/merriweather-sans-normal-latin.woff2",
+        "sourceCssRule": "@font-face { font-family: 'Merriweather Sans'; font-style: normal; font-weight: 800; src: url(https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX1QjU.woff2) format('woff2'); } /* via //fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i */",
         "licensingFlag": "open"
       }
-    ]
+    ],
+    "filesNote": "Google serves one variable woff2 per subset/style (v28) for all requested weights; latin + latin-ext subsets captured (cyrillic-ext/vietnamese not needed for de/fr/it). Original CSS saved at stardust/current/assets/fonts/merriweather-sans.google.css. SIL OFL 1.1."
   },
   "spacing": {
-    "baseUnit": 8,
-    "scale": [
-      8,
-      16,
-      24,
-      32,
-      40,
-      48,
-      64,
-      76,
-      104
-    ],
-    "rem": "17.5px; spacing authored as rem multiples of 8/17.5 (.4571rem=8px … 5.9429rem=104px)",
-    "sectionPadding": "48px 0 64px (.o-container); content-element rhythm 64px (.o-page__ce margin)",
+    "baseUnit": null,
+    "scale": [],
+    "sectionPadding": null,
     "containerMaxWidth": null,
-    "containerNote": "Fluid: .container margins 8px / 40px (≥767) / 104px (≥1279); .o-header__meta max-width 1920px (109.71rem). Cap-probe pending.",
-    "gridGap": "32px (bootstrap .row -16px gutters)",
-    "cite": "stardust/current/assets/css/site.css .container @85782–85914, .o-container @90777, .o-page__ce @85468, .row @15916"
+    "gridGap": null,
+    "observed": {
+      "buttonPadding": "6px 12px",
+      "heroHeight": "460px (hero image request height=460)",
+      "headerHeight": "131px fixed nav (rect y -1..130 at 1440)",
+      "grid": "Bootstrap 3 .container/.row/.col-sm-*"
+    },
+    "note": "census records no padding/gap histogram; values left null (not invented). Container max width is measured by cap-probe into DESIGN.json extensions.breakpoints."
   },
   "motifs": {
     "borderRadius": {
-      "primary": "28px",
-      "secondary": "24px",
-      "pill": "50%",
+      "primary": "5px",
+      "secondary": "3px",
+      "pill": null,
       "primarySources": [
-        "cs-cz",
         "de",
-        "de-country-selector"
+        "de-autoversicherung",
+        "de-art-45-vag"
       ],
       "occurrences": {
-        "28px": 1683,
-        "24px": 378,
-        "50%": 202,
-        "40px": 180,
-        "48px": 90,
-        "4px": 24,
-        "100%": 22,
-        "60px": 16,
-        "9px": 14,
-        "3px": 12,
-        "5px": 7,
-        "34px": 4
+        "1px": 45,
+        "5px": 31,
+        "3px": 6
       },
-      "uses": {
-        "24px": "CTA pill (.c-button 1.3714rem on 48px min-height), .c-tag",
-        "28px": "icon circles (.u-icon.has-bg 1.6rem), quicksearch submit",
-        "50%": "slider arrows, video play, radio",
-        "40px": "bordered icons (2.2857rem)",
-        "48px": "form inputs (2.7428rem), search submit"
+      "areaPx2": {
+        "1px": 1980,
+        "5px": 119094,
+        "3px": 46344
       },
-      "cite": "stardust/current/_computed-styles.json#aggregate.motifs.radius (mode 28px, areaMode 24px)"
+      "note": "1px = hamburger icon bars only; 5px = buttons + language toggle; 3px = download-box button inner span. Photos, cards, tiles and bands are square (0)."
     },
     "shadows": [
       {
-        "value": "0 0 5px #969696",
-        "uses": "sticky header meta bar (.o-header__meta.is-sticky)",
-        "count": 43
+        "value": "rgb(0,70,102) 12px 0 0 0, rgb(0,70,102) -12px 0 0 0",
+        "uses": "hero caption title h3 — box-shadow used as inline padding extension on a navy highlight box",
+        "count": 24,
+        "citation": {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > h3"
+        }
       },
       {
-        "value": "0 0 3px 0 rgba(0,0,0,.4)",
-        "uses": "hero slider arrows (.c-heroteaser__arrow)",
-        "count": 42
+        "value": "rgba(255,255,255,0.7) 12px 0 0 0, rgba(255,255,255,0.7) -12px 0 0 0",
+        "uses": "hero caption subtitle p on translucent white strip (desktop)",
+        "count": 21,
+        "citation": {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div > p"
+        }
       },
       {
-        "value": "0 3px 20px rgba(0,0,0,.2)",
-        "uses": "dropdown / overlay panels",
-        "count": null
+        "value": "rgba(255,255,255,0.7) 7px 0 0 0, rgba(255,255,255,0.7) -7px 0 0 0",
+        "uses": "same strip, narrower variant",
+        "count": 10,
+        "citation": {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "#versicherungsdienstleistungen-nach-mass > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > p"
+        }
       }
     ],
-    "gradients": [
-      {
-        "value": "linear-gradient(120deg, rgba(128,128,128,.05), rgba(128,128,128,.1))",
-        "uses": "lazyload image placeholder on teaser figures",
-        "count": 21
-      }
-    ],
+    "elevationShadows": [],
+    "gradients": [],
     "patterns": [
       {
-        "name": "orange-logo-flag",
-        "evidence": ".o-header__logo: orange block hanging below a white meta bar on every page (99)"
+        "name": "hero-with-image",
+        "evidence": "full-bleed 460px css-background photo hero with stacked navy title box + translucent white subtitle strip, lower-left; 14 of 17 distinct pages"
       },
       {
-        "name": "hero-slider-stage",
-        "evidence": "c-heroteaser-fixed--slider on 26 pages; full-bleed image + h1-size title + pill CTA"
+        "name": "highlight-strip-caption",
+        "evidence": "text set on solid/translucent boxes widened by ±12px box-shadow (hero caption, 55 elements)"
       },
       {
-        "name": "card-grid",
-        "evidence": "c-teaser 632 instances / 64 pages in o-container.has-columns (col-sm-6/col-md-4/col-lg-3)"
+        "name": "social-proof-logos",
+        "evidence": "grey monochrome group-brand logo strip (VW, VW Nutzfahrzeuge, Audi, Skoda, SEAT, Cupra) on 8 pages"
       },
       {
-        "name": "text-image",
-        "evidence": "c-media__content.is-textpic 602 instances / 89 pages"
+        "name": "feature-3up",
+        "evidence": "texticon-element icon tiles in col-sm-4 grid (3 or 6 or 7 tiles) on autoversicherung, garantieversicherung, ratenversicherung, kundenversprechen"
       },
       {
-        "name": "stat-row",
-        "evidence": "c-fact-box animated KPI numbers, 42 / 12 pages"
+        "name": "image-statement-teaser",
+        "evidence": "teaser-image: wide photo with large light-weight navy statement overlay (de/fr/it, garantieversicherung, partnergaragen)"
       },
       {
-        "name": "tinted-section-bands",
-        "evidence": "o-container.is-lightgray (30), .is-gray (8), .is-pastel-yellow (6), .has-image bg (17)"
+        "name": "download-box",
+        "evidence": "steel-blue PDF download element with fa-file-pdf-o icon + white button (art-45-vag, verhaltensgrundsaetze, garantieversicherung)"
       },
       {
-        "name": "nav-mega",
-        "evidence": "c-main-nav dropdowns with title/text/items, 96 pages"
+        "name": "sticky-side-tabs",
+        "evidence": "fixed right-edge nav.sidebar-nav with Prämienrechner (steel blue) + Kontakt (navy) on all 17 pages"
       },
       {
-        "name": "footer-mega",
-        "evidence": "o-footer-navigation 4 columns + social list, 99 pages"
+        "name": "hairline-column-dividers",
+        "evidence": "col-border-horizontal #cbcccc separators between columns (teasers, contact, social strip)"
       }
     ]
   },
   "componentStyle": {
     "buttons": {
       "primary": {
-        "background": "#ffa500",
-        "color": "#000000",
-        "borderRadius": "24px",
-        "padding": "10px 24px",
-        "minHeight": "48px",
-        "fontWeight": 600,
-        "fontSize": "17.5px",
-        "shadow": null,
-        "hoverDelta": "background → #6b6b6b, color → #fff",
-        "transition": "all 150ms ease-in-out",
-        "selector": ".c-button"
-      },
-      "secondary": {
-        "background": "#ffffff",
-        "color": "#000000",
-        "hoverDelta": "background → orange",
-        "iconColor": "orange",
-        "selector": ".c-button--secondary"
-      },
-      "tertiary": {
-        "background": "#6b6b6b",
+        "background": "#95a946",
         "color": "#ffffff",
-        "hoverDelta": "background → #969696",
-        "selector": ".c-button--tertiary"
+        "borderRadius": "5px",
+        "padding": "6px 12px",
+        "border": "1px solid #95a946",
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "shadow": null,
+        "hover": {
+          "background": "#758537",
+          "borderColor": "#6f7e34"
+        },
+        "classes": "btn btn-success",
+        "citation": {
+          "url": "https://www.vwfs.ch/de/",
+          "selector": "div > div > div > div > div > div:nth-of-type(1) > div > a",
+          "prop": "background"
+        }
       },
-      "ghost": {
-        "background": "transparent",
-        "color": "#000000",
-        "border": "1px solid #000",
-        "hoverDelta": "fill orange, border orange",
-        "selector": ".c-button--hollow"
-      },
-      "iconVariants": [
-        "--internal (chevron)",
-        "--download",
-        "--external",
-        "--mail",
-        "--close"
-      ],
-      "cite": "stardust/current/assets/css/site.css .c-button @114576–121744; stardust/current/_computed-styles.json#aggregate.hover[1]"
+      "download": {
+        "background": "#ffffff",
+        "color": "#004666",
+        "borderRadius": "3px",
+        "icon": "fa-arrow-circle-o-right",
+        "label": "Jetzt downloaden",
+        "classes": "btn btn-default (inside a.download-element)",
+        "citation": {
+          "url": "https://www.vwfs.ch/de/art-45-vag/",
+          "selector": "div > div > div > div > div:nth-of-type(2) > a > span:nth-of-type(3) > span",
+          "prop": "radius"
+        }
+      }
     },
-    "dualCTAPattern": "stacked-pill-buttons (c-heroteaser__links: one or more orange pills)",
+    "dualCTAPattern": null,
     "cards": {
-      "background": "transparent (on section band)",
+      "background": "transparent",
       "borderRadius": "0",
-      "padding": "0 (image then 24px gap)",
+      "padding": null,
       "shadow": null,
-      "border": null,
-      "header": "24px / 600 / 1.2",
-      "selector": ".c-teaser"
-    },
-    "inputs": {
-      "borderRadius": "48px (form) / 34px (search)",
-      "background": "#f0f0f0",
-      "border": "none",
-      "selector": ".c-form__input, .c-quicksearch__input"
+      "border": "1px solid #cbcccc (vertical column dividers only)"
     },
     "links": {
-      "color": "#000000",
-      "hover": "#e38702",
+      "color": "#80b0c8",
+      "hoverColor": "#004666",
       "decoration": "none",
-      "transition": "all 150ms ease-in-out"
+      "navColor": "#4c5356",
+      "navWeight": 700,
+      "navHover": "#80b0c8"
     },
-    "sectionBands": {
-      "white": "#ffffff",
-      "lightgray": "#f0f0f0",
-      "gray": "#cdcdcd",
-      "yellow": "#ffa500",
-      "pastel-yellow": "#f4cf9b",
-      "pastel-red": "#ffe0e1",
-      "pastel-blue": "#e5edf7",
-      "pastel-green": "#daebe6",
-      "selector": ".o-container.is-*"
+    "inputs": {
+      "note": "only on /de/kontakt/ (Umbraco Forms); no computed-style census data for that page (timed out at both widths)."
     }
   },
   "systemComponents": [
     {
       "name": "site-header",
       "kind": "header",
-      "occurrences": 99,
-      "headingSequence": [
-        "Press",
-        "Careers",
-        "Investors",
-        "Sustainability",
-        "Products & Solutions",
-        "Company",
-        "Stories"
-      ],
+      "occurrences": 17,
+      "headingSequence": [],
       "ctaLabels": [
-        "Open Country Selector · Global",
-        "EN/DE language menu",
-        "Search"
-      ],
-      "domFingerprintHash": "sha256:53a5bae46f65bb50",
-      "exampleSlug": "en",
-      "exampleSelector": "header.o-header",
-      "examplePages": [
-        "en",
         "de",
-        "en-investors"
+        "fr",
+        "it",
+        "Autoversicherung",
+        "Garantieversicherung",
+        "Ratenversicherung",
+        "Kundenversprechen",
+        "Partnergaragen",
+        "Unternehmen"
       ],
-      "parts": [
-        ".o-header__meta (fixed meta bar: white ≥767px, orange <767px; 84px tall ≥1279)",
-        ".o-header__logo (orange flag 255×160px hanging below bar, logo + slogan svg)",
-        ".c-country-selector-button",
-        ".c-language-menu (93 pages)",
-        ".c-quicksearch (96 pages, frequent searches + suggestions)",
-        ".c-main-nav (96 pages, mega dropdowns)",
-        ".c-offcanvas (mobile burger)"
+      "exampleSlug": "de",
+      "exampleSelector": "nav.navbar.navbar-default.navbar-fixed-top",
+      "examplePages": [
+        "de",
+        "de-autoversicherung",
+        "de-impressum"
       ],
-      "deVariant": [
-        "Presse",
-        "Karriere",
-        "Investoren",
-        "Nachhaltigkeit",
-        "Produkte & Lösungen",
-        "Unternehmen",
-        "Stories"
+      "description": "Fixed white bar (131px at 1440): language list top-right (de|fr|it, active navy, others steel blue), centred VWFS Schweiz wordmark logo 410x40, hairline .nav-header-border rule, centred single-row text nav (#4c5356, 700; hover #80b0c8; active underlined). No dropdown menus (header-contract: 0 controls/states at 390 and 1440). Mobile: hamburger .navbar-toggle with 3 #888 bars.",
+      "headerContract": "stardust/chrome/header-contract.json"
+    },
+    {
+      "name": "sticky-side-buttons",
+      "kind": "cta-band",
+      "occurrences": 17,
+      "headingSequence": [],
+      "ctaLabels": [
+        "Prämienrechner",
+        "Kontakt"
       ],
-      "note": "Sticky: .o-header__meta.is-sticky shrinks to 56px with box-shadow 0 0 5px #969696."
+      "exampleSlug": "de",
+      "exampleSelector": "nav.sidebar-nav",
+      "examplePages": [
+        "de",
+        "de-kontakt",
+        "de-sitemap"
+      ],
+      "description": "position:fixed right-edge stack (rect x1335 y380 105x140 at 1440): \"Prämienrechner\" (fa-calculator, #80b0c8 bg) above \"Kontakt\" (fa-at, #004666 bg), white 700 labels.",
+      "exampleBlock": "<nav class=\"sidebar-nav\"><ul><li><a href=\"/de/praemienrechner/\"><span class=\"fa fa-calculator\"></span> Prämien&shy;rechner</a></li><li><a href=\"/de/kontakt/\"><span class=\"fa fa-at\"></span> Kontakt</a></li></ul></nav>"
+    },
+    {
+      "name": "social-strip",
+      "kind": "other",
+      "occurrences": 17,
+      "headingSequence": [],
+      "ctaLabels": [
+        "VWFS auf Facebook",
+        "VWFS auf Xing",
+        "VWFS auf LinkedIn",
+        "VWFS auf Youtube"
+      ],
+      "exampleSlug": "de",
+      "exampleSelector": ".social-media-elements.row",
+      "examplePages": [
+        "de",
+        "fr",
+        "de-impressum"
+      ],
+      "description": "Light-grey (#eeeff0) band above the footer: 4 equal columns (col-xs-6 col-sm-3) with FontAwesome icon + \"VWFS auf <network>\" label, hairline dividers. Localised labels on fr/it."
     },
     {
       "name": "site-footer",
       "kind": "footer",
-      "occurrences": 99,
-      "headingSequence": [
-        "Contact Us",
-        "Quick Access",
-        "Websites",
-        "Terms & Conditions"
-      ],
-      "ctaLabels": [
-        "Facebook",
-        "TikTok",
-        "Youtube",
-        "Instagram",
-        "LinkedIn",
-        "Glassdoor",
-        "RSS",
-        "Integrity Hotline"
-      ],
-      "domFingerprintHash": "sha256:728cec3a5689f73b",
-      "exampleSlug": "en",
-      "exampleSelector": "footer.o-footer",
-      "examplePages": [
-        "en",
-        "de",
-        "en-career"
-      ],
-      "parts": [
-        ".c-socialmedia-list (99)",
-        ".o-footer-navigation (accordion <767px)",
-        ".c-copyright \"© 2026 Continental AG\""
-      ],
-      "background": "#f0f0f0"
-    },
-    {
-      "name": "breadcrumb",
-      "kind": "breadcrumb",
-      "occurrences": 53,
-      "headingSequence": [
-        "Home > Section > Page"
-      ],
-      "ctaLabels": [],
-      "domFingerprintHash": "sha256:6898b4b59b1a2199",
-      "exampleSlug": "de-investoren-praesentationen",
-      "exampleSelector": "nav .c-breadcrumb",
-      "examplePages": [
-        "de-investoren-praesentationen",
-        "en-investors-presentations",
-        "en-company-history"
-      ]
-    },
-    {
-      "name": "page-options-share",
-      "kind": "nav-secondary",
-      "occurrences": 28,
-      "headingSequence": [
-        "Share"
-      ],
-      "ctaLabels": [
-        "Facebook",
-        "X",
-        "LinkedIn",
-        "Reddit",
-        "Xing",
-        "Tumblr",
-        "E-Mail"
-      ],
-      "domFingerprintHash": "sha256:ccc084bf9901c716",
-      "exampleSlug": "en-career",
-      "exampleSelector": ".c-pageoptions",
-      "examplePages": [
-        "en-career",
-        "de-karriere",
-        "en-company-suppliers"
-      ],
-      "note": ".c-sharelist inside (30 pages)"
-    },
-    {
-      "name": "ip-redirect-banner",
-      "kind": "other",
-      "occurrences": 99,
-      "headingSequence": [],
-      "ctaLabels": [],
-      "domFingerprintHash": "sha256:349e2f15a213b8d2",
-      "exampleSlug": "en",
-      "exampleSelector": ".c-ip-redirect-banner",
-      "examplePages": [
-        "en",
-        "de",
-        "cs-cz"
-      ],
-      "note": "Geo/IP country-site suggestion banner (hidden until triggered)."
-    },
-    {
-      "name": "scroll-to-top",
-      "kind": "other",
-      "occurrences": 99,
+      "occurrences": 17,
       "headingSequence": [],
       "ctaLabels": [
-        "Scroll to top"
+        "Prämienrechner",
+        "Impressum",
+        "Datenschutz",
+        "Art. 45 VAG",
+        "Verhaltensgrundsätze",
+        "Kontakt",
+        "Sitemap",
+        "Kooperationen"
       ],
-      "domFingerprintHash": "sha256:066d5109d3d6eb41",
-      "exampleSlug": "en",
-      "exampleSelector": ".c-scroll-to-top__button",
-      "examplePages": [
-        "en",
-        "de",
-        "en-press"
-      ]
-    },
-    {
-      "name": "download-cart",
-      "kind": "other",
-      "occurrences": 96,
-      "headingSequence": [],
-      "ctaLabels": [
-        "Download cart"
-      ],
-      "domFingerprintHash": "sha256:384fb94c53a2fa63",
-      "exampleSlug": "en",
-      "exampleSelector": ".c-download-cart",
-      "examplePages": [
-        "en",
-        "de",
-        "en-press"
-      ],
-      "note": "Media-library download basket toggle."
-    },
-    {
-      "name": "bg-coast_road_v2.jpg",
-      "kind": "background-motif",
-      "occurrences": 5,
-      "headingSequence": [],
-      "ctaLabels": [],
-      "domFingerprintHash": "sha256:c14cc116b4e7fd4b",
       "exampleSlug": "de",
-      "exampleSelector": ".o-container__bg-image",
+      "exampleSelector": ".module-theme.-secondary ul.nav.nav-inline.nav-simple.nav-divider",
       "examplePages": [
         "de",
-        "de-nachhaltigkeit",
-        "en"
+        "de-sitemap",
+        "de-kontakt"
       ],
-      "url": "https://cdn.continental.com/fileadmin/__imported/sites/corporate/_international/german/hubpages/10_20presse/04_mediathek/zzz_videos_sonstige/coast_road_v2.jpg",
-      "backgroundSize": "cover",
-      "backgroundPosition": "center center"
+      "description": "Solid #004666 band: centred pipe-divided white link row (8 legal/service links; fr/it variants localised and shorter) and \"© 2026 Volkswagen Financial Services Schweiz AG\". No landmark <footer> element — a .module-theme -secondary div."
     },
     {
-      "name": "bg-the_garage_5_hintergrund_1.jpg",
+      "name": "brand-logo-strip",
+      "kind": "other",
+      "occurrences": 8,
+      "headingSequence": [],
+      "ctaLabels": [],
+      "exampleSlug": "de",
+      "exampleSelector": ".logolist-elements.row",
+      "examplePages": [
+        "de",
+        "fr",
+        "it",
+        "de-autoversicherung",
+        "de-garantieversicherung",
+        "de-partnergaragen",
+        "de-praemienrechner",
+        "de-unternehmen"
+      ],
+      "description": "Row of six 165x82 group-brand logos (VW, VW Nutzfahrzeuge, Audi, Skoda, SEAT, Cupra; partnergaragen adds stop+go) in col-xs-6 col-sm-3 col-md-2 cells; same 6 image URLs on all 8 pages."
+    },
+    {
+      "name": "hero-bg-shutterstock_466065914",
       "kind": "background-motif",
       "occurrences": 3,
-      "headingSequence": [],
-      "ctaLabels": [],
-      "domFingerprintHash": "sha256:b24d9c7a720694b9",
       "exampleSlug": "de",
-      "exampleSelector": ".o-container__bg-image",
       "examplePages": [
         "de",
-        "en",
-        "index"
+        "fr",
+        "it"
       ],
-      "url": "https://cdn.continental.com/fileadmin/__imported/sites/corporate/_international/german/hubpages/10_20presse/04_mediathek/the_garage/the_garage_2026/the_garage_5_hintergrund_1.jpg",
-      "backgroundSize": "cover",
-      "backgroundPosition": "center center"
+      "exampleBlock": {
+        "url": "https://www.vwfs.ch/media/1119/shutterstock_466065914.jpg",
+        "domPath": ".js-slick-full .slick-slide .slick-slide-image",
+        "rect": {
+          "x": 0,
+          "y": 130,
+          "width": 1440,
+          "height": 460
+        },
+        "backgroundSize": "cover",
+        "backgroundPosition": "focal-point crop via Umbraco query (c.focalPoint)"
+      }
     },
     {
-      "name": "bg-640",
-      "kind": "background-motif",
-      "occurrences": 3,
-      "headingSequence": [],
-      "ctaLabels": [],
-      "domFingerprintHash": "sha256:0749c903c049ca19",
-      "exampleSlug": "de",
-      "exampleSelector": ".o-container__bg-image",
-      "examplePages": [
-        "de",
-        "en",
-        "index"
-      ],
-      "url": "https://images.admiralcloud.com/v5/deliverEmbed/b44d4543-ee05-474d-8c6b-ea05bfdf66e4/image/640?mpr=eyJpIjoiaWRlbnRpZmllciIsImVudiI6IkxJVkUifQ==",
-      "backgroundSize": "cover",
-      "backgroundPosition": "center center"
-    },
-    {
-      "name": "bg-electric_car_drive_on_the_wind_turbines_",
+      "name": "hero-bg-csm_shutterstock_387127942_374fc5a346",
       "kind": "background-motif",
       "occurrences": 2,
-      "headingSequence": [],
-      "ctaLabels": [],
-      "domFingerprintHash": "sha256:c6da918c4f516fea",
-      "exampleSlug": "de-unternehmen-lieferanten",
-      "exampleSelector": ".o-container__bg-image",
+      "exampleSlug": "de-autoversicherung",
       "examplePages": [
-        "de-unternehmen-lieferanten",
-        "en-company-suppliers"
+        "de-autoversicherung",
+        "de-praemienrechner"
       ],
-      "url": "https://cdn.continental.com/fileadmin/user_upload/demo_content/images/supplier___updated__/electric_car_drive_on_the_wind_turbines_background._electric_car_driving_along_windmills_farm._alternative_energy_for_cars._car_and_wind_turbines_farm..jpg",
-      "backgroundSize": "cover",
-      "backgroundPosition": "center center"
+      "exampleBlock": {
+        "url": "https://www.vwfs.ch/media/1006/csm_shutterstock_387127942_374fc5a346.jpg",
+        "domPath": ".js-slick-full .slick-slide .slick-slide-image",
+        "rect": {
+          "x": 0,
+          "y": 130,
+          "width": 1440,
+          "height": 460
+        },
+        "backgroundSize": "cover",
+        "backgroundPosition": "focal-point crop via Umbraco query (c.focalPoint)"
+      }
     },
     {
-      "name": "bg-csm_corporate_brand_future_in_motion_gra",
+      "name": "hero-bg-csm_shutterstock_305567459_0bcba22432",
       "kind": "background-motif",
-      "occurrences": 2,
-      "headingSequence": [],
-      "ctaLabels": [],
-      "domFingerprintHash": "sha256:c16670a1eecd9645",
-      "exampleSlug": "de-unternehmen-marke-continental",
-      "exampleSelector": ".o-container__bg-image",
+      "occurrences": 4,
+      "exampleSlug": "de-datenschutz",
       "examplePages": [
-        "de-unternehmen-marke-continental",
-        "en-company-continental-brand"
+        "de-datenschutz",
+        "de-impressum",
+        "de-kontakt",
+        "de-kooperationen"
       ],
-      "url": "https://cdn.continental.com/fileadmin/_processed_/0/b/csm_corporate_brand_future_in_motion_grafik_uv_1d8c90506f.png",
-      "backgroundSize": "cover",
-      "backgroundPosition": "center center"
+      "exampleBlock": {
+        "url": "https://www.vwfs.ch/media/1010/csm_shutterstock_305567459_0bcba22432.jpg",
+        "domPath": ".js-slick-full .slick-slide .slick-slide-image",
+        "rect": {
+          "x": 0,
+          "y": 130,
+          "width": 1440,
+          "height": 460
+        },
+        "backgroundSize": "cover",
+        "backgroundPosition": "focal-point crop via Umbraco query (c.focalPoint)"
+      }
     }
   ],
-  "iconFont": null,
-  "iconNote": "No brand icon font. Brand icons are inline SVG via TYPO3 t3js-icon spans (icon-con-logo, icon-con-slogan, .u-icon) and data-URI SVG backgrounds on .c-button--* pseudo-elements. Census iconFont lists only third-party fonts: FontAwesome (social glyphs), video.js / icomoon (player controls), Glyphicons, swiper-icons.",
-  "voice": {
-    "heroHeadline": "Welcome to Continental",
-    "heroHeadlineSource": "stardust/current/pages/en.json#headings[0] (h1, below the stage slider)",
-    "stageHeadlines": [
+  "iconFont": {
+    "family": "FontAwesome",
+    "version": "4.5.0",
+    "localPath": null,
+    "sourceCss": "//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.5.0/css/font-awesome.min.css",
+    "note": "loaded from cdnjs (public, SIL OFL font / MIT CSS); not copied locally. Glyphicons Halflings is declared by bootstrap.min.css but unloaded/unused.",
+    "glyphCount": 11,
+    "glyphs": [
       {
-        "text": "Continental Enters Final Phase of Realignment with Strong Second Quarter.",
-        "eyebrow": "Results Q2 2026",
-        "cta": "Find out more"
+        "class": "fa fa-at",
+        "codepoint": "\\F1FA",
+        "name": "at",
+        "count": 30
       },
       {
-        "text": "Continental Sells ContiTech to Lone Star Funds...",
-        "sub": "...and will become a pure-play tire manufacturer",
-        "cta": "Read the press release",
-        "cta2": "All materials on the topic"
+        "class": "fa fa-calculator",
+        "codepoint": "\\F1EC",
+        "name": "calculator",
+        "count": 30
+      },
+      {
+        "class": "fa fa-facebook",
+        "codepoint": "\\F09A",
+        "name": "facebook",
+        "count": 30
+      },
+      {
+        "class": "fa fa-linkedin",
+        "codepoint": "\\F0E1",
+        "name": "linkedin",
+        "count": 30
+      },
+      {
+        "class": "fa fa-xing",
+        "codepoint": "\\F168",
+        "name": "xing",
+        "count": 30
+      },
+      {
+        "class": "fa fa-youtube",
+        "codepoint": "\\F167",
+        "name": "youtube",
+        "count": 30
+      },
+      {
+        "class": "fa fa-chevron-left",
+        "codepoint": "\\F053",
+        "name": "chevron-left",
+        "count": 24
+      },
+      {
+        "class": "fa fa-chevron-right",
+        "codepoint": "\\F054",
+        "name": "chevron-right",
+        "count": 24
+      },
+      {
+        "class": "fa fa-arrow-circle-o-right",
+        "codepoint": "\\F18E",
+        "name": "arrow-circle-o-right",
+        "count": 6
+      },
+      {
+        "class": "fa fa-file-pdf-o fa-4x",
+        "codepoint": "\\F1C1",
+        "name": "file-pdf-o",
+        "count": 6
+      },
+      {
+        "class": "pull-right fa fa-chevron-down",
+        "codepoint": "\\F078",
+        "name": "chevron-down",
+        "count": 2
       }
-    ],
-    "stageSource": "stardust/current/pages/en.html .c-heroteaser-fixed .c-heroteaser__title",
-    "heroHeadlineDE": "Willkommen bei Continental",
-    "heroSubcopy": "Continental is a leading tire manufacturer and industry specialist that develops and produces sustainable, safe and convenient solutions for automotive manufacturers as well as industrial and end customers worldwide.",
+    ]
+  },
+  "voice": {
+    "heroHeadline": "Wir versichern, was Sie bewegt.",
+    "heroSubcopy": "Damit Sie immer sorglos ankommen.",
     "heroImage": {
-      "url": "https://cdn.continental.com/fileadmin/_processed_/4/6/csm_2025-geschaeftsbericht-cover_be01b5aafc.png",
-      "alt": "",
-      "source": "img",
-      "domPath": "main .c-heroteaser-fixed__slide:first-child .c-heroteaser__picture img",
+      "url": "https://www.vwfs.ch/media/1119/shutterstock_466065914.jpg?width=1920&height=460&maxwidth=2500&maxheight=2500&quality=80&lazyload=false&c.focalPoint=0.476666666666667,0.4225&mode=crop&c.finalmode=crop&c.zoom=false",
+      "alt": null,
+      "source": "css-background",
+      "domPath": ".js-slick-full .slick-slide .slick-slide-image",
       "localPath": null,
-      "rect": null,
-      "intrinsic": {
-        "width": 2000,
-        "height": 571
+      "rect": {
+        "x": 0,
+        "y": 130,
+        "width": 1440,
+        "height": 460
       },
-      "note": "First stage slide image (pages/en.json#media.imgs[0]); rect not captured — resolved by DOM order inside the first-viewport stage. Slider rotates; slides 2–3 use csm_11411_contitech_keyvisual (2000×572)."
+      "subject": "smiling couple in a convertible",
+      "note": "only candidate in first viewport above 100k px²; product teaser <img>s sit below 800px. Not downloaded locally (asset prep downstream)."
     },
     "heroMedium": null,
-    "primaryCTALabel": "Find out more",
+    "primaryCTALabel": "Hier mehr erfahren",
     "ctaSamples": [
-      "Find out more",
-      "Read the press release",
-      "All materials on the topic",
-      "Learn more",
-      "Share Price Chart",
-      "Mehr erfahren",
-      "Erfahren Sie mehr",
-      "Pressemitteilung lesen",
-      "Zum Aktienchart"
+      "Hier mehr erfahren",
+      "Prämienrechner",
+      "Jetzt Angebot anfordern",
+      "Jetzt downloaden",
+      "Ihre Leistungen im Detail",
+      "Kontakt"
     ],
-    "ctaSamplesSource": "stardust/current/pages/en.json#ctas, stardust/current/pages/de.json#ctas",
     "navItems": [
-      "Press",
-      "Careers",
-      "Investors",
-      "Sustainability",
-      "Products & Solutions",
-      "Company",
-      "Stories"
+      "Autoversicherung",
+      "Garantieversicherung",
+      "Ratenversicherung",
+      "Kundenversprechen",
+      "Partnergaragen",
+      "Unternehmen"
     ],
-    "navItemsDE": [
-      "Presse",
-      "Karriere",
-      "Investoren",
-      "Nachhaltigkeit",
-      "Produkte & Lösungen",
-      "Unternehmen",
-      "Stories"
+    "footerHeadings": [],
+    "footerLinks": [
+      "Prämienrechner",
+      "Impressum",
+      "Datenschutz",
+      "Art. 45 VAG",
+      "Verhaltensgrundsätze",
+      "Kontakt",
+      "Sitemap",
+      "Kooperationen"
     ],
-    "footerHeadings": [
-      "Contact Us",
-      "Quick Access",
-      "Websites",
-      "Terms & Conditions"
-    ],
-    "linkList": [
-      "Press",
-      "Jobs & Careers",
-      "Investor Relations",
-      "Sustainability",
-      "Products",
-      "Suppliers",
-      "Integrity Hotline",
-      "Financial Reports"
-    ],
-    "firstParagraph": "Continental is a leading tire manufacturer and industry specialist that develops and produces sustainable, safe and convenient solutions for automotive manufacturers as well as industrial and end customers worldwide.",
-    "sectionHeadings": [
-      "Two Wheels, One Passion: What Makes a Good Bicycle Tire?",
-      "Career at Continental",
-      "Sustainability at Continental",
-      "Continental in Facts and Figures"
-    ],
-    "slogan": "The Future in Motion",
+    "firstParagraph": "Die Volkswagen Financial Services Schweiz AG ist Ihr treuer Wegbegleiter in allen Versicherungsbelangen. Wir bieten Versicherungsdienstleistungen an, die genau auf die Bedürfnisse unserer Kunden – Fahrzeughalterinnen und Fahrzeughalter – abgestimmt sind.",
+    "taglines": {
+      "de": "Wir versichern, was Sie bewegt.",
+      "fr": "Nous assurons votre mobilité.",
+      "it": "Assicuriamo l’energia che vi muove."
+    },
     "tone": {
-      "guess": "professional-formal",
-      "evidence": "Corporate third-person (\"Continental is a leading tire manufacturer…\"), results/press framing, plain sentence-case headings, verb-led CTAs (\"Find out more\", \"Read the press release\"); German uses formal Sie."
+      "guess": "professional-warm",
+      "evidence": "formal \"Sie\" address, short reassuring promises (\"Sie zahlen weniger.\", \"Sie bleiben mobil.\"), benefit-led lists, Swiss German orthography (ss for ß, \"Mass\"), no jargon beyond insurance terms"
     }
   },
   "voiceTable": {
     "ctaFrequency": [
       {
-        "label": "here",
-        "total": 7,
-        "pageCount": 2,
+        "label": "Prämienrechner",
+        "total": 32,
         "pages": [
-          "en-general-data-protection",
-          "en-us-general-data-protection"
-        ]
+          "de-art-45-vag",
+          "de-autoversicherung",
+          "de-datenschutz",
+          "de-garantieversicherung",
+          "de-impressum",
+          "de-kontakt",
+          "de-kooperationen",
+          "de-kundenversprechen",
+          "de-partnergaragen",
+          "de-praemienrechner",
+          "de-ratenversicherung",
+          "de-sitemap",
+          "de-unternehmen",
+          "de-verhaltensgrundsaetze",
+          "de"
+        ],
+        "pageCount": 15
       },
       {
-        "label": "Contact",
-        "total": 4,
-        "pageCount": 4,
+        "label": "Kontakt",
+        "total": 32,
         "pages": [
-          "en-us-career",
-          "en-us-general-data-protection",
-          "es-mx-carrera",
-          "fr-fr-carriere"
-        ]
+          "de-art-45-vag",
+          "de-autoversicherung",
+          "de-datenschutz",
+          "de-garantieversicherung",
+          "de-impressum",
+          "de-kontakt",
+          "de-kooperationen",
+          "de-kundenversprechen",
+          "de-partnergaragen",
+          "de-praemienrechner",
+          "de-ratenversicherung",
+          "de-sitemap",
+          "de-unternehmen",
+          "de-verhaltensgrundsaetze",
+          "de"
+        ],
+        "pageCount": 15
       },
       {
-        "label": "Learn more",
-        "total": 2,
-        "pageCount": 2,
+        "label": "Impressum",
+        "total": 18,
         "pages": [
-          "en",
-          "index"
-        ]
+          "de-art-45-vag",
+          "de-autoversicherung",
+          "de-datenschutz",
+          "de-garantieversicherung",
+          "de-impressum",
+          "de-kontakt",
+          "de-kooperationen",
+          "de-kundenversprechen",
+          "de-partnergaragen",
+          "de-praemienrechner",
+          "de-ratenversicherung",
+          "de-sitemap",
+          "de-unternehmen",
+          "de-verhaltensgrundsaetze",
+          "de",
+          "fr",
+          "it"
+        ],
+        "pageCount": 17
+      },
+      {
+        "label": "Sitemap",
+        "total": 18,
+        "pages": [
+          "de-art-45-vag",
+          "de-autoversicherung",
+          "de-datenschutz",
+          "de-garantieversicherung",
+          "de-impressum",
+          "de-kontakt",
+          "de-kooperationen",
+          "de-kundenversprechen",
+          "de-partnergaragen",
+          "de-praemienrechner",
+          "de-ratenversicherung",
+          "de-sitemap",
+          "de-unternehmen",
+          "de-verhaltensgrundsaetze",
+          "de",
+          "fr",
+          "it"
+        ],
+        "pageCount": 17
+      },
+      {
+        "label": "de",
+        "total": 17,
+        "pages": [
+          "de-art-45-vag",
+          "de-autoversicherung",
+          "de-datenschutz",
+          "de-garantieversicherung",
+          "de-impressum",
+          "de-kontakt",
+          "de-kooperationen",
+          "de-kundenversprechen",
+          "de-partnergaragen",
+          "de-praemienrechner",
+          "de-ratenversicherung",
+          "de-sitemap",
+          "de-unternehmen",
+          "de-verhaltensgrundsaetze",
+          "de",
+          "fr",
+          "it"
+        ],
+        "pageCount": 17
+      },
+      {
+        "label": "fr",
+        "total": 17,
+        "pages": [
+          "de-art-45-vag",
+          "de-autoversicherung",
+          "de-datenschutz",
+          "de-garantieversicherung",
+          "de-impressum",
+          "de-kontakt",
+          "de-kooperationen",
+          "de-kundenversprechen",
+          "de-partnergaragen",
+          "de-praemienrechner",
+          "de-ratenversicherung",
+          "de-sitemap",
+          "de-unternehmen",
+          "de-verhaltensgrundsaetze",
+          "de",
+          "fr",
+          "it"
+        ],
+        "pageCount": 17
+      },
+      {
+        "label": "it",
+        "total": 17,
+        "pages": [
+          "de-art-45-vag",
+          "de-autoversicherung",
+          "de-datenschutz",
+          "de-garantieversicherung",
+          "de-impressum",
+          "de-kontakt",
+          "de-kooperationen",
+          "de-kundenversprechen",
+          "de-partnergaragen",
+          "de-praemienrechner",
+          "de-ratenversicherung",
+          "de-sitemap",
+          "de-unternehmen",
+          "de-verhaltensgrundsaetze",
+          "de",
+          "fr",
+          "it"
+        ],
+        "pageCount": 17
+      },
+      {
+        "label": "Autoversicherung",
+        "total": 16,
+        "pages": [
+          "de-art-45-vag",
+          "de-autoversicherung",
+          "de-datenschutz",
+          "de-garantieversicherung",
+          "de-impressum",
+          "de-kontakt",
+          "de-kooperationen",
+          "de-kundenversprechen",
+          "de-partnergaragen",
+          "de-praemienrechner",
+          "de-ratenversicherung",
+          "de-sitemap",
+          "de-unternehmen",
+          "de-verhaltensgrundsaetze",
+          "de"
+        ],
+        "pageCount": 15
       }
     ],
     "headingFrequency": [
       {
-        "text": "Services",
-        "total": 16,
-        "pageCount": 16,
-        "level": 1
-      },
-      {
-        "text": "News",
-        "total": 5,
-        "pageCount": 5,
-        "level": 2
-      },
-      {
-        "text": "ContiTech",
-        "total": 4,
-        "pageCount": 4,
-        "level": 2
-      },
-      {
-        "text": "Corporate Governance",
-        "total": 4,
-        "pageCount": 4,
-        "level": 2
-      },
-      {
-        "text": "Veranstaltungen",
+        "text": "Ihre Vorteile im Überblick",
         "total": 3,
-        "pageCount": 3,
-        "level": 2
-      },
-      {
-        "text": "Unsere Jobvielfalt",
-        "total": 3,
-        "pageCount": 3,
-        "level": 2
-      },
-      {
-        "text": "Woran wir arbeiten",
-        "total": 3,
-        "pageCount": 3,
-        "level": 2
-      },
-      {
-        "text": "Das könnte Sie auch interessieren",
-        "total": 3,
-        "pageCount": 3,
-        "level": 2
-      },
-      {
-        "text": "Reifen",
-        "total": 3,
-        "pageCount": 3,
-        "level": 2
-      },
-      {
-        "text": "Sustainability at Continental",
-        "total": 3,
-        "pageCount": 3,
-        "level": 2
-      },
-      {
-        "text": "Our Range of Jobs",
-        "total": 3,
-        "pageCount": 3,
-        "level": 2
-      },
-      {
-        "text": "What We’re Working on",
-        "total": 3,
-        "pageCount": 3,
-        "level": 2
-      },
-      {
-        "text": "History",
-        "total": 3,
-        "pageCount": 3,
-        "level": 2
+        "pages": [
+          "de-autoversicherung",
+          "de-garantieversicherung",
+          "de-ratenversicherung"
+        ],
+        "level": 1,
+        "pageCount": 3
       }
     ],
     "toneMetrics": {
-      "headingsTotal": 526,
-      "headingsUppercasePercent": 1,
-      "distinctHeadings": 434,
-      "distinctCtaLabels": 553
+      "headingsTotal": 80,
+      "headingsUppercasePercent": 0,
+      "distinctHeadings": 70,
+      "distinctCtaLabels": 67
     },
-    "supplementalCtaFrequency": [
-      {
-        "label": "Find out more",
-        "total": 44
-      },
-      {
-        "label": "Mehr erfahren",
-        "total": 27
-      },
-      {
-        "label": "Erfahren Sie mehr",
-        "total": 26
-      },
-      {
-        "label": "Learn more",
-        "total": 2
-      }
-    ],
-    "note": "ctaFrequency uses the closed CTA list (brand-surface.md § Voice table); the site's dominant \"Find out more\"/\"Mehr erfahren\" fall outside it, recorded in supplementalCtaFrequency. pages/*.json#links carries hrefs only (no link text)."
+    "_note": "index excluded (duplicate of de); ctas[] include nav/footer/social links as captured"
   },
   "crossPromo": {
     "detected": false,
@@ -1153,9 +1430,10 @@
     "cluster": null,
     "pages": null,
     "pageCount": null,
-    "totalPages": 99,
-    "note": "Anchor \"Services\" (h1 on 16 pages — a hidden/utility heading) has no co-occurring cluster ≥60% overlap."
+    "totalPages": 17,
+    "note": "headingFrequency has a single entry (\"Ihre Vorteile im Überblick\", 3 pages); a cluster needs ≥2."
   },
+  "embedDominated": [],
   "register": "brand",
-  "registerBasis": "Public corporate marketing/IR site: hero stage with campaign/news copy, no auth, editorial teasers; tool-like surfaces (Solr search, job search, download center) are secondary."
+  "registerBasis": "marketing insurance site: photo heroes with promise copy, product teasers, benefit lists, brand-logo social proof, no auth, calculator/contact as conversion paths"
 }

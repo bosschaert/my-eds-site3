@@ -1,23 +1,17 @@
 <!-- stardust:provenance
-  writtenBy:        stardust:extract
-  writtenAt:        2026-10-09T17:25:38Z
-  mode:             --prep (replica, same-design migration)
+  writtenBy: stardust:extract
+  writtenAt: 2026-11-26T13:30:00Z
+  mode: descriptive (current state of https://www.vwfs.ch/, --prep, replica flow)
   readArtifacts:
     - stardust/current/_brand-extraction.json
-    - stardust/current/_computed-styles.json
-    - stardust/current/_vision-check.json
+    - stardust/current/pages/*.json (18 live Playwright renders)
     - stardust/current/_crawl-log.json
-    - stardust/current/pages/en.json
-    - stardust/current/pages/de.json
-    - stardust/current/pages/*.json (99)
   synthesizedInputs: []
-  stardustVersion:  0.31.0
+  stardustVersion: 0.46.8
 -->
 # Product
 
 <!-- impeccable:product-schema 1 -->
-
-Descriptive snapshot of the **current** www.continental.com, not a target. Written from captured evidence; no interview was run.
 
 ## Platform
 
@@ -25,59 +19,58 @@ web
 
 ## Users
 
-_provenance: inferred — basis: the top-level navigation and footer contact routes (Press, Careers, Investors, Sustainability, Products & Solutions, Company, Stories; contact links for press, jobs, IR, sustainability, products, suppliers, integrity hotline)._
+_provenance: inferred. Basis: navigation labels, product copy and the contact form's request types._
 
-- **Investors and analysts** — share price, IR news, reports and presentations, events, debt and rating, IR contact (18 `ir-content` pages, 2 `ir-hub`, 2 `ir-downloads` in `_vision-check.json`).
-- **Journalists** — press releases, media library, studies and publications, trade fairs and events, press contacts.
-- **Job seekers** — career hub, career levels, range of jobs, application process, FAQs, job search widgets; country career sites (es-mx, fr-fr, ro-ro, en-us, pt).
-- **Suppliers, business partners and regulators** — supplier pages, technical compliance, corporate governance, integrity hotline.
-- **General public and customers looking for products** — products & innovation hub that routes out to continental-tires.com and continental-industry.com (ContiTech).
+- **Owners and lessees of VW Group vehicles in Switzerland** (VW, VW Nutzfahrzeuge, Audi, Skoda, SEAT, Cupra). They want car, warranty-extension or lease-payment insurance arranged through their brand partner garage. The copy addresses them formally ("Sie", "Fahrzeughalterinnen und Fahrzeughalter").
+- **Drivers of other brands** have a dedicated section ("Versicherung für alle anderen Marken" on /de/autoversicherung/, CTA "Jetzt Angebot anfordern").
+- **Partner garages and cooperation partners** (/de/partnergaragen/, /de/kooperationen/) and **job seekers** ("Offene Stellen" on /de/unternehmen/) are secondary audiences.
+- Users are trilingual: German is the primary language with the full page set, and French and Italian home pages exist (/fr/, /it/).
 
 ## Product Purpose
 
-The corporate website of Continental AG. It presents the group ("a leading tire manufacturer and industry specialist that develops and produces sustainable, safe and convenient solutions for automotive manufacturers as well as industrial and end customers worldwide" — `pages/en.json` body), publishes mandatory and voluntary disclosures (results, annual report, governance, legal), and routes visitors to the business-specific product sites. Success, as evidenced on the home page, is keeping investors and press current (stage slides lead with "Results Q2 2026" and the ContiTech sale) while recruiting talent and communicating sustainability performance.
+The site is the insurance-services front of Volkswagen Financial Services Schweiz AG (Alte Steinhauserstrasse 12, 6330 Cham). It presents three products: Autoversicherung (car insurance, including reduced deductible, cover for belongings and Europe-wide breakdown help with a replacement car), Garantieversicherung (CarLife / CarLife Plus follow-on warranty, plus "Perfect" for non-represented and third-party brands) and Ratenversicherung (lease-payment protection against unemployment, illness or accident). It routes visitors to the brand partner garage, an online premium calculator page and a contact form. Success, as the page structure implies, is a premium calculation, a quote request or a contact.
 
 ## Positioning
 
-Group-level voice of a German automotive supplier in transformation: the home stage currently frames the company as becoming "a pure-play tire manufacturer" after the ContiTech sale (`pages/en.json` ctas / stage). The brand signature is the orange flag carrying the Continental logo and the slogan "The Future in Motion" (`assets/logo.svg`, `assets/slogan.svg`).
+The hero says "Wir versichern, was Sie bewegt." / "Nous assurons votre mobilité." / "Assicuriamo l'energia che vi muove." The site positions VWFS as a brand-native insurer that a neighbor cannot copy: "Alles aus einer Hand", from vehicle purchase to insurance through the Marken-Partnergarage, with repairs using only original parts and exclusive benefits for customers of the group brands. The group-brand logo strip repeated on 8 pages reinforces this.
 
 ## Capabilities and Constraints
 
-- Bilingual core: parallel **EN** (`/en/…`) and **DE** (`/de/…`) trees with matching IA; language switch in the header (`.c-language-menu`, 93 pages). Country sites: cs-cz, sk-sk, ro-ro, pt-pt / en-pt, es-mx (career), fr-fr (career), en-us (career, data protection); global `/country-selector/`.
-- CMS: TYPO3 (t3js-icon markup, `tx_solr` search, `fileadmin/_processed_` image derivatives); BEM component classes `c-*` / `o-*` on a Bootstrap-derived grid with breakpoints 767 / 1023 / 1279 / 1680px.
-- Dynamic surfaces: Solr site search and press-release search, job search widgets (`c-job-widget-*`), web forms (`c-webforms`), share-price chart, download cart, video.js / AdmiralCloud video players, IP-based country-redirect banner, cookie consent (auto-handled in capture).
-- Media: CDN-hosted images (`cdn.continental.com`, `images.admiralcloud.com`); ~80% of captured `<img>` have empty alt.
-- Typeface ContinentalStagSansW is a **licensed corporate font — do not rehost**; any rebuild must load it from a licensed source or fall back to the system stack.
-- Open: 25 pages failed in the style census and one crawl URL returned 404 (`/en/investors/api-events/`); country roots have uncaptured first-level pages (`_crawl-log.json#captureGaps`).
+- 18 captured pages: de home + 13 German content pages, fr and it home pages, and the root URL (redirects to /de/). The fr/it home pages link 14 further localized pages each that were not captured (`_crawl-log.json#captureGaps`).
+- The CMS is Umbraco (media under /media/<id>/ with query-string image processing; Umbraco Forms with Google reCAPTCHA v2 on /de/kontakt/). The front end is Bootstrap 3, slick-carousel, FontAwesome 4.5 and Google Fonts Merriweather Sans. A Bronson VWFS UI-extension stylesheet is linked but unused.
+- The /de/praemienrechner/ page shows a hero, an intro and logo strips. No calculator widget was rendered in the capture.
+- Downloadable PDFs (Art. 45 VAG customer information, code of conduct, Perfect warranty folder) are linked from download boxes.
+- The header has no menus (header contract: 0 controls). Navigation is a flat six-item row plus sticky Prämienrechner/Kontakt tabs.
+- The email link uses an obfuscated `javascript:sendEmail(...)` handler.
 
 ## Brand Commitments
 
-- **Register:** `brand` (public corporate/IR marketing site; see `_brand-extraction.json#registerBasis`).
-- **Name and marks:** Continental / Continental AG; logo (`assets/logo.svg`, 220×41, currentColor) rendered black on the orange (#ffa500) flag; slogan "The Future in Motion".
-- **Color:** orange #ffa500 as the single brand color on black/white, with greys #f0f0f0 / #cdcdcd / #6b6b6b and amber #e38702 for hover.
-- **Type:** ContinentalStagSansW throughout (Light 300 body, Book, Med for buttons/nav).
-- **Observed personality:** sober, factual, corporate; sentence-case headings (1% uppercase); verb-led CTAs ("Find out more", "Read the press release"); formal "Sie" in German.
-- **Observed anti-references:** no gradients beyond a faint image placeholder, no drop-shadow cards, no decorative illustration; photography and orange carry the brand.
+- **Register:** `brand` (marketing/brochure: photo heroes, promise copy, product teasers, benefit lists, no authentication).
+- **Name and assets:** "Volkswagen Financial Services Schweiz AG" (alt text "VVD Suisse"). Wordmark logo PNG 410×40 (`stardust/current/assets/logo.png`), favicon PNG (`stardust/current/assets/favicon.png`).
+- **Personality (observed):** reassuring, fair, competent, close to the customer. The customer-promise values are Kundennähe, Höchstleistung, Verantwortung, Respekt, Erneuerungsfähigkeit, Werte schaffen and Nachhaltigkeit. Tone guess: professional-warm (heuristic).
+- **Voice:** formal "Sie", short declarative benefit lines ("Sie zahlen weniger.", "Sie bleiben mobil."), Swiss German orthography ("Mass", "ausschliesslich").
+- **Visual identity:** petrol navy #004666, steel blue #80b0c8, olive CTA #95a946, Merriweather Sans, and sunlit lifestyle car photography.
+- **Observed anti-references:** no gradients, no elevation shadows, no rounded cards, no uppercase headings. Benefit icons are custom illustrations; FontAwesome is used only for utility glyphs (social, calculator, PDF, arrows).
 
 ## Evidence on Hand
 
-- `stardust/current/pages/<slug>.json` + `.html` — 99 rendered pages (EN, DE, 7 country roots).
-- `stardust/current/_computed-styles.json` — style census, 85 pages × 1440/360.
-- `stardust/current/assets/css/site.css` — merged live stylesheet.
-- `stardust/current/assets/logo.svg`, `slogan.svg`, `favicon.ico`.
-- `stardust/current/_vision-check.json` — per-page template labels (22 template labels: ir-content, content-hub, career-content, legal, company-content, …).
-- `stardust/current/_brand-extraction.json`, `DESIGN.md`, `DESIGN.json`, `brand-review.html` — derived from the above.
-- Absent: font files (licensed, not captured), page screenshots (being recaptured), testimonials or customer quotes (none; one `c-quote` instance only).
+- Page records and rendered HTML: `stardust/current/pages/<slug>.json` / `.html` (18; typed `slots` per page).
+- Screenshots: `stardust/current/assets/screenshots/<slug>.png`.
+- Brand surface: `stardust/current/_brand-extraction.json`. Computed styles: `stardust/current/_computed-styles.json`. The census lacks /de/kontakt/ entirely, /de/impressum/ at 360 and /de/kooperationen/ at 1440 because of timeouts.
+- Fonts: `stardust/current/assets/fonts/` (Merriweather Sans latin + latin-ext woff2, normal + italic, OFL).
+- Logo and favicon: `stardust/current/assets/logo.png`, `stardust/current/assets/favicon.png`.
+- Header contract: `stardust/chrome/header-contract.json`.
+- Not captured, so do not fabricate: the fr/it content pages, the premium-calculator widget, PDF contents, testimonials or press (the site has none), and photo assets downloaded locally (they are referenced by URL only).
 
 ## Product Principles
 
-_provenance: inferred — basis: recurring structure across the captured IA and home page._
+_provenance: inferred. Basis: recurring copy and page structure._
 
-1. **Disclosure first.** Financial results, reports and governance are always one click from the home stage.
-2. **One group, many audiences.** A single IA serves investors, press, candidates and partners side by side, each with its own contact route.
-3. **Bilingual parity.** The EN and DE trees mirror each other section for section (en-investors ↔ de-investoren, en-career ↔ de-karriere, …).
-4. **The group site routes, product sites sell.** Product detail lives on continental-tires.com and continental-industry.com.
+1. **One hand from car to cover.** Insurance is presented as part of the brand-garage relationship, not as a standalone product.
+2. **Simple answers.** "Wir haben auf jede Ihrer Versicherungsfragen eine einfache Antwort." Pages are short, and benefits come in 3–7 one-line tiles.
+3. **Always reachable.** The calculator and contact tabs are on every page, and phone, email and address appear on home and contact.
+4. **Fair and transparent.** Legal disclosures (Art. 45 VAG, code of conduct, data protection) are first-class footer pages with downloadable PDFs.
 
 ## Accessibility & Inclusion
 
-_provenance: inferred — basis: captured markup._ No stated standard was found. Observed: ~80% of images carry empty alt text (886 / 1111), content-free "here" link labels on data-protection pages, consent modal overlaying the hero on first load. Body copy is set at 17.5px / weight 300 — light weight on white is a legibility risk worth tracking.
+_provenance: inferred._ Three languages (de/fr/it) must stay at parity. Observed issues to carry into migration decisions: 40 of 99 images use file names as alt text (e.g. "shutterstock_387127942-2.jpg"). Body text is #4c5356 at weight 300 / 16px on white (7.84:1, passes AA). Steel-blue #80b0c8 link text on white is 2.34:1, and white on the #95a946 button is 2.61:1. Both fail WCAG AA for normal text. The email link depends on JavaScript.

@@ -1,0 +1,353 @@
+[live-session] waiting to pace live navigations to www.vwfs.ch (3750 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/de-360/vdiff-pub3/
+
+build red flags (advisory): 
+  • SURFACE/GROUND MISMATCH: heading "Wir versichern, was Sie bewegt." is rgb(255, 255, 255) in build vs rgb(0, 70, 102) in source (luminance 255 vs 53). A matched heading renders on a different ground (dark vs light) — check the section background.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": true,
+  "mainHeight": 0,
+  "textLen": 0,
+  "images": [
+   {
+    "src": "vwfs_logo_schweiz.png?width=410&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&lazyload=false&c.focalPoint=0.5%2C0.5&mode=crop&c.finalmode=crop&c.zoom=false",
+    "natural": "410x40",
+    "rendered": "240x23",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shutterstock_387127942-2.jpg?width=738&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&quality=80&lazyload=false&c.focalPoint=0.5%2C0.5&mode=crop&c.finalmode=crop&c.zoom=false",
+    "natural": "738x492",
+    "rendered": "329x219",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "garantieversicherung_header.jpg?width=738&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&quality=80&lazyload=false&c.focalPoint=0.5%2C0.5&mode=crop&c.finalmode=crop&c.zoom=false",
+    "natural": "738x493",
+    "rendered": "330x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vw_nbdlogo_reg_darkblue_digital_srgb_1000px.png?mode=pad&scale=both&width=738&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&height=369&lazyload=false&c.focalPoint=0.5%2C0.5&c.finalmode=crop&c.zoom=false",
+    "natural": "738x369",
+    "rendered": "165x83",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vwnf2.png?mode=pad&scale=both&width=738&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&height=369&lazyload=false&c.focalPoint=0.5%2C0.5&c.finalmode=crop&c.zoom=false",
+    "natural": "738x369",
+    "rendered": "165x83",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo_new-01.png?mode=pad&scale=both&width=738&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&height=369&lazyload=false&c.focalPoint=0.5%2C0.5&c.finalmode=crop&c.zoom=false",
+    "natural": "738x369",
+    "rendered": "165x83",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "skoda_wordmark_rgb_black.png?mode=pad&scale=both&width=738&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&height=369&lazyload=false&c.focalPoint=0.5%2C0.5&c.finalmode=crop&c.zoom=false",
+    "natural": "738x369",
+    "rendered": "165x83",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo_new-04.png?mode=pad&scale=both&width=738&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&height=369&lazyload=false&c.focalPoint=0.5%2C0.5&c.finalmode=crop&c.zoom=false",
+    "natural": "738x369",
+    "rendered": "165x83",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra2.png?mode=pad&scale=both&width=738&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&height=369&lazyload=false&c.focalPoint=0.5%2C0.5&c.finalmode=crop&c.zoom=false",
+    "natural": "738x369",
+    "rendered": "165x83",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sicheres-kuscheltier.jpg?width=738&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&quality=80&lazyload=false&c.focalPoint=0.488333333333333%2C0.337209302325581&mode=crop&c.finalmode=crop&c.zoom=false",
+    "natural": "738x317",
+    "rendered": "738x317",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Wir versichern, was Sie bewegt.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "20px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Wir versichern, was Sie bewegt.",
+    "color": "rgb(0, 70, 102)",
+    "fontSize": "28px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Versicherungsdienstleistungen na",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "18px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ihre Vorteile auf einen Blick",
+    "color": "rgb(76, 83, 86)",
+    "fontSize": "20px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Kontaktieren Sie uns!",
+    "color": "rgb(0, 70, 102)",
+    "fontSize": "25px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": []
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 3059,
+  "textLen": 1457,
+  "images": [
+   {
+    "src": "media_18b67767c6621bfcb07d137f62acfc147a9b86108.png?width=750&format=webply&optimize=medium",
+    "natural": "410x40",
+    "rendered": "240x23",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_134d2c55c459c5685db4c4bb4ab89a92ce3ec2ca0.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "1920x460",
+    "rendered": "360x460",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_14f51bed7dcb9571db88e119bc5e653adcb10dc5e.jpg?width=750&format=webply&optimize=medium",
+    "natural": "750x501",
+    "rendered": "329x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1d4e41b7a1cda733638550e9abde21df7e492be73.jpg?width=750&format=webply&optimize=medium",
+    "natural": "750x501",
+    "rendered": "330x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1d85cde4ab86a48a2d887fbff5155717a69fa17b1.png?width=750&format=webply&optimize=medium",
+    "natural": "738x369",
+    "rendered": "165x83",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_10e581013942959d6c61747bc7f283498ffee0186.png?width=750&format=webply&optimize=medium",
+    "natural": "738x369",
+    "rendered": "165x83",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1b2215f597fcd30d174fb701389a60592d63320c6.png?width=750&format=webply&optimize=medium",
+    "natural": "738x369",
+    "rendered": "165x83",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_19a3fd8690d1c96da6c2ac9b4ffa9020fcd02b079.png?width=750&format=webply&optimize=medium",
+    "natural": "738x369",
+    "rendered": "165x83",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_103faefb124d73ffaec002639b3f694183ba656f4.png?width=750&format=webply&optimize=medium",
+    "natural": "738x369",
+    "rendered": "165x83",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1b1ff4d7f4e9f8e76c3908a5d66ea78b96bd8a6ab.png?width=750&format=webply&optimize=medium",
+    "natural": "738x369",
+    "rendered": "165x83",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1c6ffe153e1db9fc97bcd8565fa2f404769192cd7.jpg?width=750&format=webply&optimize=medium",
+    "natural": "750x322",
+    "rendered": "738x317",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "calculator.svg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Wir versichern, was Sie bewegt.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "20px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Wir versichern, was Sie bewegt.",
+    "color": "rgb(0, 70, 102)",
+    "fontSize": "28px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Versicherungsdienstleistungen na",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "18px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ihre Vorteile auf einen Blick",
+    "color": "rgb(76, 83, 86)",
+    "fontSize": "20px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Kontaktieren Sie uns!",
+    "color": "rgb(0, 70, 102)",
+    "fontSize": "25px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero-title",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "hero-text",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "module-header",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "text",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "text-content",
+    "width": 329,
+    "left": 15
+   },
+   {
+    "sel": "text-content",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "logolist-elements",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "teaser-image-header",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "teaser-image-content",
+    "width": 310,
+    "left": 35
+   },
+   {
+    "sel": "text",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "module-header",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "iconlist-elements",
+    "width": 329,
+    "left": 15
+   }
+  ]
+ }
+}

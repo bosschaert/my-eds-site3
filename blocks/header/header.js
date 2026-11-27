@@ -1,566 +1,253 @@
 import { getMetadata } from '../../scripts/aem.js';
 import { loadFragment } from '../fragment/fragment.js';
-import {
-  createIcon,
-  uIcon,
-  throttle,
-  setSticky,
-  stripInstrumentation,
-  loadChromeFragment,
-  fragmentSections,
-  itemLink,
-  getCart,
-} from '../../scripts/utils.js';
 
 /**
- * Header (o-header chrome): fixed meta bar (logo, country / language / cart / search /
- * burger), in-flow main navigation, mega dropdown, mobile off-canvas menu.
- * Content: /<locale>/nav — sections: brand | tools | menu labels | one per nav item (h2).
- * Template-slotted: authored nodes are moved into the chrome template; the off-canvas
- * tree is a presentational clone of the nav items (EW4).
- * @ew-exempt search placeholder and aria-labels are attributes read from authored link text
+ * vwfs.ch chrome: the fixed `nav.navbar` (language list, centred logo, nav row,
+ * 360 hamburger with the bootstrap collapse animation) plus the floating
+ * `nav.sidebar-nav` (Prämienrechner / Kontakt). Template-slotted: authored
+ * nodes from the /nav document are MOVED into the chrome template by role.
+ * /nav sections: 1 brand (logo picture + home link), 2 nav links (ul),
+ * 3 language links (ul), 4 side buttons (ul).
  */
 
-const el = (tag, className, ...children) => {
+const isDesktop = window.matchMedia('(width >= 768px)');
+const SIDE_ICONS = ['fa-calculator', 'fa-at'];
+const LOCALES = ['de', 'fr', 'it'];
+
+function el(tag, className, attrs = {}) {
   const node = document.createElement(tag);
   if (className) node.className = className;
-  children.filter(Boolean).forEach((c) => node.append(c));
+  Object.entries(attrs).forEach(([k, v]) => node.setAttribute(k, v));
   return node;
+}
+
+/** the pipeline wraps list links in <p> on live (#98): unwrap so `li > a` holds */
+function unwrapListLinks(list) {
+  list.querySelectorAll(':scope > li > p').forEach((p) => {
+    const li = p.parentElement;
+    while (p.firstChild) li.insertBefore(p.firstChild, p);
+    p.remove();
+  });
+}
+
+function normPath(path) {
+  return path.replace(/\/index$/, '/').replace(/(.)\/$/, '$1');
+}
+
+function isCurrent(a) {
+  if (!a?.href) return false;
+  const url = new URL(a.href, window.location.href);
+  if (url.origin !== window.location.origin) return false;
+  const here = normPath(window.location.pathname);
+  const target = normPath(url.pathname);
+  return here === target || here.startsWith(`${target}/`);
+}
+
+function currentLocale() {
+  const seg = window.location.pathname.split('/')[1];
+  return LOCALES.includes(seg) ? seg : 'de';
+}
+
+/* accessible names of the chrome controls, per locale (the source has none) */
+const LABELS = {
+  de: {
+    nav: 'Hauptnavigation', side: 'Schnellzugriff', open: 'Navigation öffnen', close: 'Navigation schliessen',
+  },
+  fr: {
+    nav: 'Navigation principale', side: 'Accès rapide', open: 'Ouvrir la navigation', close: 'Fermer la navigation',
+  },
+  it: {
+    nav: 'Navigazione principale', side: 'Accesso rapido', open: 'Apri la navigazione', close: 'Chiudi la navigazione',
+  },
 };
 
-const isDesktop = window.matchMedia('(min-width: 1023px)');
-
-function moveChildren(from, to) {
-  while (from.firstChild) to.append(from.firstChild);
-  return to;
+function chromeLabel(key) {
+  return LABELS[currentLocale()][key];
 }
 
-/* ---------- meta bar ---------- */
-
-function buildLogo(brand) {
-  const a = brand && brand.querySelector('a');
-  const logo = a || el('a');
-  if (!a) logo.href = '/';
-  logo.className = 'header-logo';
-  if (!logo.title) logo.title = logo.textContent.trim();
-  const label = moveChildren(logo, el('span', 'label-hidden'));
-  logo.append(
-    createIcon('logo'),
-    el('div', 'header-slogan', createIcon('slogan')),
-    label,
-  );
-  return logo;
+/** presentational clone: drop editor instrumentation (EW4) */
+function stripInstrumentation(node) {
+  [node, ...node.querySelectorAll('*')].forEach((n) => {
+    [...n.attributes].forEach((attr) => {
+      if (attr.name.startsWith('data-')) n.removeAttribute(attr.name);
+    });
+  });
+  return node;
 }
 
-function countryCode(href) {
-  const seg = new URL(href, window.location).pathname.split('/').filter(Boolean)[0] || '';
-  const m = seg.match(/^[a-z]{2}-([a-z]{2})$/);
-  return m ? m[1] : null;
+function chromePath(kind) {
+  const meta = getMetadata(kind);
+  if (meta) return new URL(meta, window.location).pathname;
+  const locale = currentLocale();
+  return locale === 'de' ? `/${kind}` : `/${locale}/${kind}`;
 }
 
-function buildCountry(a) {
-  a.className = 'country-button';
-  const hidden = el('div', 'visually-hidden');
-  hidden.textContent = a.title || '';
-  a.removeAttribute('title');
-  const label = moveChildren(a, el('span', 'country-label'));
-  const code = countryCode(a.href);
-  if (code) {
-    a.append(
-      hidden,
-      el('span', 'u-icon country-icon-sm', createIcon(`flag-1x1-${code}`, { img: true })),
-      el('i', 'u-icon is-sm country-icon-lg', createIcon(`flag-4x3-${code}`, { img: true })),
-      label,
-    );
+function toggleMenu(button, menu, force) {
+  if (menu.dataset.busy === 'true') return;
+  const open = force ?? !menu.classList.contains('in');
+  if (open === menu.classList.contains('in')) return;
+  button.classList.toggle('collapsed', !open);
+  button.setAttribute('aria-expanded', String(open));
+  button.setAttribute('aria-label', chromeLabel(open ? 'close' : 'open'));
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const done = () => {
+    menu.classList.remove('collapsing');
+    menu.classList.add('collapse');
+    menu.classList.toggle('in', open);
+    menu.style.height = '';
+    menu.dataset.busy = 'false';
+  };
+  if (reduce || isDesktop.matches) {
+    done();
+    return;
+  }
+  menu.dataset.busy = 'true';
+  if (open) {
+    menu.classList.remove('collapse');
+    menu.classList.add('collapsing');
+    menu.style.height = '0px';
+    menu.getBoundingClientRect();
+    menu.style.height = `${menu.scrollHeight}px`;
   } else {
-    a.append(
-      hidden,
-      el('span', 'u-icon country-icon-sm', createIcon('globe')),
-      el('i', 'u-icon is-sm country-icon-lg', createIcon('globe')),
-      label,
-    );
+    menu.style.height = `${menu.getBoundingClientRect().height}px`;
+    menu.getBoundingClientRect();
+    menu.classList.add('collapsing');
+    menu.classList.remove('collapse', 'in');
+    menu.style.height = '0px';
   }
-  return el('div', 'header-meta-item', a);
+  const end = (e) => {
+    if (e.target !== menu) return;
+    menu.removeEventListener('transitionend', end);
+    done();
+  };
+  menu.addEventListener('transitionend', end);
+  // safety net if the transition never fires
+  setTimeout(() => {
+    if (menu.dataset.busy === 'true') done();
+  }, 600);
 }
 
-function buildGlobal(a) {
-  a.className = 'global-button';
-  const label = moveChildren(a, el('span', 'global-button-text'));
-  a.append(
-    el('span', 'u-icon global-icon-sm', createIcon('globe')),
-    el('i', 'u-icon is-sm global-icon-lg', createIcon('globe')),
-    label,
-  );
-  return el('div', 'header-meta-item is-global', a, el('div', 'global-button-spacer'));
-}
-
-function buildLanguage(ul) {
-  const items = [...ul.children];
-  const current = items.find((li) => !itemLink(li));
-  if (!current || items.length < 2) return null;
-  const button = el('a', 'lang-menu-button');
-  button.href = '#';
-  button.setAttribute('role', 'button');
-  button.setAttribute('aria-label', 'Show Language Menu');
-  button.setAttribute('aria-expanded', 'false');
-  moveChildren(current, button);
-  button.append(' ');
-  button.append(uIcon('chevron-down', 'is-xs ml-1', 'span'));
-  current.remove();
-  ul.className = 'c-list-clean';
-  [...ul.children].forEach((li) => {
-    li.className = 'lang-menu-item';
-    const a = itemLink(li);
-    if (a) {
-      a.className = 'lang-menu-link';
-      if (a.parentElement !== li) a.parentElement.replaceWith(a);
+function buildBrand(section) {
+  const brand = el('a', 'navbar-brand', { href: '/' });
+  if (!section) return brand;
+  const link = section.querySelector('a[href]');
+  const picture = section.querySelector('picture, img');
+  if (link) {
+    brand.href = link.getAttribute('href');
+    // the authored home link becomes the brand anchor; its text stays as the accessible name
+    const holder = link.closest('p') || link;
+    const label = el('span', 'sr-only');
+    while (link.firstChild) label.append(link.firstChild);
+    brand.append(label);
+    holder.remove();
+  }
+  if (picture) {
+    const img = picture.tagName === 'IMG' ? picture : picture.querySelector('img');
+    if (img) {
+      img.classList.add('navbar-brand-img');
+      img.loading = 'eager';
+      img.setAttribute('fetchpriority', 'high');
     }
-  });
-  const dropdown = el('div', 'lang-menu-dropdown', ul);
-  const menu = el('div', 'lang-menu', button, dropdown);
-  button.addEventListener('click', (e) => {
-    e.preventDefault();
-    const open = !button.classList.contains('is-active');
-    button.classList.toggle('is-active', open);
-    dropdown.classList.toggle('is-visible', open);
-    button.setAttribute('aria-expanded', String(open));
-  });
-  return el('div', 'header-meta-item is-lang', menu);
-}
-
-function buildCart(a) {
-  a.className = 'cart-toggle';
-  a.setAttribute('role', 'button');
-  a.setAttribute('aria-label', a.textContent.trim());
-  const label = moveChildren(a, el('span', 'label-hidden'));
-  const count = el('span', 'cart-items');
-  a.append(count, el('span', 'u-icon', createIcon('folder')), label);
-  const update = () => {
-    const n = getCart().length;
-    count.textContent = n ? String(n) : '';
-    count.classList.toggle('is-active', n > 0);
-  };
-  update();
-  document.addEventListener('download-cart-change', update);
-  a.addEventListener('click', (e) => {
-    e.preventDefault();
-    document.dispatchEvent(new CustomEvent('download-cart-open'));
-  });
-  return el('div', 'header-meta-item is-cart', a);
-}
-
-let queryIndex = null;
-async function searchIndex(term) {
-  if (!queryIndex) {
-    queryIndex = fetch('/query-index.json')
-      .then((r) => (r.ok ? r.json() : { data: [] }))
-      .then((j) => j.data || [])
-      .catch(() => []);
+    brand.prepend(picture);
   }
-  const rows = await queryIndex;
-  const t = term.toLowerCase();
-  return rows.filter((r) => (r.title || '').toLowerCase().includes(t)).slice(0, 5);
+  return brand;
 }
 
-function buildSearch(link, extras) {
-  const form = el('form', 'quicksearch-form');
-  form.action = link.getAttribute('href');
-  form.method = 'get';
-  form.setAttribute('role', 'search');
-  const input = el('input', 'quicksearch-input');
-  input.type = 'text';
-  input.name = 'q';
-  input.autocomplete = 'off';
-  input.placeholder = link.textContent.trim();
-  input.setAttribute('aria-label', link.textContent.trim());
-  const label = link.title || link.textContent.trim();
-  const submit = el('button', 'quicksearch-submit', uIcon('search', 'has-bg is-link', 'span'));
-  submit.type = 'submit';
-  submit.setAttribute('aria-label', label);
-
-  const container = el('div', 'suggest-container');
-  const { header, list, labels } = extras;
-  let frequent = null;
-  if (header && list) {
-    header.className = 'suggest-header';
-    list.className = 'frequent-list';
-    [...list.children].forEach((li) => { li.className = 'frequent-link'; });
-    frequent = el('div', 'suggest-box', header, list);
-    container.append(frequent);
-  }
-  const suggestions = el('ul', 'suggestion-list');
-  const results = el('ul', 'top-result-list');
-  const [l1, l2] = labels;
-  if (l1) l1.className = 'suggest-header';
-  if (l2) l2.className = 'suggest-header';
-  const auto = el(
-    'div',
-    'suggest-box',
-    el(
-      'div',
-      'row',
-      el('div', 'col-lg-4', l1, suggestions),
-      el('div', 'col-lg-8', l2, results),
-    ),
-  );
-  container.append(auto);
-  form.append(container, el('div', 'quicksearch-form-content', input, submit));
-
-  const toggle = el(
-    'button',
-    'quicksearch-toggle',
-    el('span', 'u-icon quicksearch-toggle-icon', createIcon('search')),
-    el('span', 'u-icon quicksearch-toggle-icon', createIcon('close')),
-  );
-  toggle.type = 'button';
-  toggle.setAttribute('aria-label', label);
-  toggle.addEventListener('click', () => {
-    const open = !toggle.classList.contains('is-active');
-    toggle.classList.toggle('is-active', open);
-    form.classList.toggle('is-visible', open);
-    if (open) input.focus();
-  });
-
-  const showBox = (box) => {
-    [frequent, auto].forEach((b) => b && b.classList.toggle('is-visible', b === box));
-  };
-  input.addEventListener('focus', () => showBox(input.value ? auto : frequent));
-  input.addEventListener('blur', () => setTimeout(() => showBox(null), 200));
-  input.addEventListener('input', throttle(async () => {
-    const term = input.value.trim();
-    if (term.length < 2) {
-      showBox(frequent);
-      return;
-    }
-    const rows = await searchIndex(term);
-    results.replaceChildren(...rows.map((r) => {
-      const a = el('a');
-      a.href = r.path;
-      a.textContent = r.title;
-      return el('li', 'top-result', a);
-    }));
-    showBox(rows.length ? auto : null);
-  }, 300));
-
-  link.closest('p').remove();
-  return el('div', 'header-meta-item', el('div', 'quicksearch', form, toggle));
-}
-
-/* ---------- navigation ---------- */
-
-let uid = 0;
-const nextId = () => {
-  uid += 1;
-  return `oc-${uid}`;
-};
-
-/** Parse one nav item section: h2 link, optional alt title (h3), text paragraphs, tree. */
-function parseItem(section) {
-  const h2 = section.querySelector('h2');
-  const link = h2 && h2.querySelector('a');
-  const h3 = section.querySelector('h3');
-  const texts = [...section.children].filter((c) => c.tagName === 'P');
-  const tree = section.querySelector(':scope > ul');
-  return {
-    h2, link, h3, texts, tree,
-  };
-}
-
-/** Off-canvas list tree (presentational clone of the authored tree). */
-function buildOffcanvasLists(items, langLabel, langList) {
-  const lists = [];
-  const makeList = (id, hidden) => {
-    const list = el('div', `nav-list has-background-gray offcanvas-anim${hidden ? ' is-hidden' : ''}`);
-    list.dataset.offcanvasTarget = id;
-    lists.push(list);
-    return list;
-  };
-  const makeLink = (a, trigger) => {
-    const clone = stripInstrumentation(a.cloneNode(true));
-    clone.className = 'nav-list-link offcanvas-content';
-    clone.removeAttribute('title');
-    const span = moveChildren(clone, el('span'));
-    clone.append(span);
-    if (trigger) {
-      clone.dataset.offcanvasTrigger = trigger;
-      clone.append(uIcon('chevron-down', 'is-xs is-indented'));
-    }
-    return clone;
-  };
-  const addTree = (ul, selfLink, id) => {
-    const list = makeList(id, true);
-    list.append(el('div', 'nav-list-item', makeLink(selfLink)));
-    [...ul.children].forEach((li) => {
-      const a = itemLink(li);
-      if (!a) return;
-      const sub = li.querySelector(':scope > ul');
-      const subId = sub ? nextId() : null;
-      list.append(el('div', 'nav-list-item', makeLink(a, subId)));
-      if (sub) addTree(sub, a, subId);
-    });
-  };
-  const root = makeList('root', false);
-  items.forEach(({ link, tree }) => {
-    if (!link) return;
-    const id = tree ? nextId() : null;
-    root.append(el('div', 'nav-list-item', makeLink(link, id)));
-    if (tree) addTree(tree, link, id);
-  });
-  if (langLabel && langList) {
-    const trigger = el('a', 'nav-list-link offcanvas-content');
-    trigger.href = '#';
-    trigger.dataset.offcanvasTrigger = 'language';
-    trigger.append(moveChildren(langLabel, el('span')), uIcon('chevron-down', 'is-xs is-indented'));
-    langLabel.remove();
-    root.append(el('div', 'nav-list-item is-secondary', trigger));
-    const list = makeList('language', true);
-    [...langList.children].forEach((li) => {
-      const a = itemLink(li);
-      if (a) {
-        a.className = 'nav-list-link offcanvas-content';
-        list.append(el('div', 'nav-list-item', a));
-      } else {
-        list.append(el('div', 'nav-list-item', moveChildren(li, el('div', 'nav-list-link offcanvas-content'))));
-      }
-    });
-    langList.remove();
-  }
-  return lists;
-}
-
-function buildOffcanvas(items, menuSection, toggle, overlay) {
-  const ps = menuSection ? [...menuSection.querySelectorAll(':scope > p')] : [];
-  const langList = menuSection ? menuSection.querySelector(':scope > ul') : null;
-  const [backP, langP] = ps;
-  const back = el('a', 'offcanvas-backlink offcanvas-content is-hidden');
-  back.href = '#';
-  back.append(uIcon('chevron-right', 'is-xs mr-1'));
-  if (backP) {
-    back.append(moveChildren(backP, el('span')));
-    backP.remove();
-  }
-  const lists = buildOffcanvasLists(items, langP, langList);
-  const panel = el('div', 'offcanvas', back, el('div', 'position-relative', ...lists));
-
-  const listOf = (id) => lists.find((l) => l.dataset.offcanvasTarget === id);
-  const stack = [];
-  let current = listOf('root');
-  const show = (next) => {
-    if (!next || next === current) return;
-    const prev = current;
-    current = next;
-    prev.classList.add('is-fade-out');
-    next.classList.remove('is-hidden');
-    next.classList.add('is-fade-in');
-    requestAnimationFrame(() => requestAnimationFrame(() => next.classList.remove('is-fade-in')));
-    setTimeout(() => {
-      prev.classList.add('is-hidden');
-      prev.classList.remove('is-fade-out');
-    }, 150);
-    back.classList.toggle('is-hidden', stack.length === 0);
-  };
-  const setOpen = (open) => {
-    panel.classList.toggle('is-visible', open);
-    toggle.classList.toggle('is-active', open);
-    toggle.setAttribute('aria-expanded', String(open));
-    overlay.classList.toggle('is-visible', open);
-  };
-  toggle.addEventListener('click', () => setOpen(!panel.classList.contains('is-visible')));
-  overlay.addEventListener('click', () => setOpen(false));
-  panel.addEventListener('click', (e) => {
-    const a = e.target.closest('[data-offcanvas-trigger]');
+function buildLanguages(list) {
+  const desktop = list || el('ul');
+  unwrapListLinks(desktop);
+  desktop.classList.add('language');
+  const locale = currentLocale();
+  desktop.querySelectorAll(':scope > li').forEach((li) => {
+    li.classList.add('language-element');
+    const a = li.querySelector('a');
     if (!a) return;
-    const next = listOf(a.dataset.offcanvasTrigger);
-    if (!next) return;
-    e.preventDefault();
-    stack.push(current);
-    show(next);
+    const seg = new URL(a.href, window.location.href).pathname.split('/')[1];
+    // per-page alternates (page metadata `alternate-de|fr|it`) replace the site-wide roots
+    const alternate = getMetadata(`alternate-${seg}`);
+    if (alternate) a.href = alternate;
+    if (seg === locale) {
+      a.classList.add('active-language');
+      a.setAttribute('aria-current', 'true');
+    }
   });
-  back.addEventListener('click', (e) => {
-    e.preventDefault();
-    show(stack.pop());
+  // mobile copy inside the collapse (the source renders the list twice)
+  const mobile = el('ul', 'nav-language-list');
+  const item = el('li', 'nav-language');
+  desktop.querySelectorAll(':scope > li > a').forEach((a, i) => {
+    const copy = stripInstrumentation(a.cloneNode(true));
+    copy.removeAttribute('aria-current');
+    copy.classList.add('nav-language-element');
+    if (i) item.append(' ');
+    item.append(copy);
   });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && panel.classList.contains('is-visible')) setOpen(false);
-  });
-  return panel;
+  mobile.append(item);
+  return { desktop, mobile };
 }
 
-function buildDesktopNav(items, overlay) {
-  const nav = el('ul', 'main-nav is-corporate');
-  const content = el('div', 'nav-dropdown-content container');
-  const dropdown = el('div', 'nav-dropdown', content);
-  const triggers = [];
-  const rows = [];
-
-  items.forEach((item) => {
-    const { link, h3, texts } = item;
-    if (!link) return;
-    // dropdown row (title + text + columns), built before the nav link moves
-    const title = h3 && h3.querySelector('a')
-      ? h3.querySelector('a')
-      : stripInstrumentation(link.cloneNode(true));
-    title.removeAttribute('class');
-    const text = el('div', 'nav-dropdown-text');
-    texts.forEach((p) => {
-      p.querySelectorAll('a').forEach((a) => {
-        if (a.getAttribute('href').startsWith('/')) a.className = 'link-internal';
-      });
-      text.append(p);
-    });
-    const cols = el('div', 'row');
-    if (item.tree) {
-      [...item.tree.children].forEach((li) => {
-        const a = itemLink(li);
-        if (!a) return;
-        const col = el('div', 'nav-dropdown-col', el('div', 'nav-dropdown-item-title', a));
-        const sub = li.querySelector(':scope > ul');
-        if (sub) {
-          const list = el('ul', 'c-list-clean nav-dropdown-list');
-          [...sub.children].forEach((sli) => {
-            const sa = itemLink(sli);
-            if (sa) list.append(el('li', '', sa));
-          });
-          col.append(list);
-        }
-        cols.append(col);
-      });
-    }
-    const row = el(
-      'div',
-      'row nav-dropdown-items',
-      el('div', 'nav-dropdown-intro', el('div', 'nav-dropdown-title', title), text),
-      el('div', 'nav-dropdown-cols', cols),
-    );
-    rows.push(row);
-    content.append(row);
-
-    // main-nav link: the authored h2 link (a dropdown trigger when it has a tree)
-    link.className = 'main-nav-link';
-    if (!link.title) link.title = link.textContent.trim();
-    if (item.tree) {
-      link.setAttribute('role', 'button');
-      link.setAttribute('aria-expanded', 'false');
-      link.dataset.navIndex = String(rows.length - 1);
-      triggers.push(link);
-    }
-    nav.append(el('li', 'main-nav-item', link));
-    item.h2.remove();
+function buildSideNav(list) {
+  const side = el('nav', 'sidebar-nav', { 'aria-label': chromeLabel('side') });
+  if (!list) return side;
+  unwrapListLinks(list);
+  list.querySelectorAll(':scope > li > a').forEach((a, i) => {
+    const icon = SIDE_ICONS[i];
+    if (icon) a.prepend(el('span', `fa ${icon}`, { 'aria-hidden': 'true' }));
   });
-
-  const closeBtn = el('div', 'nav-dropdown-close', createIcon('chevron-down'));
-  closeBtn.setAttribute('role', 'button');
-  closeBtn.setAttribute('aria-label', 'Close');
-  dropdown.append(closeBtn);
-  const close = () => {
-    dropdown.classList.remove('is-visible');
-    overlay.classList.remove('is-visible');
-    rows.forEach((r) => r.classList.remove('is-visible'));
-    triggers.forEach((t) => {
-      t.classList.remove('is-active');
-      t.setAttribute('aria-expanded', 'false');
-    });
-  };
-  triggers.forEach((t) => t.addEventListener('click', (e) => {
-    e.preventDefault();
-    const wasActive = t.classList.contains('is-active');
-    close();
-    if (wasActive) return;
-    rows[Number(t.dataset.navIndex)].classList.add('is-visible');
-    t.classList.add('is-active');
-    t.setAttribute('aria-expanded', 'true');
-    dropdown.classList.add('is-visible');
-    overlay.classList.add('is-visible');
-  }));
-  closeBtn.addEventListener('click', close);
-  overlay.addEventListener('click', close);
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') close();
-  });
-  isDesktop.addEventListener('change', close);
-  return { nav, dropdown };
+  side.append(list);
+  return side;
 }
 
-/* ---------- decorate ---------- */
-
+/**
+ * loads and decorates the header
+ * @param {Element} block The header block element
+ */
 export default async function decorate(block) {
-  const fragment = await loadChromeFragment('nav', getMetadata('nav'), loadFragment);
+  const fragment = await loadFragment(chromePath('nav'));
   if (!fragment) return;
-  const sections = fragmentSections(fragment);
-  const items = sections.filter((s) => s.querySelector(':scope > h2'));
-  const others = sections.filter((s) => !items.includes(s));
-  const [brand, tools, menu] = others;
+  const sections = [...fragment.querySelectorAll(':scope > .section')];
+  const [brandSection, linkSection, langSection, sideSection] = sections;
 
-  const overlay = el('div', 'nav-overlay');
-  const metaItems = el('div', 'header-meta-items');
+  const navbar = el('nav', 'navbar', { id: 'nav', 'aria-label': chromeLabel('nav') });
+  const top = el('div', 'container');
+  const navHeader = el('div', 'navbar-header');
+  const { desktop, mobile } = buildLanguages(langSection?.querySelector('ul'));
 
-  // tools (classified by content, order kept as authored)
-  if (tools) {
-    const children = [...tools.children];
-    let searchLink = null;
-    const extras = { header: null, list: null, labels: [] };
-    children.forEach((node, i) => {
-      const a = node.tagName === 'P' ? node.querySelector('a') : null;
-      const href = a ? a.getAttribute('href') : '';
-      if (a && href.includes('country-selector')) {
-        metaItems.append(buildCountry(a));
-        node.remove();
-      } else if (a && href.endsWith('#download-cart')) {
-        metaItems.append(buildCart(a));
-        node.remove();
-      } else if (a && /search|\/suche\b/.test(href) && !searchLink) {
-        searchLink = a;
-      } else if (a && !searchLink) {
-        metaItems.append(buildGlobal(a));
-        node.remove();
-      } else if (node.tagName === 'UL' && !searchLink) {
-        const lang = buildLanguage(node);
-        if (lang) metaItems.append(lang);
-      } else if (node.tagName === 'P' && node.querySelector('strong') && searchLink) {
-        extras.header = node.querySelector('strong');
-        if (children[i + 1] && children[i + 1].tagName === 'UL') extras.list = children[i + 1];
-      } else if (node.tagName === 'P' && searchLink) {
-        extras.labels.push(node);
-      }
-    });
-    if (searchLink) metaItems.append(buildSearch(searchLink, extras));
-  }
+  const toggle = el('button', 'navbar-toggle collapsed', {
+    type: 'button',
+    'aria-controls': 'navbar',
+    'aria-expanded': 'false',
+    'aria-label': chromeLabel('open'),
+  });
+  ['top', 'middle', 'bottom'].forEach((pos) => toggle.append(el('span', `icon-bar icon-bar-${pos}`)));
+  navHeader.append(desktop, toggle, buildBrand(brandSection));
+  top.append(navHeader);
 
-  const toggle = el(
-    'button',
-    'offcanvas-toggle',
-    el('span', 'u-icon', createIcon('menu')),
-    el('span', 'u-icon', createIcon('close')),
-  );
-  toggle.type = 'button';
-  toggle.setAttribute('aria-label', 'main navigation');
-  toggle.setAttribute('aria-expanded', 'false');
-  metaItems.append(el('div', 'header-meta-item header-burger', toggle));
+  const bottom = el('div', 'container');
+  const collapse = el('div', 'navbar-collapse collapse', { id: 'navbar' });
+  const links = linkSection?.querySelector('ul') || el('ul');
+  unwrapListLinks(links);
+  links.classList.add('nav', 'navbar-nav');
+  links.querySelectorAll(':scope > li').forEach((li) => {
+    const a = li.querySelector(':scope > a');
+    if (isCurrent(a)) {
+      li.classList.add('active');
+      a.setAttribute('aria-current', 'page');
+    }
+  });
+  collapse.append(links, mobile);
+  bottom.append(collapse);
+  navbar.append(top, el('div', 'nav-header-border'), bottom);
 
-  const parsed = items.map(parseItem);
-  const offcanvas = buildOffcanvas(parsed, menu, toggle, overlay);
-  const { nav, dropdown } = buildDesktopNav(parsed, overlay);
+  toggle.addEventListener('click', () => toggleMenu(toggle, collapse));
+  navbar.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && collapse.classList.contains('in') && !isDesktop.matches) {
+      toggleMenu(toggle, collapse, false);
+      toggle.focus();
+    }
+  });
+  isDesktop.addEventListener('change', () => {
+    if (isDesktop.matches) toggleMenu(toggle, collapse, false);
+  });
 
-  const bar = el(
-    'div',
-    'header-bar is-visible',
-    el('div', 'header-meta', el('div', 'header-meta-content container', buildLogo(brand), metaItems)),
-    el(
-      'div',
-      'header-navigation',
-      el('div', 'header-navigation-content container', nav.children.length ? nav : null),
-    ),
-  );
-  block.replaceChildren(bar, dropdown, offcanvas, overlay);
-
-  // sticky morph: scrollY > header bar height (throttled 300ms, as the source)
-  const host = block.closest('header') || block;
-  host.classList.toggle('no-main-nav', !nav.children.length);
-  const check = () => {
-    const on = Math.floor(window.scrollY) > bar.offsetHeight;
-    host.classList.toggle('is-sticky', on);
-    setSticky(on);
-  };
-  check();
-  document.addEventListener('scroll', throttle(check, 300));
+  block.replaceChildren(navbar, buildSideNav(sideSection?.querySelector('ul')));
 }

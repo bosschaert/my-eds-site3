@@ -1,0 +1,545 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-26T13:15:06.059Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.vwfs.ch/de/",
+      "http://localhost:8791/de-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.vwfs.ch/de/",
+    "http://localhost:8791/de-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > div.module-theme",
+      "isBody": false,
+      "leaves": 2,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 542,
+        "via": "fixed",
+        "selector": "div.slick-track > div.slick-slide.slick-current > div.container > div.slick-slide-caption",
+        "tier": 10,
+        "share": 1,
+        "section": 1,
+        "w1": 542,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 295,
+        "via": "fixed",
+        "selector": "div.slick-slide.slick-current > div.container > div.slick-slide-caption > h3.slick-slide-caption-title",
+        "tier": 11,
+        "share": 0.5,
+        "section": 1,
+        "w1": 295,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 522,
+        "via": "fixed",
+        "selector": "div.container > div.slick-slide-caption > div.slick-slide-caption-text > p",
+        "tier": 12,
+        "share": 0.5,
+        "section": 1,
+        "w1": 522,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 1170,
+        "via": "fixed",
+        "selector": "div.module-background > div.module-overlay > div.text-columns.p-y-0 > div.container",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 1170,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 585,
+        "via": "fixed",
+        "selector": "div.text-columns.p-y-0 > div.container > div.row > div.col-sm-6.module-content",
+        "tier": 9,
+        "share": 0,
+        "section": -1,
+        "w1": 585,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 585,
+        "via": "fixed",
+        "selector": "div.text-columns.p-y-0 > div.container > div.row > div.col-sm-6.module-content",
+        "tier": 9,
+        "share": 0,
+        "section": -1,
+        "w1": 585,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 1170,
+        "via": "fixed",
+        "selector": "div.module-background > div.module-overlay > div.p-y-0.module > div.container",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 1170,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 1170,
+        "via": "fixed",
+        "selector": "#versicherungsdienstleistungen-nach-mass > div.container",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 1170,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.slick-list.draggable > div.slick-track > div.slick-slide.slick-current > div.slick-slide-image",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "div.slick-list.draggable > div.slick-track > div.slick-slide.slick-current > div.container",
+        "px": 522,
+        "capSelector": "div.container > div.slick-slide-caption > div.slick-slide-caption-text > p"
+      }
+    ],
+    "shellMaxWidth": 542,
+    "contentMaxWidth": 542,
+    "contentFrom": "shell",
+    "maxCap": 1170,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 125
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body",
+      "isBody": true,
+      "leaves": 56,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 542,
+        "via": "fixed",
+        "selector": "div.hero-track > div.hero-slide > div.container > div.hero-caption",
+        "tier": 9,
+        "share": 0.04,
+        "section": 2,
+        "w1": 542,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 295,
+        "via": "fixed",
+        "selector": "div.hero-slide > div.container > div.hero-caption > h3.hero-title",
+        "tier": 10,
+        "share": 0.02,
+        "section": 2,
+        "w1": 295,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 522,
+        "via": "fixed",
+        "selector": "div.container > div.hero-caption > div.hero-text > p",
+        "tier": 11,
+        "share": 0.02,
+        "section": 2,
+        "w1": 522,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1170,
+        "via": "fixed",
+        "selector": "#wir-versichern-was-sie-bewegt > div.container",
+        "tier": 5,
+        "share": 0.04,
+        "section": 3,
+        "w1": 1170,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1170,
+        "via": "fixed",
+        "selector": "div.module-background > div.module-overlay > div.text-columns.module > div.container",
+        "tier": 5,
+        "share": 0.07,
+        "section": 4,
+        "w1": 1170,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 585,
+        "via": "fixed",
+        "selector": "div.text-columns.module > div.container > div.row > div.col-sm-6.module-content",
+        "tier": 7,
+        "share": 0.04,
+        "section": 4,
+        "w1": 585,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 585,
+        "via": "fixed",
+        "selector": "div.text-columns.module > div.container > div.row > div.col-sm-6.module-content",
+        "tier": 7,
+        "share": 0.04,
+        "section": 4,
+        "w1": 585,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1170,
+        "via": "fixed",
+        "selector": "div.module-background > div.module-overlay > div.module.p-y-0 > div.container",
+        "tier": 5,
+        "share": 0,
+        "section": 5,
+        "w1": 1170,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1170,
+        "via": "fixed",
+        "selector": "#versicherungsdienstleistungen-nach-mass > div.container",
+        "tier": 5,
+        "share": 0.07,
+        "section": 6,
+        "w1": 1170,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 539,
+        "via": "fixed",
+        "selector": "div.container > div.module-content > div.teaser-image > div.teaser-image-header",
+        "tier": 8,
+        "share": 0.02,
+        "section": 6,
+        "w1": 539,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 443,
+        "via": "fixed",
+        "selector": "div.module-content > div.teaser-image > div.teaser-image-mobile-wrapper > div.teaser-image-content",
+        "tier": 9,
+        "share": 0.05,
+        "section": 6,
+        "w1": 443,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 439,
+        "via": "fixed",
+        "selector": "div.teaser-image > div.teaser-image-mobile-wrapper > div.teaser-image-content > p",
+        "tier": 10,
+        "share": 0.05,
+        "section": 6,
+        "w1": 439,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 304,
+        "via": "fixed",
+        "selector": "div.teaser-image-mobile-wrapper > div.teaser-image-content > p > span",
+        "tier": 11,
+        "share": 0.02,
+        "section": 6,
+        "w1": 304,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 375,
+        "via": "fixed",
+        "selector": "div.teaser-image-mobile-wrapper > div.teaser-image-content > p > span",
+        "tier": 11,
+        "share": 0.02,
+        "section": 6,
+        "w1": 375,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1170,
+        "via": "fixed",
+        "selector": "div.module-background > div.module-overlay > div.module.p-y-0 > div.container",
+        "tier": 5,
+        "share": 0.2,
+        "section": 7,
+        "w1": 1170,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1170,
+        "via": "fixed",
+        "selector": "#kontaktieren-sie-uns > div.container",
+        "tier": 5,
+        "share": 0.16,
+        "section": 8,
+        "w1": 1170,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 390,
+        "via": "fixed",
+        "selector": "#kontaktieren-sie-uns > div.container > div.row > div.col-sm-4.module-content",
+        "tier": 7,
+        "share": 0.04,
+        "section": 8,
+        "w1": 390,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 390,
+        "via": "fixed",
+        "selector": "#kontaktieren-sie-uns > div.container > div.row > div.col-sm-4.module-content",
+        "tier": 7,
+        "share": 0.07,
+        "section": 8,
+        "w1": 390,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 390,
+        "via": "fixed",
+        "selector": "#kontaktieren-sie-uns > div.container > div.row > div.col-sm-4.module-content",
+        "tier": 7,
+        "share": 0.04,
+        "section": 8,
+        "w1": 390,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 307,
+        "via": "fixed",
+        "selector": "div.col-sm-4.module-content > div.iconlist > p > span",
+        "tier": 10,
+        "share": 0.02,
+        "section": 8,
+        "w1": 307,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1170,
+        "via": "fixed",
+        "selector": "div.module-background > div.module-overlay > div.module.m-t-30 > div.container",
+        "tier": 5,
+        "share": 0.07,
+        "section": 9,
+        "w1": 1170,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 293,
+        "via": "fixed",
+        "selector": "div.module.m-t-30 > div.container > div.social-media-elements.row > div.col-xs-6.col-sm-3",
+        "tier": 7,
+        "share": 0.02,
+        "section": 9,
+        "w1": 293,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 293,
+        "via": "fixed",
+        "selector": "div.module.m-t-30 > div.container > div.social-media-elements.row > div.col-xs-6.col-sm-3",
+        "tier": 7,
+        "share": 0.02,
+        "section": 9,
+        "w1": 293,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 293,
+        "via": "fixed",
+        "selector": "div.module.m-t-30 > div.container > div.social-media-elements.row > div.col-xs-6.col-sm-3",
+        "tier": 7,
+        "share": 0.02,
+        "section": 9,
+        "w1": 293,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 293,
+        "via": "fixed",
+        "selector": "div.module.m-t-30 > div.container > div.social-media-elements.row > div.col-xs-6.col-sm-3",
+        "tier": 7,
+        "share": 0.02,
+        "section": 9,
+        "w1": 293,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1170,
+        "via": "fixed",
+        "selector": "div.module-background > div.module-overlay > div.module > div.container",
+        "tier": 5,
+        "share": 0.16,
+        "section": 10,
+        "w1": 1170,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > nav.navbar",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body > nav.sidebar-nav",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "body > div.module-theme",
+        "px": 542,
+        "capSelector": "div.hero-track > div.hero-slide > div.container > div.hero-caption"
+      },
+      {
+        "index": 3,
+        "selector": "body > div.module-theme",
+        "px": 1170,
+        "capSelector": "#wir-versichern-was-sie-bewegt > div.container"
+      },
+      {
+        "index": 4,
+        "selector": "body > div.module-theme",
+        "px": 1170,
+        "capSelector": "div.module-background > div.module-overlay > div.text-columns.module > div.container"
+      },
+      {
+        "index": 5,
+        "selector": "body > div.module-theme",
+        "px": 1170,
+        "capSelector": "div.module-background > div.module-overlay > div.module.p-y-0 > div.container"
+      },
+      {
+        "index": 6,
+        "selector": "body > div.module-theme",
+        "px": 1170,
+        "capSelector": "#versicherungsdienstleistungen-nach-mass > div.container"
+      },
+      {
+        "index": 7,
+        "selector": "body > div.module-theme",
+        "px": 1170,
+        "capSelector": "div.module-background > div.module-overlay > div.module.p-y-0 > div.container"
+      },
+      {
+        "index": 8,
+        "selector": "body > div.module-theme",
+        "px": 1170,
+        "capSelector": "#kontaktieren-sie-uns > div.container"
+      },
+      {
+        "index": 9,
+        "selector": "body > div.module-theme",
+        "px": 1170,
+        "capSelector": "div.module-background > div.module-overlay > div.module.m-t-30 > div.container"
+      },
+      {
+        "index": 10,
+        "selector": "body > div.module-theme",
+        "px": 1170,
+        "capSelector": "div.module-background > div.module-overlay > div.module > div.container"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1170,
+    "contentFrom": "module",
+    "maxCap": 1170,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 118
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": false,
+        "label": "wrapper cap",
+        "detail": "live 542px (shell, div.slick-track > div.slick-slide.slick-current > div.container > div.slick-slide-caption) → build NONE: content runs 2560px wide at 2560 (module caps only: 1170px ×8, 542px ×1) — fix the sizing rule, not pixels — deploy Step 3 scaffold: main { max-width: 542px; margin: 0 auto }",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 2 vs build 11 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "live 522px (div.container > div.slick-slide-caption > div.slick-slide-caption-text > p) → build full-bleed (body > nav.sidebar-nav)",
+        "advisory": true
+      }
+    ],
+    "fails": 1,
+    "pass": false
+  },
+  "evidence": "stardust/replica/gates/de-2560/cap-iter.json"
+}

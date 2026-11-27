@@ -1,0 +1,135 @@
+{
+  "a": "stardust/replica/gates/de-1440/live.png",
+  "b": "stardust/replica/gates/de-1440/build.png",
+  "compared": {
+    "width": 1440,
+    "height": 2845,
+    "mode": "overlap"
+  },
+  "heightDelta": 87,
+  "differingPixels": 451617,
+  "pct": 11.02,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/de-1440/diff-pub1.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 38
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3
+    },
+    {
+      "y0": 2500,
+      "y1": 2845,
+      "pct": 26
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.33,
+    "differingPixels": 140534,
+    "compared": {
+      "width": 1440,
+      "height": 2933,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1454,
+        "shift": -27,
+        "cumulative": -27
+      },
+      {
+        "y": 2000,
+        "shift": -30,
+        "cumulative": -57
+      },
+      {
+        "y": 2340,
+        "shift": -31,
+        "cumulative": -88
+      },
+      {
+        "y": 2866,
+        "shift": 1,
+        "cumulative": -87
+      }
+    ],
+    "maxOffset": 88,
+    "totalShift": 89,
+    "insertedRows": 1,
+    "deletedRows": 88,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 6.5,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 38
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 12.5,
+        "unaligned": 3
+      },
+      {
+        "y0": 2500,
+        "y1": 2932,
+        "pct": 0.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/de-1440/diff-pub1-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 29,
+    "totalShift": 89,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 89px total — −27px at y=1454, −30px at y=2000, −31px at y=2340, +1px at y=2866 (bound 29px)"
+}

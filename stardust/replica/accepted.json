@@ -1,0 +1,65 @@
+{
+  "accepted": [
+    {
+      "probe": "chrome-parity",
+      "kind": "EXTRA",
+      "text": "Navigation öffnen",
+      "root": "header",
+      "reason": "accessible name on the mobile menu toggle (aria-label, no visual change); the source button carries an empty sr-only span and no name (WCAG 4.1.2 button-name). Recorded in stardust/replica/inconsistency-register.md by the foundation unit."
+    },
+    {
+      "probe": "content-diff",
+      "kind": "MISSING CTA",
+      "text": "info@",
+      "reason": "the source obfuscates the e-mail link as a javascript:sendEmail(...) href; DA cannot author javascript: URLs, so the same visible address is a mailto:info@vwfs.ch link (archetype-landing unit, inconsistency register)."
+    },
+    {
+      "probe": "content-diff",
+      "kind": "ICON DIFF",
+      "text": "button#1",
+      "reason": "anonymous-button index shift: the source's button#1 is the unnamed mobile menu toggle (icon bars), button#2/#3 the hidden slick arrows (U+F053/U+F054, display:none on a single slide). The build's toggle carries the accepted aria-label 'Navigation öffnen', so it is keyed by name and the build's hidden hero arrows (same glyphs U+F053/U+F054) take indices #1/#2. Same icons, same (hidden) state; no pixel change."
+    },
+    {
+      "probe": "content-diff",
+      "kind": "ICON DIFF",
+      "text": "button#2",
+      "reason": "anonymous-button index shift: the source's button#1 is the unnamed mobile menu toggle (icon bars), button#2/#3 the hidden slick arrows (U+F053/U+F054, display:none on a single slide). The build's toggle carries the accepted aria-label 'Navigation öffnen', so it is keyed by name and the build's hidden hero arrows (same glyphs U+F053/U+F054) take indices #1/#2. Same icons, same (hidden) state; no pixel change."
+    },
+    {
+      "probe": "content-diff",
+      "kind": "MISSING ICON",
+      "text": "button#3",
+      "reason": "anonymous-button index shift: the source's button#1 is the unnamed mobile menu toggle (icon bars), button#2/#3 the hidden slick arrows (U+F053/U+F054, display:none on a single slide). The build's toggle carries the accepted aria-label 'Navigation öffnen', so it is keyed by name and the build's hidden hero arrows (same glyphs U+F053/U+F054) take indices #1/#2. Same icons, same (hidden) state; no pixel change."
+    },
+    {
+      "probe": "content-diff",
+      "kind": "MISSING ICON",
+      "text": "button#1",
+      "reason": "the source's unnamed mobile menu toggle (button#1) icon bars (0x0 hidden at 1440; 22x2 at 360) are present in the build's header under the toggle's accepted accessible name 'Navigation öffnen' (chrome-parity entry above): the anchor key changed, not the icon (header chrome-parity 1/1 icons, crop 0.00 %)."
+    },
+    {
+      "probe": "content-diff",
+      "kind": "MISSING CTA",
+      "text": "Kundeninformation gemäss Art. 45 Versicherungsau",
+      "reason": "download box card link (blocks/download): the source a.download-element wraps inline <span>s, so content-diff reads one text CTA; the build moves the authored <p>s (title, file line, button label) into the link (EW1 forbids retagging them as spans), so the classifier reads a CARD link (2+ text blocks) and inventories the same texts as body (EXTRA advisory). Same href (source /media/… = https://www.vwfs.ch/media/…, contentDeviations link-repoint), same title attribute, same texts; published content-presence MISSING 0 / HIDDEN 0, pixel 0.01–0.02 % (cluster-static)."
+    },
+    {
+      "probe": "content-diff",
+      "kind": "MISSING CTA",
+      "text": "Verhaltensgrundsätze VWFS_code_of_conduct_A4_DE_",
+      "reason": "download box card link (blocks/download): the source a.download-element wraps inline <span>s, so content-diff reads one text CTA; the build moves the authored <p>s (title, file line, button label) into the link (EW1 forbids retagging them as spans), so the classifier reads a CARD link (2+ text blocks) and inventories the same texts as body (EXTRA advisory). Same href (source /media/… = https://www.vwfs.ch/media/…, contentDeviations link-repoint), same title attribute, same texts; published content-presence MISSING 0 / HIDDEN 0, pixel 0.01–0.02 % (cluster-static)."
+    },
+    {
+      "probe": "content-diff",
+      "kind": "MISSING CTA",
+      "text": "flavia",
+      "reason": "the source obfuscates the e-mail link as a javascript:sendEmail(...) href; DA cannot author javascript: URLs, so the same visible address is a mailto:flavia.hofmann@vwfs.ch link (cluster-program, de-unternehmen; same register entry as archetype-landing)."
+    },
+    {
+      "probe": "content-diff",
+      "kind": "MISSING CTA",
+      "text": "Hier finden Sie die Leistungen im Detail",
+      "reason": "the PDF download stays on the source host: the source's root-relative /media/1192/….pdf is authored as https://www.vwfs.ch/media/1192/….pdf (da-media-upload rehosts images and mp4 only); same label, same file (cluster-program, de-garantieversicherung; sidecar contentDeviations link-host)."
+    }
+  ]
+}

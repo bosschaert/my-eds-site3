@@ -1,0 +1,123 @@
+/* logolist: the source .logolist-elements row (col-xs-6 col-sm-3 col-md-2) */
+.logolist .logolist-container {
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+}
+
+/* bootstrap .container clearfix: keeps the module margins inside the container */
+.logolist .logolist-container::before,
+.logolist .logolist-container::after {
+  content: " ";
+  display: table;
+}
+
+.logolist .logolist-container::after {
+  clear: both;
+}
+
+.logolist .module-header,
+.logolist .module-content {
+  margin-top: var(--module-gap);
+  margin-bottom: var(--module-gap);
+}
+
+.logolist .logolist-elements {
+  margin: 0;
+}
+
+.logolist .logolist-elements::before,
+.logolist .logolist-elements::after {
+  content: " ";
+  display: table;
+}
+
+.logolist .logolist-elements::after {
+  clear: both;
+}
+
+.logolist .logolist-element {
+  position: relative;
+  float: left;
+  width: 50%;
+  min-height: 1px;
+  margin-bottom: 0;
+  padding: 0;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.logolist .logolist-link {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 50% 0 0;
+  overflow: hidden;
+}
+
+.logolist .logolist-logo {
+  position: absolute;
+  inset: 0;
+  opacity: 0.5;
+  filter: grayscale(100%);
+  transition: all 0.2s ease;
+}
+
+.logolist .logolist-logo img {
+  width: 100%;
+}
+
+.logolist .logolist-link:hover .logolist-logo,
+.logolist .logolist-link:focus .logolist-logo {
+  opacity: 1;
+  filter: none;
+}
+
+/* the brand name: screen-reader text inside the tile link */
+.logolist .logolist-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  border: 0;
+  white-space: nowrap;
+}
+
+@media (width >= 768px) {
+  .logolist .logolist-container {
+    width: var(--container-sm);
+  }
+
+  .logolist .logolist-element {
+    width: 25%;
+  }
+}
+
+@media (width >= 992px) {
+  .logolist .logolist-container {
+    width: var(--container-md);
+  }
+
+  .logolist .logolist-element {
+    width: calc(100% / 6);
+  }
+
+  /* quarter / third: the source's col-md-3 / col-md-4 logo rows (program siblings) */
+  .logolist.quarter .logolist-element {
+    width: 25%;
+  }
+
+  .logolist.third .logolist-element {
+    width: calc(100% / 3);
+  }
+}
+
+@media (width >= 1200px) {
+  .logolist .logolist-container {
+    width: var(--container);
+  }
+}

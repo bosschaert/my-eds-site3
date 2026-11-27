@@ -1,0 +1,88 @@
+[live-session] waiting to pace live navigations to www.vwfs.ch (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/de-art-45-vag-360/vdiff-pub1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": true,
+  "mainHeight": 0,
+  "textLen": 0,
+  "images": [
+   {
+    "src": "vwfs_logo_schweiz.png?width=410&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&lazyload=false&c.focalPoint=0.5%2C0.5&mode=crop&c.finalmode=crop&c.zoom=false",
+    "natural": "410x40",
+    "rendered": "240x23",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Kundeninformation gemäss Art. 45",
+    "color": "rgb(0, 70, 102)",
+    "fontSize": "28px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": []
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 423,
+  "textLen": 189,
+  "images": [
+   {
+    "src": "media_18b67767c6621bfcb07d137f62acfc147a9b86108.png?width=750&format=webply&optimize=medium",
+    "natural": "410x40",
+    "rendered": "240x23",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Kundeninformation gemäss Art. 45",
+    "color": "rgb(0, 70, 102)",
+    "fontSize": "28px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "module-header",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "download-element-text-title",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "download-element-text-extension",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "download-element-btn",
+    "width": 223,
+    "left": 107
+   }
+  ]
+ }
+}

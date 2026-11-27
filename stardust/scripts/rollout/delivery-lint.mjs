@@ -3,7 +3,7 @@
  * rollout/delivery-lint.mjs — PRE-deploy static linter for the EDS/DA delivery
  * contract. Encodes the deterministic rendering rules the pipeline otherwise
  * re-learns by failing (one-CTA-per-<p>, wrapper, trailing-slash, path-safety,
- * cross-origin image optimization, metadata). Run BEFORE PUT; a P0 blocks deploy.
+ * cross-origin image optimization, metadata, widget links). Run BEFORE PUT; a P0 blocks deploy.
  *
  * This is the static half of the delivery gates (the dynamic half — does it
  * actually render — is verify.mjs § renderer-truth). Reference:
@@ -11,7 +11,10 @@
  *
  * Usage:
  *   node skills/rollout/scripts/delivery-lint.mjs --file <html> [--path </da/path>]
- *        [--type page|fragment|index] [--json] [--optimizing-blocks a,b,c]
+ *        [--type page|fragment|index] [--content content] [--json] [--optimizing-blocks a,b,c]
+ * --content: the content tree (default ./content when present) — tells a folder index, served at /x/,
+ * from a leaf served at /x, so a trailing slash is judged by its target. Its parent is the code tree:
+ * when it holds widgets/, every /widgets/<path>/<name>.html link must resolve to a file there.
  * Exit: 0 = clean (no P0/P1), 1 = P0/P1 findings, 2 = bad invocation.
  * Writes: nothing — findings (text or --json) go to stdout.
  *
@@ -19,7 +22,10 @@
  * breakage risk) — extend per project via --optimizing-blocks a,b,c
  * (default cards,columns,hero).
  */
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { reservedStem, pathKey, safePath, documentKind, widgetStem, widgetCodePath } from './lib.mjs'; // the shared rules (lib/paths, kinds, names)
+
 
 // --help prints this file's usage header, so an agent never reads the source to learn the flags.
 if (process.argv.includes('--help') || process.argv.includes('-h')) {
@@ -36,18 +42,20 @@ const TYPE = arg('type', null); // page | fragment | index — inferred if absen
 const JSON_OUT = process.argv.includes('--json');
 const OPTIMIZING = (arg('optimizing-blocks', 'cards,columns,hero')).split(',').map((s) => s.trim()).filter(Boolean);
 if (!FILE) { console.error('delivery-lint: need --file <html>'); process.exit(2); }
+// the content tree tells a folder index (x/index.html, served at /x/) from a leaf (x.html, served at /x)
+const CONTENT = arg('content', existsSync('content') ? 'content' : null);
+const targetKind = (key) => {
+  if (!CONTENT) return null;
+  if (existsSync(join(CONTENT, key === '/' ? 'index.html' : `${key.slice(1)}/index.html`))) return 'folder';
+  return existsSync(join(CONTENT, `${key.slice(1)}.html`)) ? 'leaf' : null;
+};
+// the code tree (blocks/, widgets/) is the content tree's parent; widget links are checked only when widgets/ exists
+const WIDGETS_DIR = CONTENT ? resolve(CONTENT, '..', 'widgets') : (existsSync('widgets') ? resolve('widgets') : null);
 const html = readFileSync(FILE, 'utf8');
 
-function inferType(p) {
-  if (!p) return 'page';
-  const s = p.toLowerCase();
-  // anchor fragment detection: only top-level /nav,/footer or a /fragments/ path —
-  // a content page like /about/nav must NOT be downgraded out of the P0 gates.
-  if (/^\/(nav|footer)$/.test(s) || /\/fragments?\//.test(s)) return 'fragment';
-  if (/query-index(\.json)?$/.test(s) || /\.json$/.test(s)) return 'index';
-  return 'page';
-}
-const type = TYPE || inferType(DAPATH);
+// page | fragment | index from the path (lib/kinds.mjs documentKind: only top-level /nav, /footer or a /fragments/ path is
+// a fragment — a content page like /about/nav must NOT be downgraded out of the P0 gates)
+const type = TYPE || documentKind(DAPATH);
 const findings = [];
 const add = (sev, rule, msg) => findings.push({ sev, rule, msg });
 
@@ -93,21 +101,31 @@ for (const blk of OPTIMIZING) {
   }
 }
 
-/* ---- internal link hygiene: no trailing slash, no .html ---- */
+/* ---- internal link hygiene: no .html — except the one widget mount, /widgets/<path>/<name>.html?<params>, which
+   must name existing widget code with a block-safe stem; a trailing slash exactly on a folder index (eds-path.mjs) ---- */
 for (const m of html.matchAll(/href="(\/[^"]*)"/gi)) {
-  const href = m[1];
-  if (href === '/') continue;
-  if (/\/(#|$)/.test(href.replace(/[?#].*/, '')) && href.replace(/[?#].*/, '').endsWith('/')) {
-    add('P1', 'trailing-slash', `internal link has a trailing slash (404s on EDS): ${href}`);
+  const href = m[1]; const bare = href.replace(/[?#].*/, '');
+  if (bare === '/') continue;
+  const stem = widgetStem(bare); // lib/names.mjs: non-null for /widgets/<path>/<name> with any extension or none
+  if (stem !== null) {
+    const code = widgetCodePath(bare); // widgets/<path>/<name>.html
+    if (reservedStem(stem)) add('P1', 'widget-name', `widget name "${stem}" collides with a reserved block class or a derived -wrapper/-container class: ${href}`);
+    else if (WIDGETS_DIR && existsSync(WIDGETS_DIR) && !existsSync(join(WIDGETS_DIR, code.slice('widgets/'.length)))) add('P1', 'unknown-widget', `widget link names no file under widgets/ (${code} missing): ${href}`);
+    continue;
+  }
+  const kind = targetKind(pathKey(bare));
+  if (bare.endsWith('/')) {
+    if (kind === 'leaf') add('P1', 'trailing-slash', `internal link to a page has a trailing slash (404s on EDS): ${href}`);
+    else if (!kind) add('P2', 'trailing-slash', `internal link has a trailing slash; right only for a folder index, and its target is not in ${CONTENT || 'the content tree (pass --content)'}: ${href}`);
+  } else if (kind === 'folder' && !/\.html$/i.test(bare)) {
+    add('P1', 'folder-index-slash', `internal link to a folder index without its trailing slash (404s on a plain EDS site): ${href} → ${bare}/`);
   }
   if (/\.html(\?|#|$)/i.test(href)) add('P1', 'html-extension', `internal link ends in .html (EDS serves extensionless): ${href}`);
 }
 
 /* ---- path-safety of the target DA path ---- */
 if (DAPATH) {
-  const norm = DAPATH.toLowerCase()
-    .split('/').map((s) => s.replace(/_/g, '-').replace(/-+/g, '-').replace(/^-+|-+$/g, '')).join('/')
-    .replace(/\/{2,}/g, '/').replace(/(.)\/$/, '$1');
+  const norm = safePath(DAPATH); // lib/paths.mjs
   if (norm !== DAPATH) add('P0', 'path-safety', `path is not delivery-safe; normalize ${DAPATH} → ${norm} (record in redirects.tsv)`);
   if (/\/\//.test(DAPATH)) add('P0', 'path-safety', 'double slash in path makes the DA PUT 400 while preview/live still 200');
 }

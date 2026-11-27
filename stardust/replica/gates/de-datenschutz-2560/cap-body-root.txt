@@ -1,0 +1,17 @@
+cap-probe  base 1440 → probe 2560 (from stardust/current/DESIGN.json)
+live   https://www.vwfs.ch/de/datenschutz/
+  modules  7 sections: capped 1170 ×4 · full-bleed ×3
+  contentMaxWidth 1170px (module) · shellMaxWidth fluid · root body
+build  http://localhost:8791/de-datenschutz-proposed.html
+  modules  7 sections: capped 1170 ×4 · full-bleed ×3
+  contentMaxWidth 1170px (module) · shellMaxWidth fluid · root body
+rows
+  ✓ content cap: live 1170px = build 1170px (±20, shared module cap)
+  ✓ module 1/7: full-bleed on both
+  ✓ module 2/7: full-bleed on both
+  ✓ module 3/7: full-bleed on both
+  ✓ module 4/7: 1170px = 1170px
+  ✓ module 5/7: 1170px = 1170px
+  ✓ module 6/7: 1170px = 1170px
+  ✓ module 7/7: 1170px = 1170px
+cap-probe: PASS at 2560 — 0 of 8 rows failed (evidence stardust/replica/gates/de-datenschutz-2560/cap-body-root.json)

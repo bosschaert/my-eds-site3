@@ -1,0 +1,96 @@
+/* texticon: the source .module.p-y-0 > .row.texticon-elements (col-sm-4 tiles) */
+.texticon .texticon-container {
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+}
+
+/* bootstrap .container / .row clearfix: keeps the module margins inside */
+.texticon .texticon-container::before,
+.texticon .texticon-container::after,
+.texticon .texticon-elements::before,
+.texticon .texticon-elements::after {
+  content: " ";
+  display: table;
+}
+
+.texticon .texticon-container::after,
+.texticon .texticon-elements::after {
+  clear: both;
+}
+
+.texticon .module-header,
+.texticon .module-content {
+  margin-top: var(--module-gap);
+  margin-bottom: var(--module-gap);
+}
+
+.texticon .texticon-elements {
+  margin: 0 -15px;
+}
+
+.texticon .texticon-col {
+  position: relative;
+  min-height: 1px;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.texticon .texticon-element {
+  margin-bottom: 30px;
+}
+
+/* .circle.-small.-circ1 */
+.texticon .texticon-circle {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto 15px;
+  padding-top: 0;
+}
+
+/* h4.text-title */
+.texticon .texticon-title :is(h3, h4, h5, h6) {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+@media (width >= 768px) {
+  .texticon .texticon-container {
+    width: var(--container-sm);
+  }
+
+  .texticon .texticon-col {
+    float: left;
+    width: calc(100% / 3);
+  }
+
+  /* the source starts a new .row every 3 tiles (program siblings carry 6-7) */
+  .texticon .texticon-col:nth-child(3n + 1) {
+    clear: left;
+  }
+
+  /* .texticon-elements { margin-bottom: 30px } between the source rows */
+  .texticon .texticon-col:nth-child(n + 4) {
+    margin-top: 30px;
+  }
+
+  .texticon .texticon-element {
+    margin-bottom: 0;
+  }
+}
+
+@media (width >= 992px) {
+  .texticon .texticon-container {
+    width: var(--container-md);
+  }
+}
+
+@media (width >= 1200px) {
+  .texticon .texticon-container {
+    width: var(--container);
+  }
+}

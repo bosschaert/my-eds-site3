@@ -1,25 +1,26 @@
 {
   "slug": "de-impressum",
-  "type": "legal",
+  "type": "static",
   "renderBranch": "A'",
-  "template": "en-general-legal-notice",
+  "template": "de-datenschutz",
   "modules": [
-    "hero-teaser",
-    "text-media"
+    "hero",
+    "text-columns"
   ],
+  "widgets": [],
   "slotsFilled": [
-    "c-heroteaser",
-    "o-container"
+    "module-theme",
+    "module-theme"
   ],
   "canonShas": {
-    "header": "5e36dbd0f54c",
-    "footer": "534354ee8291",
-    "css": "42118a42770d"
+    "header": null,
+    "footer": null,
+    "css": "67bf22785d24"
   },
   "deviations": [],
   "migrationDecisions": [],
   "metadata": {
-    "title": "Impressum - Continental AG",
+    "title": "- Volkswagen Financial Services - VVD Suisse",
     "description": null,
     "canonical": null,
     "lang": "de"
@@ -27,515 +28,76 @@
   "jsonLd": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Impressum - Continental AG",
-    "url": "https://www.continental.com/de/impressum/"
+    "name": "- Volkswagen Financial Services - VVD Suisse",
+    "url": "https://www.vwfs.ch/de/impressum/"
   },
-  "migratedAt": "2026-10-09T19:39:33Z",
-  "designMdSha": "5463063b6a90",
-  "designJsonSha": "51f8a079b59e",
-  "sourceCurrentSha": "eb77bdf7427a",
-  "sourceProposedSha": "eadebbf63a93",
+  "migratedAt": "2026-11-26T15:06:22Z",
+  "designMdSha": "ddeba1f1eb9a",
+  "designJsonSha": "63bfa132dc09",
+  "sourceCurrentSha": "175da29580d6",
+  "sourceProposedSha": "8205826ee6fb",
   "fidelityTier": "sibling",
-  "archetypeSource": "en-general-legal-notice",
-  "archetypeSha": "8691e0a305eb",
-  "variants": [],
-  "gatesPassed": [],
-  "gateEvidence": {},
-  "contentDeviations": [],
-  "assetsBundled": 1,
+  "archetypeSource": "de-datenschutz",
+  "archetypeSha": "9efccc344f5f",
+  "variants": [
+    "hero.focus-lower"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint",
+    "content-fidelity",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "4.64% aligned (5.45% unaligned), height delta 59px (whitespace-collapse deviation), clipped 0, content MISSING 1 = accepted e-mail mailto (overrides.json) / HIDDEN 0 — gate-all --only row PASS (stardust/replica/gates/all-1440/runs/2026-11-26T14-50-49-010Z-de-impressum.json; summary.json rebuilt at C-final) [published regime, preview origin]",
+    "pixel-gate-360": "4.54% aligned (7.75% unaligned), height delta 59px (whitespace-collapse deviation), clipped 0, content MISSING 1 = accepted e-mail mailto (overrides.json) / HIDDEN 0 — gate-all --only row PASS (stardust/replica/gates/all-360/runs/2026-11-26T14-54-32-607Z-de-impressum.json; summary.json rebuilt at C-final) [published regime, preview origin]",
+    "content-count": "content-diff: 42 (0 structural 🔴) (cs-cdiff-impressum.log)",
+    "delivery-lint": "delivery-lint --file content/de/impressum.html --path /de/impressum: 0 P0 · 0 P1 (the collector lints the migrated encoder input — no header/footer wrapper, sitemap source h2 — instrument note as archetype-program)",
+    "variance-probe": "■ https://www.vwfs.ch/de/impressum/: 3 delta(s) — variants [hero.focus-lower] (cs-variance-log.log)",
+    "content-fidelity": "published content-presence (body root both sides) 1440 + 360 MISSING 0 / HIDDEN 0 (impressum: 1 accepted mailto); content-diff generic body root 0 🔴 / 0 🟡; block-roundtrip --ew 0 structural, 0 dead/dup; contentDeviations[] logged (cluster-static)",
+    "media-reconcile": "media-reconcile content/de/impressum.html: 1 hosted (DA media de/datenschutz-hero-1920.jpg, media-ledger), 0 omit, 0 unresolved (cs-media-impressum.log)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "link-href",
+      "source": "javascript:sendEmail('…')",
+      "target": "mailto:info@vwfs.ch",
+      "reason": "DA cannot store javascript: URLs; same visible address (register: C-deliver archetype-landing e-mail link href; accepted.json)"
+    },
+    {
+      "kind": "whitespace-collapse",
+      "source": "<p><br>Volkswagen Financial Services Schweiz AG ist …</p> + <p>&nbsp;</p>",
+      "target": "leading <br> and the nbsp-only paragraph dropped by the DA/md pipeline",
+      "reason": "whitespace only, no text lost; published gate Δh 59 px (1440 4.64 % / 360 4.54 %, within the bar)"
+    },
+    {
+      "kind": "inline-span-drop",
+      "source": "<span>…</span> wrappers (no class)",
+      "target": "text kept, spans dropped",
+      "reason": "classless inline spans carry no style; DA does not store them"
+    }
+  ],
+  "assetsBundled": 10,
   "missingAssets": [],
   "brokenInternalLinks": [
     {
-      "href": "/en/country-selector/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "https://www.continental.com/de/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/investors/reports-presentations/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/sustainability/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/press/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/press/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/press/press-contacts/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/press-releases/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/press-releases/corporate-topics/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/press-releases/products-technologies/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/press-releases/vehicle-types/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/press-releases/press-tires/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/fairs-events/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/fairs-events/quarterly-publications/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/fairs-events/fairs/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/fairs-events/events/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/media-library/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/media-library/pictures/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/media-library/videos/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/media-library/press-footage/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/studies-publications/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/studies-publications/figures-data-facts/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/studies-publications/continental-mobility-studies/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/studies-publications/other-publications/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/career/application-process/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/career/contact-faqs/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/career/working-at-continental/corporate-culture-values/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/working-at-continental/your-development/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/working-at-continental/benefits/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/working-at-continental/people-blog/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/what-we-are-working-on/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/career/what-we-are-working-on/material-development/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/what-we-are-working-on/industrial-solutions/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/what-we-are-working-on/range-of-tires/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/what-we-are-working-on/smart-tires/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/our-range-of-jobs/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/career/our-range-of-jobs/software-engineering-and-system-engineering/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/our-range-of-jobs/operating/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/our-range-of-jobs/quality/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/our-range-of-jobs/it/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/our-range-of-jobs/sales/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/your-career-level/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/career/your-career-level/experienced-professionals/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/your-career-level/students-and-graduates/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/ir-contact/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/investors/about-us/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/investors/services/#c84253",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/investors/ir-news/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/investors/ir-news/ad-hoc-news/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/ir-news/ir-press-releases/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/ir-news/managers-transactions/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/ir-news/voting-rights/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/events/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/investors/events/capital-market-update/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/events/results/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/events/annual-shareholders-meeting/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/events/spin-off-automotive/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/events/capital-market-day-2025/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/events/capital-market-day-2023/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/events/capital-market-days-2020/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/events/continental-on-the-move/details/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/events/financial-calendar/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/reports-presentations/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/investors/reports-presentations/financial-reports/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/reports-presentations/fact-book/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/reports-presentations/financial-key-figures/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/presentations/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/investors/shares/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/investors/shares/why-invest-in-continental/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/shares/sustainability-at-continental/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/shares/share-price-chart/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/shares/dividend/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/shares/shareholder-structure/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/shares/share-data/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/shares/consensus-q2-2026/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/shares/analyst-recommendations-q2-2026/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/debt-and-rating/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/investors/debt-and-rating/rating-financing-strategy/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/debt-and-rating/debt-issuance-programme/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/temp-home/debt-and-rating/bonds/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/vitesco-technologies-spin-off/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/sustainability/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/general/sustainability-contact-form/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/products-and-innovation/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/products-and-innovation/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/general/products/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/products-and-innovation/products/",
+      "href": "/fr/protection-des-données/",
       "reason": "not-in-inventory"
     },
     {
-      "href": "/en/products-and-innovation/products/tires/",
+      "href": "/it/protezione-dei-dati/",
       "reason": "not-in-inventory"
     },
     {
-      "href": "/en/products-and-innovation/products/contitech/",
+      "href": "/fr/protection-des-données/",
       "reason": "not-in-inventory"
     },
     {
-      "href": "/en/company/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/company/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/general/contact-us/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/company/corporate-governance/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/company/corporate-governance/vision-mission/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/company/corporate-governance/executive-board/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/company/corporate-governance/supervisory-board-1/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/company/corporate-governance/principles-and-declarations/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/company/corporate-governance/articles-of-incorporation/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/company/corporate-governance/integrity-hotline/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/company/suppliers/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/company/suppliers/general-information/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/company/suppliers/purchasing-by-group-sector/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/company/suppliers/sustainability-purchasing/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/company/technical-compliance/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/company/technical-compliance/technical-compliance-for-business-partners/",
+      "href": "/it/protezione-dei-dati/",
       "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/company/history/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/company/history/milestones/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/company/history/company-flashbacks/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/company/continental-brand/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/de/meta/ihr-kontakt-zu-uns/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/general/rss/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/press/press-contacts/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/career/contact-faqs/contact/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/ir-contact/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/general/sustainability-contact-form/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/general/products/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/general/contact-suppliers/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/company/corporate-governance/integrity-hotline/",
-      "reason": "not-in-inventory"
-    },
-    {
-      "href": "/en/investors/reports-presentations/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/general/site-notice/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/general/data-protection/",
-      "reason": "in-inventory-not-migrated"
-    },
-    {
-      "href": "/en/general/cookie-policy/",
-      "reason": "in-inventory-not-migrated"
     }
   ],
   "outputPath": "de/impressum/index.html",

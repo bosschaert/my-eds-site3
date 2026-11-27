@@ -1,0 +1,149 @@
+[live-session] waiting to pace live navigations to www.vwfs.ch (1875 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 1119 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/de-datenschutz-360/vdiff-pub1/
+
+build red flags (advisory): 
+  • SURFACE/GROUND MISMATCH: heading "Datenschutz" is rgb(255, 255, 255) in build vs rgb(0, 70, 102) in source (luminance 255 vs 53). A matched heading renders on a different ground (dark vs light) — check the section background.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": true,
+  "mainHeight": 0,
+  "textLen": 0,
+  "images": [
+   {
+    "src": "vwfs_logo_schweiz.png?width=410&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&lazyload=false&c.focalPoint=0.5%2C0.5&mode=crop&c.finalmode=crop&c.zoom=false",
+    "natural": "410x40",
+    "rendered": "240x23",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Datenschutz",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "20px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Datenschutz",
+    "color": "rgb(0, 70, 102)",
+    "fontSize": "28px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Topics",
+    "color": "rgb(0, 70, 102)",
+    "fontSize": "25px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": []
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 2310,
+  "textLen": 2388,
+  "images": [
+   {
+    "src": "media_18b67767c6621bfcb07d137f62acfc147a9b86108.png?width=750&format=webply&optimize=medium",
+    "natural": "410x40",
+    "rendered": "240x23",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1b805ff56880add3fffa50905724fe4da11550d04.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "1920x460",
+    "rendered": "360x460",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Datenschutz",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "20px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Datenschutz",
+    "color": "rgb(0, 70, 102)",
+    "fontSize": "28px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Topics",
+    "color": "rgb(0, 70, 102)",
+    "fontSize": "25px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero-title",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "module-header",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "text",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "module-header",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "panel-title",
+    "width": 231,
+    "left": 46
+   },
+   {
+    "sel": "panel-heading",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "panel-heading",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "panel-title",
+    "width": 257,
+    "left": 46
+   }
+  ]
+ }
+}

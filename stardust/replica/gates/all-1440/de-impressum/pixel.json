@@ -1,0 +1,92 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-impressum/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-impressum/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1298,
+    "mode": "overlap"
+  },
+  "heightDelta": 59,
+  "differingPixels": 101849,
+  "pct": 5.45,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-impressum/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 10.38,
+  "textBoxes": 40,
+  "textPixels": 130968,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1
+    },
+    {
+      "y0": 1000,
+      "y1": 1298,
+      "pct": 20.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.64,
+    "differingPixels": 90633,
+    "compared": {
+      "width": 1440,
+      "height": 1357,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 821,
+        "shift": -22,
+        "cumulative": -22
+      },
+      {
+        "y": 981,
+        "shift": -37,
+        "cumulative": -59
+      }
+    ],
+    "maxOffset": 59,
+    "totalShift": 59,
+    "insertedRows": 0,
+    "deletedRows": 59,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.2,
+        "unaligned": 1
+      },
+      {
+        "y0": 1000,
+        "y1": 1357,
+        "pct": 5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-impressum/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 14,
+    "totalShift": 59,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 59px total — −22px at y=821, −37px at y=981 (bound 14px)"
+}

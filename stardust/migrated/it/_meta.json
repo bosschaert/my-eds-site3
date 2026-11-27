@@ -1,0 +1,198 @@
+{
+  "slug": "it",
+  "type": "landing",
+  "renderBranch": "A'",
+  "template": "de",
+  "modules": [
+    "hero",
+    "text-columns",
+    "columns",
+    "logolist",
+    "teaser-image"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": null,
+    "css": "67bf22785d24"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Home - Volkswagen Financial Services - VVD Suisse",
+    "description": null,
+    "canonical": null,
+    "lang": "it"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Home - Volkswagen Financial Services - VVD Suisse",
+    "url": "https://www.vwfs.ch/it/"
+  },
+  "migratedAt": "2026-11-26T14:38:56Z",
+  "designMdSha": "ddeba1f1eb9a",
+  "designJsonSha": "63bfa132dc09",
+  "sourceCurrentSha": "40409a046783",
+  "sourceProposedSha": "441be71c1508",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de",
+  "archetypeSha": "a1f5a977a863",
+  "variants": [
+    "focus-left",
+    "advantages"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint",
+    "media-reconcile",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "0.07% (text 0.15%) Δh 0, clipped 0, content MISSING 1 = e-mail register override (gate-all --only fr,it,index --eds-host main--0d9f1b56--aemcoder.aem.page; stardust/replica/gates/all-1440/runs/2026-11-26T14-45-46-041Z-fr.json) [published regime]",
+    "pixel-gate-360": "aligned 0.63% (unaligned 1.13%) Δh 1, clipped 0, content MISSING 1 = e-mail register override + accepted toggle aria-label (gate-all --only fr,it,index; stardust/replica/gates/all-360/runs/2026-11-26T14-48-51-532Z-fr.json) [published regime]",
+    "delivery-lint": "content/it/index.html --path /it/index: 0 P0 · 0 P1 · 3 P2 (cross-origin DA media in optimizing blocks; media-reconcile hosted)",
+    "variance-probe": "sibling-variance.mjs https://www.vwfs.ch/de/ vs /fr/ /it/ --width 1440, 5 probes (hero, text, columns, logolist, teaser): exit 0, no deltas (stardust/.work/rollout/cluster-landing/variance-1440.json)",
+    "media-reconcile": "content/it/index.html: 10 hosted (DA media/de/, media-ledger verified offline)",
+    "content-count": "content-diff https://www.vwfs.ch/it/ vs preview --profile generic --main body: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 6 (stardust/.work/rollout/cluster-landing/content-diff-it.txt)",
+    "content-fidelity": "verbatim it copy from stardust/current/pages/it.html; published content-presence body root 1440+360 MISSING 1 = e-mail register only; block-roundtrip --ew 24/24 editable, 2 harness-only 🔴 (:calculator: icon expansion, e-mail register) as on the archetype; 6 contentDeviations logged (4 link-repoint, mailto, logolist label)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "link-repoint",
+      "source": "/it/assicurazione-auto/",
+      "target": "https://www.vwfs.ch/it/assicurazione-auto/",
+      "reason": "target page never captured (scope debt, journal \"replica extract\": fr/it subtrees uncaptured, state.json site.captureGaps); repointed to the source site absolute URL, never a 404 on the EDS host"
+    },
+    {
+      "kind": "link-repoint",
+      "source": "/it/assicurazione-di-garanzia/",
+      "target": "https://www.vwfs.ch/it/assicurazione-di-garanzia/",
+      "reason": "target page never captured (scope debt, journal \"replica extract\": fr/it subtrees uncaptured, state.json site.captureGaps); repointed to the source site absolute URL, never a 404 on the EDS host"
+    },
+    {
+      "kind": "link-repoint",
+      "source": "/it/calcolatore-del-premio/",
+      "target": "https://www.vwfs.ch/it/calcolatore-del-premio/",
+      "reason": "target page never captured (scope debt, journal \"replica extract\": fr/it subtrees uncaptured, state.json site.captureGaps); repointed to the source site absolute URL, never a 404 on the EDS host"
+    },
+    {
+      "kind": "link-repoint",
+      "source": "/it/contatto/",
+      "target": "https://www.vwfs.ch/it/contatto/",
+      "reason": "target page never captured (scope debt, journal \"replica extract\": fr/it subtrees uncaptured, state.json site.captureGaps); repointed to the source site absolute URL, never a 404 on the EDS host"
+    },
+    {
+      "kind": "link-href",
+      "source": "javascript:if(typeof(sendEmail)=='function'){sendEmail('6D61…');}",
+      "target": "mailto:info@vwfs.ch",
+      "reason": "DA cannot store javascript: URLs; same visible address (site-wide register entry, archetype-landing; stardust/replica/accepted.json)"
+    },
+    {
+      "kind": "a11y-label",
+      "source": "logolist tile title = brand site URL, no text",
+      "target": "logolist link text = the same URL (block renders it as title + sr-only label)",
+      "reason": "logolist content model needs a link text; the source's own title value is used verbatim (archetype de used brand names where the source titles were names)"
+    }
+  ],
+  "assetsBundled": 41,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.vwfs.ch/it/assicurazione-auto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/assicurazione-di-garanzia/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/ratenversicherung/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/promesse/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/concessionarie-e-officine-convenzionate/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/societ%C3%A0/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/calcolatore-del-premio/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/contatto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/assicurazione-auto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/assicurazione-di-garanzia/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/calcolatore-del-premio/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/contatto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/calcolatore-del-premio/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/impressum/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/protezione-dei-dati/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/art-45-lsa/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/verhaltensgrundsaetze/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/contatto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/sitemap/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/it/cooperazioni/",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "it/index.html",
+  "outputPathDefault": null,
+  "sidecar": "it/_meta.json",
+  "driverVersion": "1"
+}

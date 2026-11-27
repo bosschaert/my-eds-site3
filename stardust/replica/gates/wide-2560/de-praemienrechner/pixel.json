@@ -1,0 +1,132 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-praemienrechner/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-praemienrechner/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 1292,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 1866,
+  "pct": 0.06,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/de-praemienrechner/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1292,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.06,
+    "differingPixels": 1866,
+    "compared": {
+      "width": 2560,
+      "height": 1292,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1292,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.06,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0d9f1b56--aemcoder.aem.live/de/praemienrechner",
+    "key": {
+      "v": 3,
+      "build": "https://main--0d9f1b56--aemcoder.aem.live/de/praemienrechner",
+      "source": "https://www.vwfs.ch/de/praemienrechner/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "5e9116df1ca7fe3b",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "6246b1fbdfb05391",
+      "instruments": "eb81d8f0db728617",
+      "page content": "e22719b167498659",
+      "shared code": "4d50fcaa353f21ab",
+      "block hero": "2db66e5e1349f257",
+      "block logolist": "2d3efe335c1e7a3e",
+      "block text-columns": "2df6ecb2714f0cfb"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 34,
+          "controls": 30,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-11-26T16:36:56.793Z"
+  }
+}

@@ -1,328 +1,184 @@
 {
   "_provenance": {
     "writtenBy": "stardust:rollout/blocks",
-    "writtenAt": "2026-10-09T18:42:50.206Z",
+    "writtenAt": "2026-11-26T13:38:45.798Z",
     "readArtifacts": [
       "stardust/rollout/coverage/pages.json"
     ],
     "stardustVersion": "0.0.0"
   },
-  "generatedAt": "2026-10-10T13:00:31.955Z",
+  "generatedAt": "2026-11-26T16:49:27.125Z",
   "blocks": [
     {
-      "id": "breadcrumb",
-      "label": "breadcrumb",
+      "id": "accordion",
+      "label": "accordion",
       "kind": "module",
-      "signature": "module:breadcrumb",
+      "signature": "module:accordion",
       "source": null,
       "usedByTemplates": [
-        "en-career-working-at-continental"
+        "de-datenschutz"
       ],
       "usedByPages": [
-        "en-career-working-at-continental"
+        "de-datenschutz"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "breadcrumb",
+        "edsBlockName": "accordion",
         "blockPath": null,
-        "convertedAt": null
+        "convertedAt": "2026-11-26T14:31:54.199Z"
       }
     },
     {
-      "id": "content-list",
-      "label": "content-list",
+      "id": "columns",
+      "label": "columns",
       "kind": "module",
-      "signature": "module:content-list",
+      "signature": "module:columns",
       "source": null,
       "usedByTemplates": [
-        "en-investors"
+        "de",
+        "de-kontakt"
       ],
       "usedByPages": [
-        "en-investors"
-      ],
-      "instanceCount": 1,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "content-list",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "content-slider",
-      "label": "content-slider",
-      "kind": "module",
-      "signature": "module:content-slider",
-      "source": null,
-      "usedByTemplates": [
-        "en-career-working-at-continental"
-      ],
-      "usedByPages": [
-        "en-career-working-at-continental"
-      ],
-      "instanceCount": 1,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "content-slider",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "cs-article-cluster",
-      "label": "cs-article-cluster",
-      "kind": "module",
-      "signature": "module:cs-article-cluster",
-      "source": null,
-      "usedByTemplates": [
-        "en-stories"
-      ],
-      "usedByPages": [
-        "en-stories"
-      ],
-      "instanceCount": 1,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "cs-article-cluster",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "cs-stage",
-      "label": "cs-stage",
-      "kind": "module",
-      "signature": "module:cs-stage",
-      "source": null,
-      "usedByTemplates": [
-        "en-stories"
-      ],
-      "usedByPages": [
-        "en-stories"
-      ],
-      "instanceCount": 1,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "cs-stage",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "fact-box",
-      "label": "fact-box",
-      "kind": "module",
-      "signature": "module:fact-box",
-      "source": null,
-      "usedByTemplates": [
-        "en",
-        "en-investors"
-      ],
-      "usedByPages": [
-        "en",
-        "en-investors"
+        "de",
+        "de-kontakt"
       ],
       "instanceCount": 2,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "fact-box",
+        "edsBlockName": "columns",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "hero-stage-slider",
-      "label": "hero-stage-slider",
+      "id": "contact-form",
+      "label": "contact-form",
       "kind": "module",
-      "signature": "module:hero-stage-slider",
+      "signature": "module:contact-form",
       "source": null,
       "usedByTemplates": [
-        "en",
-        "en-investors"
+        "de-kontakt"
       ],
       "usedByPages": [
-        "en",
-        "en-investors"
-      ],
-      "instanceCount": 2,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "hero-stage-slider",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "hero-teaser",
-      "label": "hero-teaser",
-      "kind": "module",
-      "signature": "module:hero-teaser",
-      "source": null,
-      "usedByTemplates": [
-        "en-career-working-at-continental",
-        "en-general-legal-notice"
-      ],
-      "usedByPages": [
-        "en-career-working-at-continental",
-        "en-general-legal-notice"
-      ],
-      "instanceCount": 2,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "hero-teaser",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "image",
-      "label": "image",
-      "kind": "module",
-      "signature": "module:image",
-      "source": null,
-      "usedByTemplates": [
-        "en",
-        "en-career-working-at-continental"
-      ],
-      "usedByPages": [
-        "en",
-        "en-career-working-at-continental"
-      ],
-      "instanceCount": 2,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "figure",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "news-sidebar",
-      "label": "news-sidebar",
-      "kind": "module",
-      "signature": "module:news-sidebar",
-      "source": null,
-      "usedByTemplates": [
-        "en-investors"
-      ],
-      "usedByPages": [
-        "en-investors"
+        "de-kontakt"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "news-sidebar",
+        "edsBlockName": "contact-form",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "page-options",
-      "label": "page-options",
+      "id": "hero",
+      "label": "hero",
       "kind": "module",
-      "signature": "module:page-options",
+      "signature": "module:hero",
       "source": null,
       "usedByTemplates": [
-        "en-career-working-at-continental"
+        "de",
+        "de-autoversicherung",
+        "de-datenschutz",
+        "de-kontakt"
       ],
       "usedByPages": [
-        "en-career-working-at-continental"
-      ],
-      "instanceCount": 1,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "page-options",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "tabs",
-      "label": "tabs",
-      "kind": "module",
-      "signature": "module:tabs",
-      "source": null,
-      "usedByTemplates": [
-        "en-investors"
-      ],
-      "usedByPages": [
-        "en-investors"
-      ],
-      "instanceCount": 1,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "tabs",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "teaser",
-      "label": "teaser",
-      "kind": "module",
-      "signature": "module:teaser",
-      "source": null,
-      "usedByTemplates": [
-        "en",
-        "en-career-working-at-continental",
-        "en-investors"
-      ],
-      "usedByPages": [
-        "en",
-        "en-career-working-at-continental",
-        "en-investors"
-      ],
-      "instanceCount": 3,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "teaser",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "text-media",
-      "label": "text-media",
-      "kind": "module",
-      "signature": "module:text-media",
-      "source": null,
-      "usedByTemplates": [
-        "en",
-        "en-career-working-at-continental",
-        "en-general-legal-notice",
-        "en-investors"
-      ],
-      "usedByPages": [
-        "en",
-        "en-career-working-at-continental",
-        "en-general-legal-notice",
-        "en-investors"
+        "de",
+        "de-autoversicherung",
+        "de-datenschutz",
+        "de-kontakt"
       ],
       "instanceCount": 4,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "text-media",
+        "edsBlockName": "hero",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "video-player",
-      "label": "video-player",
+      "id": "logolist",
+      "label": "logolist",
       "kind": "module",
-      "signature": "module:video-player",
+      "signature": "module:logolist",
       "source": null,
       "usedByTemplates": [
-        "en"
+        "de",
+        "de-autoversicherung"
       ],
       "usedByPages": [
-        "en"
+        "de",
+        "de-autoversicherung"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "logolist",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "teaser-image",
+      "label": "teaser-image",
+      "kind": "module",
+      "signature": "module:teaser-image",
+      "source": null,
+      "usedByTemplates": [
+        "de"
+      ],
+      "usedByPages": [
+        "de"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "video-player",
+        "edsBlockName": "teaser-image",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "text-columns",
+      "label": "text-columns",
+      "kind": "module",
+      "signature": "module:text-columns",
+      "source": null,
+      "usedByTemplates": [
+        "de",
+        "de-autoversicherung",
+        "de-datenschutz"
+      ],
+      "usedByPages": [
+        "de",
+        "de-autoversicherung",
+        "de-datenschutz"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "text-columns",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "texticon",
+      "label": "texticon",
+      "kind": "module",
+      "signature": "module:texticon",
+      "source": null,
+      "usedByTemplates": [
+        "de-autoversicherung"
+      ],
+      "usedByPages": [
+        "de-autoversicherung"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "texticon",
         "blockPath": null,
         "convertedAt": null
       }

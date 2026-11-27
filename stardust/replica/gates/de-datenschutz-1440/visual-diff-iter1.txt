@@ -1,0 +1,80 @@
+[live-session] waiting to pace live navigations to www.vwfs.ch (7500 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 4641 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/de-datenschutz-1440/vdiff-iter1/
+
+build red flags (advisory): 
+  • BLANK RENDER: the build page is hidden/empty (main height 490px, text 11 chars). NOT a pass. The build render is hidden/empty — a load failure or an unsatisfied visibility gate. Fix before trusting any other result.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": true,
+  "mainHeight": 490,
+  "textLen": 11,
+  "images": [
+   {
+    "src": "vwfs_logo_schweiz.png?width=410&preferFocalPoint=false&useCropDimensions=false&maxwidth=2500&maxheight=2500&lazyload=false&c.focalPoint=0.5%2C0.5&mode=crop&c.finalmode=crop&c.zoom=false",
+    "natural": "410x40",
+    "rendered": "410x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Datenschutz",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "20px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "container",
+    "width": 1170,
+    "left": 135
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": true,
+  "mainHeight": 490,
+  "textLen": 11,
+  "images": [
+   {
+    "src": "vwfs-logo-410.png",
+    "natural": "410x40",
+    "rendered": "410x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Datenschutz",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "20px",
+    "family": "Merriweather Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "container",
+    "width": 1170,
+    "left": 135
+   }
+  ]
+ }
+}

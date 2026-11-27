@@ -1,0 +1,88 @@
+{
+  "slug": "de-kooperationen",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "de-datenschutz",
+  "modules": [
+    "hero",
+    "text-columns"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "module-theme",
+    "module-theme"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": null,
+    "css": "67bf22785d24"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Kooperationen - Volkswagen Financial Services - VVD Suisse",
+    "description": null,
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Kooperationen - Volkswagen Financial Services - VVD Suisse",
+    "url": "https://www.vwfs.ch/de/kooperationen/"
+  },
+  "migratedAt": "2026-11-26T15:06:22Z",
+  "designMdSha": "ddeba1f1eb9a",
+  "designJsonSha": "63bfa132dc09",
+  "sourceCurrentSha": "82258dcc4237",
+  "sourceProposedSha": "1101b4baf9c9",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-datenschutz",
+  "archetypeSha": "9efccc344f5f",
+  "variants": [
+    "hero.focus-lower"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint",
+    "content-fidelity",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "0.00%, height delta 0px, clipped 0, content MISSING 0 / HIDDEN 0 — gate-all --only row PASS (stardust/replica/gates/all-1440/runs/2026-11-26T14-50-49-010Z-de-impressum.json; summary.json rebuilt at C-final) [published regime, preview origin]",
+    "pixel-gate-360": "0.00%, height delta 0px, clipped 0, content MISSING 0 / HIDDEN 0 — gate-all --only row PASS (stardust/replica/gates/all-360/runs/2026-11-26T14-54-32-607Z-de-impressum.json; summary.json rebuilt at C-final) [published regime, preview origin]",
+    "content-count": "content-diff: 33 (0 structural 🔴) (cs-cdiff-kooperationen.log)",
+    "delivery-lint": "delivery-lint --file content/de/kooperationen.html --path /de/kooperationen: 0 P0 · 0 P1 (the collector lints the migrated encoder input — no header/footer wrapper, sitemap source h2 — instrument note as archetype-program)",
+    "variance-probe": "■ https://www.vwfs.ch/de/kooperationen/: 3 delta(s) — variants [hero.focus-lower] (cs-variance-log.log)",
+    "content-fidelity": "published content-presence (body root both sides) 1440 + 360 MISSING 0 / HIDDEN 0 (impressum: 1 accepted mailto); content-diff generic body root 0 🔴 / 0 🟡; block-roundtrip --ew 0 structural, 0 dead/dup; contentDeviations[] logged (cluster-static)",
+    "media-reconcile": "media-reconcile content/de/kooperationen.html: 1 hosted (DA media de/datenschutz-hero-1920.jpg, media-ledger), 0 omit, 0 unresolved (cs-media-kooperationen.log)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 5,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/fr/protection-des-données/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/protezione-dei-dati/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr/protection-des-données/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/protezione-dei-dati/",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/kooperationen/index.html",
+  "outputPathDefault": null,
+  "sidecar": "de/kooperationen/_meta.json",
+  "driverVersion": "1"
+}

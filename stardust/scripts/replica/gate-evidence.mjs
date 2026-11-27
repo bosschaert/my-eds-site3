@@ -40,8 +40,8 @@
  *                       says. Without any table the log rule above stands and one note names the
  *                       missing table.
  *   content-count       latest content-diff.mjs job for the page (`Findings: none …` or
- *                       `Findings: N (0 structural 🔴)`); when no such job exists, the newest
- *                       gate.sh --full round's `content-diff:` line; structural 🔴 > 0 → OPEN:
+ *                       `Findings: N (0 structural 🔴)` and nothing-lost 🟡 0); when no such job exists, the
+ *                       newest gate.sh --full round's `content-diff:` line; structural 🔴 or nothing-lost > 0 → OPEN:
  *   media-reconcile     latest media-reconcile.mjs job whose counts line has no `omit` and no
  *                       `unresolved` (the instrument's own exit-1 rule); either → OPEN: — but only once
  *                       the page's DELIVERED content file exists (`<--content>/<da-path>.html`, or
@@ -68,6 +68,7 @@
  *     `OPEN: deadline (<job>.log) — re-run` for that gate; an older pass is not resurrected.
  *   • a pixel round whose exit is not 0 or 2 (gate.sh: 1 = capture/compare error, 3 = bot
  *     challenge, 4 = build-side identity failed) → `OPEN: no verdict (exit N) (<job>.log)`.
+ *     Exit 6 (a round refused at the cap) measured nothing and is skipped: the last measured round stands.
  *   • a sibling-variance probe with an exit other than 0 or 2 → the same `OPEN: no verdict`.
  *
  * Attribution: gate.sh by its slug argument; other instruments by an argument that names the page
@@ -104,8 +105,9 @@
  * Prints one row per page — `<slug>  <tier>  1440=<pct>%/Δ<px>[/ovf+<px>]  360=…  cd=<…>  lint=<…>
  * media=<…>  gates=<n>` (`/ovf+<px>` only when the round's overflow assert fired) — then
  * `gate-evidence: <n> pages, <n> sidecars updated`.
- * Exit 0; 1 usage error (a malformed sidecar or progress.json included); 2 --check found a
- * sibling short of the acceptance set or a stale gate.
+ * Exit 0; 1 usage error (a malformed sidecar or progress.json included, and a progress.json whose
+ * top level is one archetype's record naming no archetype — below); 2 --check found a sibling short
+ * of the acceptance set or a stale gate.
  *
  * Writes: each page's sidecar (`_meta.json` / `<name>._meta.json`): `gatesPassed[]` =
  * existing ∪ derived (existing first) and `gateEvidence{}` merged (derived lines overwrite
@@ -116,8 +118,11 @@
  * gatesPassed, migrated}}` (`overflowX`: px over the viewport, 0 when the assert ran clean,
  * null when the round predates it), other keys
  * preserved. progress.json is read and parsed BEFORE the first sidecar is touched (a malformed
- * ledger aborts the run with nothing written); every sidecar and the ledger are written through
- * a temp file + rename. Nothing with --dry-run or --help.
+ * ledger aborts the run with nothing written). A ledger with no `types` map whose top level is one
+ * archetype's record (`breakpoints`, or `pageType` + `archetype` — the old documented example) is
+ * wrapped under `types.<archetype>` losslessly and noted on stderr, and only a record naming no
+ * `archetype` is refused (source-fidelity-gate.md § Residual logging format); every sidecar and the
+ * ledger are written through a temp file + rename. Nothing with --dry-run or --help.
  */
 
 /* eslint-disable no-restricted-syntax, brace-style, object-curly-newline, max-len, no-continue */
@@ -126,6 +131,12 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, realpathSync, renameS
 import { basename, dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { listJobs, logPath } from './run-bg.mjs';
+
+// The shared rules (contracts.mjs) live beside browser.mjs in the master skill's scripts dir: the plugin tree or the Setup step 7 copy.
+const CONTRACTS = ['../../stardust/scripts/contracts.mjs', '../stardust/contracts.mjs']
+  .map((p) => new URL(p, import.meta.url)).find((u) => existsSync(u));
+if (!CONTRACTS) { console.error('gate-evidence: contracts.mjs not found (looked in ../../stardust/scripts/ and ../stardust/). Copy the master skill\'s scripts dir to stardust/scripts/stardust/ (skills/stardust/SKILL.md § Setup).'); process.exit(1); }
+const { treePath, siblingPath } = await import(CONTRACTS.href);
 
 export const DEFAULTS = { tables: 'stardust/replica/gates', migrated: 'stardust/migrated', bg: 'stardust/.work/replica/bg', progress: 'stardust/replica/progress.json', lint: 'stardust/scripts/rollout/delivery-lint.mjs', content: 'content', widths: [1440, 360], heightTolerance: 8 };
 // The sibling acceptance set for one --widths list: a pixel gate per width, in the order given. Every reader of the set
@@ -137,7 +148,6 @@ export const ACCEPTANCE = acceptanceFor(DEFAULTS.widths);
 // (a wrapper such as bash or run-capped may precede it); its own arguments follow.
 export const INSTRUMENTS = { 'gate.sh': 'pixel', 'content-diff.mjs': 'content-diff', 'media-reconcile.mjs': 'media-reconcile', 'delivery-lint.mjs': 'delivery-lint', 'sibling-variance.mjs': 'variance' };
 const SELF = fileURLToPath(import.meta.url);
-const HERE = dirname(SELF);
 
 class UsageError extends Error {}
 
@@ -265,6 +275,10 @@ export function attribute(job, page, ctx = {}) {
 // The regime a gate.sh round ran in, from its build URL argument (gate.sh <slug> <live> <build> <width>): a served
 // prototype (localhost / 127.0.0.1 / file:) is `prototype`, anything else — the preview or live origin — `published`.
 export function regimeOf(job) {
+  // the round says its own stage (gate.sh's `rounds: <dir> <stage> — …` line): a local AEM build is served from
+  // localhost and is not a prototype. Without that line (an older gate.sh), the build URL decides as before.
+  const said = /^rounds: \S+ (prototype|local-build|published) — /m.exec(String(job.log || ''));
+  if (said) return said[1];
   const u = String(job.instArgs[2] || '');
   return /^file:/i.test(u) || /^https?:\/\/(localhost|127\.0\.0\.1)(?=[:/?#]|$)/i.test(u) ? 'prototype' : 'published';
 }
@@ -273,17 +287,25 @@ export const deadline = (job) => job.timedOut === true || job.exit === 124;
 
 // ---- verdict parsers (pure) --------------------------------------------------------------------
 // pixel-compare: `A WxH  B WxH  → compare WxH, height delta Npx` then `differing pixels: n / m = p%  (threshold t%) → PASS|FAIL…`.
+// p is the UNALIGNED %; the PASS|FAIL is the pixel criterion's (gate.sh runs the compare aligned, --offset-max: aligned %
+// and offsets), so a round that used alignment also prints `pixel: aligned a% (unaligned p%) → …` after it — `alignedPct`,
+// present only then, with `offsets` (the step list) when the line carries one.
 export function parseVerdict(text) {
   const v = [...text.matchAll(/differing pixels: (\d+) \/ (\d+) = ([\d.]+)%\s+\(threshold ([\d.]+)%\) → (PASS|FAIL)/g)].pop();
   if (!v) return null;
   const h = [...text.matchAll(/→ compare \d+x\d+, height delta (-?\d+)px/g)].pop();
-  return { px: Number(v[1]), total: Number(v[2]), pct: Number(v[3]), threshold: Number(v[4]), verdict: v[5], heightDelta: h ? Number(h[1]) : null };
+  const al = /^pixel: aligned ([\d.]+)% \(unaligned [\d.]+%\)[^\n]*? → (?:PASS|FAIL)(?: — (offsets: [^\n]*))?$/m.exec(text.slice(v.index));
+  return { px: Number(v[1]), total: Number(v[2]), pct: Number(v[3]), threshold: Number(v[4]), verdict: v[5], heightDelta: h ? Number(h[1]) : null, ...(al ? { alignedPct: Number(al[1]), ...(al[2] ? { offsets: al[2] } : {}) } : {}) };
 }
-// content-diff: `Findings: none — content + roles match` | `Findings: N (S structural 🔴)`; gate.sh --full echoes the same after `content-diff: `.
+// content-diff: `Findings: none — content + roles match` | `Findings: N (S structural 🔴)`, then `Tiers: looks-same 🔴 S ·
+// nothing-lost 🟡 L · …`; gate.sh --full echoes both on one `content-diff: ` line. lost = the nothing-lost count of the
+// SAME round as the last Findings line — on that line or the Tiers line right after it (0 when an older probe printed
+// no tiers), never a count from another round of a multi-round log.
 export function parseFindings(text) {
-  const m = [...text.matchAll(/^(?:Findings|content-diff): (none[^\n]*|(\d+) \((\d+) structural[^\n]*)$/gm)].pop();
+  const m = [...text.matchAll(/^(?:Findings|content-diff): (none[^\n]*|(\d+) \((\d+) structural[^\n]*)$(?:\r?\nTiers: [^\n]*)?/gm)].pop();
   if (!m) return null;
-  return { total: m[2] === undefined ? 0 : Number(m[2]), structural: m[3] === undefined ? 0 : Number(m[3]), text: m[1].trim() };
+  const tiers = /nothing-lost 🟡 (\d+)/.exec(m[0]);
+  return { total: m[2] === undefined ? 0 : Number(m[2]), structural: m[3] === undefined ? 0 : Number(m[3]), lost: tiers ? Number(tiers[1]) : 0, text: m[1].trim() };
 }
 // media-reconcile: last line `<n> keep · <n> optimize · <n> omit …` — one `<n> <decision>` per decision that occurred.
 export function parseCounts(text) {
@@ -334,8 +356,8 @@ export function parseVariance(text, paths = []) {
 // ---- derivation --------------------------------------------------------------------------------
 const latest = (items, at = (x) => jobAt(x.j)) => items.reduce((best, x) => (!best || at(x) > at(best) ? x : best), null);
 const fmtPct = (n) => `${n.toFixed(2)}%`;
-// The `--path` delivery-lint expects: the output path without `.html` and without a trailing `/index`; the root page is `/`.
-export function daPath(outputPath) { return `/${outputPath}`.replace(/\.html$/, '').replace(/\/index$/, '') || '/'; }
+// The `--path` delivery-lint expects: the output path without `.html` and without a trailing `/index`; the root page is `/` (lib/paths.mjs treePath).
+export const daPath = treePath;
 // The page's DELIVERED content file (the deploy driver's tree: a file's path minus `.html` is its DA path): `<content>/<da-path>.html`,
 // or `<content>/<da-path>/index.html`; the root page is `<content>/index.html`. `file` names the first candidate (relative, for
 // evidence lines) even when none exists.
@@ -366,7 +388,9 @@ export function derive(page, jobs, o, ctx) {
   // The newest job of a set decides the gate: on a deadline, or (when `verdictExits` is given) an exit that is not a
   // verdict, the gate is recorded OPEN and null is returned — an older pass never stands in. Otherwise the latest job
   // with a parsable verdict line among the jobs that could carry one.
-  const pick = (list, parse, gate, verdictExits = null) => {
+  const pick = (all, parse, gate, verdictExits = null) => {
+    // gate.sh exit 6 = the round was refused at the cap: nothing was measured, so it is not the newest round.
+    const list = verdictExits ? all.filter((j) => j.exit !== 6) : all;
     const newest = latest(list.map((j) => ({ j })));
     if (!newest) return null;
     if (deadline(newest.j)) { open(gate, `deadline ${cite(newest.j)} — re-run`); return null; }
@@ -384,7 +408,7 @@ export function derive(page, jobs, o, ctx) {
       if (!row) { open(`pixel-gate-${w}`, `no row in the pixel table (${[t.published && 'all', t.prototype && 'prototypes'].filter(Boolean).map((n) => `${n}-${w}`).join(', ')}) — run gate-all.mjs${t.published ? '' : ' --stage prototype'} so the page is measured`); continue; }
       const regime = t.published && t.published[page.slug] ? 'published' : 'prototype';
       facts.pixel[w] = { pct: row.pct, px: null, heightDelta: row.heightDelta, overflowX: null, clipped: row.clipped ?? null, content: row.content || null, verdict: row.pass ? 'PASS' : 'FAIL', label: 'table', regime };
-      const line = `${fmtPct(row.pct)}, height delta ${row.heightDelta ?? '?'}px, clipped ${row.clipped ?? 'n/a'}, content ${row.contentNA ? 'n/a' : row.content ? `MISSING ${row.content.missing} / HIDDEN ${row.content.hidden}` : 'n/a'} (${relative(process.cwd(), row.file).replace(/\.json$/, '.md')}) [${regime} regime]`;
+      const line = `${row.alignedUsed && row.alignedPct != null ? `aligned ${fmtPct(row.alignedPct)} (unaligned ${fmtPct(row.pct)}), offsets ${row.totalShift}px` : fmtPct(row.pct)}, height delta ${row.heightDelta ?? '?'}px, clipped ${row.clipped ?? 'n/a'}, content ${row.contentNA ? 'n/a' : row.content ? `MISSING ${row.content.missing} / HIDDEN ${row.content.hidden}` : 'n/a'} (${relative(process.cwd(), row.file).replace(/\.json$/, '.md')}) [${regime} regime]`;
       if (row.pass) pass(`pixel-gate-${w}`, line); else open(`pixel-gate-${w}`, `${(row.reasons || []).join('; ') || 'FAIL'} — ${line}`, 'FAIL');
       continue;
     }
@@ -395,7 +419,7 @@ export function derive(page, jobs, o, ctx) {
     const regime = regimeOf(j);
     const ov = parseOverflow(j.log);
     facts.pixel[w] = { pct: v.pct, px: v.px, heightDelta: v.heightDelta, overflowX: ov ? ov.px : null, verdict: v.verdict, label, regime };
-    const line = `${fmtPct(v.pct)} (${v.px} px, threshold ${v.threshold}%), height delta ${v.heightDelta === null ? '?' : v.heightDelta}px, round ${label} @${w} ${cite(j)} [${regime} regime]`;
+    const line = `${v.alignedPct != null ? `aligned ${fmtPct(v.alignedPct)} (unaligned ${fmtPct(v.pct)}${v.offsets ? `; ${v.offsets}` : ''}) (` : `${fmtPct(v.pct)} (`}${v.px} px, threshold ${v.threshold}%), height delta ${v.heightDelta === null ? '?' : v.heightDelta}px, round ${label} @${w} ${cite(j)} [${regime} regime]`;
     const withinHeight = v.heightDelta !== null && Math.abs(v.heightDelta) <= o.heightTolerance;
     // The overflow assert and the --full element lines outrank the pixel line: a build wider than its viewport, a
     // clipped text / control or a MISSING / HIDDEN link never earns the gate (#125).
@@ -413,7 +437,7 @@ export function derive(page, jobs, o, ctx) {
   if (cd) {
     facts.contentDiff = cd.v.text;
     const line = `content-diff: ${cd.v.text} ${cite(cd.j)}`;
-    if (cd.v.structural === 0) pass('content-count', line); else open('content-count', line);
+    if (cd.v.structural === 0 && cd.v.lost === 0) pass('content-count', line); else open('content-count', line);
   }
 
   const md = pick(ofKind('media-reconcile'), parseCounts, 'media-reconcile');
@@ -500,10 +524,9 @@ export function formatRow(r, widths) {
 }
 
 function resolveLint(o) {
-  // The project copy sits beside this script's copy (stardust/scripts/rollout/); in the plugin tree it is the rollout skill's.
-  const candidates = [o.lint];
-  if (!o.lintGiven) candidates.push(resolve(HERE, '../rollout/delivery-lint.mjs'), resolve(HERE, '../../rollout/scripts/delivery-lint.mjs'));
-  return candidates.find((p) => existsSync(p) && statSync(p).isFile()) || null;
+  // --lint (or its default path) first; otherwise the rollout skill's own copy, in whichever layout holds it (lib/resolve.mjs).
+  if (existsSync(o.lint) && statSync(o.lint).isFile()) return o.lint;
+  return o.lintGiven ? null : siblingPath('rollout', 'delivery-lint.mjs');
 }
 
 export function collect(o) {
@@ -524,6 +547,19 @@ export function collect(o) {
   // The ledger is parsed before any sidecar is touched: a malformed progress.json aborts with nothing written.
   const prior = existsSync(o.progress) ? readJson(o.progress) : { data: {}, indent: 2, eol: true };
   if (!prior.data || typeof prior.data !== 'object' || Array.isArray(prior.data)) throw new UsageError(`gate-evidence: ${o.progress} is not a JSON object`);
+  // The ledger is the map of every archetype: the agent's records under `types.<slug>`, this script's `siblings` /
+  // `migrate`, `_provenance`. A file whose top level is one archetype's record (the old documented example) is wrapped
+  // under its own slug, losslessly; only a record without a slug is refused.
+  if (!('types' in prior.data)) {
+    const single = ['breakpoints', 'pageType', 'archetype'].filter((k) => k in prior.data);
+    const looksLikeRecord = single.includes('breakpoints') || (single.includes('pageType') && single.includes('archetype'));
+    if (looksLikeRecord) {
+      const slug = typeof prior.data.archetype === 'string' ? prior.data.archetype.trim() : '';
+      if (!slug) throw new UsageError(`gate-evidence: ${o.progress} is one archetype's residual record at the top level (${single.join(', ')}) and names no archetype — move it under types.<archetype> (source-fidelity-gate.md § Residual logging format)`);
+      prior.data = { types: { [slug]: prior.data } };
+      notes.push(`${o.progress}: one archetype's record at the top level was wrapped under types.${slug} (source-fidelity-gate.md § Residual logging format)`);
+    }
+  }
   const rows = []; let updated = 0;
   for (const page of selected) {
     const d = derive(page, jobs, o, ctx);

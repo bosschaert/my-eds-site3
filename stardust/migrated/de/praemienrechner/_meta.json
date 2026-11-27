@@ -1,0 +1,121 @@
+{
+  "slug": "de-praemienrechner",
+  "type": "program",
+  "renderBranch": "A'",
+  "template": "de-autoversicherung",
+  "modules": [
+    "hero",
+    "text-columns",
+    "logolist"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": null,
+    "css": "67bf22785d24"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Prämien&amp;shy;rechner - Volkswagen Financial Services - VVD Suisse",
+    "description": null,
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Prämien&amp;shy;rechner - Volkswagen Financial Services - VVD Suisse",
+    "url": "https://www.vwfs.ch/de/praemienrechner/"
+  },
+  "migratedAt": "2026-11-26T14:40:25Z",
+  "designMdSha": "ddeba1f1eb9a",
+  "designJsonSha": "63bfa132dc09",
+  "sourceCurrentSha": "380964839f83",
+  "sourceProposedSha": "f271b34b91a8",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-autoversicherung",
+  "archetypeSha": "fedbcf1ef813",
+  "variants": [
+    "no texticon module; empty logolist module (authored empty block)"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity",
+    "variance-probe",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "content-count": "content-diff: 43 (0 structural 🔴) (cp-cd-praemienrechner.log)",
+    "delivery-lint": "FAIL: 0 P0 · 2 P1 · 1 P2 (delivery-lint --path /de/praemienrechner)",
+    "content-fidelity": "published-origin content-presence (body root both sides) 1440 + 360: MISSING 0 / HIDDEN 0 (unternehmen: 1 = obfuscated e-mail href, documented override); content-diff live vs preview looks-same 0 / nothing-lost 0; block-roundtrip --ew 0 structural (download: prototype href relativised by migrate — instrument) (cluster-program)",
+    "variance-probe": "■ https://www.vwfs.ch/de/praemienrechner/: 2 delta(s) — variants [no texticon module; empty logolist module (authored empty block)] (cp-variance3.log)",
+    "media-reconcile": "media-reconcile --file content/de/praemienrechner.html: 7 hosted, 0 omit, 0 unresolved (cp-mr-praemienrechner.log); .plain.html 0 about:error"
+  },
+  "contentDeviations": [
+    {
+      "kind": "link-label",
+      "source": "logo link title=\"https://www.vw-nutzfahrzeuge-versicherung.ch/de/autoversicherung/\"",
+      "target": "sr-only brand name \"VW Nutzfahrzeuge\"",
+      "reason": "the source's link title is its URL; the tile names the brand (archetype's accepted deviation)"
+    },
+    {
+      "kind": "link-label",
+      "source": "logo link title=\"https://www.cupra-versicherung.ch/de/autoversicherung/\"",
+      "target": "sr-only brand name \"CUPRA Schweiz\"",
+      "reason": "the source's link title is its URL; the tile names the brand (archetype's accepted deviation)"
+    }
+  ],
+  "assetsBundled": 11,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/fr/assurance-voiture/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/assicurazione-auto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr/assurance-voiture/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/assicurazione-auto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/impressum/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/art-45-vag/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/verhaltensgrundsaetze/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/sitemap/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kooperationen/",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "de/praemienrechner/index.html",
+  "outputPathDefault": null,
+  "sidecar": "de/praemienrechner/_meta.json",
+  "driverVersion": "1"
+}

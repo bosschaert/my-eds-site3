@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.vwfs.ch/de/kontakt/ (live side from cache stardust/replica/gates/de-kontakt-1440/chrome-live.json, probed 2026-11-26T12:59:46.239Z — delete the file to re-probe)
+  build: http://localhost:8791/de-kontakt-proposed.html
+
+■ header: ✓ parity — 9 paired of 9/9 texts, 1/1 icons
+  region live:  nav.navbar.navbar-default — auto-detected (no usable <header> landmark), box 0,-1 1440×131; selector body > nav:nth-of-type(1)
+  region build: nav.navbar — auto-detected (no usable <header> landmark), box 0,-1 1440×131; selector body > nav:nth-of-type(1)
+
+■ footer: ✓ parity — 9 paired of 9/9 texts, 0/0 icons
+  region live:  div.module-theme.-secondary — auto-detected (no usable <footer> landmark), box 0,1621 1440×151; selector body > div:nth-of-type(5)
+  region build: div.module-theme.-secondary — auto-detected (no usable <footer> landmark), box 0,1621 1440×151; selector body > div:nth-of-type(5)
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

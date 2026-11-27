@@ -1,0 +1,97 @@
+{
+  "slug": "de-verhaltensgrundsaetze",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "de-datenschutz",
+  "modules": [
+    "download"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "module-theme"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": null,
+    "css": "67bf22785d24"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Verhaltensgrundsätze - Volkswagen Financial Services - VVD Suisse",
+    "description": null,
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Verhaltensgrundsätze - Volkswagen Financial Services - VVD Suisse",
+    "url": "https://www.vwfs.ch/de/verhaltensgrundsaetze/"
+  },
+  "migratedAt": "2026-11-26T15:06:22Z",
+  "designMdSha": "ddeba1f1eb9a",
+  "designJsonSha": "63bfa132dc09",
+  "sourceCurrentSha": "35c64ef46f8d",
+  "sourceProposedSha": "bde1b375ee07",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-datenschutz",
+  "archetypeSha": "9efccc344f5f",
+  "variants": [
+    "download"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint",
+    "content-fidelity",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "0.01%, height delta 0px, clipped 0, content MISSING 0 / HIDDEN 0 — gate-all --only row PASS (stardust/replica/gates/all-1440/runs/2026-11-26T14-50-49-010Z-de-impressum.json; summary.json rebuilt at C-final) [published regime, preview origin]",
+    "pixel-gate-360": "0.02%, height delta 0px, clipped 0, content MISSING 0 / HIDDEN 0 — gate-all --only row PASS (stardust/replica/gates/all-360/runs/2026-11-26T14-54-32-607Z-de-impressum.json; summary.json rebuilt at C-final) [published regime, preview origin]",
+    "content-count": "content-diff: 36 (0 structural 🔴) (cs-cdiff2-verhaltensgrundsaetze.log)",
+    "delivery-lint": "delivery-lint --file content/de/verhaltensgrundsaetze.html --path /de/verhaltensgrundsaetze: 0 P0 · 0 P1 (the collector lints the migrated encoder input — no header/footer wrapper, sitemap source h2 — instrument note as archetype-program)",
+    "variance-probe": "■ https://www.vwfs.ch/de/verhaltensgrundsaetze/: 5 delta(s) — variants [download] (cs-variance-log.log)",
+    "content-fidelity": "published content-presence (body root both sides) 1440 + 360 MISSING 0 / HIDDEN 0 (impressum: 1 accepted mailto); content-diff generic body root 0 🔴 / 0 🟡; block-roundtrip --ew 0 structural, 0 dead/dup; contentDeviations[] logged (cluster-static)",
+    "media-reconcile": "media-reconcile content/de/verhaltensgrundsaetze.html: 0 images (n/a) (cs-media-verhaltensgrundsaetze.log)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "link-repoint",
+      "source": "/media/1188/vwfs_code_of_conduct_a4_de_2025.pdf",
+      "target": "https://www.vwfs.ch/media/1188/vwfs_code_of_conduct_a4_de_2025.pdf",
+      "reason": "PDF asset not rehosted (DA media upload is image-only); points to the source file, never a 404 on our host"
+    }
+  ],
+  "assetsBundled": 4,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/fr/protection-des-données/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/protezione-dei-dati/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr/protection-des-données/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/protezione-dei-dati/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/media/1188/vwfs_code_of_conduct_a4_de_2025.pdf",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/verhaltensgrundsaetze/index.html",
+  "outputPathDefault": null,
+  "sidecar": "de/verhaltensgrundsaetze/_meta.json",
+  "driverVersion": "1"
+}

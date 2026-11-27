@@ -1,0 +1,41 @@
+/* ==========================================================================
+   vwfs.ch replica — page-only modules for the form archetype (/de/kontakt/).
+   Loaded after canon.css. Values lifted from the source bootstrap.min.css /
+   modules.min.css / main.min.css (Umbraco Contour form rules) and the
+   measured spec stardust/replica/spec/de-kontakt-{1440,360}.json.
+   ========================================================================== */
+
+/* ---- Grid: bootstrap col-md-* (form columns) ---- */
+@media (min-width: 992px) {
+  .col-md-6, .col-md-12 { float: left; }
+  .col-md-6 { width: 50%; }
+  .col-md-12 { width: 100%; }
+}
+
+/* ---- Form controls: bootstrap normalize + base ---- */
+button, input, optgroup, select, textarea { color: inherit; font: inherit; margin: 0; }
+button, input, select, textarea { font-family: inherit; font-size: inherit; line-height: inherit; }
+button, select { text-transform: none; }
+input[type=submit] { -webkit-appearance: button; cursor: pointer; }
+textarea { overflow: auto; }
+fieldset { margin: 0; min-width: 0; padding: 0; border: 0; }
+label { display: inline-block; max-width: 100%; margin-bottom: 5px; font-weight: 700; }
+
+/* ---- Umbraco Contour form (main.min.css form rules) ---- */
+.contourIndicator { color: #d9534f; }
+form .umbraco-forms-field { margin: 0 0 10px; }
+form label { display: block; }
+form input:not([type=submit]), form select, form textarea {
+  padding: 5px 10px; display: block; width: 100%; border: 1px solid var(--c-brand); border-radius: 0;
+}
+form select {
+  background: url(assets/icons/arrow_down.svg) calc(100% - 15px) 50% no-repeat; background-size: 14px;
+  text-indent: .01px; text-overflow: ""; cursor: pointer; -webkit-appearance: none; -moz-appearance: none; appearance: none;
+}
+/* submit: bootstrap .btn on the UA button face (no .primary rule exists in the source sheets) */
+.btn.primary:hover, .btn.primary:focus { color: var(--c-accent); }
+.btn:active { outline: 0; background-image: none; box-shadow: inset 0 3px 5px rgba(0,0,0,.125); }
+
+/* reCAPTCHA v2 widget box (304 × 78, as rendered by the source) — placeholder, not loaded */
+.g-recaptcha-box { width: 304px; height: 78px; }
+.g-recaptcha-box iframe { display: block; width: 304px; height: 78px; border: 0; }

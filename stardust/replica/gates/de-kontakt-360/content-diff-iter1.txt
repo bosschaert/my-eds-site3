@@ -1,0 +1,24 @@
+
+Content diff @ 360px (profile "generic", roots: body > div.module-theme:nth-of-type(1), body > div.module-theme:nth-of-type(2), body > div.module-theme:nth-of-type(3), header, footer)
+root "body > div.module-theme:nth-of-type(1)"
+  source: 2 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 1 body; 0 img
+  build: 2 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 1 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 2
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 2 / build 2
+root "body > div.module-theme:nth-of-type(2)"
+  source: 4 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 2 body; 0 img
+  build: 4 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 2 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 2
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 0 / build 0
+root "body > div.module-theme:nth-of-type(3)"
+  source: 22 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 21 body; 0 img
+  build: 22 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 21 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 0 / build 0
+root "header": absent on both sides (no <header> / [role="banner"] outside the main root(s)) — not compared
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+⚠ one side has almost no content — a blank/failed render; fix that before trusting the diff.
+
+Findings: none — content + roles match
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0

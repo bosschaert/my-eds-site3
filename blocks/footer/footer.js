@@ -1,157 +1,112 @@
 import { getMetadata } from '../../scripts/aem.js';
 import { loadFragment } from '../fragment/fragment.js';
-import {
-  createIcon,
-  uIcon,
-  throttle,
-  loadChromeFragment,
-  fragmentSections,
-  itemLink,
-} from '../../scripts/utils.js';
 
 /**
- * Footer chrome (source: c-socialmedia-list band + o-footer + scroll-to-top).
- * Content: /<locale>/footer — section 1 = social band (label + link list), then one
- * section per link column (label paragraph + list), last section = copyright line.
- * The social band is placed before <footer> (the source's footer element holds only
- * the link columns); authored nodes are moved, never copied.
+ * vwfs.ch footer: the grey social strip (.module-theme.-primary) and the brand
+ * band with the inline legal links and the copyright (.module-theme.-secondary).
+ * Template-slotted: /footer section 1 = social links (ul), section 2 = legal
+ * links (ul) + copyright paragraph. Authored nodes are MOVED, never rebuilt.
  */
 
-const el = (tag, className, ...children) => {
+const LOCALES = ['de', 'fr', 'it'];
+const SOCIAL_ICONS = [
+  ['facebook.', 'fa-facebook'],
+  ['xing.', 'fa-xing'],
+  ['linkedin.', 'fa-linkedin'],
+  ['youtube.', 'fa-youtube'],
+];
+
+function el(tag, className) {
   const node = document.createElement(tag);
   if (className) node.className = className;
-  children.filter(Boolean).forEach((c) => node.append(c));
   return node;
-};
-
-const SOCIAL = ['facebook', 'tiktok', 'youtube', 'instagram', 'linkedin', 'glassdoor',
-  'xing', 'kununu', 'rss', 'x', 'reddit', 'tumblr'];
-
-function socialName(a) {
-  const label = a.textContent.trim().toLowerCase();
-  if (SOCIAL.includes(label)) return label;
-  const host = new URL(a.href, window.location).hostname;
-  return SOCIAL.find((s) => host.includes(`${s}.`)) || (/rss/.test(a.href) ? 'rss' : null);
 }
 
-function isExternal(a) {
-  const url = new URL(a.href, window.location);
-  return url.origin !== window.location.origin && !/(^|\.)continental\.com$/.test(url.hostname);
+function footerPath() {
+  const meta = getMetadata('footer');
+  if (meta) return new URL(meta, window.location).pathname;
+  const seg = window.location.pathname.split('/')[1];
+  return LOCALES.includes(seg) && seg !== 'de' ? `/${seg}/footer` : '/footer';
+}
+
+/** the pipeline may wrap list links in <p> on live (#98): unwrap so `li > a` holds */
+function unwrapListLinks(list) {
+  list.querySelectorAll(':scope > li > p').forEach((p) => {
+    const li = p.parentElement;
+    while (p.firstChild) li.insertBefore(p.firstChild, p);
+    p.remove();
+  });
+}
+
+/** module shell: theme band > module > container */
+function band(theme, spaced) {
+  const shell = el('div', `footer-band ${theme}`);
+  const module = el('div', spaced ? 'footer-module footer-module-spaced' : 'footer-module');
+  const container = el('div', 'footer-container');
+  module.append(container);
+  shell.append(module);
+  return { shell, container };
 }
 
 function buildSocial(section) {
-  const label = section.querySelector(':scope > p');
-  const list = section.querySelector(':scope > ul');
-  const band = el('section', 'social-band');
-  const container = el('div', 'social-band-container container');
-  const row = el('div', 'row');
-  const labelCol = el('div', 'social-band-label-col');
-  if (label) {
-    label.className = 'social-band-label';
-    labelCol.append(label);
-  }
-  const content = el('div', 'social-band-content');
-  if (list) {
-    list.className = 'social-band-list';
-    [...list.children].forEach((li) => {
-      li.className = 'social-band-item';
-      const a = itemLink(li);
-      if (!a) return;
-      if (a.parentElement !== li) a.parentElement.replaceWith(a);
-      a.className = 'social-band-link';
-      if (!a.title) a.title = a.textContent.trim();
-      if (isExternal(a)) {
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
-      }
-      const name = socialName(a);
-      const text = el('span', 'social-band-text');
-      while (a.firstChild) text.append(a.firstChild);
-      a.append(uIcon(name || 'link-external', `mr-1 is-${name || 'link'}`), text);
-    });
-    content.append(list);
-  }
-  row.append(labelCol, content);
-  container.append(row);
-  band.append(container);
-  return band;
-}
-
-function buildColumn(section, index, total) {
-  const header = section.querySelector(':scope > p');
-  const list = section.querySelector(':scope > ul');
-  const wide = total === 4 && index === 3;
-  const col = el('div', `footer-col${wide ? ' is-wide' : ''}`);
-  const sec = el('div', `footer-nav-section${index === total - 1 ? ' is-last' : ''}`);
-  const content = el('div', 'footer-nav-content');
-  if (header) {
-    header.className = 'footer-nav-header';
-    const pm = el('span', 'u-icon-plus-minus');
-    const icon = el('i', 'footer-nav-icon u-icon has-bg', pm);
-    header.append(icon);
-    header.addEventListener('click', () => {
-      if (window.innerWidth >= 767) return;
-      content.classList.toggle('is-visible');
-      pm.classList.toggle('is-active');
-    });
-    sec.append(header);
-  }
-  if (list) {
-    list.className = 'c-list-clean';
-    [...list.children].forEach((li) => {
-      const a = itemLink(li);
-      if (a && a.parentElement !== li) a.parentElement.replaceWith(a);
-      if (a && !a.title) a.title = a.textContent.trim();
-      if (a && isExternal(a)) {
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
-        a.append(' ', uIcon('link-external', 'is-xs ml-1'));
-      }
-    });
-    content.append(list);
-  }
-  sec.append(content);
-  col.append(sec);
-  return col;
-}
-
-function buildScrollTop() {
-  const button = el(
-    'button',
-    'scroll-to-top',
-    el('span', 'scroll-to-top-icon', createIcon('chevron-down')),
-  );
-  button.type = 'button';
-  button.setAttribute('aria-label', 'Scroll to top');
-  button.addEventListener('click', (e) => {
-    e.preventDefault();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+  const { shell, container } = band('footer-social', true);
+  const list = section?.querySelector('ul');
+  if (!list) return shell;
+  unwrapListLinks(list);
+  list.classList.add('social-media-elements');
+  list.querySelectorAll(':scope > li').forEach((li) => {
+    li.classList.add('social-media-element');
+    const a = li.querySelector('a');
+    if (!a) return;
+    a.classList.add('social-media-link');
+    const host = new URL(a.href, window.location.href).hostname;
+    const icon = SOCIAL_ICONS.find(([key]) => host.includes(key));
+    const wrap = el('span', 'social-media-link-icon');
+    const label = el('span', 'social-media-link-label');
+    while (a.firstChild) label.append(a.firstChild);
+    if (icon) {
+      const glyph = el('span', `fa ${icon[1]}`);
+      glyph.setAttribute('aria-hidden', 'true');
+      wrap.append(glyph, ' ');
+    }
+    wrap.append(label);
+    a.append(wrap);
+    if (a.origin !== window.location.origin) {
+      a.target = '_blank';
+      a.rel = 'noopener';
+    }
   });
-  const check = () => button.classList.toggle('is-visible', window.innerHeight < window.scrollY);
-  window.addEventListener('scroll', throttle(check, 300));
-  check();
-  return button;
+  container.append(list);
+  return shell;
 }
 
-export default async function decorate(block) {
-  const fragment = await loadChromeFragment('footer', getMetadata('footer'), loadFragment);
-  if (!fragment) return;
-  const sections = fragmentSections(fragment);
-  const social = sections.find((s) => s.querySelector(':scope > p > strong'));
-  const rest = sections.filter((s) => s !== social);
-  const columns = rest.filter((s) => s.querySelector(':scope > ul'));
-  const copyright = rest.filter((s) => !s.querySelector(':scope > ul')).pop();
-
-  const nav = el('div', 'row footer-nav');
-  columns.forEach((s, i) => nav.append(buildColumn(s, i, columns.length)));
-  const content = el('div', 'footer-content container', nav);
-  if (copyright) {
-    const p = copyright.querySelector('p') || copyright;
-    p.className = 'footer-copyright';
-    content.append(p);
+function buildLegal(section) {
+  const { shell, container } = band('footer-legal', false);
+  const col = el('div', 'footer-col');
+  const wrapper = section?.querySelector('.default-content-wrapper') || section;
+  if (wrapper) {
+    // capture the authored children before moving them (EW1)
+    [...wrapper.children].forEach((node) => {
+      const content = el('div', 'footer-content');
+      if (node.tagName === 'UL') {
+        unwrapListLinks(node);
+        node.classList.add('footer-links');
+      }
+      content.append(node);
+      col.append(content);
+    });
   }
-  block.replaceChildren(content, buildScrollTop());
+  container.append(col);
+  return shell;
+}
 
-  const host = block.closest('footer');
-  if (social && host) host.before(buildSocial(social));
+/**
+ * loads and decorates the footer
+ * @param {Element} block The footer block element
+ */
+export default async function decorate(block) {
+  const fragment = await loadFragment(footerPath());
+  if (!fragment) return;
+  const [social, legal] = fragment.querySelectorAll(':scope > .section');
+  block.replaceChildren(buildSocial(social), buildLegal(legal));
 }

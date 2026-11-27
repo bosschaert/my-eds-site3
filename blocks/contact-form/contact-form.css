@@ -1,0 +1,178 @@
+/* contact-form: the source .module.p-y-0#kontaktformular (Umbraco Contour) */
+.contact-form .contact-form-container {
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+}
+
+/* bootstrap .container clearfix: keeps the module margins inside the container */
+.contact-form .contact-form-container::before,
+.contact-form .contact-form-container::after {
+  content: " ";
+  display: table;
+}
+
+.contact-form .contact-form-container::after {
+  clear: both;
+}
+
+.contact-form .module-header,
+.contact-form .module-content {
+  margin-top: var(--module-gap);
+  margin-bottom: var(--module-gap);
+}
+
+/* bootstrap col-md-* — no .row-fluid rule exists in the source sheets, so the
+   rows do NOT clear: the fieldsets contain their floats (a fieldset is a
+   formatting context), while the floated submit row overhangs the form and
+   absorbs the module's bottom margin from 992px up, as on the source */
+.contact-form :is(.col-md-6, .col-md-12) {
+  position: relative;
+  min-height: 1px;
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+}
+
+/* form controls: bootstrap normalize + base */
+.contact-form :is(input, select, textarea) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.contact-form textarea {
+  overflow: auto;
+}
+
+.contact-form fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* Umbraco Contour form (main.min.css form rules) */
+.contact-form .umbraco-forms-field {
+  margin: 0 0 10px;
+}
+
+.contact-form label {
+  display: block;
+  max-width: 100%;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.contact-form label p {
+  display: inline;
+  margin: 0;
+  line-height: inherit;
+}
+
+.contact-form .contour-indicator {
+  color: #d9534f;
+}
+
+.contact-form input:not([type="submit"]),
+.contact-form select,
+.contact-form textarea {
+  display: block;
+  width: 100%;
+  padding: 5px 10px;
+  border: 1px solid var(--c-brand);
+  border-radius: 0;
+}
+
+.contact-form select {
+  background: url("arrow-down.svg") calc(100% - 15px) 50% no-repeat;
+  background-size: 14px;
+  text-indent: 0.01px;
+  text-overflow: "";
+  text-transform: none;
+  cursor: pointer;
+  appearance: none;
+}
+
+/* submit: bootstrap .btn on the UA button face (no .primary rule in the source sheets) */
+.contact-form input[type="submit"] {
+  display: inline-block;
+  margin-bottom: 0;
+  padding: 6px 12px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background-image: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4286;
+  text-align: center;
+  vertical-align: middle;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.contact-form input[type="submit"]:hover,
+.contact-form input[type="submit"]:focus {
+  color: var(--c-accent);
+  text-decoration: none;
+}
+
+.contact-form input[type="submit"]:active {
+  outline: 0;
+  background-image: none;
+  box-shadow: inset 0 3px 5px rgb(0 0 0 / 12.5%);
+}
+
+/* reCAPTCHA v2 widget box (304 x 78, as rendered by the source) — placeholder */
+.contact-form .g-recaptcha-box {
+  width: 304px;
+  height: 78px;
+}
+
+.contact-form .g-recaptcha-box iframe {
+  display: block;
+  width: 304px;
+  height: 78px;
+  border: 0;
+}
+
+/* disconnected-submission notice (hidden until a submit is cancelled) */
+.contact-form .contact-form-notice {
+  margin-top: 15px;
+}
+
+.contact-form .contact-form-notice[hidden] {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .contact-form .contact-form-container {
+    width: var(--container-sm);
+  }
+}
+
+@media (width >= 992px) {
+  .contact-form .contact-form-container {
+    width: var(--container-md);
+  }
+
+  .contact-form :is(.col-md-6, .col-md-12) {
+    float: left;
+  }
+
+  .contact-form .col-md-6 {
+    width: 50%;
+  }
+
+  .contact-form .col-md-12 {
+    width: 100%;
+  }
+}
+
+@media (width >= 1200px) {
+  .contact-form .contact-form-container {
+    width: var(--container);
+  }
+}

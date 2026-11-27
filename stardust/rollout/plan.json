@@ -1,178 +1,270 @@
 {
   "_provenance": {
     "writtenBy": "stardust:rollout/plan",
-    "writtenAt": "2026-10-09T18:42:50.276Z",
+    "writtenAt": "2026-11-26T13:38:45.849Z",
     "readArtifacts": [
       "stardust/rollout/coverage"
     ],
     "stardustVersion": "0.0.0"
   },
-  "generatedAt": "2026-10-09T18:42:50.276Z",
+  "generatedAt": "2026-11-26T13:38:45.849Z",
   "fragments": [],
   "deliveryOrder": [
-    "en",
-    "en-career-working-at-continental",
-    "en-general-legal-notice",
-    "en-investors",
-    "en-stories"
+    "de-garantieversicherung",
+    "de-kundenversprechen",
+    "de-partnergaragen",
+    "de-praemienrechner",
+    "de-ratenversicherung",
+    "de-unternehmen",
+    "de-art-45-vag",
+    "de-impressum",
+    "de-kooperationen",
+    "de-sitemap",
+    "de-verhaltensgrundsaetze",
+    "fr",
+    "index",
+    "it",
+    "de",
+    "de-autoversicherung",
+    "de-datenschutz",
+    "de-kontakt"
   ],
   "steps": [
     {
-      "slug": "en",
-      "path": "/en",
-      "templateId": "en",
-      "status": "pending",
-      "isRepresentative": true,
-      "convert": [
-        {
-          "id": "fact-box",
-          "edsBlockName": "fact-box"
-        },
-        {
-          "id": "hero-stage-slider",
-          "edsBlockName": "hero-stage-slider"
-        },
-        {
-          "id": "image",
-          "edsBlockName": "image"
-        },
-        {
-          "id": "teaser",
-          "edsBlockName": "teaser"
-        },
-        {
-          "id": "text-media",
-          "edsBlockName": "text-media"
-        },
-        {
-          "id": "video-player",
-          "edsBlockName": "video-player"
-        }
-      ],
-      "reuse": []
-    },
-    {
-      "slug": "en-career-working-at-continental",
-      "path": "/en/career/working-at-continental",
-      "templateId": "en-career-working-at-continental",
-      "status": "pending",
-      "isRepresentative": true,
-      "convert": [
-        {
-          "id": "breadcrumb",
-          "edsBlockName": "breadcrumb"
-        },
-        {
-          "id": "content-slider",
-          "edsBlockName": "content-slider"
-        },
-        {
-          "id": "hero-teaser",
-          "edsBlockName": "hero-teaser"
-        },
-        {
-          "id": "page-options",
-          "edsBlockName": "page-options"
-        }
-      ],
-      "reuse": [
-        {
-          "id": "image",
-          "edsBlockName": "image",
-          "convertedBy": "en"
-        },
-        {
-          "id": "teaser",
-          "edsBlockName": "teaser",
-          "convertedBy": "en"
-        },
-        {
-          "id": "text-media",
-          "edsBlockName": "text-media",
-          "convertedBy": "en"
-        }
-      ]
-    },
-    {
-      "slug": "en-general-legal-notice",
-      "path": "/en/general/legal-notice",
-      "templateId": "en-general-legal-notice",
-      "status": "pending",
+      "slug": "de-garantieversicherung",
+      "path": "/de/garantieversicherung/",
+      "templateId": "program",
+      "status": "content-pending",
       "isRepresentative": false,
       "convert": [],
-      "reuse": [
-        {
-          "id": "hero-teaser",
-          "edsBlockName": "hero-teaser",
-          "convertedBy": "en-career-working-at-continental"
-        },
-        {
-          "id": "text-media",
-          "edsBlockName": "text-media",
-          "convertedBy": "en"
-        }
-      ]
+      "reuse": []
     },
     {
-      "slug": "en-investors",
-      "path": "/en/investors",
-      "templateId": "en-investors",
+      "slug": "de-kundenversprechen",
+      "path": "/de/kundenversprechen/",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-partnergaragen",
+      "path": "/de/partnergaragen/",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-praemienrechner",
+      "path": "/de/praemienrechner/",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-ratenversicherung",
+      "path": "/de/ratenversicherung/",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-unternehmen",
+      "path": "/de/unternehmen/",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-art-45-vag",
+      "path": "/de/art-45-vag/",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-impressum",
+      "path": "/de/impressum/",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-kooperationen",
+      "path": "/de/kooperationen/",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-sitemap",
+      "path": "/de/sitemap/",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de-verhaltensgrundsaetze",
+      "path": "/de/verhaltensgrundsaetze/",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr",
+      "path": "/fr/",
+      "templateId": "landing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "templateId": "landing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "it",
+      "path": "/it/",
+      "templateId": "landing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "de",
+      "path": "/de",
+      "templateId": "de",
       "status": "pending",
       "isRepresentative": true,
       "convert": [
         {
-          "id": "content-list",
-          "edsBlockName": "content-list"
+          "id": "hero",
+          "edsBlockName": "hero"
         },
         {
-          "id": "news-sidebar",
-          "edsBlockName": "news-sidebar"
+          "id": "text-columns",
+          "edsBlockName": "text-columns"
         },
         {
-          "id": "tabs",
-          "edsBlockName": "tabs"
-        }
-      ],
-      "reuse": [
-        {
-          "id": "fact-box",
-          "edsBlockName": "fact-box",
-          "convertedBy": "en"
+          "id": "columns",
+          "edsBlockName": "columns"
         },
         {
-          "id": "hero-stage-slider",
-          "edsBlockName": "hero-stage-slider",
-          "convertedBy": "en"
+          "id": "logolist",
+          "edsBlockName": "logolist"
         },
         {
-          "id": "teaser",
-          "edsBlockName": "teaser",
-          "convertedBy": "en"
-        },
-        {
-          "id": "text-media",
-          "edsBlockName": "text-media",
-          "convertedBy": "en"
-        }
-      ]
-    },
-    {
-      "slug": "en-stories",
-      "path": "/en/stories",
-      "templateId": "en-stories",
-      "status": "pending",
-      "isRepresentative": true,
-      "convert": [
-        {
-          "id": "cs-article-cluster",
-          "edsBlockName": "cs-article-cluster"
-        },
-        {
-          "id": "cs-stage",
-          "edsBlockName": "cs-stage"
+          "id": "teaser-image",
+          "edsBlockName": "teaser-image"
         }
       ],
       "reuse": []
+    },
+    {
+      "slug": "de-autoversicherung",
+      "path": "/de/autoversicherung",
+      "templateId": "de-autoversicherung",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "texticon",
+          "edsBlockName": "texticon"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero",
+          "convertedBy": "de"
+        },
+        {
+          "id": "logolist",
+          "edsBlockName": "logolist",
+          "convertedBy": "de"
+        },
+        {
+          "id": "text-columns",
+          "edsBlockName": "text-columns",
+          "convertedBy": "de"
+        }
+      ]
+    },
+    {
+      "slug": "de-datenschutz",
+      "path": "/de/datenschutz",
+      "templateId": "de-datenschutz",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "accordion",
+          "edsBlockName": "accordion"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero",
+          "convertedBy": "de"
+        },
+        {
+          "id": "text-columns",
+          "edsBlockName": "text-columns",
+          "convertedBy": "de"
+        }
+      ]
+    },
+    {
+      "slug": "de-kontakt",
+      "path": "/de/kontakt",
+      "templateId": "de-kontakt",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "contact-form",
+          "edsBlockName": "contact-form"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero",
+          "convertedBy": "de"
+        },
+        {
+          "id": "columns",
+          "edsBlockName": "columns",
+          "convertedBy": "de"
+        }
+      ]
     }
   ]
 }

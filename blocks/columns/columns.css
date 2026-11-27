@@ -1,33 +1,163 @@
-.columns > div {
+/* columns: the source bootstrap rows (.text-columns / .iconlist modules) */
+.columns .columns-container {
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+}
+
+/* bootstrap .container clearfix: keeps the module margins inside the container */
+.columns .columns-container::before,
+.columns .columns-container::after {
+  content: " ";
+  display: table;
+}
+
+.columns .columns-container::after {
+  clear: both;
+}
+
+.columns .module-header {
+  margin-top: var(--module-gap);
+  margin-bottom: var(--module-gap);
+}
+
+.columns .columns-row {
+  margin-right: calc(-1 * var(--gutter));
+  margin-left: calc(-1 * var(--gutter));
+}
+
+.columns .columns-row::before,
+.columns .columns-row::after {
+  content: " ";
+  display: table;
+}
+
+.columns .columns-row::after {
+  clear: both;
+}
+
+.columns .columns-col {
+  position: relative;
+  min-height: 1px;
+  margin-top: var(--module-gap);
+  margin-bottom: var(--module-gap);
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+  border-right: 1px solid var(--c-rule);
+}
+
+.columns .columns-col:last-child {
+  border-right: none;
+}
+
+/* column title (.text-title) */
+.columns .text-content :is(h3, h4) {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.columns .text-content p.button-wrapper {
+  margin: 0;
+  line-height: var(--lh-base);
+}
+
+/* icon links (.iconlist-element) */
+.columns .columns-iconlist .text-content {
+  display: flow-root;
+}
+
+.columns .iconlist-elements p {
+  margin: 0;
+}
+
+.columns .iconlist-elements + .iconlist-elements {
+  margin-top: 30px;
+}
+
+.columns .iconlist-elements a {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  padding: 0;
 }
 
-.columns img {
-  width: 100%;
+.columns .iconlist-elements a:hover,
+.columns .iconlist-elements a:focus {
+  text-decoration: none;
 }
 
-.columns > div > div {
-  order: 1;
+.columns .iconlist-elements .icon {
+  flex: 0 0 60px;
+  width: 60px;
+  height: auto;
+  padding: 0 10px 0 0;
+  color: var(--c-accent);
 }
 
-.columns > div > .columns-img-col {
-  order: 0;
+.columns .iconlist-elements .icon img {
+  display: none;
 }
 
-.columns > div > .columns-img-col img {
-  display: block;
+.columns .iconlist-elements .icon::before {
+  display: inline-block;
+  font-family: var(--ff-icon);
+  font-size: 45px;
+  font-weight: normal;
+  line-height: 1;
 }
 
-@media (width >= 900px) {
-  .columns > div {
-    align-items: center;
-    flex-direction: unset;
-    gap: 24px;
+.columns .iconlist-elements .icon-calculator::before {
+  content: "\f1ec";
+}
+
+.columns .iconlist-elements .icon-at::before {
+  content: "\f1fa";
+}
+
+.columns .iconlist-elements a:hover .icon,
+.columns .iconlist-elements a:focus .icon {
+  color: var(--c-brand);
+}
+
+@media (width <= 991px) {
+  .columns .col-6:nth-child(2n),
+  .columns .col-4:nth-child(3n),
+  .columns .col-3:nth-child(4n) {
+    border-right: none;
+  }
+}
+
+@media (width >= 768px) {
+  .columns .columns-container {
+    width: var(--container-sm);
   }
 
-  .columns > div > div {
-    flex: 1;
-    order: unset;
+  .columns .columns-col {
+    float: left;
+  }
+
+  .columns .col-6 {
+    width: 50%;
+  }
+
+  .columns .col-4 {
+    width: calc(100% / 3);
+  }
+
+  .columns .col-3 {
+    width: 25%;
+  }
+}
+
+@media (width >= 992px) {
+  .columns .columns-container {
+    width: var(--container-md);
+  }
+}
+
+@media (width >= 1200px) {
+  .columns .columns-container {
+    width: var(--container);
   }
 }

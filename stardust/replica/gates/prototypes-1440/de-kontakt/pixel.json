@@ -1,0 +1,140 @@
+{
+  "a": "stardust/replica/gates/prototypes-1440/de-kontakt/origin.png",
+  "b": "stardust/replica/gates/prototypes-1440/de-kontakt/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1772,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 2626,
+  "pct": 0.1,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-1440/de-kontakt/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.4
+    },
+    {
+      "y0": 1500,
+      "y1": 1772,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.1,
+    "differingPixels": 2626,
+    "compared": {
+      "width": 1440,
+      "height": 1772,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 1500,
+        "y1": 1772,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.1,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/de-kontakt-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/de-kontakt-proposed.html",
+      "source": "https://www.vwfs.ch/de/kontakt/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "faf5acd1dd9e54c8",
+      "reference": "64f5d15c568a62df",
+      "archetype": "7e0033b9021dd6f0",
+      "captures": "320aaebf6eef8dac",
+      "instruments": "eb81d8f0db728617",
+      "prototype": "78bf02d1ee95517c",
+      "page content": "96490bf46349fcfc"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 53,
+          "controls": 29,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-11-26T13:33:26.039Z"
+  }
+}

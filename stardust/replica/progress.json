@@ -1,432 +1,720 @@
 {
-  "_note": "per page type; detail in progress/<slug>.json",
+  "_provenance": {
+    "writtenBy": "replica Phase 3/4 agent (landing/de)",
+    "writtenAt": "2026-11-26T13:19:38.135Z"
+  },
   "types": {
-    "content": {
-      "archetype": "en-career-working-at-continental",
-      "file": "stardust/replica/progress/en-career-working-at-continental.json",
-      "iterations": {
-        "360": 3,
-        "1440": 3
+    "de": {
+      "pageType": "landing",
+      "archetype": "de",
+      "slug": "de",
+      "liveUrl": "https://www.vwfs.ch/de/",
+      "prototype": "stardust/prototypes/de-proposed.html",
+      "css": {
+        "canon": "stardust/prototypes/canon.css",
+        "page": "stardust/prototypes/de.css"
       },
-      "gates": {
+      "assets": "stardust/prototypes/assets/",
+      "main": "body > div.module-theme:nth-of-type(1),body > div.module-theme:nth-of-type(2),body > div.module-theme:nth-of-type(3),body > div.module-theme:nth-of-type(4),body > div.module-theme:nth-of-type(5),body > div.module-theme:nth-of-type(6),body > div.module-theme:nth-of-type(7)",
+      "mainNote": "7 content modules = body > div.module-theme:nth-of-type(1..7) on both sides (live body: nav.navbar, nav.sidebar-nav, 9 div.module-theme; footer is div:nth-of-type(9)). cap-probe resolves a single root, so it ran with the symmetric default body root on both sides (--label body-root).",
+      "sourceSpecCompare": {
+        "360": "exit 0",
+        "1440": "exit 0"
+      },
+      "capProbe": {
+        "verdict": "PASS",
+        "probeWidth": 2560,
+        "rows": "0 of 12 failed",
+        "evidence": "stardust/replica/gates/de-2560/cap-body-root.json",
+        "note": "first run with the comma --main FAILED by instrument asymmetry (live root = first matched module only, build root = body); re-run with body on both sides"
+      },
+      "breakpoints": {
         "360": {
-          "pixel": 2.41,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeParity": "quiet",
-          "units": "PASS, 29 elements within 4px",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-career-working-at-continental-360/*-iter3.*"
+          "iterations": 3,
+          "rounds": [
+            "iter1 --full (first)",
+            "iter2 --full (fix: titles, hidden slider arrows, e-mail obfuscation; header-contract not yet compared → recorded fail)",
+            "iter3 --full (confirmation after motion implementation)"
+          ],
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 0,
+            "visualFlags": "none",
+            "pixelPct": 0,
+            "alignedPct": 0,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none (scrollWidth = viewport)",
+            "chromeParity": "quiet",
+            "headerContract": "PASS",
+            "chromeCrops": {
+              "header": "0.00% (y0+55)",
+              "footer": "0.00% (y3348+254)"
+            },
+            "pass": true
+          },
+          "regime": "prototype",
+          "evidence": "stardust/replica/gates/de-360/verdict-iter3.json",
+          "justified": [],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "single-slide slick hero authored static (no carousel JS); slick arrows kept hidden as on live (slick-hidden)",
+              "where": "hero",
+              "restoreAtDelivery": null
+            },
+            {
+              "what": "pointer parked by stitch-shot may sit over a sidebar tab at 360 (hover state shows identically on both sides)",
+              "where": "nav.sidebar-nav",
+              "restoreAtDelivery": null
+            }
+          ]
         },
         "1440": {
-          "pixel": 0.04,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "clipAdvisory": "horizontal 4 (content slider off-screen slides, live identical)",
-          "overflow": 0,
-          "chromeParity": "quiet",
-          "units": "PASS 7 units, 45 elements within 4px (fresh-origin run units-recheck.json; gate.sh confirm-round units FAIL was the width-agnostic origin cache holding the 360 inventory)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-career-working-at-continental-1440/*-confirm.*"
+          "iterations": 3,
+          "rounds": [
+            "iter1 --full (first)",
+            "iter2 --full (fix: titles, hidden slider arrows, e-mail obfuscation; header-contract not yet compared → recorded fail)",
+            "iter3 --full (confirmation after motion implementation)"
+          ],
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 0,
+            "visualFlags": "none",
+            "pixelPct": 0,
+            "alignedPct": 0,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none (scrollWidth = viewport)",
+            "chromeParity": "quiet",
+            "headerContract": "PASS",
+            "chromeCrops": {
+              "header": "0.00% (y0+130)",
+              "footer": "0.00% (y2781+151)"
+            },
+            "pass": true
+          },
+          "regime": "prototype",
+          "evidence": "stardust/replica/gates/de-1440/verdict-iter3.json",
+          "justified": [],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "single-slide slick hero authored static (no carousel JS); slick arrows kept hidden as on live (slick-hidden)",
+              "where": "hero",
+              "restoreAtDelivery": null
+            },
+            {
+              "what": "pointer parked by stitch-shot may sit over a sidebar tab at 360 (hover state shows identically on both sides)",
+              "where": "nav.sidebar-nav",
+              "restoreAtDelivery": null
+            }
+          ]
         }
       },
-      "capProbe": "PASS at 2560 — 0 of 8 rows failed (stardust/replica/gates/en-career-working-at-continental-2560/cap-iter.json)",
+      "motion": {
+        "observed": "1440: hover colour/background on nav links, sidebar tabs (.5s bg/colour), logo list (.2s filter/opacity/colour), btn-success bg, iconlist, social links, language links; 360: .navbar-toggle click → icon-bar morph (.2s transform/opacity) + .navbar-collapse .collapsing height .35s → .collapse.in",
+        "implemented": "CSS hover/focus states + transitions lifted from source CSS; mobile menu toggle as ~30 lines of vanilla JS (bootstrap collapse semantics, classes collapsed/collapsing/collapse in, aria-expanded)",
+        "dead": [
+          ".nav-divider footer links: no measured hover diff on live (underline only)",
+          ".navbar-toggle widget frames: no track/scroll change (class/transition events matched instead)"
+        ],
+        "compare": {
+          "360": "6 parity, 0 missing, 0 extra",
+          "1440": "11 parity, 0 missing, 0 extra"
+        },
+        "evidence": "stardust/replica/gates/de-motion/"
+      },
+      "notes": [
+        "Fonts: Merriweather Sans self-hosted (Google variable woff2, latin + latin-ext, normal + italic) declared per requested weight 300/400/700/800 like the source; no substitute, no font-subst.txt",
+        "Icons: FontAwesome 4.5.0 woff2 self-hosted from cdnjs (source link), only used glyph classes declared",
+        "Images: renditions harvested from www.vwfs.ch/media at each <picture> source width (1x)",
+        "e-mail link keeps the source javascript:sendEmail(...) href + <!--x--> obfuscation verbatim; sendEmail() is not shipped in the prototype → delivery must wire mailto",
+        "Media queries mirror the source desktop-first max-width structure (no target breakpoints set)"
+      ]
+    },
+    "de-autoversicherung": {
+      "pageType": "program",
+      "archetype": "de-autoversicherung",
+      "slug": "de-autoversicherung",
+      "liveUrl": "https://www.vwfs.ch/de/autoversicherung/",
+      "siblings": [
+        "garantieversicherung",
+        "ratenversicherung",
+        "kundenversprechen",
+        "partnergaragen",
+        "unternehmen",
+        "praemienrechner"
+      ],
+      "prototype": "stardust/prototypes/de-autoversicherung-proposed.html",
+      "css": {
+        "canon": "stardust/prototypes/canon.css",
+        "page": "stardust/prototypes/de-autoversicherung.css"
+      },
+      "assets": "stardust/prototypes/assets/ (added: images/autoversicherung-hero-1920.jpg, images/icon-vfs-0{1,2,3}-{1140,940,720,738}.png)",
+      "modules": [
+        "hero (canon)",
+        "texticon-elements: module-header h1 + row of col-sm-4 .texticon-element (.circle.-small.-circ1 picture, h4.text-title, p)",
+        "logolist with module-header h2 (de.css logolist rules duplicated in page CSS)",
+        "text -columns + .text-links .btn-success CTA with module-header h2"
+      ],
+      "main": "body > div.module-theme:nth-of-type(1),body > div.module-theme:nth-of-type(2),body > div.module-theme:nth-of-type(3),body > div.module-theme:nth-of-type(4)",
+      "mainNote": "4 content modules = body > div.module-theme:nth-of-type(1..4) on both sides; -primary social strip and -secondary footer are chrome. cap-probe ran without --main (body root both sides, --label body-root).",
+      "sourceSpecCompare": {
+        "360": "exit 0",
+        "1440": "exit 0"
+      },
+      "capProbe": {
+        "verdict": "PASS",
+        "probeWidth": 2560,
+        "rows": "0 of 9 failed",
+        "evidence": "stardust/replica/gates/de-autoversicherung-2560/cap-body-root.json"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 1,
+          "rounds": [
+            "iter1 --full (first; passed, no fix needed — no confirmation round: nothing changed after it, motion added no code)"
+          ],
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 0,
+            "visualFlags": "none",
+            "pixelPct": 0,
+            "alignedPct": 0,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none (scrollWidth = viewport)",
+            "chromeParity": "quiet",
+            "chromeCrops": {
+              "header": "0.00% (y0+50)",
+              "footer": "0.00% (y2428+254)"
+            },
+            "pass": true
+          },
+          "regime": "prototype",
+          "evidence": "stardust/replica/gates/de-autoversicherung-360/verdict-iter1.json",
+          "justified": [],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "single-slide slick hero authored static (canon hero); slick arrows kept hidden as on live",
+              "where": "hero",
+              "restoreAtDelivery": null
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 1,
+          "rounds": [
+            "iter1 --full (first; passed, no fix needed — no confirmation round: nothing changed after it, motion added no code)"
+          ],
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 0,
+            "visualFlags": "none",
+            "pixelPct": 0,
+            "alignedPct": 0,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none (scrollWidth = viewport)",
+            "chromeParity": "quiet",
+            "chromeCrops": {
+              "header": "0.00% (y0+130)",
+              "footer": "0.00% (y1682+150)"
+            },
+            "pass": true
+          },
+          "regime": "prototype",
+          "evidence": "stardust/replica/gates/de-autoversicherung-1440/verdict-iter1.json",
+          "justified": [],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "single-slide slick hero authored static (canon hero); slick arrows kept hidden as on live",
+              "where": "hero",
+              "restoreAtDelivery": null
+            }
+          ]
+        }
+      },
+      "motion": {
+        "observed": "1440: hover sidebar tabs (.5s bg/colour), logo list (.2s filter/opacity), btn-success bg, social links; 360: .navbar-toggle collapse (.2s icon bars, .35s height)",
+        "implemented": "nothing new — all covered by canon.css hovers/transitions + the canon mobile-menu script; logo list hover rules carried in page CSS",
+        "dead": [
+          ".navbar-nav>li>a: no measured hover diff on live",
+          ".nav-divider footer links: no measured hover diff",
+          ".language a: no measured hover diff",
+          ".navbar-toggle widget frames: no track/scroll change (class/transition events matched)"
+        ],
+        "compare": {
+          "360": "6 parity, 0 missing, 0 extra",
+          "1440": "8 parity, 0 missing, 0 extra"
+        },
+        "evidence": "stardust/replica/gates/de-autoversicherung-motion/"
+      },
+      "notes": [
+        "Header contract (stardust/chrome/*) not re-run: site-wide contract owned by the landing; chrome-parity quiet and chrome crops 0.00% at both widths",
+        "Header per-page strings: li.active on Autoversicherung, language links /fr/assurance-voiture/, /it/assicurazione-auto/, title as captured, no meta description (none on live)"
+      ]
+    },
+    "de-kontakt": {
+      "pageType": "form",
+      "archetype": "de-kontakt",
+      "slug": "de-kontakt",
+      "liveUrl": "https://www.vwfs.ch/de/kontakt/",
+      "prototype": "stardust/prototypes/de-kontakt-proposed.html",
+      "css": {
+        "canon": "stardust/prototypes/canon.css",
+        "page": "stardust/prototypes/de-kontakt.css"
+      },
+      "assets": [
+        "stardust/prototypes/assets/images/kontakt-hero-1920.jpg",
+        "stardust/prototypes/assets/icons/arrow_down.svg"
+      ],
+      "main": "body > div.module-theme:nth-of-type(1),body > div.module-theme:nth-of-type(2),body > div.module-theme:nth-of-type(3)",
+      "mainNote": "3 content modules (hero, two-column contact text, Kontaktformular) = body > div.module-theme:nth-of-type(1..3) on both sides; -primary social strip and -secondary footer are chrome. cap-probe ran with the body root on both sides (--label body-root).",
+      "sourceSpecCompare": {
+        "360": "exit 0",
+        "1440": "exit 0"
+      },
+      "capProbe": {
+        "verdict": "PASS",
+        "probeWidth": 2560,
+        "rows": "0 of 8 failed",
+        "evidence": "stardust/replica/gates/de-kontakt-2560/cap-body-root.json"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 1,
+          "rounds": [
+            "iter1 --full (first) PASS",
+            "iter2 (post-motion pixel confirmation, prototype unchanged) PASS"
+          ],
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.33,
+            "alignedPct": 0.33,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none (scrollWidth = viewport)",
+            "chromeParity": "quiet",
+            "chromeCrops": {
+              "header": "0.00% (y0+49)",
+              "footer": "0.00% (y1778+464)"
+            },
+            "pass": true
+          },
+          "regime": "prototype",
+          "evidence": "stardust/replica/gates/de-kontakt-360/"
+        },
+        "1440": {
+          "iterations": 1,
+          "rounds": [
+            "iter1 --full (first) PASS",
+            "iter2 (post-motion pixel confirmation, prototype unchanged) PASS"
+          ],
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.1,
+            "alignedPct": 0.1,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "none (scrollWidth = viewport)",
+            "chromeParity": "quiet",
+            "chromeCrops": {
+              "header": "0.00% (y0+130)",
+              "footer": "0.00% (y1511+261)"
+            },
+            "pass": true
+          },
+          "regime": "prototype",
+          "evidence": "stardust/replica/gates/de-kontakt-1440/"
+        }
+      },
+      "dynamic": {
+        "feature": "Kontaktformular (Umbraco Contour) — stardust/dynamic-features.md row 2",
+        "treatment": "UI rebuilt verbatim (11 fields, labels, * markers, select options, Senden); submission NOT connected: <form data-submission=disconnected> has no action/method, hidden tokens dropped, submit cancelled by preventDefault — never posts, no data captured."
+      },
       "residuals": [
         {
-          "id": "content-icon-moved",
-          "breakpoint": "both",
-          "cause": "granularity",
-          "detail": "content-diff 3× 🟡 ICON MOVED: breadcrumb/share icons, context key differs only by whitespace joining ('careersworking' vs 'careers working'); same position on both sides.",
-          "justified": true
-        },
-        {
-          "id": "content-360-band-2500",
-          "breakpoint": 360,
-          "cause": "slider",
-          "detail": "band 2500–3000 at 2.7 %: content slider image sub-pixel rendering; under bar, iteration cap reached.",
-          "justified": true
+          "id": "de-kontakt-recaptcha",
+          "kind": "third-party embed",
+          "where": "Kontaktformular, .umbraco-forms-field.recaptcha (304x78 at x165 y1356 @1440; x30 y1601 @360)",
+          "cause": "live reCAPTCHA v2 iframe (site key 6Ldil4oU…, bound to www.vwfs.ch) renders Google’s error state \"Fehlerhinweis für Inhaber der Website: Ungültige Domain für Websiteschlüssel\" in the gate capture; loading the same widget off-domain is a site-key issue, so a same-size blank iframe placeholder (about:blank, 304x78) stands in.",
+          "pixel": {
+            "360": "2626 px = 0.33% (band 1500–2000 1.5%)",
+            "1440": "2626 px = 0.10% (band 1000–1500 0.4%)"
+          },
+          "permanent": true,
+          "delivery": "wire a real reCAPTCHA (site key for the delivery domain) only when the form is connected to a backend"
         }
       ],
       "motion": {
         "observed": [
-          "sticky header morph",
-          "lazy images",
-          "content slider (is-active)",
-          "glightbox video/content lightbox open (gzoomIn/gfadeIn)",
-          "scroll-to-top"
+          "hover .navbar-nav>li>a color",
+          "hover .sidebar-nav a background/color 500ms",
+          "hover .social-media-element a color",
+          "hover input.btn color",
+          "360 .navbar-toggle: icon bars 200ms + .collapsing height 350ms"
         ],
         "implemented": [
-          "canon.js chrome + lazy images",
-          "en-career-working-at-continental.js slider + lightbox"
-        ],
-        "dead": [],
-        "compare": "motion-compare: 31 parity, 0 missing, 0 extra, 0 advisory (8 dead or unobserved on live)",
-        "evidence": [
-          "stardust/replica/motion/en-career-working-at-continental.json",
-          "stardust/replica/motion/en-career-working-at-continental-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 2.41,
-          "1440": 0.04
-        }
-      },
-      "passed": true
-    },
-    "legal": {
-      "archetype": "en-general-legal-notice",
-      "file": "stardust/replica/progress/en-general-legal-notice.json",
-      "iterations": {
-        "360": 1,
-        "1440": 1
-      },
-      "gates": {
-        "360": {
-          "pixel": 0.09,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0,
-            "footer": 0.11
-          },
-          "units": "n/a (no repeated units)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-general-legal-notice-360/*-iter1.*, *-confirm.*"
-        },
-        "1440": {
-          "pixel": 0.08,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0.01,
-            "footer": 0.02
-          },
-          "units": "n/a (no repeated units)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-general-legal-notice-1440/*-iter1.*, *-confirm.*"
-        }
-      },
-      "capProbe": "PASS at 2560 — 0 of 4 rows failed (stardust/replica/gates/en-general-legal-notice-2560/cap-iter.json)",
-      "residuals": [],
-      "motion": {
-        "observed": [
-          "sticky header morph (is-sticky)",
-          "language menu toggle",
-          "main-nav mega dropdown + overlay",
-          "hover colour: country selector button, download-cart toggle"
-        ],
-        "implemented": [
-          "all via canon.js/canon.css unchanged — no page-specific behaviour on this archetype"
+          "all from canon (no new motion on this page)",
+          "input.btn hover colour via bootstrap .btn:hover (de-kontakt.css)"
         ],
         "dead": [
-          "hover: .s-richtext a, hero picture, social links, footer nav links (no measured diff on live)"
+          "hover input.text",
+          "hover select",
+          ".navbar-toggle widget frames (no sampled change)"
         ],
-        "compare": "motion-compare: 25 parity, 0 missing, 0 extra, 1 advisory (z-index transition on overlay, same as home)",
-        "evidence": [
-          "stardust/replica/motion/en-general-legal-notice.json",
-          "stardust/replica/motion/en-general-legal-notice-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 0.09,
-          "1440": 0.08
-        }
+        "compare": {
+          "360": "6 parity, 0 missing, 0 extra",
+          "1440": "6 parity, 0 missing, 0 extra"
+        },
+        "evidence": "stardust/replica/gates/de-kontakt-motion/"
       },
-      "passed": true
+      "approvedBy": "hands-off",
+      "updatedAt": "2026-11-26T13:32:25.588Z"
     },
-    "hub": {
-      "archetype": "en-investors",
-      "file": "stardust/replica/progress/en-investors.json",
-      "iterations": {
-        "360": 3,
-        "1440": 2
+    "de-datenschutz": {
+      "pageType": "static",
+      "archetype": "de-datenschutz",
+      "slug": "de-datenschutz",
+      "liveUrl": "https://www.vwfs.ch/de/datenschutz/",
+      "siblings": [
+        "de-impressum",
+        "de-art-45-vag",
+        "de-verhaltensgrundsaetze",
+        "de-sitemap",
+        "de-kooperationen"
+      ],
+      "prototype": "stardust/prototypes/de-datenschutz-proposed.html",
+      "css": {
+        "canon": "stardust/prototypes/canon.css",
+        "page": "stardust/prototypes/de-datenschutz.css"
       },
-      "gates": {
+      "assets": "stardust/prototypes/assets/images/datenschutz-hero-1920.jpg",
+      "main": "body > div.module-theme:nth-of-type(1),body > div.module-theme:nth-of-type(2),body > div.module-theme:nth-of-type(3)",
+      "mainNote": "3 content modules (hero, long text, Topics accordion); social strip + footer are chrome",
+      "modules": {
+        "hero": "canon .hero (title only, no .hero-text)",
+        "text": "canon .module-header h1 + .text.-columns (p / p>strong)",
+        "accordion": "generic .panel-group.panel-accordion-elements (de-datenschutz.css + inline accordion script)"
+      },
+      "sourceSpecCompare": {
+        "360": "exit 0, Δ 0",
+        "1440": "exit 0, Δ 0"
+      },
+      "capProbe": {
+        "verdict": "PASS",
+        "probeWidth": 2560,
+        "rows": "0 of 8 failed",
+        "evidence": "stardust/replica/gates/de-datenschutz-2560/cap-body-root.json",
+        "note": "run without --main, --label body-root"
+      },
+      "breakpoints": {
         "360": {
-          "pixel": 1.31,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeParity": "quiet",
-          "units": "n/a (none declared)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-investors-360/*-confirm.*"
+          "iterations": 2,
+          "rounds": [
+            "iter1 (--full, first)",
+            "iter2 (--full, confirmation after motion CSS fix)"
+          ],
+          "regime": "prototype",
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 0,
+            "pixelPct": 0,
+            "deltaH": 0,
+            "pageHeight": 2853,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "within tolerance",
+            "visualFlags": [
+              "BLANK RENDER advisory — symmetric instrument artifact: visual-diff reads only the first --main match (the hero module, text \"Datenschutz\"), flagged identically on source and build"
+            ]
+          },
+          "evidence": "stardust/replica/gates/de-datenschutz-360/",
+          "justified": [
+            "visual-diff BLANK RENDER (source and build both blankRender:true, mainHeight equal) — instrument scoping, not a defect"
+          ],
+          "residuals": []
         },
         "1440": {
-          "pixel": 0.21,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeParity": "quiet",
-          "units": "n/a (none declared)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-investors-1440/*-confirm.*"
-        }
-      },
-      "capProbe": "PASS at 2560 — 0 of 9 rows failed (stardust/replica/gates/en-investors-2560/cap-iter.json)",
-      "residuals": [
-        {
-          "id": "en-investors-counter-midstate",
-          "breakpoint": "both",
-          "cause": "animation-timing",
-          "detail": "content-diff 🟡 MISSING/EXTRA pairs on the key-figure numbers (live 2.1/284/6.4… vs build 1.7/232/5.2…): both sides run the same count-up (canon.js data-count-to) and are sampled mid-animation; final values identical to the captured data-count-to.",
-          "justified": true
-        }
-      ],
-      "motion": {
-        "observed": [
-          "sticky header morph",
-          "off-canvas mobile menu",
-          "lazy images",
-          "key-figure count-up",
-          "scroll-to-top",
-          "teaser hover"
-        ],
-        "implemented": [
-          "canon.js chrome + count-up + lazy images",
-          "en-investors.js module behaviour"
-        ],
-        "dead": [],
-        "compare": "motion-compare: 17 parity, 0 missing, 0 extra, 0 advisory (5 dead or unobserved on live)",
-        "evidence": [
-          "stardust/replica/motion/en-investors.json",
-          "stardust/replica/motion/en-investors-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 1.31,
-          "1440": 0.21
-        }
-      },
-      "passed": true
-    },
-    "stories": {
-      "archetype": "en-stories",
-      "file": "stardust/replica/progress/en-stories.json",
-      "iterations": {
-        "360": 3,
-        "1440": 2
-      },
-      "gates": {
-        "360": {
-          "pixel": 0.08,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0,
-            "footer": 0.1
+          "iterations": 2,
+          "rounds": [
+            "iter1 (--full, first)",
+            "iter2 (--full, confirmation after motion CSS fix)"
+          ],
+          "regime": "prototype",
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "advisory": 0,
+            "pixelPct": 0,
+            "deltaH": 0,
+            "pageHeight": 2095,
+            "clipped": 0,
+            "overflow": "none",
+            "chromeParity": "within tolerance",
+            "visualFlags": [
+              "BLANK RENDER advisory — symmetric instrument artifact: visual-diff reads only the first --main match (the hero module, text \"Datenschutz\"), flagged identically on source and build"
+            ]
           },
-          "chromeParity": "quiet",
-          "units": "PASS 6/6, 44 elements within 4px",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-stories-360/*-confirm.*"
-        },
-        "1440": {
-          "pixel": 0.04,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "justified — 20× STRETCHED IMAGE (object-fit:cover fixed-height cards/stage, identical on live); 1× SURFACE/GROUND MISMATCH (duplicate heading text 'What Drives People…' stage h3 white + card h3 black — per-heading metrics identical on both sides, matcher artefact)",
-          "clipped": 0,
-          "clipAdvisory": "1 TEXT X-HIDDEN: stage popup parked off-canvas right until hover (live identical)",
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0.01,
-            "footer": 0.02
-          },
-          "chromeParity": "quiet",
-          "units": "PASS 6/6, 44 elements within 4px (fresh-origin run units-confirm-fresh.txt; gate.sh units row FAIL was the width-agnostic origin cache holding the 360 inventory)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-stories-1440/*-confirm.*"
+          "evidence": "stardust/replica/gates/de-datenschutz-1440/",
+          "justified": [
+            "visual-diff BLANK RENDER (source and build both blankRender:true, mainHeight equal) — instrument scoping, not a defect"
+          ],
+          "residuals": []
         }
       },
-      "capProbe": "PASS at 2560 — 0 of 6 rows failed (stardust/replica/gates/en-stories-2560/cap-iter.json)",
-      "residuals": [
-        {
-          "id": "en-stories-cd-yellow-none",
-          "breakpoint": "both",
-          "cause": "n/a",
-          "detail": "content-diff 0 findings after removing a build-only aria-label on the stage overlay link (live overlay <a> is empty and unlabeled — mirrored; an a11y improvement would be a register entry).",
-          "justified": true
-        },
-        {
-          "id": "en-stories-loadmore-latency",
-          "breakpoint": 1440,
-          "cause": "network",
-          "detail": "motion-compare: load-more settle 620ms live vs 205ms build — live fetches the TYPO3 constories API, prototype fetches a local snapshot; mechanism identical (disable+pulse → fetch → remove buttonwrapper → append).",
-          "justified": true
-        },
-        {
-          "id": "en-stories-spin-name",
-          "breakpoint": "both",
-          "cause": "canon-keyframe-name",
-          "detail": "motion-compare spin MISSING / c-spin EXTRA: canon names the spinner keyframes c-spin; canon request filed.",
-          "justified": true
-        }
-      ],
       "motion": {
-        "observed": [
-          "sticky header morph (is-sticky ×6 elements)",
-          "ip-redirect banner .is-hidden",
-          "scroll-to-top .is-visible",
-          "lazy images entered/is-lazy-loading/is-lazy-loaded + placeholder fade",
-          "featured single image .has-focus via IntersectionObserver rootMargin -50% 0% -50% 0% (transform scale 1.05, 500ms)",
-          "stage hover/focus-within: popup right -420px → 0 (500ms cubic-bezier(.5,0,0,.5)); overlay link colour; popup button bg",
-          "story card hover: image scale(1.05) 500ms cubic-bezier(.1,.41,.65,.89)",
-          "featured teaser hover: .c-button bg #6b6b6b / #fff (150ms)",
-          "load-more click: button disabled + pulse 2s → fetch data-constories-xhr → buttonwrapper removed, 1 card appended"
-        ],
-        "implemented": [
-          "header/banner/scroll-to-top/lazy images (canon.js, unchanged)",
-          "has-focus IntersectionObserver (en-stories.js)",
-          "stage popup hover/focus-within (CSS)",
-          "card image scale + featured button hover (CSS)",
-          "load-more state machine (en-stories.js; local snapshot endpoint)",
-          ".c-button[disabled] pulse (CSS)"
-        ],
+        "observed": "1440: accordion heading click → .panel-collapse height .35s (.collapsing → .collapse.in, data-parent single-open); no hover change on .panel-heading",
+        "implemented": "inline accordion script (bootstrap collapse semantics, single open, aria-expanded drives open bg #80b0c8 / white title / chevron rotate) + .collapsing transition from canon",
         "dead": [
-          "hover .c-cs-stage__popup .c-button (no measured diff beyond stage hover)",
-          "hover featured teaser self (no measured diff on the anchor itself)"
+          "#heading-1 widget frame sample (no track/box change sampled on live)",
+          "#heading-2 widget frame sample"
         ],
-        "compare": "motion-compare: 22 parity, 1 missing (spin, canon keyframe name), 1 extra (c-spin), 0 advisory; out-of-tolerance: load-more latency (network), stage hover sub-element sampled differently (live transitions log shows the same overlay colour 150ms transition)",
-        "evidence": [
-          "stardust/replica/motion/en-stories.json",
-          "stardust/replica/motion/en-stories-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 0.08,
-          "1440": 0.04
-        }
+        "compare": {
+          "1440": "5 parity, 0 missing, 0 extra, 0 advisory"
+        },
+        "evidence": "stardust/replica/gates/de-datenschutz-motion/"
       },
-      "passed": true
-    },
-    "home": {
-      "archetype": "en",
-      "file": "stardust/replica/progress/en.json",
-      "iterations": {
-        "360": 3,
-        "1440": 3
-      },
-      "gates": {
-        "360": {
-          "pixel": 2.82,
-          "pixelMaskedHero": 0.25,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0,
-            "footer": 0.11
-          },
-          "units": "PASS 9/9 fresh-origin run (units-confirm-fresh.txt); gate.sh units row FAIL is a cache artefact (origin cache stardust/current/measure/en-units.json is width-agnostic and held the 1440 inventory)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-360/*-confirm.*"
-        },
-        "1440": {
-          "pixel": 0.23,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0,
-            "footer": 0.02
-          },
-          "units": "PASS 11/11 (59 elements within 4px)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-1440/*-confirm.*"
-        }
-      },
-      "capProbe": "PASS at 2560 — 0 of 7 rows failed (stardust/replica/gates/en-2560/cap-iter.json)",
-      "residuals": [
-        {
-          "id": "en-360-hero-autoplay",
-          "breakpoint": 360,
-          "band": "y 0–500 (44.6%)",
-          "cause": "carousel-state",
-          "detail": "Live Glide hero autoplays every 8000ms; the 360 live capture's settle pass outlasts 8s so live froze on slide 2 (ContiTech) while the prototype captures its initial slide 1. Not a geometry fault: with rows 56–592 masked the page diffs 0.25%; the 1440 live capture froze on slide 1 and the hero matches there.",
-          "justified": true
-        },
-        {
-          "id": "en-content-diff-yellow",
-          "breakpoint": "both",
-          "cause": "vendor-widget-internals",
-          "detail": "🟡 MISSING BODY ×~75: AdmiralCloud/video.js caption-settings menu strings (Foreground, White, 50%…) injected by the vendor player; prototype carries the pre-play surface (poster, big play button, hidden control bar with the vendor aria-labels). 🟡 EXTRA: fact-box count-up values mid-animation at probe time (both sides animate 0 → data-count-to over 2s). 🟡 MISSING ICON U+F1EB (vendor BandwidthInfo font glyph).",
-          "justified": true
-        },
-        {
-          "id": "en-font-fork-player",
-          "breakpoint": "both",
-          "cause": "vendor-ui-face",
-          "detail": "🟠 vendor player time labels render Arial on live; prototype player uses Arial too after iter3 (hidden pre-play).",
-          "justified": true
-        },
-        {
-          "id": "en-unobserved-mobile-offcanvas",
-          "breakpoint": 360,
-          "cause": "not-observed",
-          "detail": "c-offcanvas mobile navigation (burger) and download-cart lightbox / country selector page were not poked by motion-observe (1440 run); markup for the burger toggle is in canon, the offcanvas panel itself is not implemented. Observe at 360 before the content/hub archetypes rely on it."
-        }
+      "backPortCandidates": [],
+      "approvedBy": "hands-off"
+    }
+  },
+  "siblings": {
+    "fr": {
+      "archetype": "de",
+      "variants": [
+        "focus-left",
+        "advantages"
       ],
-      "motion": {
-        "observed": [
-          "sticky header morph (.is-sticky on spacer/meta/logo/slogan/meta-items/burger when floor(scrollY) > header.offsetHeight, lodash.throttle 300ms)",
-          "scroll-to-top .is-visible when innerHeight < scrollY (throttle 300ms)",
-          "ip-redirect banner .is-hidden while sticky",
-          "hero Glide slider: arrows/dots, 1000ms track transform, title/description/links re-enter 300ms via .is-active; autoplay 8000ms hoverpause",
-          "language menu dropdown toggle",
-          "main-nav mega dropdown + overlay (.is-visible)",
-          "lazy teaser images entered/is-lazy-loading/is-lazy-loaded + spinner fade",
-          "hover: teaser link colour, download-cart icon colour, country selector (a:hover #e38702)",
-          "fact-box count-up 0→data-count-to 2000ms on viewport entry (throttle 250ms; values observed mid-count in live probes)",
-          "equalize-height min-heights on fact-box head/foot groups"
-        ],
-        "implemented": [
-          "sticky header morph",
-          "scroll-to-top",
-          "ip-redirect banner hide",
-          "hero slider (Glide mechanics, startAt 0, autoplay 8000 hoverpause)",
-          "hero arrows arrows--md/lg by innerWidth",
-          "language menu",
-          "main-nav mega dropdown + overlay + close",
-          "lazy images",
-          "a:hover + teaser/download-cart hovers",
-          "fact-box count-up",
-          "equalize heights",
-          "footer accordion <767 (live CSS state machine)"
-        ],
-        "dead": [
-          "hover: hero CTA, .pt-3 button, main-nav link, social links, footer links, rich-text links (no measured diff on live)",
-          "header element scroll-morph (o-header itself static; morph is on meta/spacer)"
-        ],
-        "compare": "motion-compare: 30 parity, 0 missing, 0 extra, 1 advisory (z-index transition on overlay)",
-        "evidence": [
-          "stardust/replica/motion/en.json",
-          "stardust/replica/motion/en-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 2.82,
-          "1440": 0.22
-        }
-      },
-      "passed": true
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/fr/index.html"
+    },
+    "it": {
+      "archetype": "de",
+      "variants": [
+        "focus-left",
+        "advantages"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/it/index.html"
+    },
+    "de-art-45-vag": {
+      "archetype": "de-datenschutz",
+      "variants": [
+        "download"
+      ],
+      "pixel": {},
+      "contentDiff": "36 (0 structural 🔴)",
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/de/art-45-vag/index.html"
+    },
+    "de-impressum": {
+      "archetype": "de-datenschutz",
+      "variants": [
+        "hero.focus-lower"
+      ],
+      "pixel": {},
+      "contentDiff": "42 (0 structural 🔴)",
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/de/impressum/index.html"
+    },
+    "de-kooperationen": {
+      "archetype": "de-datenschutz",
+      "variants": [
+        "hero.focus-lower"
+      ],
+      "pixel": {},
+      "contentDiff": "33 (0 structural 🔴)",
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/de/kooperationen/index.html"
+    },
+    "de-sitemap": {
+      "archetype": "de-datenschutz",
+      "variants": [
+        "text-columns.title-band",
+        "text-columns.padded"
+      ],
+      "pixel": {},
+      "contentDiff": "33 (0 structural 🔴)",
+      "deliveryLint": "1 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/de/sitemap/index.html"
+    },
+    "de-verhaltensgrundsaetze": {
+      "archetype": "de-datenschutz",
+      "variants": [
+        "download"
+      ],
+      "pixel": {},
+      "contentDiff": "36 (0 structural 🔴)",
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/de/verhaltensgrundsaetze/index.html"
+    },
+    "de-garantieversicherung": {
+      "archetype": "de-autoversicherung",
+      "variants": [
+        "texticon: 6 text-only tiles in 2 rows (content-driven; row gap in texticon.css) download (new block) text-columns: h1/h2 + h3 subheading in the module header"
+      ],
+      "pixel": {},
+      "contentDiff": "53 (0 structural 🔴)",
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/de/garantieversicherung/index.html"
+    },
+    "de-kundenversprechen": {
+      "archetype": "de-autoversicherung",
+      "variants": [
+        "hero.focus-right",
+        "texticon: 7 tiles in 3 rows, no module header"
+      ],
+      "pixel": {},
+      "contentDiff": "40 (0 structural 🔴)",
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/de/kundenversprechen/index.html"
+    },
+    "de-partnergaragen": {
+      "archetype": "de-autoversicherung",
+      "variants": [
+        "hero.focus-left logolist.quarter logolist.third",
+        "no texticon module; teaser-image (landing block)"
+      ],
+      "pixel": {},
+      "contentDiff": "57 (0 structural 🔴)",
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/de/partnergaragen/index.html"
+    },
+    "de-praemienrechner": {
+      "archetype": "de-autoversicherung",
+      "variants": [
+        "no texticon module; empty logolist module (authored empty block)"
+      ],
+      "pixel": {},
+      "contentDiff": "43 (0 structural 🔴)",
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/de/praemienrechner/index.html"
+    },
+    "de-ratenversicherung": {
+      "archetype": "de-autoversicherung",
+      "variants": [
+        "hero.focus-left",
+        "texticon: 6 tiles in 2 rows text-columns: 4 empty text modules (empty block, .text:empty BFC)"
+      ],
+      "pixel": {},
+      "contentDiff": "39 (0 structural 🔴)",
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/de/ratenversicherung/index.html"
+    },
+    "de-unternehmen": {
+      "archetype": "de-autoversicherung",
+      "variants": [
+        "no texticon module; text-columns x4 (h1 + h3 subheading in the module header)"
+      ],
+      "pixel": {},
+      "contentDiff": "49 (0 structural 🔴)",
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/de/unternehmen/index.html"
     }
   }
 }

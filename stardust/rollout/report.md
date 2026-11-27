@@ -1,21 +1,40 @@
-# Rollout report — www.continental.com → main--d9ddbc54--aemcoder (2026-10-10)
+# Rollout report — www.vwfs.ch → aem-eds (2026-11-26)
 
-Flow: replica (same design). Publish decision: publish (aem.live).
+```
+rollout — https://www.vwfs.ch/ → aem-eds (aemcoder/0d9f1b56@main, published on main--0d9f1b56--aemcoder.aem.live)
+Pages       18 total · 18 verified · 0 deployed · 0 pending · 0 content-pending · 0 stale
+Templates   4 page types (landing 4/4 · program 7/7 · static 6/6 · form 1/1)
+Blocks      8 total · 8 converted/deployed · 0 pending (+ header, footer foundation)
+Quality     health 100/100 · open P1 0 / P2 0 / P3 0 (27 source-parity rows, informational)
+Pixel table prototypes 4/4 PASS · deployed 1440 18/18 delivered (11 PASS + 7 overrides; pixel-only 18/18) · 360 18/18 (same) · wide 2560 18/18 PASS — gates/{prototypes,all}-1440/summary.md, all-360, wide-2560
+To deliver  none
+Content     0 pages awaiting content track
+```
 
-| | |
-|---|---|
-| **Pages** | 101 verified live = 99 in-scope source pages (site plan, 100 selected; `/index` ≡ `/`) + 2 dynamics-built search endpoints (`/en/general/search`, `/de/meta/suche`, noindex) |
-| **Templates** | 5 replica templates — home (3), hub (18), content (65), legal (11), stories (2) — plus search-results (2) |
-| **Blocks** | 15 distinct module blocks in the plan, 15 delivered; 36 block folders in `blocks/` |
-| **Fidelity** | published-origin gate, both widths: 99/99 pass (78 raw, 21 with documented symmetric-evidence overrides) — `stardust/rollout/gate-merged.json` |
-| **Quality** | optimize health 100, open P1 0; 125 findings mirror the source (informational); 7 residual P2/P3 accepted with evidence |
-| **Links** | 0 broken internal links; 607 out-of-scope menu/footer targets point at www.continental.com (`e2-repointed-targets.txt`) |
-| **Site** | sitemap served 99; redirects sheet 98 rows live; `/` 200; 20 chrome docs noindex |
-| **Dynamics** | `stardust/dynamics/parity.json`: 25 checks, 22 pass |
+Overrides (7, all the same register entry): the source's obfuscated e-mail link `javascript:sendEmail(…)` is delivered as `mailto:info@vwfs.ch` with the same visible text — DA cannot store `javascript:` URLs.
 
-## To deliver / owner decisions
-- AdmiralCloud video embeds answer 403 for the aem.live host — the vendor allowlist needs the new host (video falls back to its poster until then).
-- hreflang `<link>` alternates are not emitted (source has them) — to add in `head`/`scripts` when the locale set is final.
-- Download cart: the header cart is inert; per-file download links work. A zip endpoint is the owner's call.
-- Site search covers the 99 migrated pages only (source search also returns pages outside this scope).
-- Pages outside the 100-page plan stay on www.continental.com; menus and footers link there.
+Worst pixel row: /de/impressum 4.64 % (1440) / 4.54 % aligned (360) — DA collapses the source's blank lines in the address block, Δh 59 px; within the roster tolerance, logged as a residual.
+
+## Dynamic parity (stardust/qa/dynamics-report.md)
+
+| feature | status | replay on aem.live |
+|---|---|---|
+| hero (one slide) | done — static snapshot | PASS ×3 pages |
+| Kontaktformular | interim — UI rebuilt, submission disconnected with notice | PASS (11 controls, submit, status notice); **owner:** backend endpoint + reCAPTCHA key |
+| Topics accordion | done | PASS (4 headings) |
+| fr / it locale trees | interim — home pages delivered | PASS (localised nav); **owner:** scope of fr/it subpages |
+| Google Maps API | done — no consumer on the planned pages | — |
+| Adobe Launch, GA4, Civic consent | scaffolded-awaiting-owner — carried over, every contract part disabled | martech gate PASS (0 tag hosts requested) |
+| page errors | done | PASS (6 pages, 0 exceptions) |
+
+## Site assembly
+
+- Redirects sheet (16 rows, published): `/`, `/index.html` → `/de/` (the source root 302s there); the 14 source-form `/de/<page>/` URLs → `/de/<page>`.
+- Served sitemap: 17 documents = 18 pages minus the `/` redirect alias; chrome documents noindex.
+- Links: 96 hrefs checked; internal all 200; uncaptured fr/it subpages and 3 PDFs point at www.vwfs.ch (outside the fixed 18-page scope).
+
+## Owner decisions open
+
+1. Contact form backend (endpoint, field mapping) and a reCAPTCHA site key for the new host.
+2. Turning on Adobe Launch / GA4 / Civic consent — see stardust/martech-handoff.md.
+3. Whether to migrate the fr/it subpages (currently linked to www.vwfs.ch).

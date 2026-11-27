@@ -1,0 +1,22 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.vwfs.ch/de/kundenversprechen/
+  build: https://main--0d9f1b56--aemcoder.aem.page/de/kundenversprechen
+
+■ header: ✓ parity — 0 paired of 0/0 texts, 1/1 icons
+  region live:  nav.navbar — given by --region, box 0,0 360×55
+  region build: nav.navbar — given by --region, box 0,0 360×55
+  🟢 EXTRA        "Navigation öffnen"  build aria-label "Navigation öffnen" on <button> has no live source in any channel  — accepted: accessible name on the mobile menu toggle (aria-label, no visual change); the source button carries an empty sr-only span and no name (WCAG 4.1.2 button-name). Recorded in stardust/replica/inconsistency-register.md by the foundation unit.
+
+■ footer: ✓ parity — 9 paired of 9/9 texts, 0/0 icons
+  region live:  body > div.module-theme.-secondary — given by --region, box 0,3822 360×254
+  region build: footer .footer-legal — given by --region, box 0,3822 360×254
+
+■ social: ✓ parity — 4 paired of 4/4 texts, 0/0 icons
+  region live:  body > div.module-theme.-primary — given by --region, box 0,3612 360×210
+  region build: footer .footer-social — given by --region, box 0,3613 360×210
+
+■ sidebar: ✓ parity — 2 paired of 2/2 texts, 0/0 icons
+  region live:  nav.sidebar-nav — given by --region, box 0,845 360×55
+  region build: nav.sidebar-nav — given by --region, box 0,845 360×55
+
+✓ chrome parity within tolerance, 1 accepted — run crop-compare (pass bar item 5) to confirm in pixels.

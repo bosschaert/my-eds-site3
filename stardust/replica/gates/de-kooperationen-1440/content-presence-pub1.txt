@@ -1,0 +1,37 @@
+[live-session] waiting to pace live navigations to www.vwfs.ch (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 501 ms
+[live-session] waiting to pace live navigations to main--0d9f1b56--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 215 ms
+content-presence @ 1440px (chrome) — origin https://www.vwfs.ch/de/kooperationen/ (docH 1185, 30 items, HTTP 200) vs served https://main--0d9f1b56--aemcoder.aem.page/de/kooperationen (docH 1185, 31 items, HTTP 200)
+scope: whole page (one side has no <main> / --main root) (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 10/0 | 0/0 | 0/0 | 1/1 | MISSING LINK |
+| 1 | kooperationen | 2/0 | 0/0 | 1/1 | 0/0 | MISSING LINK |
+| 2 | wir sorgen dafür, dass ihr fahrzeug und  | 12/0 | 0/0 | 2/1 | 0/0 | MISSING LINK |
+  🔴 MISSING LINK: "de" → /de/kooperationen/ in band "(top)" (origin y 29) not on the served page
+  🔴 MISSING LINK: "fr" → /fr/cooperation/ in band "(top)" (origin y 29) not on the served page
+  🔴 MISSING LINK: "it" → /it/cooperazioni/ in band "(top)" (origin y 29) not on the served page
+  🔴 MISSING LINK: "vvd suisse" → /de/ in band "(top)" (origin y 13) not on the served page
+  🔴 MISSING LINK: "autoversicherung" → /de/autoversicherung/ in band "(top)" (origin y 89) not on the served page
+  🔴 MISSING LINK: "garantieversicherung" → /de/garantieversicherung/ in band "(top)" (origin y 89) not on the served page
+  🔴 MISSING LINK: "ratenversicherung" → /de/ratenversicherung/ in band "(top)" (origin y 89) not on the served page
+  🔴 MISSING LINK: "kundenversprechen" → /de/kundenversprechen/ in band "(top)" (origin y 89) not on the served page
+  🔴 MISSING LINK: "partnergaragen" → /de/partnergaragen/ in band "(top)" (origin y 89) not on the served page
+  🔴 MISSING LINK: "unternehmen" → /de/unternehmen/ in band "(top)" (origin y 89) not on the served page
+  🔴 MISSING LINK: "prämien­rechner" → /de/praemienrechner/ in band "kooperationen" (origin y 380) not on the served page
+  🔴 MISSING LINK: "kontakt" → /de/kontakt/ in band "kooperationen" (origin y 450) not on the served page
+  🔴 MISSING LINK: "vwfs auf facebook" → /pg/Volkswagen-Financial-Services-Schweiz-AG-884778094995354/about/ in band "wir sorgen dafür, dass ihr fahrzeug und ihre versicherung zusammenpassen. hierzu stellen wir unseren partnern unser komb" (origin y 954) not on the served page
+  🔴 MISSING LINK: "vwfs auf xing" → /companies/volkswagenfinancialservicesschweizag in band "wir sorgen dafür, dass ihr fahrzeug und ihre versicherung zusammenpassen. hierzu stellen wir unseren partnern unser komb" (origin y 954) not on the served page
+  🔴 MISSING LINK: "vwfs auf linkedin" → /company/11077974/ in band "wir sorgen dafür, dass ihr fahrzeug und ihre versicherung zusammenpassen. hierzu stellen wir unseren partnern unser komb" (origin y 954) not on the served page
+  🔴 MISSING LINK: "vwfs auf youtube" → /channel/UCMrbM7Cz6P0UNA3oTFY0NaQ in band "wir sorgen dafür, dass ihr fahrzeug und ihre versicherung zusammenpassen. hierzu stellen wir unseren partnern unser komb" (origin y 954) not on the served page
+  🔴 MISSING LINK: "prämien­rechner" → /de/praemienrechner/ in band "wir sorgen dafür, dass ihr fahrzeug und ihre versicherung zusammenpassen. hierzu stellen wir unseren partnern unser komb" (origin y 1079) not on the served page
+  🔴 MISSING LINK: "impressum" → /de/impressum/ in band "wir sorgen dafür, dass ihr fahrzeug und ihre versicherung zusammenpassen. hierzu stellen wir unseren partnern unser komb" (origin y 1079) not on the served page
+  🔴 MISSING LINK: "datenschutz" → /de/datenschutz/ in band "wir sorgen dafür, dass ihr fahrzeug und ihre versicherung zusammenpassen. hierzu stellen wir unseren partnern unser komb" (origin y 1079) not on the served page
+  🔴 MISSING LINK: "art. 45 vag" → /de/art-45-vag/ in band "wir sorgen dafür, dass ihr fahrzeug und ihre versicherung zusammenpassen. hierzu stellen wir unseren partnern unser komb" (origin y 1079) not on the served page
+  🔴 MISSING LINK: "verhaltensgrundsätze" → /de/verhaltensgrundsaetze/ in band "wir sorgen dafür, dass ihr fahrzeug und ihre versicherung zusammenpassen. hierzu stellen wir unseren partnern unser komb" (origin y 1079) not on the served page
+  🔴 MISSING LINK: "kontakt" → /de/kontakt/ in band "wir sorgen dafür, dass ihr fahrzeug und ihre versicherung zusammenpassen. hierzu stellen wir unseren partnern unser komb" (origin y 1079) not on the served page
+  🔴 MISSING LINK: "sitemap" → /de/sitemap/ in band "wir sorgen dafür, dass ihr fahrzeug und ihre versicherung zusammenpassen. hierzu stellen wir unseren partnern unser komb" (origin y 1079) not on the served page
+  🔴 MISSING LINK: "kooperationen" → /de/kooperationen/ in band "wir sorgen dafür, dass ihr fahrzeug und ihre versicherung zusammenpassen. hierzu stellen wir unseren partnern unser komb" (origin y 1079) not on the served page
+Content: MISSING 24 (headings 0, links 24) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 0 hidden 0 / moved 0 extra 0 / count deltas 0
+Findings: 24 (24 structural 🔴)
+Clipped (served side): 0 — origin side 0
+json → stardust/replica/gates/de-kooperationen-1440/content-presence-pub1.json

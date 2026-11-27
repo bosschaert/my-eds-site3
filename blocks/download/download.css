@@ -1,0 +1,154 @@
+/* download: the source .module-content.download-elements > a.download-element */
+.download .download-container {
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+}
+
+/* bootstrap .container clearfix: keeps the module margins inside the container */
+.download .download-container::before,
+.download .download-container::after {
+  content: " ";
+  display: table;
+}
+
+.download .download-container::after {
+  clear: both;
+}
+
+.download .download-elements {
+  margin-top: var(--module-gap);
+  margin-bottom: var(--module-gap);
+}
+
+/* optional heading row (static siblings): the source .module-header */
+.download .module-header {
+  margin-top: var(--module-gap);
+  margin-bottom: var(--module-gap);
+}
+
+.download .download-element {
+  display: table;
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 15px 0;
+  background-color: var(--c-accent);
+  color: var(--c-accent);
+  line-height: var(--lh-base);
+  text-decoration: none;
+  transition: all 0.5s ease;
+}
+
+.download .download-element:hover,
+.download .download-element:focus {
+  background-color: var(--c-brand);
+  text-decoration: none;
+}
+
+/* the three .col-xs-12 parts: floated full-width rows; the icon cell is 1px + padding */
+.download .download-element-icon,
+.download .download-element-text,
+.download .download-element-button {
+  position: relative;
+  display: block;
+  float: left;
+  width: 100%;
+  min-height: 1px;
+  padding: 0 15px;
+}
+
+.download .download-element-icon {
+  width: 30px;
+  color: var(--c-white);
+}
+
+.download .download-element-glyph {
+  display: inline-block;
+  margin-right: 20px;
+  font-size: 50px;
+  line-height: 1;
+}
+
+/* fa fa-file-pdf-o fa-4x */
+.download .download-element-glyph::before {
+  content: "\f1c1";
+  font-family: var(--ff-icon);
+  font-weight: normal;
+  line-height: 1;
+}
+
+.download .download-element-text p {
+  margin: 0;
+  line-height: inherit;
+}
+
+.download .download-element-text-title {
+  display: block;
+  color: var(--c-white);
+  text-transform: uppercase;
+}
+
+.download .download-element-text-extension {
+  display: block;
+  color: var(--c-text);
+}
+
+.download .download-element:hover .download-element-text-extension,
+.download .download-element:focus .download-element-text-extension {
+  color: var(--c-white);
+}
+
+.download .download-element-button {
+  text-align: right;
+}
+
+/* .btn.btn-default */
+.download .download-element-btn {
+  display: inline-block;
+  padding: 5px 35px;
+  border: 1px solid var(--c-white);
+  border-radius: 3px;
+  background-color: var(--c-white);
+  color: var(--c-accent);
+  font-weight: var(--fw-regular);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.download .download-element-btn p {
+  display: inline;
+  margin: 0;
+  line-height: inherit;
+}
+
+/* fa fa-arrow-circle-o-right, followed by the source's space */
+.download .download-element-arrow {
+  display: inline-block;
+  margin-right: 0.25em;
+}
+
+.download .download-element-arrow::before {
+  content: "\f18e";
+  font-family: var(--ff-icon);
+  font-weight: normal;
+  line-height: 1;
+}
+
+@media (width >= 768px) {
+  .download .download-container {
+    width: var(--container-sm);
+  }
+}
+
+@media (width >= 992px) {
+  .download .download-container {
+    width: var(--container-md);
+  }
+}
+
+@media (width >= 1200px) {
+  .download .download-container {
+    width: var(--container);
+  }
+}

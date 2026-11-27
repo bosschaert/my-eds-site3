@@ -1,0 +1,136 @@
+{
+  "slug": "de-partnergaragen",
+  "type": "program",
+  "renderBranch": "A'",
+  "template": "de-autoversicherung",
+  "modules": [
+    "hero",
+    "text-columns",
+    "teaser-image",
+    "logolist"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": null,
+    "css": "67bf22785d24"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Partnergaragen - Volkswagen Financial Services - VVD Suisse",
+    "description": null,
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Partnergaragen - Volkswagen Financial Services - VVD Suisse",
+    "url": "https://www.vwfs.ch/de/partnergaragen/"
+  },
+  "migratedAt": "2026-11-26T14:40:25Z",
+  "designMdSha": "ddeba1f1eb9a",
+  "designJsonSha": "63bfa132dc09",
+  "sourceCurrentSha": "a92cc74030e1",
+  "sourceProposedSha": "a5d2770209a4",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-autoversicherung",
+  "archetypeSha": "fedbcf1ef813",
+  "variants": [
+    "hero.focus-left logolist.quarter logolist.third",
+    "no texticon module; teaser-image (landing block)"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity",
+    "variance-probe",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "content-count": "content-diff: 57 (0 structural 🔴) (cp-cd-partnergaragen.log)",
+    "delivery-lint": "FAIL: 0 P0 · 2 P1 · 1 P2 (delivery-lint --path /de/partnergaragen)",
+    "content-fidelity": "published-origin content-presence (body root both sides) 1440 + 360: MISSING 0 / HIDDEN 0 (unternehmen: 1 = obfuscated e-mail href, documented override); content-diff live vs preview looks-same 0 / nothing-lost 0; block-roundtrip --ew 0 structural (download: prototype href relativised by migrate — instrument) (cluster-program)",
+    "variance-probe": "■ https://www.vwfs.ch/de/partnergaragen/: 5 delta(s) — variants [hero.focus-left logolist.quarter logolist.third, no texticon module; teaser-image (landing block)] (cp-variance3.log)",
+    "media-reconcile": "media-reconcile --file content/de/partnergaragen.html: 9 hosted, 0 omit, 0 unresolved (cp-mr-partnergaragen.log); .plain.html 0 about:error"
+  },
+  "contentDeviations": [
+    {
+      "kind": "link-label",
+      "source": "logo link title=\"https://www.volkswagen-nutzfahrzeuge.ch/de/haendlersuche.html\"",
+      "target": "sr-only brand name \"VW Nutzfahrzeuge\"",
+      "reason": "the source's link title is its URL; the tile names the brand (archetype's accepted deviation)"
+    },
+    {
+      "kind": "link-label",
+      "source": "logo link title=\"https://www.seat.ch/de/haendlersuche.html\"",
+      "target": "sr-only brand name \"SEAT Schweiz\"",
+      "reason": "the source's link title is its URL; the tile names the brand (archetype's accepted deviation)"
+    },
+    {
+      "kind": "link-label",
+      "source": "logo link title=\"https://www.cupraofficial.ch/de/services/cupra-partnersuche\"",
+      "target": "sr-only brand name \"CUPRA Schweiz\"",
+      "reason": "the source's link title is its URL; the tile names the brand (archetype's accepted deviation)"
+    },
+    {
+      "kind": "link-label",
+      "source": "logo link title=\"https://www.stopgo.ch/de/partnersuche.html\"",
+      "target": "sr-only brand name \"stop+go\"",
+      "reason": "the source's link title is its URL; the tile names the brand (archetype's accepted deviation)"
+    }
+  ],
+  "assetsBundled": 13,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/fr/assurance-voiture/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/assicurazione-auto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr/assurance-voiture/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/assicurazione-auto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/impressum/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/art-45-vag/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/verhaltensgrundsaetze/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/sitemap/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kooperationen/",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "de/partnergaragen/index.html",
+  "outputPathDefault": null,
+  "sidecar": "de/partnergaragen/_meta.json",
+  "driverVersion": "1"
+}

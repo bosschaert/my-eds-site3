@@ -1,0 +1,114 @@
+{
+  "slug": "de-ratenversicherung",
+  "type": "program",
+  "renderBranch": "A'",
+  "template": "de-autoversicherung",
+  "modules": [
+    "hero",
+    "text-columns",
+    "texticon"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": null,
+    "css": "67bf22785d24"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Ratenversicherung – Sorgloses Leasing - Volkswagen Financial Services - VVD Suisse",
+    "description": "Unsere umfassende Ratenversicherung bietet fairen und verlässlichen Schutz, damit Sie Ihre Leasingrate auch bei unerwarteten Umständen bewältigen können.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Ratenversicherung – Sorgloses Leasing - Volkswagen Financial Services - VVD Suisse",
+    "description": "Unsere umfassende Ratenversicherung bietet fairen und verlässlichen Schutz, damit Sie Ihre Leasingrate auch bei unerwarteten Umständen bewältigen können.",
+    "url": "https://www.vwfs.ch/de/ratenversicherung/"
+  },
+  "migratedAt": "2026-11-26T14:40:25Z",
+  "designMdSha": "ddeba1f1eb9a",
+  "designJsonSha": "63bfa132dc09",
+  "sourceCurrentSha": "f1ec50da121d",
+  "sourceProposedSha": "8471ceba8687",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-autoversicherung",
+  "archetypeSha": "fedbcf1ef813",
+  "variants": [
+    "hero.focus-left",
+    "texticon: 6 tiles in 2 rows text-columns: 4 empty text modules (empty block, .text:empty BFC)"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity",
+    "variance-probe",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "content-count": "content-diff: 39 (0 structural 🔴) (cp-cd-ratenversicherung.log)",
+    "delivery-lint": "FAIL: 0 P0 · 2 P1 · 1 P2 (delivery-lint --path /de/ratenversicherung)",
+    "content-fidelity": "published-origin content-presence (body root both sides) 1440 + 360: MISSING 0 / HIDDEN 0 (unternehmen: 1 = obfuscated e-mail href, documented override); content-diff live vs preview looks-same 0 / nothing-lost 0; block-roundtrip --ew 0 structural (download: prototype href relativised by migrate — instrument) (cluster-program)",
+    "variance-probe": "■ https://www.vwfs.ch/de/ratenversicherung/: 4 delta(s) — variants [hero.focus-left, texticon: 6 tiles in 2 rows text-columns: 4 empty text modules (empty block, .text:empty BFC)] (cp-variance3.log)",
+    "media-reconcile": "media-reconcile --file content/de/ratenversicherung.html: 7 hosted, 0 omit, 0 unresolved (cp-mr-ratenversicherung.log); .plain.html 0 about:error"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 11,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/fr/assurance-voiture/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/assicurazione-auto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr/assurance-voiture/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/assicurazione-auto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/impressum/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/art-45-vag/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/verhaltensgrundsaetze/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/sitemap/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kooperationen/",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "de/ratenversicherung/index.html",
+  "outputPathDefault": null,
+  "sidecar": "de/ratenversicherung/_meta.json",
+  "driverVersion": "1"
+}

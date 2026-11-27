@@ -1,258 +1,286 @@
 <!-- stardust:provenance
-  writtenBy:        stardust:extract
-  writtenAt:        2026-10-09T17:25:38Z
-  mode:             --prep (replica, same-design migration; descriptive of the live site)
+  writtenBy: stardust:extract
+  writtenAt: 2026-11-26T13:20:00Z
+  mode: descriptive (current state of https://www.vwfs.ch/, --prep, replica flow)
   readArtifacts:
     - stardust/current/_brand-extraction.json
     - stardust/current/_computed-styles.json
-    - stardust/current/assets/css/site.css
-    - stardust/current/pages/*.html (99)
+    - stardust/current/pages/*.json (18 live Playwright renders)
+    - stardust/chrome/header-contract.json
   synthesizedInputs: []
-  stardustVersion:  0.31.0
+  stardustVersion: 0.46.8
 -->
 ---
-name: Continental
-description: Corporate site of Continental AG — "The Future in Motion" (current state, descriptive)
+name: Volkswagen Financial Services Schweiz AG
+description: Insurance services for VW Group vehicle owners in Switzerland — "Wir versichern, was Sie bewegt."
 colors:
-  continental-orange: "#ffa500"
-  hover-amber: "#e38702"
-  black: "#000000"
-  white: "#ffffff"
-  light-gray: "#f0f0f0"
-  mid-gray: "#cdcdcd"
-  slate-gray: "#6b6b6b"
-  pastel-yellow: "#f4cf9b"
+  petrol-navy: "#004666"
+  steel-blue: "#80b0c8"
+  cta-olive: "#95a946"
+  cta-olive-hover: "#758537"
+  cta-olive-hover-border: "#6f7e34"
+  slate-text: "#4c5356"
+  ink: "#333333"
+  paper: "#ffffff"
+  mist-grey: "#eeeff0"
+  hairline: "#cbcccc"
+  caption-veil: "rgba(255, 255, 255, 0.7)"
+  icon-bar-grey: "#888888"
 typography:
-  display:
-    fontFamily: "ContinentalStagSansW, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
-    fontSize: "52.5px"
-    fontWeight: 500
-    lineHeight: "61.25px"
-    letterSpacing: "0.2px"
-  headline:
-    fontFamily: "ContinentalStagSansW, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
-    fontSize: "39.375px"
-    fontWeight: 500
-    lineHeight: "43.75px"
-    letterSpacing: "0.2px"
-  title:
-    fontFamily: "ContinentalStagSansW, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+  hero-caption-title:
+    fontFamily: "\"Merriweather Sans\", Arial, sans-serif"
+    fontSize: "20px"
+    fontWeight: 400
+    lineHeight: "60px"
+    letterSpacing: "normal"
+  hero-subtitle:
+    fontFamily: "\"Merriweather Sans\", Arial, sans-serif"
+    fontSize: "30px"
+    fontWeight: 300
+    lineHeight: "50px"
+    letterSpacing: "normal"
+  statement:
+    fontFamily: "\"Merriweather Sans\", Arial, sans-serif"
     fontSize: "35px"
     fontWeight: 300
-    lineHeight: "42px"
-    letterSpacing: "0.2px"
-  subtitle:
-    fontFamily: "ContinentalStagSansW, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
-    fontSize: "26.25px"
-    fontWeight: 500
-    lineHeight: "28px"
-    letterSpacing: "1px"
-  card-title:
-    fontFamily: "ContinentalStagSansW, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
-    fontSize: "24px"
-    fontWeight: 600
-    lineHeight: 1.2
-  body:
-    fontFamily: "ContinentalStagSansW, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
-    fontSize: "17.5px"
-    fontWeight: 300
-    lineHeight: 1.4
+    lineHeight: "54px"
     letterSpacing: "normal"
-  label:
-    fontFamily: "ContinentalStagSansW, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
-    fontSize: "16px"
+  headline:
+    fontFamily: "\"Merriweather Sans\", Arial, sans-serif"
+    fontSize: "28px"
+    fontWeight: 400
+    lineHeight: "32px"
+    letterSpacing: "normal"
+  section-title:
+    fontFamily: "\"Merriweather Sans\", Arial, sans-serif"
+    fontSize: "25px"
+    fontWeight: 400
+    lineHeight: "27px"
+    letterSpacing: "normal"
+  subhead:
+    fontFamily: "\"Merriweather Sans\", Arial, sans-serif"
+    fontSize: "20px"
+    fontWeight: 700
+    lineHeight: "20px"
+    letterSpacing: "normal"
+  tile-title:
+    fontFamily: "\"Merriweather Sans\", Arial, sans-serif"
+    fontSize: "18px"
     fontWeight: 600
-    lineHeight: 1.4
+    lineHeight: "20px"
+    letterSpacing: "normal"
+  body:
+    fontFamily: "\"Merriweather Sans\", Arial, sans-serif"
+    fontSize: "16px"
+    fontWeight: 300
+    lineHeight: "22px"
+    letterSpacing: "normal"
+  nav:
+    fontFamily: "\"Merriweather Sans\", Arial, sans-serif"
+    fontSize: "16px"
+    fontWeight: 700
+    letterSpacing: "normal"
+  button:
+    fontFamily: "\"Merriweather Sans\", Arial, sans-serif"
+    fontSize: "16px"
+    fontWeight: 400
+    letterSpacing: "normal"
 rounded:
   none: "0px"
-  pill: "24px"
-  icon: "28px"
-  input: "48px"
-  circle: "50%"
+  sm: "3px"
+  md: "5px"
 spacing:
-  xs: "8px"
-  sm: "16px"
-  md: "24px"
-  lg: "32px"
-  xl: "48px"
-  2xl: "64px"
-  gutter-lg: "104px"
+  button-y: "6px"
+  button-x: "12px"
+  caption-bleed: "12px"
+  caption-bleed-narrow: "7px"
 components:
   button-primary:
-    backgroundColor: "{colors.continental-orange}"
-    textColor: "{colors.black}"
-    typography: "{typography.body}"
-    rounded: "{rounded.pill}"
-    padding: "10px 24px"
-    height: "48px"
+    backgroundColor: "{colors.cta-olive}"
+    textColor: "{colors.paper}"
+    typography: "{typography.button}"
+    rounded: "{rounded.md}"
+    padding: "6px 12px"
   button-primary-hover:
-    backgroundColor: "{colors.slate-gray}"
-    textColor: "{colors.white}"
-  button-secondary:
-    backgroundColor: "{colors.white}"
-    textColor: "{colors.black}"
-    rounded: "{rounded.pill}"
-    padding: "10px 24px"
-  button-secondary-hover:
-    backgroundColor: "{colors.continental-orange}"
-  button-tertiary:
-    backgroundColor: "{colors.slate-gray}"
-    textColor: "{colors.white}"
-    rounded: "{rounded.pill}"
-    padding: "10px 24px"
-  button-hollow:
-    textColor: "{colors.black}"
-    rounded: "{rounded.pill}"
-    padding: "10px 24px"
-  button-hollow-hover:
-    backgroundColor: "{colors.continental-orange}"
-  nav-link:
-    textColor: "{colors.slate-gray}"
-    typography: "{typography.label}"
-    padding: "6px 10px"
-  nav-link-hover:
-    textColor: "{colors.hover-amber}"
-  header-logo-flag:
-    backgroundColor: "{colors.continental-orange}"
-    textColor: "{colors.black}"
-    width: "255px"
-    height: "160px"
-  breadcrumb:
-    textColor: "{colors.slate-gray}"
-  footer:
-    backgroundColor: "{colors.light-gray}"
-    textColor: "{colors.black}"
-  input-search:
-    backgroundColor: "{colors.light-gray}"
-    rounded: "{rounded.input}"
-  teaser-card:
-    textColor: "{colors.black}"
-    typography: "{typography.card-title}"
+    backgroundColor: "{colors.cta-olive-hover}"
+    textColor: "{colors.paper}"
+  button-download:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.petrol-navy}"
+    rounded: "{rounded.sm}"
+  hero-caption-title:
+    backgroundColor: "{colors.petrol-navy}"
+    textColor: "{colors.paper}"
+    typography: "{typography.hero-caption-title}"
     rounded: "{rounded.none}"
+  hero-caption-subtitle:
+    backgroundColor: "{colors.caption-veil}"
+    textColor: "{colors.petrol-navy}"
+    typography: "{typography.hero-subtitle}"
+  sticky-tab-calculator:
+    backgroundColor: "{colors.steel-blue}"
+    textColor: "{colors.paper}"
+    typography: "{typography.nav}"
+  sticky-tab-contact:
+    backgroundColor: "{colors.petrol-navy}"
+    textColor: "{colors.paper}"
+    typography: "{typography.nav}"
+  download-box:
+    backgroundColor: "{colors.steel-blue}"
+    textColor: "{colors.paper}"
+    rounded: "{rounded.none}"
+  social-strip:
+    backgroundColor: "{colors.mist-grey}"
+    textColor: "{colors.slate-text}"
+  footer:
+    backgroundColor: "{colors.petrol-navy}"
+    textColor: "{colors.paper}"
+  nav-link:
+    textColor: "{colors.slate-text}"
+    typography: "{typography.nav}"
+  nav-link-hover:
+    textColor: "{colors.steel-blue}"
+  text-link:
+    textColor: "{colors.steel-blue}"
+  text-link-hover:
+    textColor: "{colors.petrol-navy}"
 ---
 
-# Design System: Continental
+# Design System: Volkswagen Financial Services Schweiz AG
+
+_Descriptive snapshot of the live site (https://www.vwfs.ch/, captured 2026-11-26). It records what is, not what should be._
 
 ## Overview
 
-**Creative North Star: "The Orange Flag"**
+**Creative North Star: "Navy Caption on a Sunlit Road"**
 
-Continental's corporate site is a white, photo-led, grid-disciplined system hung from one unmistakable device: the orange (#ffa500) logo flag that drops from the top-left of a white meta bar on every page. Orange is the only brand hue; everything else is black type, white ground and a short ladder of greys. Depth comes from full-bleed photography in the stage slider and section background images, not from shadows or gradients.
+The site is a calm, corporate insurance brochure for VW Group drivers in Switzerland. Every page except three utility pages (Art. 45 VAG, Verhaltensgrundsätze, Sitemap) opens on a 460px, full-bleed lifestyle photo: people in cars, often convertibles, in warm sunlight. A short caption sits in the lower left as a stack of two highlight strips, a solid petrol-navy box with a white title and a translucent white strip with a large, light navy promise. The rest of the page is quiet: white ground, one sans family (Merriweather Sans) used light for body and regular for headings, petrol navy for every heading, and thin grey hairlines between columns.
 
-Density is moderate and corporate. Fluid containers with wide side margins (104px at ≥1279px) hold Bootstrap-style 12-column rows of teaser cards and text-image blocks, separated by a steady 64px content rhythm. Type is a single licensed family, ContinentalStagSansW, set Light (300) for body and Book/Med for headings and UI, which keeps the voice calm and factual. Interaction is quiet: links and nav turn amber (#e38702), orange pill buttons turn slate grey with white text, all on a 150ms ease-in-out.
+Density is low and content is short. Sections are stacked Bootstrap 3 modules inside a centred container: an intro text, a row of icon tiles, the group-brand logo strip, a wide image teaser, and a download box. Conversion is handled by system chrome rather than page content. Two sticky tabs on the right edge ("Prämienrechner", "Kontakt") appear on every page, and an olive-green button is the only saturated call to action. Color is used for roles, not decoration: navy carries the brand, steel blue marks links and secondary surfaces, green marks the CTA.
+
+The site uses no gradients, no elevation shadows and almost no rounding. The one recurring trick is `box-shadow` used as horizontal padding on the hero caption strips (±12px solid spread). It makes the highlight boxes bleed past their text.
 
 **Key Characteristics:**
-- One brand color (#ffa500) on black and white; greys for structure.
-- Orange logo flag + white meta bar + mega-menu main nav on every page.
-- Full-bleed hero stage slider with h1-size headline and orange pill CTA.
-- Pill-shaped CTAs (24px radius, 48px tall); square-cornered cards and images.
-- Light-weight body copy at 17.5px root.
-- Flat surfaces: shadows only on the sticky header and slider arrows.
+- Full-bleed 460px photo hero with a stacked navy/veil caption in the lower left, on 14 of 17 distinct pages.
+- One family, Merriweather Sans: 300 body, 400 headings, 600/700 for small titles. All headings are petrol navy.
+- Three-color role system: petrol navy #004666 (brand), steel blue #80b0c8 (links, secondary), olive #95a946 (CTA).
+- Square geometry. 5px radius only on buttons, 3px on the download button, 0 everywhere else.
+- Persistent right-edge sticky tabs, a grey social strip and a navy footer on every page.
+- Trilingual (de/fr/it). The same templates are reused with localized copy.
 
 ## Colors
 
-A single saturated orange carries the brand against pure black and white, supported by three neutrals and one hover amber.
+A restrained cool palette: petrol navy and steel blue on white, with one olive-green accent kept for buttons.
 
 ### Primary
-- **Continental Orange** (#ffa500, CSS `orange`): logo flag, mobile meta bar, primary pill buttons, hollow-button hover fill, `.o-container.is-yellow` bands, job-card borders.
+- **Petrol Navy** (#004666): every heading (h1–h4), the hero caption title box, the footer band, the sticky "Kontakt" tab, the active language link and the hover target for links. It covers 5.38 Mpx² of surface across the crawl (census `aggregate.colors[2]`, e.g. https://www.vwfs.ch/de/ `#wir-versichern-was-sie-bewegt h1`).
 
 ### Secondary
-- **Hover Amber** (#e38702): hover color for every text link, main-nav link and breadcrumb link. Never a fill.
-- **Slate Gray** (#6b6b6b): main-nav link color, meta-bar items, primary-button hover fill, tertiary button background.
+- **Steel Blue** (#80b0c8): text links and inactive language links, top-nav hover, the sticky "Prämienrechner" tab and the PDF download boxes (census `aggregate.colors[1]`, e.g. /de/sitemap/ nav links). It also fills the icon-tile illustrations.
+
+### Tertiary
+- **CTA Olive** (#95a946): background and border of `.btn-success` buttons ("Hier mehr erfahren", "Jetzt Angebot anfordern", "Ihre Leistungen im Detail"). On hover the fill turns #758537 with border #6f7e34. Only 16 button instances across the crawl (census `aggregate.hover[3]`).
 
 ### Neutral
-- **Black** (#000000): all body and heading text, button labels, hollow-button border.
-- **White** (#ffffff): page ground, desktop meta bar, `.o-container.is-white` bands, secondary buttons.
-- **Light Gray** (#f0f0f0): footer, `.is-lightgray` bands, search inputs, tab borders.
-- **Mid Gray** (#cdcdcd): dividers, country-selector rules, `.is-gray` bands.
-- **Pastel Yellow** (#f4cf9b): occasional `.is-pastel-yellow` bands on home and press hubs. Pastel red/blue/green bands are defined in CSS but rare or unused.
+- **Paper** (#ffffff): page ground, header bar, and text on navy/steel/olive fills.
+- **Slate Text** (#4c5356): body copy and top-nav links.
+- **Ink** (#333333): advantage list items on the landing pages.
+- **Mist Grey** (#eeeff0): the social strip, the advantages box and the sitemap band.
+- **Hairline** (#cbcccc): 1px column dividers (`col-border-horizontal`), accordion row borders, logo-strip cells.
+- **Caption Veil** (rgba(255,255,255,0.7)): the translucent strip behind the hero subtitle.
 
 ### Named Rules
-**The One Hue Rule.** Orange is the only chromatic brand color; it appears as fills (flag, buttons, bands), never as body text.
-
-**The Amber Hover Rule.** Hover on text means #e38702; hover on an orange button means slate grey with white text.
+**The Navy Headings Rule.** Every heading on the site, h1 through h4, is #004666. Headings never take steel blue, green or slate.
+**The One Green Rule.** Olive #95a946 appears only as a button fill/border. It is never used for text, icons or surfaces.
 
 ## Typography
 
-**Display Font:** ContinentalStagSansW (with -apple-system, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif)
-**Body Font:** ContinentalStagSansW (same stack)
+**Display Font:** Merriweather Sans (with Arial, sans-serif)
+**Body Font:** Merriweather Sans (with Arial, sans-serif)
 
-**Character:** A single corporate grotesque in three faces (Light 300, Book 400, Med 700). Light body copy and Book-weight headings give a restrained, technical tone; Med appears only on interactive and card labels. The font is licensed: do not rehost.
+**Character:** A humanist sans with slightly calligraphic terminals. Light 300 body and large 300 display lines read soft and friendly. Regular 400 headings stay understated. Weights are requested from Google Fonts at 300/400/700/800 (normal and italic).
 
 ### Hierarchy
-- **Display** (500 → Book face, 52.5px / 61.25px at ≥1279px; 43.75px at ≥767px; 32.8px mobile): page and stage h1 (`h1, .u-text-h1`, `.c-heroteaser__title`).
-- **Headline** (500, 39.375px / 43.75px at ≥1279px; 32.8px tablet; 26.25px mobile): section h2.
-- **Title** (300, 35px / 42px at ≥1279px; 32.8px tablet; 26.25px mobile): h3. The census also records 30px/600 h3 instances inside components.
-- **Subtitle** (500, 26.25px / 28px, letter-spacing 1px; 21.9px mobile): h4.
-- **Card title** (600 → Med face, 24px / 1.2): `.c-teaser__header`, fact-box numbers (24px; 42px at ≥1023px).
-- **Body** (300, 17.5px / 1.4): paragraphs and rich text; root font-size is 17.5px and all spacing is authored in rem.
-- **Label** (600, 16px): main-nav links; buttons use 600 at 17.5px; footer column headers 600 at 20px.
+- **Statement** (300, 35px, 54px; 20px/40px at 360): the large promise inside the image teaser ("Wir haben auf jede Ihrer Versicherungsfragen eine einfache Antwort.").
+- **Hero subtitle** (300, 30px, 50px): the promise line on the hero veil strip, in navy.
+- **Headline / h1** (400, 28px, 32px): the first module heading under the hero.
+- **Section title / h2** (400, 25px, 27px; 18px inside the teaser at 360): module headings.
+- **Hero caption / h3** (400, 20px, 60px): white on the navy caption box. Content h3 is 700, 20px, 20px.
+- **Tile title / h4** (600, 18px, 20px): icon-tile and teaser-card titles. 600 is not a loaded face, so the browser resolves it to 700.
+- **Body** (300, 16px, 22px): paragraphs and lists in #4c5356.
+- **Nav / Label** (700, 16px): top-nav links, sticky tabs and footer links. No uppercase anywhere: 0% of 80 headings are uppercase. The only uppercase use is the sitemap band (`.text-uppercase`).
 
 ### Named Rules
-**The Light Body Rule.** Running text is weight 300. Bold emphasis uses the Med face (700) because no 500/600 face exists.
-
-**The Ad-hoc Ramp Rule.** Sizes are rem multiples of 17.5px (3, 2.25, 2, 1.5, 1.25, 1), not a modular scale (h1→h4 ratios 1.33 / 1.13 / 1.33).
+**The Light Promise Rule.** Large promise lines (30–35px) are set in weight 300, never bold. Emphasis comes from size and the navy/veil strip, not weight.
 
 ## Layout
 
-Fluid, not capped: `.container` uses side margins of 8px (mobile), 40px (≥767px) and 104px (≥1279px); the header meta bar caps at 1920px. Content sits in `.o-container` section bands (padding 48px top / 64px bottom; 76px side padding ≥767px) that carry a background variant (`is-white`, `is-lightgray`, `is-gray`, `is-pastel-yellow`, or a `has-image` background photo). Inside, a Bootstrap-derived 12-column row with 16px gutters (32px between columns) lays out teaser grids at col-12 → col-sm-6 → col-md-4/3 → col-lg-3. Consecutive content elements are spaced 64px apart (`.o-page__ce`). Spacing steps are 8px multiples authored in rem (8, 16, 24, 32, 40, 48, 64, 76, 104).
-
-Source breakpoints (site.css, `--current-breakpoint`): sm 767px, md 1023px, lg 1279px, xl 1680px; max-width counterparts at 766.98 / 1022.98 / 1278.98px. The header switches from burger/off-canvas to the full main nav at 1279px; the logo flag grows from 150×56px (mobile) to 220×136px (≥767) to 255×160px (≥1023).
+The layout is a Bootstrap 3 grid: a centred `.container` with `.row`/`.col-sm-*` columns. A section is a `.module` (`p-y-0`/`p-t-0`), optionally wrapped in `.module-theme` with `.module-background`/`.module-overlay` for themed bands (`-secondary` is the navy footer, `-primary` is themed). The fixed header is 131px tall at 1440 (`navbar-fixed-top`). Below it, the hero slider (slick, one slide, arrows hidden) is a 1920×460 focal-point crop. Content modules use 2-, 3- and 6-column patterns: two teaser cards (`col-sm-6`), three icon tiles or three contact columns (`col-sm-4`), and six logos (`col-xs-6 col-sm-3 col-md-2`). Columns are separated by 1px #cbcccc hairlines, not gaps or cards. At 360 the columns stack, the hero subtitle stays 30px/50px and the teaser statement drops to 20px/40px. The census recorded no padding or gap histogram, so the spacing scale was not measured. The container cap is measured by cap-probe (`extensions.breakpoints`).
 
 ## Elevation & Depth
 
-Flat by default. Depth comes from photography (full-bleed stage slides, section background images) and tonal bands, not shadows. Only two shadows recur.
+The system is flat. No elevation shadows, gradients or blur appear anywhere in the crawl. Depth comes from photography and tonal bands: white content, a mist-grey social strip and a navy footer. The only `box-shadow` values are flat solid spreads that widen the hero caption highlight boxes horizontally.
 
 ### Shadow Vocabulary
-- **Sticky header** (`box-shadow: 0 0 5px #969696`): `.o-header__meta.is-sticky` once the page scrolls.
-- **Slider arrow** (`box-shadow: 0 0 3px 0 rgba(0,0,0,.4)`): white-ringed circular arrows on hero sliders, for legibility over photos.
-- **Overlay panel** (`box-shadow: 0 3px 20px rgba(0,0,0,.2)`): dropdown and modal panels.
+- **Caption bleed, navy** (`box-shadow: rgb(0,70,102) 12px 0 0 0, rgb(0,70,102) -12px 0 0 0`): the hero caption title box. 24 elements.
+- **Caption bleed, veil** (`box-shadow: rgba(255,255,255,0.7) 12px 0 0 0, rgba(255,255,255,0.7) -12px 0 0 0`): the hero subtitle strip. 21 elements. A 7px variant has 10 elements.
 
 ### Named Rules
-**The Flat Card Rule.** Teaser cards have no shadow, border or radius; the image edge and the type do the work.
+**The Flat Brochure Rule.** Surfaces never float. Separation is a hairline, a tonal band or a photo edge.
 
 ## Shapes
 
-Two shape vocabularies coexist: rectangles for content and pills/circles for controls. Images, teaser cards and section bands are square-cornered. Buttons are pills (24px radius on a 48px height), form inputs are rounded at 48px (search 34px), icon backgrounds are 28px circles (the cross-page radius mode), and slider arrows, play buttons and radios are 50% circles. A faint 120° grey gradient (5–10% alpha) fills lazy-loading image placeholders.
+The form language is rectangular. Photos, bands, tiles, teaser cards and download boxes all have square corners. Two radii exist: 5px on `.btn` buttons and the mobile hamburger toggle (31 elements), and 3px on the inner button of the download box (6). The 1px radius in the census belongs only to the hamburger icon bars. Icon tiles carry a `.circle` wrapper class, but the census recorded no circular radius, so the round shapes are in the icon artwork itself. Borders are single 1px #cbcccc vertical dividers.
 
 ## Components
 
 ### Buttons
-- **Shape:** pill (24px radius), min-height 48px, padding 10px 24px, Med 600 at 17.5px.
-- **Primary:** orange #ffa500 fill, black label; optional leading 14px icon (internal chevron, download, external, mail).
-- **Hover / Focus:** fill → slate #6b6b6b, label → white, 150ms ease-in-out.
-- **Secondary:** white fill, black label, orange icon; hover fills orange. **Tertiary:** slate fill, white label; hover #969696. **Hollow:** 1px black border, transparent; hover fills orange. On orange bands, primary buttons flip to white.
+- **Shape:** gently squared (5px).
+- **Primary:** olive #95a946 fill with a 1px #95a946 border, white Merriweather Sans 400 16px, padding 6px 12px. No shadow, no uppercase.
+- **Hover / Focus:** fill #758537, border #6f7e34 (Bootstrap `btn-success` darkening). No focus styling was captured.
+- **Download button:** a white `btn-default` inside the steel-blue download box, navy text, `fa-arrow-circle-o-right` icon, 3px radius, label "Jetzt downloaden".
 
 ### Cards / Containers
 - **Corner Style:** square (0).
-- **Background:** inherits the section band.
-- **Shadow Strategy:** none (see Elevation).
-- **Internal Padding:** image then 24px gap, header 24px/600, text, link.
+- **Background:** transparent on white. The advantages box is mist grey (#eeeff0) and the download box is steel blue (#80b0c8).
+- **Shadow Strategy:** none (see Elevation & Depth).
+- **Border:** 1px #cbcccc vertical hairlines between sibling columns only.
+- **Internal Padding:** not measured by the census.
 
 ### Inputs / Fields
-- **Style:** light-gray #f0f0f0 fill, no border, 48px radius (search 34px), orange or icon submit circle.
-- **Focus:** browser default; no custom ring captured.
+- **Style:** only on /de/kontakt/ (Umbraco Forms, two-column fieldsets, dropdowns for salutation and request type, reCAPTCHA v2, "Senden" button). The computed-style census timed out on that page at both widths, so field tokens are not captured.
 
 ### Navigation
-- **Meta bar:** fixed, white at ≥767px (orange on mobile), 80–84px tall, holding the orange logo flag (logo + "The Future in Motion" slogan), country selector, language menu and quick search.
-- **Main nav:** `c-main-nav` links in slate #6b6b6b, 600 at 16px, hover amber; mega dropdowns with title, text and link lists. Below 1279px: burger + off-canvas.
-- **Breadcrumb:** `c-breadcrumb` 500-weight links in black/slate, hover amber, paired with `c-pageoptions` share.
-- **Footer:** #f0f0f0, social icon row, four link columns (Contact Us, Quick Access, Websites, Terms & Conditions) that collapse to accordions on mobile, copyright line.
+- **Header:** fixed white bar, 131px at 1440. The VWFS Schweiz wordmark (410×40 PNG) is centred. The de | fr | it language list sits top right (active navy, others steel blue). A hairline rule (`.nav-header-border`) sits above a centred single row of six text links (Slate Text 700 16px, hover steel blue, active underlined). There are no dropdowns or mega menus (header contract: 0 controls at 390 and 1440). Below the breakpoint, a hamburger (`.navbar-toggle`, three #888 bars) collapses the row.
+- **Sticky side tabs:** `nav.sidebar-nav`, fixed to the right edge (105×140 at y=380). "Prämienrechner" (fa-calculator, steel blue) is stacked above "Kontakt" (fa-at, navy), with white 700 labels. On every page.
+- **Footer:** a mist-grey social strip (four columns of FontAwesome icon + "VWFS auf Facebook/Xing/LinkedIn/Youtube"), then a solid navy band with a centred pipe-divided row of 8 white links and the copyright line.
 
-### Hero stage (signature)
-`c-heroteaser-fixed--slider`: full-bleed photographic slides with an h1-size title (black or white text variant), description and one or two orange pill CTAs, white-ringed circular arrows and dots. Interior pages use the single `c-heroteaser` / `--small` stage.
+### Hero Caption (signature)
+A full-bleed CSS-background photo (1920×460 focal crop) with a lower-left stack: the h3 title in a navy box (white 20px/60px, extended ±12px by box-shadow) above the subtitle on a rgba(255,255,255,0.7) strip (navy 30px/300/50px, same bleed). The slick carousel always has a single slide on the crawled pages, and its arrows are hidden.
+
+### Icon Tiles
+A `.row.texticon-elements` of `col-sm-4` tiles, each with an illustrated icon image (steel-blue artwork), an h4 18px/600 navy title and a short body line. Used for "Ihre Vorteile im Überblick" and the customer-promise values (3, 6 or 7 tiles).
+
+### Brand Logo Strip
+Six grey group-brand logos (VW, VW Nutzfahrzeuge, Audi, Skoda, SEAT, Cupra; 165×82 each) in a single row, with an optional h2 above. The same six image URLs appear on 8 pages.
+
+### Image Statement Teaser
+A wide photo (1140×490) with a light 35px navy statement set in short broken lines beside it and an optional h2 above.
+
+### Download Box
+A steel-blue block with a `fa-file-pdf-o` 4× icon, a title, the file name and size, and a white download button. The whole block is one link to a /media/*.pdf file.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep #ffa500 as the only chromatic fill, with black text on it.
-- **Do** use 24px-radius pills at 48px height for every CTA, hovering to #6b6b6b with white text.
-- **Do** keep cards, images and bands square-cornered and shadowless.
-- **Do** set body copy in ContinentalStagSansW Light 300 at 17.5px / 1.4, from a licensed source only.
-- **Do** hover text links to #e38702 over 150ms ease-in-out.
+- **Do** set every heading in petrol navy #004666 and body copy in #4c5356 at Merriweather Sans 300/16px/22px.
+- **Do** open content pages with the 460px photo hero and the stacked navy-box / veil-strip caption, extended ±12px with flat box-shadow.
+- **Do** keep olive #95a946 (hover #758537) for buttons only, at 5px radius and 6px 12px padding.
+- **Do** separate columns with 1px #cbcccc hairlines rather than card shadows.
+- **Do** keep the sticky "Prämienrechner"/"Kontakt" tabs, the social strip and the navy footer on every page.
 
 ### Don't:
-- **Don't** rehost the ContinentalStagSansW files; they are licensed.
-- **Don't** introduce gradients, card shadows or rounded image corners; the live site uses none.
-- **Don't** use orange for body text or long runs of copy.
-- **Don't** apply the stylesheet's Bootstrap `--primary: #007bff`; it is an unused framework default.
+- **Don't** add elevation shadows, gradients or rounded cards. The incumbent system has none.
+- **Don't** set the large promise lines in bold. They are weight 300.
+- **Don't** uppercase headings or nav. 0% of the captured headings are uppercase.
+- **Don't** introduce a second typeface. The FontAwesome 4.5 icon font is the only other face in use.

@@ -1,18 +1,11 @@
-# Inconsistency register — continental.com
+# Inconsistency register — www.vwfs.ch replica
 
-The ONLY permitted design deltas of this replica. **Empty — pure replica.**
+No entries — pure replica. Everything not listed here is frozen; any design
+delta found by the gate is a defect, not an improvement.
 
-| id | evidence | minimal change | status |
-|---|---|---|---|
-| — | — | — | — |
-
-## Measured divergences kept verbatim (not deltas)
-
-- **Content cap per template** (cap-probe, 2026-10-09, probe 2560): the page shell caps at
-  1920 px on every archetype; a 1460 px content container (`.o-container__content.container`)
-  caps the whole content root on legal, listing and country-selector pages, while home,
-  locale-home, hub, content, form and stories pages cap per module. Each template keeps its own
-  measured model — no unification.
-- **Audit tensions** in `stardust/current/brand-review.html` (unused Bootstrap `--primary`,
-  empty alt text on 80 % of images, generic "Find out more" labels) are improvement candidates,
-  not register entries: no audit was requested, so none ships.
+- **C0 foundation — mobile menu toggle accessible name** (non-visual): the source `button.navbar-toggle` has an empty `span.sr-only` and no accessible name; the EDS header gives it `aria-label` ("Navigation öffnen" / "Navigation schliessen"). No pixel change; chrome-parity EXTRA accepted via `stardust/replica/accepted.json`.
+- **C-deliver archetype-landing — e-mail link href** (non-visual): the source's contact column obfuscates `info@vwfs.ch` as `javascript:sendEmail('…')`; DA cannot author `javascript:` URLs, so the build links the same visible address as `mailto:info@vwfs.ch`. content-diff MISSING CTA accepted via `stardust/replica/accepted.json`.
+- **C-deliver archetype-landing — logo tile names** (non-visual): each logolist tile link keeps its authored brand name as screen-reader text (source: `title` attribute only; the CUPRA tile's source title is a URL, authored as "CUPRA Schweiz"). No pixel change.
+- **C-deliver archetype-form — disconnected-submission notice** (behavioural, hidden at rest): dynamic-features.md row 2 (contact-form, interim tier) requires an explicit message when the unconnected form is submitted; the `contact-form` block reveals one authored notice row ("Das Kontaktformular ist noch nicht verbunden – …") on a cancelled submit. New copy, not on the source; no pixel change at rest. The e-mail link on /de/kontakt follows the archetype-landing `mailto:` entry above. Remove both with the backend + reCAPTCHA wiring.
+- **C-deliver cluster-program — kundenversprechen h1** (non-visual): /de/kundenversprechen/ has no `<h1>` on the source (hero title `h3`, tiles `h4`); the delivery contract requires exactly one (delivery-lint P0), so the hero title "Unser Kundenversprechen" is authored as `h1`. The hero styles its title through `.hero-title :is(h1…h6)` — rendered identically (gate 1440 0 %, 360 0.21 %). Sidecar contentDeviations heading-level.
+- **C-deliver cluster-program — PDF download host** (non-visual): the garantieversicherung download tile links the source's root-relative `/media/1192/perfect_carlife_folder_2026_a5_d_low.pdf` as `https://www.vwfs.ch/media/1192/…` — da-media-upload rehosts images/mp4 only; the PDF stays on the source host. Same label and file; content-diff MISSING CTA accepted via `stardust/replica/accepted.json`. The unternehmen e-mail link (`javascript:sendEmail` → `mailto:flavia.hofmann@vwfs.ch`) follows the archetype-landing e-mail entry above.

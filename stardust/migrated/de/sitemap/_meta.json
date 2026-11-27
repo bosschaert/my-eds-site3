@@ -1,0 +1,101 @@
+{
+  "slug": "de-sitemap",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "de-datenschutz",
+  "modules": [
+    "text-columns"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "module-theme",
+    "module-theme"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": null,
+    "css": "67bf22785d24"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "- Volkswagen Financial Services - VVD Suisse",
+    "description": null,
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "- Volkswagen Financial Services - VVD Suisse",
+    "url": "https://www.vwfs.ch/de/sitemap/"
+  },
+  "migratedAt": "2026-11-26T15:06:22Z",
+  "designMdSha": "ddeba1f1eb9a",
+  "designJsonSha": "63bfa132dc09",
+  "sourceCurrentSha": "46caa0171ed4",
+  "sourceProposedSha": "1851163c8791",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-datenschutz",
+  "archetypeSha": "9efccc344f5f",
+  "variants": [
+    "text-columns.title-band",
+    "text-columns.padded"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint",
+    "content-fidelity",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "0.00%, height delta 0px, clipped 0, content MISSING 0 / HIDDEN 0 — gate-all --only row PASS (stardust/replica/gates/all-1440/runs/2026-11-26T14-50-49-010Z-de-impressum.json; summary.json rebuilt at C-final) [published regime, preview origin]",
+    "pixel-gate-360": "0.00%, height delta 0px, clipped 0, content MISSING 0 / HIDDEN 0 — gate-all --only row PASS (stardust/replica/gates/all-360/runs/2026-11-26T14-54-32-607Z-de-impressum.json; summary.json rebuilt at C-final) [published regime, preview origin]",
+    "content-count": "content-diff: 33 (0 structural 🔴) (cs-cdiff-sitemap.log)",
+    "delivery-lint": "delivery-lint --file content/de/sitemap.html --path /de/sitemap: 0 P0 · 0 P1 (the collector lints the migrated encoder input — no header/footer wrapper, sitemap source h2 — instrument note as archetype-program)",
+    "variance-probe": "■ https://www.vwfs.ch/de/sitemap/: 4 delta(s) — variants [text-columns.title-band, text-columns.padded] (cs-variance-log.log)",
+    "content-fidelity": "published content-presence (body root both sides) 1440 + 360 MISSING 0 / HIDDEN 0 (impressum: 1 accepted mailto); content-diff generic body root 0 🔴 / 0 🟡; block-roundtrip --ew 0 structural, 0 dead/dup; contentDeviations[] logged (cluster-static)",
+    "media-reconcile": "media-reconcile content/de/sitemap.html: 0 images (n/a) (cs-media-sitemap.log)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "heading-level",
+      "source": "<h2 class=text-uppercase>Sitemap</h2>",
+      "target": "<h1> (styled as the source h2: 25/27 px, uppercase, centred)",
+      "reason": "delivery contract requires exactly one <h1> per page (delivery-lint P0 on zero); the source page has none"
+    },
+    {
+      "kind": "link-localize",
+      "source": "/de/<page>/ (14 links)",
+      "target": "/de/<page> root-relative, extensionless (/de/ kept)",
+      "reason": "all 14 sitemap targets are in the 18-page plan; none outside it, so no link points to the source site"
+    }
+  ],
+  "assetsBundled": 4,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/fr/protection-des-données/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/protezione-dei-dati/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr/protection-des-données/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/protezione-dei-dati/",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/sitemap/index.html",
+  "outputPathDefault": null,
+  "sidecar": "de/sitemap/_meta.json",
+  "driverVersion": "1"
+}

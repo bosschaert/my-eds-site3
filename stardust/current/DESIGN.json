@@ -1,4227 +1,2049 @@
 {
   "_provenance": {
     "writtenBy": "stardust:extract",
-    "writtenAt": "2026-10-09T17:25:38Z",
-    "mode": "--prep (replica)",
-    "stardustVersion": "0.31.0",
+    "writtenAt": "2026-11-26T12:52:19.715Z",
+    "mode": "descriptive current state (--prep, replica flow)",
     "readArtifacts": [
+      "stardust/current/DESIGN.md",
       "stardust/current/_brand-extraction.json",
       "stardust/current/_computed-styles.json",
-      "stardust/current/assets/css/site.css",
-      "stardust/current/pages/*.html (99)",
-      "stardust/current/DESIGN.md"
+      "stardust/current/pages/*.json"
     ],
     "synthesizedInputs": [],
+    "stardustVersion": "0.46.8",
     "notes": [
-      "extensions.breakpoints intentionally absent — written afterwards by cap-probe.mjs. Source CSS media breakpoints recorded in extensions.sourceBreakpoints."
+      "Component html/css snippets are illustrative drop-ins built from captured tokens (panel previews), not DOM copies; tile/tab/download paddings in snippets are approximations — measured values live in the frontmatter tokens.",
+      "extensions.breakpoints intentionally absent: written by cap-probe.mjs --write-design."
     ]
   },
   "schemaVersion": 2,
-  "generatedAt": "2026-10-09T17:25:38Z",
-  "title": "Design System: Continental",
+  "generatedAt": "2026-11-26T12:52:19.715Z",
+  "title": "Design System: Volkswagen Financial Services Schweiz AG",
+  "name": "Volkswagen Financial Services Schweiz AG",
+  "description": "Insurance services for VW Group vehicle owners in Switzerland — \"Wir versichern, was Sie bewegt.\"",
+  "colors": {
+    "petrol-navy": "#004666",
+    "steel-blue": "#80b0c8",
+    "cta-olive": "#95a946",
+    "cta-olive-hover": "#758537",
+    "cta-olive-hover-border": "#6f7e34",
+    "slate-text": "#4c5356",
+    "ink": "#333333",
+    "paper": "#ffffff",
+    "mist-grey": "#eeeff0",
+    "hairline": "#cbcccc",
+    "caption-veil": "rgba(255, 255, 255, 0.7)",
+    "icon-bar-grey": "#888888"
+  },
+  "typography": {
+    "hero-caption-title": {
+      "fontFamily": "\"Merriweather Sans\", Arial, sans-serif",
+      "fontSize": "20px",
+      "fontWeight": 400,
+      "lineHeight": "60px",
+      "letterSpacing": "normal"
+    },
+    "hero-subtitle": {
+      "fontFamily": "\"Merriweather Sans\", Arial, sans-serif",
+      "fontSize": "30px",
+      "fontWeight": 300,
+      "lineHeight": "50px",
+      "letterSpacing": "normal"
+    },
+    "statement": {
+      "fontFamily": "\"Merriweather Sans\", Arial, sans-serif",
+      "fontSize": "35px",
+      "fontWeight": 300,
+      "lineHeight": "54px",
+      "letterSpacing": "normal"
+    },
+    "headline": {
+      "fontFamily": "\"Merriweather Sans\", Arial, sans-serif",
+      "fontSize": "28px",
+      "fontWeight": 400,
+      "lineHeight": "32px",
+      "letterSpacing": "normal"
+    },
+    "section-title": {
+      "fontFamily": "\"Merriweather Sans\", Arial, sans-serif",
+      "fontSize": "25px",
+      "fontWeight": 400,
+      "lineHeight": "27px",
+      "letterSpacing": "normal"
+    },
+    "subhead": {
+      "fontFamily": "\"Merriweather Sans\", Arial, sans-serif",
+      "fontSize": "20px",
+      "fontWeight": 700,
+      "lineHeight": "20px",
+      "letterSpacing": "normal"
+    },
+    "tile-title": {
+      "fontFamily": "\"Merriweather Sans\", Arial, sans-serif",
+      "fontSize": "18px",
+      "fontWeight": 600,
+      "lineHeight": "20px",
+      "letterSpacing": "normal"
+    },
+    "body": {
+      "fontFamily": "\"Merriweather Sans\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": 300,
+      "lineHeight": "22px",
+      "letterSpacing": "normal"
+    },
+    "nav": {
+      "fontFamily": "\"Merriweather Sans\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": 700,
+      "letterSpacing": "normal"
+    },
+    "button": {
+      "fontFamily": "\"Merriweather Sans\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": 400,
+      "letterSpacing": "normal"
+    }
+  },
+  "rounded": {
+    "none": "0px",
+    "sm": "3px",
+    "md": "5px"
+  },
+  "spacing": {
+    "button-y": "6px",
+    "button-x": "12px",
+    "caption-bleed": "12px",
+    "caption-bleed-narrow": "7px"
+  },
+  "components": {
+    "button-primary": {
+      "backgroundColor": "{colors.cta-olive}",
+      "textColor": "{colors.paper}",
+      "typography": "{typography.button}",
+      "rounded": "{rounded.md}",
+      "padding": "6px 12px"
+    },
+    "button-primary-hover": {
+      "backgroundColor": "{colors.cta-olive-hover}",
+      "textColor": "{colors.paper}"
+    },
+    "button-download": {
+      "backgroundColor": "{colors.paper}",
+      "textColor": "{colors.petrol-navy}",
+      "rounded": "{rounded.sm}"
+    },
+    "hero-caption-title": {
+      "backgroundColor": "{colors.petrol-navy}",
+      "textColor": "{colors.paper}",
+      "typography": "{typography.hero-caption-title}",
+      "rounded": "{rounded.none}"
+    },
+    "hero-caption-subtitle": {
+      "backgroundColor": "{colors.caption-veil}",
+      "textColor": "{colors.petrol-navy}",
+      "typography": "{typography.hero-subtitle}"
+    },
+    "sticky-tab-calculator": {
+      "backgroundColor": "{colors.steel-blue}",
+      "textColor": "{colors.paper}",
+      "typography": "{typography.nav}"
+    },
+    "sticky-tab-contact": {
+      "backgroundColor": "{colors.petrol-navy}",
+      "textColor": "{colors.paper}",
+      "typography": "{typography.nav}"
+    },
+    "download-box": {
+      "backgroundColor": "{colors.steel-blue}",
+      "textColor": "{colors.paper}",
+      "rounded": "{rounded.none}"
+    },
+    "social-strip": {
+      "backgroundColor": "{colors.mist-grey}",
+      "textColor": "{colors.slate-text}"
+    },
+    "footer": {
+      "backgroundColor": "{colors.petrol-navy}",
+      "textColor": "{colors.paper}"
+    },
+    "nav-link": {
+      "textColor": "{colors.slate-text}",
+      "typography": "{typography.nav}"
+    },
+    "nav-link-hover": {
+      "textColor": "{colors.steel-blue}"
+    },
+    "text-link": {
+      "textColor": "{colors.steel-blue}"
+    },
+    "text-link-hover": {
+      "textColor": "{colors.petrol-navy}"
+    }
+  },
   "extensions": {
     "colorMeta": {
-      "continental-orange": {
-        "role": "primary",
-        "displayName": "Continental Orange",
-        "canonical": "#ffa500",
-        "tonalRamp": [
-          "#4d3200",
-          "#805300",
-          "#b37400",
-          "#e09100",
-          "#ffa500",
-          "#ffc559",
-          "#ffdb99",
-          "#fff2d9"
-        ]
-      },
-      "hover-amber": {
-        "role": "secondary",
-        "displayName": "Hover Amber",
-        "canonical": "#e38702",
-        "tonalRamp": [
-          "#442901",
-          "#724401",
-          "#9f5f01",
-          "#c87702",
-          "#e38702",
-          "#edb15b",
-          "#f4cf9a",
-          "#fbedd9"
-        ]
-      },
-      "slate-gray": {
-        "role": "secondary",
-        "displayName": "Slate Gray",
-        "canonical": "#6b6b6b",
-        "tonalRamp": [
-          "#202020",
-          "#363636",
-          "#4b4b4b",
-          "#5e5e5e",
-          "#6b6b6b",
-          "#9f9f9f",
-          "#c4c4c4",
-          "#e9e9e9"
-        ]
-      },
-      "black": {
-        "role": "neutral",
-        "displayName": "Black",
-        "canonical": "#000000",
-        "tonalRamp": [
-          "#000000",
-          "#000000",
-          "#000000",
-          "#000000",
-          "#000000",
-          "#595959",
-          "#999999",
-          "#d9d9d9"
-        ]
-      },
-      "white": {
-        "role": "neutral",
-        "displayName": "White",
+      "paper": {
+        "role": "background",
+        "displayName": "Page ground",
         "canonical": "#ffffff",
-        "tonalRamp": [
-          "#262626",
-          "#4d4d4d",
-          "#737373",
-          "#999999",
-          "#bfbfbf",
-          "#e6e6e6",
-          "#f2f2f2",
-          "#ffffff"
+        "occurrences": 801,
+        "usedAs": [
+          "text",
+          "background",
+          "border"
+        ],
+        "sources": [
+          {
+            "url": "https://www.vwfs.ch/de/",
+            "selector": "nav > ul > li:nth-of-type(1) > a",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.vwfs.ch/fr/",
+            "selector": "nav > ul > li:nth-of-type(1) > a",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.vwfs.ch/it/",
+            "selector": "nav > ul > li:nth-of-type(1) > a",
+            "prop": "text"
+          }
         ]
       },
-      "light-gray": {
-        "role": "neutral",
-        "displayName": "Light Gray",
-        "canonical": "#f0f0f0",
-        "tonalRamp": [
-          "#484848",
-          "#787878",
-          "#a8a8a8",
-          "#d3d3d3",
-          "#f0f0f0",
-          "#f5f5f5",
-          "#f9f9f9",
-          "#fdfdfd"
+      "slate-text": {
+        "role": "text-primary",
+        "displayName": "Body copy (Merriweather Sans 300/16px)",
+        "canonical": "#4c5356",
+        "occurrences": 392,
+        "usedAs": [
+          "text",
+          "border"
+        ],
+        "sources": [
+          {
+            "url": "https://www.vwfs.ch/de/garantieversicherung/",
+            "selector": "#navbar > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.vwfs.ch/de/datenschutz/",
+            "selector": "#navbar > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.vwfs.ch/de/ratenversicherung/",
+            "selector": "#navbar > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+            "prop": "text"
+          }
         ]
       },
-      "mid-gray": {
-        "role": "neutral",
-        "displayName": "Mid Gray",
-        "canonical": "#cdcdcd",
-        "tonalRamp": [
-          "#3e3e3e",
-          "#676767",
-          "#909090",
-          "#b4b4b4",
-          "#cdcdcd",
-          "#dfdfdf",
-          "#ebebeb",
-          "#f8f8f8"
+      "petrol-navy": {
+        "role": "primary",
+        "displayName": "Petrol navy",
+        "canonical": "#004666",
+        "occurrences": 411,
+        "usedAs": [
+          "text",
+          "background",
+          "border"
+        ],
+        "sources": [
+          {
+            "url": "https://www.vwfs.ch/de/ratenversicherung/",
+            "selector": "nav > div:nth-of-type(1) > div > ul > li:nth-of-type(1) > a",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.vwfs.ch/de/ratenversicherung/",
+            "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div > p",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.vwfs.ch/de/",
+            "selector": "nav > div:nth-of-type(1) > div > ul > li:nth-of-type(1) > a",
+            "prop": "text"
+          }
         ]
       },
-      "pastel-yellow": {
-        "role": "tertiary",
-        "displayName": "Pastel Yellow",
-        "canonical": "#f4cf9b",
-        "tonalRamp": [
-          "#493e2f",
-          "#7a684e",
-          "#ab916d",
-          "#d7b688",
-          "#f4cf9b",
-          "#f8e0be",
-          "#fbecd7",
-          "#fdf8f0"
+      "steel-blue": {
+        "role": "secondary",
+        "displayName": "Steel blue",
+        "canonical": "#80b0c8",
+        "occurrences": 511,
+        "usedAs": [
+          "text",
+          "background",
+          "border"
+        ],
+        "sources": [
+          {
+            "url": "https://www.vwfs.ch/de/sitemap/",
+            "selector": "nav > div:nth-of-type(1) > div > ul > li:nth-of-type(2) > a",
+            "prop": "link"
+          },
+          {
+            "url": "https://www.vwfs.ch/de/sitemap/",
+            "selector": "nav > div:nth-of-type(1) > div > ul > li:nth-of-type(2) > a",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.vwfs.ch/de/sitemap/",
+            "selector": "nav > ul > li:nth-of-type(1) > a",
+            "prop": "text"
+          }
+        ]
+      },
+      "cta-olive": {
+        "role": "accent",
+        "displayName": "Olive/lime green CTA button fill + border (btn-success); hover #758537 / border #6f7e34.",
+        "canonical": "#95a946",
+        "occurrences": 64,
+        "usedAs": [
+          "background",
+          "border"
+        ],
+        "sources": [
+          {
+            "url": "https://www.vwfs.ch/de/",
+            "selector": "div > div > div > div > div > div:nth-of-type(1) > div > a",
+            "prop": "background"
+          },
+          {
+            "url": "https://www.vwfs.ch/it/",
+            "selector": "div > div > div > div > div > div:nth-of-type(1) > div > a",
+            "prop": "background"
+          },
+          {
+            "url": "https://www.vwfs.ch/fr/",
+            "selector": "div > div > div > div > div > div:nth-of-type(1) > div > a",
+            "prop": "background"
+          }
+        ]
+      },
+      "mist-grey": {
+        "role": "surface",
+        "displayName": "Light-grey bands",
+        "canonical": "#eeeff0",
+        "occurrences": 68,
+        "usedAs": [
+          "background",
+          "border"
+        ],
+        "sources": [
+          {
+            "url": "https://www.vwfs.ch/it/",
+            "selector": "body > div:nth-of-type(6) > div > div > div > div > div > div",
+            "prop": "background"
+          },
+          {
+            "url": "https://www.vwfs.ch/de/",
+            "selector": "body > div:nth-of-type(6) > div > div > div > div > div > div",
+            "prop": "background"
+          },
+          {
+            "url": "https://www.vwfs.ch/fr/",
+            "selector": "body > div:nth-of-type(6) > div > div > div > div > div > div",
+            "prop": "background"
+          }
+        ]
+      },
+      "hairline": {
+        "role": "border",
+        "displayName": "Hairline column dividers (col-border-horizontal)",
+        "canonical": "#cbcccc",
+        "occurrences": 113,
+        "usedAs": [
+          "border",
+          "background"
+        ],
+        "sources": [
+          {
+            "url": "https://www.vwfs.ch/de/datenschutz/",
+            "selector": "#accordion > div:nth-of-type(1)",
+            "prop": "border"
+          },
+          {
+            "url": "https://www.vwfs.ch/de/",
+            "selector": "body > div:nth-of-type(3) > div > div > div > div > div > div:nth-of-type(1)",
+            "prop": "border"
+          },
+          {
+            "url": "https://www.vwfs.ch/fr/",
+            "selector": "body > div:nth-of-type(3) > div > div > div > div > div > div:nth-of-type(1)",
+            "prop": "border"
+          }
+        ]
+      },
+      "ink": {
+        "role": "text-secondary",
+        "displayName": "Advantages list items on landing pages.",
+        "canonical": "#333333",
+        "occurrences": 60,
+        "usedAs": [
+          "text"
+        ],
+        "sources": [
+          {
+            "url": "https://www.vwfs.ch/de/",
+            "selector": "div > div > div > div > div > div > ul > li:nth-of-type(1)",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.vwfs.ch/fr/",
+            "selector": "div > div > div > div > div > div > ul > li:nth-of-type(1)",
+            "prop": "text"
+          },
+          {
+            "url": "https://www.vwfs.ch/it/",
+            "selector": "div > div > div > div > div > div > ul > li:nth-of-type(1)",
+            "prop": "text"
+          }
         ]
       }
     },
     "typographyMeta": {
-      "display": {
-        "displayName": "Display (h1)",
-        "purpose": "Page/stage h1 and c-heroteaser__title. 52.5 / 43.75 / 32.8px by breakpoint."
+      "hero-caption-title": {
+        "displayName": "Hero caption",
+        "purpose": "White title in the navy caption box."
+      },
+      "hero-subtitle": {
+        "displayName": "Hero subtitle",
+        "purpose": "Promise line on the veil strip."
+      },
+      "statement": {
+        "displayName": "Statement",
+        "purpose": "Image-teaser promise."
       },
       "headline": {
-        "displayName": "Headline (h2)",
-        "purpose": "Section headings. 39.375 / 32.8 / 26.25px."
+        "displayName": "Headline (h1)",
+        "purpose": "First module heading."
       },
-      "title": {
-        "displayName": "Title (h3)",
-        "purpose": "Sub-section headings, Light 300. 35 / 32.8 / 26.25px."
+      "section-title": {
+        "displayName": "Section (h2)",
+        "purpose": "Module headings."
       },
-      "subtitle": {
-        "displayName": "Subtitle (h4)",
-        "purpose": "26.25 / 21.9px, letter-spacing 1px."
+      "subhead": {
+        "displayName": "Subhead (h3)",
+        "purpose": "Advantages-box heading."
       },
-      "card-title": {
-        "displayName": "Card title",
-        "purpose": "c-teaser__header, fact-box numbers; renders the Med face."
+      "tile-title": {
+        "displayName": "Tile title (h4)",
+        "purpose": "Icon tiles, teaser cards; 600 renders on the 700 face."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Running text, Light 300 at 17.5px root."
-      },
-      "label": {
-        "displayName": "Label",
-        "purpose": "Main-nav links (16px/600); buttons 17.5px/600; footer headers 20px/600."
+        "purpose": "Paragraphs, lists."
       }
     },
-    "fonts": [
-      {
-        "family": "ContinentalStagSansW",
-        "weight": 300,
-        "style": "normal",
-        "url": "https://www.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-Light-Web.woff2",
-        "licensing": "licensed, do not rehost"
-      },
-      {
-        "family": "ContinentalStagSansW",
-        "weight": 300,
-        "style": "italic",
-        "url": "https://www.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-LightItalic-Web.woff2",
-        "licensing": "licensed, do not rehost"
-      },
-      {
-        "family": "ContinentalStagSansW",
-        "weight": 400,
-        "style": "normal",
-        "url": "https://www.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-Book-Web.woff2",
-        "licensing": "licensed, do not rehost"
-      },
-      {
-        "family": "ContinentalStagSansW",
-        "weight": 400,
-        "style": "italic",
-        "url": "https://www.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-BookItalic-Web.woff2",
-        "licensing": "licensed, do not rehost"
-      },
-      {
-        "family": "ContinentalStagSansW",
-        "weight": 700,
-        "style": "normal",
-        "url": "https://www.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-Med-Web.woff2",
-        "licensing": "licensed, do not rehost"
-      },
-      {
-        "family": "ContinentalStagSansW",
-        "weight": 700,
-        "style": "italic",
-        "url": "https://www.continental.com/_assets/1ea205344a72e174bb6103d4cfe6e63c/Fonts/ContinentalStagSans-MedItalic-Web.woff2",
-        "licensing": "licensed, do not rehost"
-      }
-    ],
-    "fontWeightResolution": "Faces exist only for 300 (Light), 400 (Book), 700 (Med). Computed 600 (buttons, nav, teaser headers) renders the 700 \"Med\" face; computed 500 (headings) resolves to the 400 \"Book\" face per CSS font matching (no 500 face; ≤500 searches downward first).",
     "shadows": [
       {
-        "name": "sticky-header",
-        "value": "0 0 5px #969696",
-        "purpose": ".o-header__meta.is-sticky once scrolled."
+        "name": "caption-bleed-navy",
+        "value": "rgb(0,70,102) 12px 0 0 0, rgb(0,70,102) -12px 0 0 0",
+        "purpose": "hero caption title h3 — box-shadow used as inline padding extension on a navy highlight box"
       },
       {
-        "name": "slider-arrow",
-        "value": "0 0 3px 0 rgba(0,0,0,.4)",
-        "purpose": "White-ringed circular arrows over hero photos."
+        "name": "caption-bleed-veil",
+        "value": "rgba(255,255,255,0.7) 12px 0 0 0, rgba(255,255,255,0.7) -12px 0 0 0",
+        "purpose": "hero caption subtitle p on translucent white strip (desktop)"
       },
       {
-        "name": "overlay-panel",
-        "value": "0 3px 20px rgba(0,0,0,.2)",
-        "purpose": "Dropdown and modal panels."
+        "name": "caption-bleed-veil-narrow",
+        "value": "rgba(255,255,255,0.7) 7px 0 0 0, rgba(255,255,255,0.7) -7px 0 0 0",
+        "purpose": "same strip, narrower variant"
       }
     ],
-    "motion": [
-      {
-        "name": "ease-standard",
-        "value": "all 150ms ease-in-out",
-        "purpose": "Links, buttons, header logo resize (64 rules in site.css)."
-      },
-      {
-        "name": "ease-overshoot",
-        "value": "all 150ms cubic-bezier(0.71,0.46,0.26,1.51)",
-        "purpose": "Small playful UI transitions (3 rules)."
-      },
-      {
-        "name": "header-collapse",
-        "value": "height 150ms ease-in-out, top 150ms ease-in-out",
-        "purpose": "Sticky meta bar shrink."
-      }
-    ],
-    "sourceBreakpoints": {
-      "source": "stardust/current/assets/css/site.css (@media census + :root --breakpoint-* / html --current-breakpoint)",
-      "named": [
+    "motion": [],
+    "fonts": {
+      "families": [
         {
-          "name": "xs",
-          "min": 0
+          "family": "Merriweather Sans",
+          "weights": [
+            300,
+            400,
+            700,
+            800
+          ],
+          "styles": [
+            "normal",
+            "italic"
+          ],
+          "via": "//fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i,800,800i"
         },
         {
-          "name": "sm",
-          "min": 767
-        },
-        {
-          "name": "md",
-          "min": 1023
-        },
-        {
-          "name": "lg",
-          "min": 1279
-        },
-        {
-          "name": "xl",
-          "min": 1680
+          "family": "FontAwesome",
+          "version": "4.5.0",
+          "via": "//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.5.0/css/font-awesome.min.css"
         }
       ],
-      "maxCounterparts": [
-        766.98,
-        1022.98,
-        1278.98
+      "files": [
+        {
+          "family": "Merriweather Sans",
+          "style": "italic",
+          "subset": "latin-ext",
+          "localPath": "stardust/current/assets/fonts/merriweather-sans-italic-latin-ext.woff2",
+          "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjnj9ytf.woff2",
+          "licensingFlag": "open"
+        },
+        {
+          "family": "Merriweather Sans",
+          "style": "italic",
+          "subset": "latin",
+          "localPath": "stardust/current/assets/fonts/merriweather-sans-italic-latin.woff2",
+          "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c79IRs1JiJN1FRAMjTN5zd9vgsFHXwcjfj9w.woff2",
+          "licensingFlag": "open"
+        },
+        {
+          "family": "Merriweather Sans",
+          "style": "normal",
+          "subset": "latin-ext",
+          "localPath": "stardust/current/assets/fonts/merriweather-sans-normal-latin-ext.woff2",
+          "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX7QjX78w.woff2",
+          "licensingFlag": "open"
+        },
+        {
+          "family": "Merriweather Sans",
+          "style": "normal",
+          "subset": "latin",
+          "localPath": "stardust/current/assets/fonts/merriweather-sans-normal-latin.woff2",
+          "url": "https://fonts.gstatic.com/s/merriweathersans/v28/2-c99IRs1JiJN1FRAMjTN5zd9vgsFHX1QjU.woff2",
+          "licensingFlag": "open"
+        }
       ],
-      "ruleCounts": {
-        "min-width:767px": 94,
-        "min-width:1023px": 72,
-        "min-width:1279px": 58,
-        "min-width:1680px": 15,
-        "max-width:766.98px": 12,
-        "max-width:1022.98px": 10,
-        "min-width:1023px and max-width:1278.98px": 3,
-        "max-width:1278.98px": 1,
-        "min-width:767px and max-width:1022.98px": 1
-      },
-      "strays": [
-        "min-width:992px (1)",
-        "min-width:769px (1)",
-        "max-width:480px (1)",
-        "max-height:420px (1)",
-        "print (3)"
+      "iconFont": {
+        "family": "FontAwesome",
+        "version": "4.5.0",
+        "sourceCss": "//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.5.0/css/font-awesome.min.css",
+        "glyphs": [
+          {
+            "class": "fa fa-at",
+            "codepoint": "\\F1FA",
+            "name": "at",
+            "count": 30
+          },
+          {
+            "class": "fa fa-calculator",
+            "codepoint": "\\F1EC",
+            "name": "calculator",
+            "count": 30
+          },
+          {
+            "class": "fa fa-facebook",
+            "codepoint": "\\F09A",
+            "name": "facebook",
+            "count": 30
+          },
+          {
+            "class": "fa fa-linkedin",
+            "codepoint": "\\F0E1",
+            "name": "linkedin",
+            "count": 30
+          },
+          {
+            "class": "fa fa-xing",
+            "codepoint": "\\F168",
+            "name": "xing",
+            "count": 30
+          },
+          {
+            "class": "fa fa-youtube",
+            "codepoint": "\\F167",
+            "name": "youtube",
+            "count": 30
+          },
+          {
+            "class": "fa fa-chevron-left",
+            "codepoint": "\\F053",
+            "name": "chevron-left",
+            "count": 24
+          },
+          {
+            "class": "fa fa-chevron-right",
+            "codepoint": "\\F054",
+            "name": "chevron-right",
+            "count": 24
+          },
+          {
+            "class": "fa fa-arrow-circle-o-right",
+            "codepoint": "\\F18E",
+            "name": "arrow-circle-o-right",
+            "count": 6
+          },
+          {
+            "class": "fa fa-file-pdf-o fa-4x",
+            "codepoint": "\\F1C1",
+            "name": "file-pdf-o",
+            "count": 6
+          },
+          {
+            "class": "pull-right fa fa-chevron-down",
+            "codepoint": "\\F078",
+            "name": "chevron-down",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "sizesPx": [
+        28,
+        25,
+        20,
+        18
       ],
-      "note": "Bootstrap-derived grid with the standard 576/768/992/1200 thresholds remapped to 767/1023/1279/1680; root font-size 17.5px."
+      "ratios": [
+        1.12,
+        1.25,
+        1.11
+      ],
+      "matchedScale": null
     },
     "componentStyle": {
       "buttons": {
         "primary": {
-          "background": "#ffa500",
-          "color": "#000000",
-          "borderRadius": "24px",
-          "padding": "10px 24px",
-          "minHeight": "48px",
-          "fontWeight": 600,
-          "fontSize": "17.5px",
-          "shadow": null,
-          "hoverDelta": "background → #6b6b6b, color → #fff",
-          "transition": "all 150ms ease-in-out",
-          "selector": ".c-button"
-        },
-        "secondary": {
-          "background": "#ffffff",
-          "color": "#000000",
-          "hoverDelta": "background → orange",
-          "iconColor": "orange",
-          "selector": ".c-button--secondary"
-        },
-        "tertiary": {
-          "background": "#6b6b6b",
+          "background": "#95a946",
           "color": "#ffffff",
-          "hoverDelta": "background → #969696",
-          "selector": ".c-button--tertiary"
+          "borderRadius": "5px",
+          "padding": "6px 12px",
+          "border": "1px solid #95a946",
+          "fontSize": "16px",
+          "fontWeight": 400,
+          "shadow": null,
+          "hover": {
+            "background": "#758537",
+            "borderColor": "#6f7e34"
+          },
+          "classes": "btn btn-success",
+          "citation": {
+            "url": "https://www.vwfs.ch/de/",
+            "selector": "div > div > div > div > div > div:nth-of-type(1) > div > a",
+            "prop": "background"
+          }
         },
-        "ghost": {
-          "background": "transparent",
-          "color": "#000000",
-          "border": "1px solid #000",
-          "hoverDelta": "fill orange, border orange",
-          "selector": ".c-button--hollow"
-        },
-        "iconVariants": [
-          "--internal (chevron)",
-          "--download",
-          "--external",
-          "--mail",
-          "--close"
-        ],
-        "cite": "stardust/current/assets/css/site.css .c-button @114576–121744; stardust/current/_computed-styles.json#aggregate.hover[1]"
+        "download": {
+          "background": "#ffffff",
+          "color": "#004666",
+          "borderRadius": "3px",
+          "icon": "fa-arrow-circle-o-right",
+          "label": "Jetzt downloaden",
+          "classes": "btn btn-default (inside a.download-element)",
+          "citation": {
+            "url": "https://www.vwfs.ch/de/art-45-vag/",
+            "selector": "div > div > div > div > div:nth-of-type(2) > a > span:nth-of-type(3) > span",
+            "prop": "radius"
+          }
+        }
       },
-      "dualCTAPattern": "stacked-pill-buttons (c-heroteaser__links: one or more orange pills)",
+      "dualCTAPattern": null,
       "cards": {
-        "background": "transparent (on section band)",
+        "background": "transparent",
         "borderRadius": "0",
-        "padding": "0 (image then 24px gap)",
+        "padding": null,
         "shadow": null,
-        "border": null,
-        "header": "24px / 600 / 1.2",
-        "selector": ".c-teaser"
-      },
-      "inputs": {
-        "borderRadius": "48px (form) / 34px (search)",
-        "background": "#f0f0f0",
-        "border": "none",
-        "selector": ".c-form__input, .c-quicksearch__input"
+        "border": "1px solid #cbcccc (vertical column dividers only)"
       },
       "links": {
-        "color": "#000000",
-        "hover": "#e38702",
+        "color": "#80b0c8",
+        "hoverColor": "#004666",
         "decoration": "none",
-        "transition": "all 150ms ease-in-out"
+        "navColor": "#4c5356",
+        "navWeight": 700,
+        "navHover": "#80b0c8"
       },
-      "sectionBands": {
-        "white": "#ffffff",
-        "lightgray": "#f0f0f0",
-        "gray": "#cdcdcd",
-        "yellow": "#ffa500",
-        "pastel-yellow": "#f4cf9b",
-        "pastel-red": "#ffe0e1",
-        "pastel-blue": "#e5edf7",
-        "pastel-green": "#daebe6",
-        "selector": ".o-container.is-*"
+      "inputs": {
+        "note": "only on /de/kontakt/ (Umbraco Forms); no computed-style census data for that page (timed out at both widths)."
       }
     },
     "motifs": {
       "borderRadius": {
-        "primary": "28px",
-        "secondary": "24px",
-        "pill": "50%",
+        "primary": "5px",
+        "secondary": "3px",
+        "pill": null,
         "primarySources": [
-          "cs-cz",
           "de",
-          "de-country-selector"
+          "de-autoversicherung",
+          "de-art-45-vag"
         ],
         "occurrences": {
-          "28px": 1683,
-          "24px": 378,
-          "50%": 202,
-          "40px": 180,
-          "48px": 90,
-          "4px": 24,
-          "100%": 22,
-          "60px": 16,
-          "9px": 14,
-          "3px": 12,
-          "5px": 7,
-          "34px": 4
+          "1px": 45,
+          "5px": 31,
+          "3px": 6
         },
-        "uses": {
-          "24px": "CTA pill (.c-button 1.3714rem on 48px min-height), .c-tag",
-          "28px": "icon circles (.u-icon.has-bg 1.6rem), quicksearch submit",
-          "50%": "slider arrows, video play, radio",
-          "40px": "bordered icons (2.2857rem)",
-          "48px": "form inputs (2.7428rem), search submit"
+        "areaPx2": {
+          "1px": 1980,
+          "5px": 119094,
+          "3px": 46344
         },
-        "cite": "stardust/current/_computed-styles.json#aggregate.motifs.radius (mode 28px, areaMode 24px)"
+        "note": "1px = hamburger icon bars only; 5px = buttons + language toggle; 3px = download-box button inner span. Photos, cards, tiles and bands are square (0)."
       },
       "shadows": [
         {
-          "value": "0 0 5px #969696",
-          "uses": "sticky header meta bar (.o-header__meta.is-sticky)",
-          "count": 43
+          "value": "rgb(0,70,102) 12px 0 0 0, rgb(0,70,102) -12px 0 0 0",
+          "uses": "hero caption title h3 — box-shadow used as inline padding extension on a navy highlight box",
+          "count": 24,
+          "citation": {
+            "url": "https://www.vwfs.ch/de/",
+            "selector": "div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > h3"
+          }
         },
         {
-          "value": "0 0 3px 0 rgba(0,0,0,.4)",
-          "uses": "hero slider arrows (.c-heroteaser__arrow)",
-          "count": 42
+          "value": "rgba(255,255,255,0.7) 12px 0 0 0, rgba(255,255,255,0.7) -12px 0 0 0",
+          "uses": "hero caption subtitle p on translucent white strip (desktop)",
+          "count": 21,
+          "citation": {
+            "url": "https://www.vwfs.ch/de/",
+            "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div > p"
+          }
         },
         {
-          "value": "0 3px 20px rgba(0,0,0,.2)",
-          "uses": "dropdown / overlay panels",
-          "count": null
+          "value": "rgba(255,255,255,0.7) 7px 0 0 0, rgba(255,255,255,0.7) -7px 0 0 0",
+          "uses": "same strip, narrower variant",
+          "count": 10,
+          "citation": {
+            "url": "https://www.vwfs.ch/de/",
+            "selector": "#versicherungsdienstleistungen-nach-mass > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > p"
+          }
         }
       ],
-      "gradients": [
-        {
-          "value": "linear-gradient(120deg, rgba(128,128,128,.05), rgba(128,128,128,.1))",
-          "uses": "lazyload image placeholder on teaser figures",
-          "count": 21
-        }
-      ],
+      "elevationShadows": [],
+      "gradients": [],
       "patterns": [
         {
-          "name": "orange-logo-flag",
-          "evidence": ".o-header__logo: orange block hanging below a white meta bar on every page (99)"
+          "name": "hero-with-image",
+          "evidence": "full-bleed 460px css-background photo hero with stacked navy title box + translucent white subtitle strip, lower-left; 14 of 17 distinct pages"
         },
         {
-          "name": "hero-slider-stage",
-          "evidence": "c-heroteaser-fixed--slider on 26 pages; full-bleed image + h1-size title + pill CTA"
+          "name": "highlight-strip-caption",
+          "evidence": "text set on solid/translucent boxes widened by ±12px box-shadow (hero caption, 55 elements)"
         },
         {
-          "name": "card-grid",
-          "evidence": "c-teaser 632 instances / 64 pages in o-container.has-columns (col-sm-6/col-md-4/col-lg-3)"
+          "name": "social-proof-logos",
+          "evidence": "grey monochrome group-brand logo strip (VW, VW Nutzfahrzeuge, Audi, Skoda, SEAT, Cupra) on 8 pages"
         },
         {
-          "name": "text-image",
-          "evidence": "c-media__content.is-textpic 602 instances / 89 pages"
+          "name": "feature-3up",
+          "evidence": "texticon-element icon tiles in col-sm-4 grid (3 or 6 or 7 tiles) on autoversicherung, garantieversicherung, ratenversicherung, kundenversprechen"
         },
         {
-          "name": "stat-row",
-          "evidence": "c-fact-box animated KPI numbers, 42 / 12 pages"
+          "name": "image-statement-teaser",
+          "evidence": "teaser-image: wide photo with large light-weight navy statement overlay (de/fr/it, garantieversicherung, partnergaragen)"
         },
         {
-          "name": "tinted-section-bands",
-          "evidence": "o-container.is-lightgray (30), .is-gray (8), .is-pastel-yellow (6), .has-image bg (17)"
+          "name": "download-box",
+          "evidence": "steel-blue PDF download element with fa-file-pdf-o icon + white button (art-45-vag, verhaltensgrundsaetze, garantieversicherung)"
         },
         {
-          "name": "nav-mega",
-          "evidence": "c-main-nav dropdowns with title/text/items, 96 pages"
+          "name": "sticky-side-tabs",
+          "evidence": "fixed right-edge nav.sidebar-nav with Prämienrechner (steel blue) + Kontakt (navy) on all 17 pages"
         },
         {
-          "name": "footer-mega",
-          "evidence": "o-footer-navigation 4 columns + social list, 99 pages"
+          "name": "hairline-column-dividers",
+          "evidence": "col-border-horizontal #cbcccc separators between columns (teasers, contact, social strip)"
         }
       ]
     },
     "voice": {
-      "heroHeadline": "Welcome to Continental",
-      "heroHeadlineSource": "stardust/current/pages/en.json#headings[0] (h1, below the stage slider)",
-      "stageHeadlines": [
-        {
-          "text": "Continental Enters Final Phase of Realignment with Strong Second Quarter.",
-          "eyebrow": "Results Q2 2026",
-          "cta": "Find out more"
-        },
-        {
-          "text": "Continental Sells ContiTech to Lone Star Funds...",
-          "sub": "...and will become a pure-play tire manufacturer",
-          "cta": "Read the press release",
-          "cta2": "All materials on the topic"
-        }
-      ],
-      "stageSource": "stardust/current/pages/en.html .c-heroteaser-fixed .c-heroteaser__title",
-      "heroHeadlineDE": "Willkommen bei Continental",
-      "heroSubcopy": "Continental is a leading tire manufacturer and industry specialist that develops and produces sustainable, safe and convenient solutions for automotive manufacturers as well as industrial and end customers worldwide.",
+      "heroHeadline": "Wir versichern, was Sie bewegt.",
+      "heroSubcopy": "Damit Sie immer sorglos ankommen.",
       "heroImage": {
-        "url": "https://cdn.continental.com/fileadmin/_processed_/4/6/csm_2025-geschaeftsbericht-cover_be01b5aafc.png",
-        "alt": "",
-        "source": "img",
-        "domPath": "main .c-heroteaser-fixed__slide:first-child .c-heroteaser__picture img",
+        "url": "https://www.vwfs.ch/media/1119/shutterstock_466065914.jpg?width=1920&height=460&maxwidth=2500&maxheight=2500&quality=80&lazyload=false&c.focalPoint=0.476666666666667,0.4225&mode=crop&c.finalmode=crop&c.zoom=false",
+        "alt": null,
+        "source": "css-background",
+        "domPath": ".js-slick-full .slick-slide .slick-slide-image",
         "localPath": null,
-        "rect": null,
-        "intrinsic": {
-          "width": 2000,
-          "height": 571
+        "rect": {
+          "x": 0,
+          "y": 130,
+          "width": 1440,
+          "height": 460
         },
-        "note": "First stage slide image (pages/en.json#media.imgs[0]); rect not captured — resolved by DOM order inside the first-viewport stage. Slider rotates; slides 2–3 use csm_11411_contitech_keyvisual (2000×572)."
+        "subject": "smiling couple in a convertible",
+        "note": "only candidate in first viewport above 100k px²; product teaser <img>s sit below 800px. Not downloaded locally (asset prep downstream)."
       },
       "heroMedium": null,
-      "primaryCTALabel": "Find out more",
+      "primaryCTALabel": "Hier mehr erfahren",
       "ctaSamples": [
-        "Find out more",
-        "Read the press release",
-        "All materials on the topic",
-        "Learn more",
-        "Share Price Chart",
-        "Mehr erfahren",
-        "Erfahren Sie mehr",
-        "Pressemitteilung lesen",
-        "Zum Aktienchart"
+        "Hier mehr erfahren",
+        "Prämienrechner",
+        "Jetzt Angebot anfordern",
+        "Jetzt downloaden",
+        "Ihre Leistungen im Detail",
+        "Kontakt"
       ],
-      "ctaSamplesSource": "stardust/current/pages/en.json#ctas, stardust/current/pages/de.json#ctas",
       "navItems": [
-        "Press",
-        "Careers",
-        "Investors",
-        "Sustainability",
-        "Products & Solutions",
-        "Company",
-        "Stories"
+        "Autoversicherung",
+        "Garantieversicherung",
+        "Ratenversicherung",
+        "Kundenversprechen",
+        "Partnergaragen",
+        "Unternehmen"
       ],
-      "navItemsDE": [
-        "Presse",
-        "Karriere",
-        "Investoren",
-        "Nachhaltigkeit",
-        "Produkte & Lösungen",
-        "Unternehmen",
-        "Stories"
+      "footerHeadings": [],
+      "footerLinks": [
+        "Prämienrechner",
+        "Impressum",
+        "Datenschutz",
+        "Art. 45 VAG",
+        "Verhaltensgrundsätze",
+        "Kontakt",
+        "Sitemap",
+        "Kooperationen"
       ],
-      "footerHeadings": [
-        "Contact Us",
-        "Quick Access",
-        "Websites",
-        "Terms & Conditions"
-      ],
-      "linkList": [
-        "Press",
-        "Jobs & Careers",
-        "Investor Relations",
-        "Sustainability",
-        "Products",
-        "Suppliers",
-        "Integrity Hotline",
-        "Financial Reports"
-      ],
-      "firstParagraph": "Continental is a leading tire manufacturer and industry specialist that develops and produces sustainable, safe and convenient solutions for automotive manufacturers as well as industrial and end customers worldwide.",
-      "sectionHeadings": [
-        "Two Wheels, One Passion: What Makes a Good Bicycle Tire?",
-        "Career at Continental",
-        "Sustainability at Continental",
-        "Continental in Facts and Figures"
-      ],
-      "slogan": "The Future in Motion",
+      "firstParagraph": "Die Volkswagen Financial Services Schweiz AG ist Ihr treuer Wegbegleiter in allen Versicherungsbelangen. Wir bieten Versicherungsdienstleistungen an, die genau auf die Bedürfnisse unserer Kunden – Fahrzeughalterinnen und Fahrzeughalter – abgestimmt sind.",
+      "taglines": {
+        "de": "Wir versichern, was Sie bewegt.",
+        "fr": "Nous assurons votre mobilité.",
+        "it": "Assicuriamo l’energia che vi muove."
+      },
       "tone": {
-        "guess": "professional-formal",
-        "evidence": "Corporate third-person (\"Continental is a leading tire manufacturer…\"), results/press framing, plain sentence-case headings, verb-led CTAs (\"Find out more\", \"Read the press release\"); German uses formal Sie."
+        "guess": "professional-warm",
+        "evidence": "formal \"Sie\" address, short reassuring promises (\"Sie zahlen weniger.\", \"Sie bleiben mobil.\"), benefit-led lists, Swiss German orthography (ss for ß, \"Mass\"), no jargon beyond insurance terms"
       }
+    },
+    "voiceTable": {
+      "toneMetrics": {
+        "headingsTotal": 80,
+        "headingsUppercasePercent": 0,
+        "distinctHeadings": 70,
+        "distinctCtaLabels": 67
+      },
+      "ctaFrequency": [
+        {
+          "label": "Prämienrechner",
+          "total": 32,
+          "pageCount": 15
+        },
+        {
+          "label": "Kontakt",
+          "total": 32,
+          "pageCount": 15
+        },
+        {
+          "label": "Impressum",
+          "total": 18,
+          "pageCount": 17
+        },
+        {
+          "label": "Sitemap",
+          "total": 18,
+          "pageCount": 17
+        },
+        {
+          "label": "de",
+          "total": 17,
+          "pageCount": 17
+        },
+        {
+          "label": "fr",
+          "total": 17,
+          "pageCount": 17
+        },
+        {
+          "label": "it",
+          "total": 17,
+          "pageCount": 17
+        },
+        {
+          "label": "Autoversicherung",
+          "total": 16,
+          "pageCount": 15
+        }
+      ]
     },
     "systemComponents": [
       {
         "name": "site-header",
         "kind": "header",
-        "occurrences": 99,
-        "exampleSlug": "en",
-        "exampleSelector": "header.o-header"
+        "occurrences": 17,
+        "headingSequence": [],
+        "ctaLabels": [
+          "de",
+          "fr",
+          "it",
+          "Autoversicherung",
+          "Garantieversicherung",
+          "Ratenversicherung",
+          "Kundenversprechen",
+          "Partnergaragen",
+          "Unternehmen"
+        ],
+        "exampleSlug": "de",
+        "exampleSelector": "nav.navbar.navbar-default.navbar-fixed-top",
+        "examplePages": [
+          "de",
+          "de-autoversicherung",
+          "de-impressum"
+        ],
+        "description": "Fixed white bar (131px at 1440): language list top-right (de|fr|it, active navy, others steel blue), centred VWFS Schweiz wordmark logo 410x40, hairline .nav-header-border rule, centred single-row text nav (#4c5356, 700; hover #80b0c8; active underlined). No dropdown menus (header-contract: 0 controls/states at 390 and 1440). Mobile: hamburger .navbar-toggle with 3 #888 bars.",
+        "headerContract": "stardust/chrome/header-contract.json"
+      },
+      {
+        "name": "sticky-side-buttons",
+        "kind": "cta-band",
+        "occurrences": 17,
+        "headingSequence": [],
+        "ctaLabels": [
+          "Prämienrechner",
+          "Kontakt"
+        ],
+        "exampleSlug": "de",
+        "exampleSelector": "nav.sidebar-nav",
+        "examplePages": [
+          "de",
+          "de-kontakt",
+          "de-sitemap"
+        ],
+        "description": "position:fixed right-edge stack (rect x1335 y380 105x140 at 1440): \"Prämienrechner\" (fa-calculator, #80b0c8 bg) above \"Kontakt\" (fa-at, #004666 bg), white 700 labels."
+      },
+      {
+        "name": "social-strip",
+        "kind": "other",
+        "occurrences": 17,
+        "headingSequence": [],
+        "ctaLabels": [
+          "VWFS auf Facebook",
+          "VWFS auf Xing",
+          "VWFS auf LinkedIn",
+          "VWFS auf Youtube"
+        ],
+        "exampleSlug": "de",
+        "exampleSelector": ".social-media-elements.row",
+        "examplePages": [
+          "de",
+          "fr",
+          "de-impressum"
+        ],
+        "description": "Light-grey (#eeeff0) band above the footer: 4 equal columns (col-xs-6 col-sm-3) with FontAwesome icon + \"VWFS auf <network>\" label, hairline dividers. Localised labels on fr/it."
       },
       {
         "name": "site-footer",
         "kind": "footer",
-        "occurrences": 99,
-        "exampleSlug": "en",
-        "exampleSelector": "footer.o-footer"
-      },
-      {
-        "name": "breadcrumb",
-        "kind": "breadcrumb",
-        "occurrences": 53,
-        "exampleSlug": "de-investoren-praesentationen",
-        "exampleSelector": "nav .c-breadcrumb"
-      },
-      {
-        "name": "page-options-share",
-        "kind": "nav-secondary",
-        "occurrences": 28,
-        "exampleSlug": "en-career",
-        "exampleSelector": ".c-pageoptions"
-      },
-      {
-        "name": "ip-redirect-banner",
-        "kind": "other",
-        "occurrences": 99,
-        "exampleSlug": "en",
-        "exampleSelector": ".c-ip-redirect-banner"
-      },
-      {
-        "name": "scroll-to-top",
-        "kind": "other",
-        "occurrences": 99,
-        "exampleSlug": "en",
-        "exampleSelector": ".c-scroll-to-top__button"
-      },
-      {
-        "name": "download-cart",
-        "kind": "other",
-        "occurrences": 96,
-        "exampleSlug": "en",
-        "exampleSelector": ".c-download-cart"
-      },
-      {
-        "name": "bg-coast_road_v2.jpg",
-        "kind": "background-motif",
-        "occurrences": 5,
+        "occurrences": 17,
+        "headingSequence": [],
+        "ctaLabels": [
+          "Prämienrechner",
+          "Impressum",
+          "Datenschutz",
+          "Art. 45 VAG",
+          "Verhaltensgrundsätze",
+          "Kontakt",
+          "Sitemap",
+          "Kooperationen"
+        ],
         "exampleSlug": "de",
-        "exampleSelector": ".o-container__bg-image"
+        "exampleSelector": ".module-theme.-secondary ul.nav.nav-inline.nav-simple.nav-divider",
+        "examplePages": [
+          "de",
+          "de-sitemap",
+          "de-kontakt"
+        ],
+        "description": "Solid #004666 band: centred pipe-divided white link row (8 legal/service links; fr/it variants localised and shorter) and \"© 2026 Volkswagen Financial Services Schweiz AG\". No landmark <footer> element — a .module-theme -secondary div."
       },
       {
-        "name": "bg-the_garage_5_hintergrund_1.jpg",
+        "name": "brand-logo-strip",
+        "kind": "other",
+        "occurrences": 8,
+        "headingSequence": [],
+        "ctaLabels": [],
+        "exampleSlug": "de",
+        "exampleSelector": ".logolist-elements.row",
+        "examplePages": [
+          "de",
+          "fr",
+          "it",
+          "de-autoversicherung",
+          "de-garantieversicherung",
+          "de-partnergaragen",
+          "de-praemienrechner",
+          "de-unternehmen"
+        ],
+        "description": "Row of six 165x82 group-brand logos (VW, VW Nutzfahrzeuge, Audi, Skoda, SEAT, Cupra; partnergaragen adds stop+go) in col-xs-6 col-sm-3 col-md-2 cells; same 6 image URLs on all 8 pages."
+      },
+      {
+        "name": "hero-bg-shutterstock_466065914",
         "kind": "background-motif",
         "occurrences": 3,
         "exampleSlug": "de",
-        "exampleSelector": ".o-container__bg-image"
+        "examplePages": [
+          "de",
+          "fr",
+          "it"
+        ]
       },
       {
-        "name": "bg-640",
-        "kind": "background-motif",
-        "occurrences": 3,
-        "exampleSlug": "de",
-        "exampleSelector": ".o-container__bg-image"
-      },
-      {
-        "name": "bg-electric_car_drive_on_the_wind_turbines_",
+        "name": "hero-bg-csm_shutterstock_387127942_374fc5a346",
         "kind": "background-motif",
         "occurrences": 2,
-        "exampleSlug": "de-unternehmen-lieferanten",
-        "exampleSelector": ".o-container__bg-image"
+        "exampleSlug": "de-autoversicherung",
+        "examplePages": [
+          "de-autoversicherung",
+          "de-praemienrechner"
+        ]
       },
       {
-        "name": "bg-csm_corporate_brand_future_in_motion_gra",
+        "name": "hero-bg-csm_shutterstock_305567459_0bcba22432",
         "kind": "background-motif",
-        "occurrences": 2,
-        "exampleSlug": "de-unternehmen-marke-continental",
-        "exampleSelector": ".o-container__bg-image"
+        "occurrences": 4,
+        "exampleSlug": "de-datenschutz",
+        "examplePages": [
+          "de-datenschutz",
+          "de-impressum",
+          "de-kontakt",
+          "de-kooperationen"
+        ]
       }
     ],
+    "register": "brand",
+    "metadata": {
+      "siteName": "Volkswagen Financial Services Schweiz AG",
+      "defaultLocale": "de-CH",
+      "locales": [
+        "de",
+        "fr",
+        "it"
+      ],
+      "defaultOgImage": "/media/1144/favicon.png",
+      "favicon": "stardust/current/assets/favicon.png",
+      "logo": "stardust/current/assets/logo.png",
+      "themeColor": "#004666"
+    },
     "modules": [
       {
-        "id": "teaser",
-        "name": "Teaser card (c-teaser)",
+        "id": "candidate-88360e6",
+        "label": "hero-caption",
+        "description": "Full-bleed 460px photo (css background) with stacked caption: navy box h3 title (white 20px) + translucent white strip subtitle (navy 30px/300).",
         "slots": [
-          "image",
-          "image-overlay-icon",
-          "header",
-          "text",
-          "link"
-        ],
-        "instances": [
           {
-            "slug": "cs-cz",
-            "selector": ".c-teaser",
-            "count": 6
+            "name": "background-image",
+            "type": "image",
+            "required": true
           },
           {
-            "slug": "de-investoren-aktie",
-            "selector": ".c-teaser",
-            "count": 14
+            "name": "title",
+            "type": "text",
+            "required": true
           },
           {
-            "slug": "de-investoren-berichte-praesentationen",
-            "selector": ".c-teaser",
-            "count": 8
-          },
-          {
-            "slug": "de-investoren-fremdkapital-rating",
-            "selector": ".c-teaser",
-            "count": 18
-          },
-          {
-            "slug": "de-investoren-ir-kontakt",
-            "selector": ".c-teaser",
-            "count": 4
-          },
-          {
-            "slug": "de-investoren-meldungen",
-            "selector": ".c-teaser",
-            "count": 12
-          },
-          {
-            "slug": "de-investoren-service",
-            "selector": ".c-teaser",
-            "count": 4
-          },
-          {
-            "slug": "de-investoren-ueber-uns",
-            "selector": ".c-teaser",
-            "count": 5
-          },
-          {
-            "slug": "de-investoren-veranstaltungen",
-            "selector": ".c-teaser",
-            "count": 32
-          },
-          {
-            "slug": "de-investoren-vitesco-technologies-spin-off",
-            "selector": ".c-teaser",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren",
-            "selector": ".c-teaser",
-            "count": 28
-          },
-          {
-            "slug": "de-karriere-arbeiten-bei-continental",
-            "selector": ".c-teaser",
-            "count": 7
-          },
-          {
-            "slug": "de-karriere-bewerbungsprozess",
-            "selector": ".c-teaser",
-            "count": 3
-          },
-          {
-            "slug": "de-karriere-kontakt-faqs",
-            "selector": ".c-teaser",
-            "count": 3
-          },
-          {
-            "slug": "de-karriere-woran-wir-arbeiten",
-            "selector": ".c-teaser",
-            "count": 3
-          },
-          {
-            "slug": "de-karriere",
-            "selector": ".c-teaser",
-            "count": 10
-          },
-          {
-            "slug": "de-meta-ihr-kontakt-zu-uns",
-            "selector": ".c-teaser",
-            "count": 7
-          },
-          {
-            "slug": "de-meta-kontakt-lieferanten",
-            "selector": ".c-teaser",
-            "count": 3
-          },
-          {
-            "slug": "de-meta-produkte",
-            "selector": ".c-teaser",
-            "count": 2
-          },
-          {
-            "slug": "de-nachhaltigkeit",
-            "selector": ".c-teaser",
-            "count": 17
-          },
-          {
-            "slug": "de-presse-mediathek",
-            "selector": ".c-teaser",
-            "count": 29
-          },
-          {
-            "slug": "de-presse-messen-events",
-            "selector": ".c-teaser",
-            "count": 33
-          },
-          {
-            "slug": "de-presse-presskontakte",
-            "selector": ".c-teaser",
-            "count": 5
-          },
-          {
-            "slug": "de-presse-studien-publikationen",
-            "selector": ".c-teaser",
-            "count": 15
-          },
-          {
-            "slug": "de-presse",
-            "selector": ".c-teaser",
-            "count": 23
-          },
-          {
-            "slug": "de-produkte-und-innovationen-contitech",
-            "selector": ".c-teaser",
-            "count": 16
-          },
-          {
-            "slug": "de-produkte-und-innovationen-reifen",
-            "selector": ".c-teaser",
-            "count": 11
-          },
-          {
-            "slug": "de-unternehmen-corporate-governance",
-            "selector": ".c-teaser",
-            "count": 6
-          },
-          {
-            "slug": "de-unternehmen-geschichte",
-            "selector": ".c-teaser",
-            "count": 10
-          },
-          {
-            "slug": "de-unternehmen-lieferanten",
-            "selector": ".c-teaser",
-            "count": 3
-          },
-          {
-            "slug": "de-unternehmen-technische-compliance",
-            "selector": ".c-teaser",
-            "count": 2
-          },
-          {
-            "slug": "de-unternehmen",
-            "selector": ".c-teaser",
-            "count": 5
-          },
-          {
-            "slug": "de",
-            "selector": ".c-teaser",
-            "count": 7
-          },
-          {
-            "slug": "en-career-application-process",
-            "selector": ".c-teaser",
-            "count": 3
-          },
-          {
-            "slug": "en-career-contact-faqs",
-            "selector": ".c-teaser",
-            "count": 3
-          },
-          {
-            "slug": "en-career-what-we-are-working-on",
-            "selector": ".c-teaser",
-            "count": 3
-          },
-          {
-            "slug": "en-career-working-at-continental",
-            "selector": ".c-teaser",
-            "count": 7
-          },
-          {
-            "slug": "en-career",
-            "selector": ".c-teaser",
-            "count": 10
-          },
-          {
-            "slug": "en-company-corporate-governance",
-            "selector": ".c-teaser",
-            "count": 6
-          },
-          {
-            "slug": "en-company-history",
-            "selector": ".c-teaser",
-            "count": 10
-          },
-          {
-            "slug": "en-company-suppliers",
-            "selector": ".c-teaser",
-            "count": 3
-          },
-          {
-            "slug": "en-company-technical-compliance",
-            "selector": ".c-teaser",
-            "count": 2
-          },
-          {
-            "slug": "en-company",
-            "selector": ".c-teaser",
-            "count": 5
-          },
-          {
-            "slug": "en-general-contact-suppliers",
-            "selector": ".c-teaser",
-            "count": 3
-          },
-          {
-            "slug": "en-general-contact-us",
-            "selector": ".c-teaser",
-            "count": 7
-          },
-          {
-            "slug": "en-general-products",
-            "selector": ".c-teaser",
-            "count": 2
-          },
-          {
-            "slug": "en-investors-about-us",
-            "selector": ".c-teaser",
-            "count": 5
-          },
-          {
-            "slug": "en-investors-debt-and-rating",
-            "selector": ".c-teaser",
-            "count": 18
-          },
-          {
-            "slug": "en-investors-events",
-            "selector": ".c-teaser",
-            "count": 31
-          },
-          {
-            "slug": "en-investors-ir-contact",
-            "selector": ".c-teaser",
-            "count": 4
-          },
-          {
-            "slug": "en-investors-ir-news",
-            "selector": ".c-teaser",
-            "count": 12
-          },
-          {
-            "slug": "en-investors-reports-presentations",
-            "selector": ".c-teaser",
-            "count": 8
-          },
-          {
-            "slug": "en-investors-services",
-            "selector": ".c-teaser",
-            "count": 4
-          },
-          {
-            "slug": "en-investors-shares",
-            "selector": ".c-teaser",
-            "count": 14
-          },
-          {
-            "slug": "en-investors-vitesco-technologies-spin-off",
-            "selector": ".c-teaser",
-            "count": 1
-          },
-          {
-            "slug": "en-investors",
-            "selector": ".c-teaser",
-            "count": 28
-          },
-          {
-            "slug": "en-press",
-            "selector": ".c-teaser",
-            "count": 23
-          },
-          {
-            "slug": "en-sustainability",
-            "selector": ".c-teaser",
-            "count": 17
-          },
-          {
-            "slug": "en-us-career",
-            "selector": ".c-teaser",
-            "count": 8
-          },
-          {
-            "slug": "en",
-            "selector": ".c-teaser",
-            "count": 7
-          },
-          {
-            "slug": "es-mx-carrera",
-            "selector": ".c-teaser",
-            "count": 6
-          },
-          {
-            "slug": "fr-fr-carriere",
-            "selector": ".c-teaser",
-            "count": 10
-          },
-          {
-            "slug": "index",
-            "selector": ".c-teaser",
-            "count": 7
-          },
-          {
-            "slug": "ro-ro-cariera",
-            "selector": ".c-teaser",
-            "count": 13
+            "name": "subtitle",
+            "type": "text",
+            "required": false
           }
         ],
-        "instanceCount": 632,
-        "pageCount": 64,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Card grids in o-container has-columns (col-sm-6/col-md-4/col-lg-3)."
-      },
-      {
-        "id": "text-media",
-        "name": "Text & media (c-media__content is-textpic)",
-        "slots": [
-          "header",
-          "text (s-richtext)",
-          "gallery (c-image)",
-          "embed",
-          "meta"
-        ],
         "instances": [
           {
-            "slug": "cs-cz",
-            "selector": ".c-media__content",
-            "count": 1
+            "slug": "de",
+            "selector": ".js-slick-full .slick-slide"
+          },
+          {
+            "slug": "de-autoversicherung",
+            "selector": ".js-slick-full .slick-slide"
+          },
+          {
+            "slug": "de-datenschutz",
+            "selector": ".js-slick-full .slick-slide"
+          },
+          {
+            "slug": "de-garantieversicherung",
+            "selector": ".js-slick-full .slick-slide"
           },
           {
             "slug": "de-impressum",
-            "selector": ".c-media__content",
-            "count": 4
+            "selector": ".js-slick-full .slick-slide"
           },
           {
-            "slug": "de-investoren-aktie",
-            "selector": ".c-media__content",
-            "count": 5
+            "slug": "de-kontakt",
+            "selector": ".js-slick-full .slick-slide"
           },
           {
-            "slug": "de-investoren-berichte-praesentationen",
-            "selector": ".c-media__content",
-            "count": 1
+            "slug": "de-kooperationen",
+            "selector": ".js-slick-full .slick-slide"
           },
           {
-            "slug": "de-investoren-fremdkapital-rating",
-            "selector": ".c-media__content",
-            "count": 2
+            "slug": "de-kundenversprechen",
+            "selector": ".js-slick-full .slick-slide"
           },
           {
-            "slug": "de-investoren-ir-kontakt",
-            "selector": ".c-media__content",
-            "count": 2
+            "slug": "de-partnergaragen",
+            "selector": ".js-slick-full .slick-slide"
           },
           {
-            "slug": "de-investoren-meldungen",
-            "selector": ".c-media__content",
-            "count": 2
+            "slug": "de-praemienrechner",
+            "selector": ".js-slick-full .slick-slide"
           },
           {
-            "slug": "de-investoren-service",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-ueber-uns",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-veranstaltungen",
-            "selector": ".c-media__content",
-            "count": 2
-          },
-          {
-            "slug": "de-investoren-vitesco-technologies-spin-off",
-            "selector": ".c-media__content",
-            "count": 34
-          },
-          {
-            "slug": "de-investoren",
-            "selector": ".c-media__content",
-            "count": 8
-          },
-          {
-            "slug": "de-karriere-arbeiten-bei-continental",
-            "selector": ".c-media__content",
-            "count": 7
-          },
-          {
-            "slug": "de-karriere-bewerbungsprozess",
-            "selector": ".c-media__content",
-            "count": 12
-          },
-          {
-            "slug": "de-karriere-ihr-karrierelevel",
-            "selector": ".c-media__content",
-            "count": 7
-          },
-          {
-            "slug": "de-karriere-kontakt-faqs",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-unsere-jobvielfalt",
-            "selector": ".c-media__content",
-            "count": 11
-          },
-          {
-            "slug": "de-karriere-veranstaltungen",
-            "selector": ".c-media__content",
-            "count": 2
-          },
-          {
-            "slug": "de-karriere-woran-wir-arbeiten",
-            "selector": ".c-media__content",
-            "count": 9
-          },
-          {
-            "slug": "de-karriere",
-            "selector": ".c-media__content",
-            "count": 18
-          },
-          {
-            "slug": "de-meta-cookie-richtlinie",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "de-meta-datenschutz",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "de-meta-produkte",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "de-meta-rechtliche-hinweise",
-            "selector": ".c-media__content",
-            "count": 5
-          },
-          {
-            "slug": "de-nachhaltigkeit-berichterstattung-und-downloads",
-            "selector": ".c-media__content",
-            "count": 10
-          },
-          {
-            "slug": "de-nachhaltigkeit",
-            "selector": ".c-media__content",
-            "count": 31
-          },
-          {
-            "slug": "de-presse-mediathek",
-            "selector": ".c-media__content",
-            "count": 8
-          },
-          {
-            "slug": "de-presse-messen-events",
-            "selector": ".c-media__content",
-            "count": 2
-          },
-          {
-            "slug": "de-presse-presskontakte",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-studien-publikationen",
-            "selector": ".c-media__content",
-            "count": 11
-          },
-          {
-            "slug": "de-presse",
-            "selector": ".c-media__content",
-            "count": 8
-          },
-          {
-            "slug": "de-produkte-und-innovationen-contitech",
-            "selector": ".c-media__content",
-            "count": 3
-          },
-          {
-            "slug": "de-produkte-und-innovationen-produkte",
-            "selector": ".c-media__content",
-            "count": 5
-          },
-          {
-            "slug": "de-produkte-und-innovationen-reifen",
-            "selector": ".c-media__content",
-            "count": 6
-          },
-          {
-            "slug": "de-produkte-und-innovationen",
-            "selector": ".c-media__content",
-            "count": 5
-          },
-          {
-            "slug": "de-unternehmen-corporate-governance",
-            "selector": ".c-media__content",
-            "count": 2
-          },
-          {
-            "slug": "de-unternehmen-geschichte",
-            "selector": ".c-media__content",
-            "count": 2
-          },
-          {
-            "slug": "de-unternehmen-lieferanten",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-marke-continental",
-            "selector": ".c-media__content",
-            "count": 10
-          },
-          {
-            "slug": "de-unternehmen-technische-compliance",
-            "selector": ".c-media__content",
-            "count": 5
+            "slug": "de-ratenversicherung",
+            "selector": ".js-slick-full .slick-slide"
           },
           {
             "slug": "de-unternehmen",
-            "selector": ".c-media__content",
-            "count": 7
+            "selector": ".js-slick-full .slick-slide"
           },
           {
-            "slug": "de",
-            "selector": ".c-media__content",
-            "count": 5
+            "slug": "fr",
+            "selector": ".js-slick-full .slick-slide"
           },
           {
-            "slug": "en-career-application-process",
-            "selector": ".c-media__content",
-            "count": 12
-          },
-          {
-            "slug": "en-career-contact-faqs",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-career-our-range-of-jobs",
-            "selector": ".c-media__content",
-            "count": 11
-          },
-          {
-            "slug": "en-career-what-we-are-working-on",
-            "selector": ".c-media__content",
-            "count": 9
-          },
-          {
-            "slug": "en-career-working-at-continental",
-            "selector": ".c-media__content",
-            "count": 6
-          },
-          {
-            "slug": "en-career-your-career-level",
-            "selector": ".c-media__content",
-            "count": 7
-          },
-          {
-            "slug": "en-career",
-            "selector": ".c-media__content",
-            "count": 16
-          },
-          {
-            "slug": "en-company-continental-brand",
-            "selector": ".c-media__content",
-            "count": 10
-          },
-          {
-            "slug": "en-company-corporate-governance",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-company-history",
-            "selector": ".c-media__content",
-            "count": 2
-          },
-          {
-            "slug": "en-company-strategy-of-the-continental-group",
-            "selector": ".c-media__content",
-            "count": 2
-          },
-          {
-            "slug": "en-company-structure-of-the-continental-group",
-            "selector": ".c-media__content",
-            "count": 3
-          },
-          {
-            "slug": "en-company-suppliers",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-company-technical-compliance",
-            "selector": ".c-media__content",
-            "count": 6
-          },
-          {
-            "slug": "en-company",
-            "selector": ".c-media__content",
-            "count": 7
-          },
-          {
-            "slug": "en-general-contact-form-data-protection",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-general-contact-suppliers",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-general-contact-us",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-general-cookie-policy",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-general-data-protection",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-general-legal-notice",
-            "selector": ".c-media__content",
-            "count": 5
-          },
-          {
-            "slug": "en-general-products",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-general-site-notice",
-            "selector": ".c-media__content",
-            "count": 5
-          },
-          {
-            "slug": "en-general-sustainability-contact-form",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-about-us",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-debt-and-rating",
-            "selector": ".c-media__content",
-            "count": 2
-          },
-          {
-            "slug": "en-investors-events",
-            "selector": ".c-media__content",
-            "count": 2
-          },
-          {
-            "slug": "en-investors-ir-contact",
-            "selector": ".c-media__content",
-            "count": 2
-          },
-          {
-            "slug": "en-investors-ir-news",
-            "selector": ".c-media__content",
-            "count": 2
-          },
-          {
-            "slug": "en-investors-reports-presentations",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-services",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-shares",
-            "selector": ".c-media__content",
-            "count": 5
-          },
-          {
-            "slug": "en-investors-vitesco-technologies-spin-off",
-            "selector": ".c-media__content",
-            "count": 34
-          },
-          {
-            "slug": "en-investors",
-            "selector": ".c-media__content",
-            "count": 8
-          },
-          {
-            "slug": "en-press",
-            "selector": ".c-media__content",
-            "count": 8
-          },
-          {
-            "slug": "en-products-and-innovation",
-            "selector": ".c-media__content",
-            "count": 4
-          },
-          {
-            "slug": "en-pt",
-            "selector": ".c-media__content",
-            "count": 34
-          },
-          {
-            "slug": "en-sustainability",
-            "selector": ".c-media__content",
-            "count": 31
-          },
-          {
-            "slug": "en-us-career",
-            "selector": ".c-media__content",
-            "count": 2
-          },
-          {
-            "slug": "en-us-general-data-protection",
-            "selector": ".c-media__content",
-            "count": 10
-          },
-          {
-            "slug": "en",
-            "selector": ".c-media__content",
-            "count": 5
-          },
-          {
-            "slug": "es-mx-carrera",
-            "selector": ".c-media__content",
-            "count": 1
-          },
-          {
-            "slug": "fr-fr-carriere",
-            "selector": ".c-media__content",
-            "count": 3
-          },
-          {
-            "slug": "index",
-            "selector": ".c-media__content",
-            "count": 5
-          },
-          {
-            "slug": "pt-pt",
-            "selector": ".c-media__content",
-            "count": 34
-          },
-          {
-            "slug": "ro-ro-cariera",
-            "selector": ".c-media__content",
-            "count": 5
-          },
-          {
-            "slug": "sk-sk",
-            "selector": ".c-media__content",
-            "count": 31
-          }
-        ],
-        "instanceCount": 602,
-        "pageCount": 89,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Image position variants: is-image-above/below/left/right/intext/center."
-      },
-      {
-        "id": "image",
-        "name": "Image with caption (c-image)",
-        "slots": [
-          "picture",
-          "caption",
-          "creator",
-          "tools (download/zoom)",
-          "embed-item"
-        ],
-        "instances": [
-          {
-            "slug": "de-karriere-arbeiten-bei-continental",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-bewerbungsprozess",
-            "selector": ".c-image",
-            "count": 7
-          },
-          {
-            "slug": "de-karriere-ihr-karrierelevel",
-            "selector": ".c-image",
-            "count": 3
-          },
-          {
-            "slug": "de-karriere-unsere-jobvielfalt",
-            "selector": ".c-image",
-            "count": 5
-          },
-          {
-            "slug": "de-karriere-woran-wir-arbeiten",
-            "selector": ".c-image",
-            "count": 4
-          },
-          {
-            "slug": "de-karriere",
-            "selector": ".c-image",
-            "count": 6
-          },
-          {
-            "slug": "de-nachhaltigkeit-berichterstattung-und-downloads",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "de-nachhaltigkeit",
-            "selector": ".c-image",
-            "count": 18
-          },
-          {
-            "slug": "de-presse-mediathek",
-            "selector": ".c-image",
-            "count": 5
-          },
-          {
-            "slug": "de-presse-pressemitteilungen",
-            "selector": ".c-image",
-            "count": 9
-          },
-          {
-            "slug": "de-presse-studien-publikationen",
-            "selector": ".c-image",
-            "count": 3
-          },
-          {
-            "slug": "de-presse",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "de-produkte-und-innovationen-contitech",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "de-produkte-und-innovationen-produkte",
-            "selector": ".c-image",
-            "count": 2
-          },
-          {
-            "slug": "de-produkte-und-innovationen-reifen",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "de-produkte-und-innovationen",
-            "selector": ".c-image",
-            "count": 2
-          },
-          {
-            "slug": "de-unternehmen-marke-continental",
-            "selector": ".c-image",
-            "count": 2
-          },
-          {
-            "slug": "de-unternehmen-technische-compliance",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen",
-            "selector": ".c-image",
-            "count": 4
-          },
-          {
-            "slug": "de",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "en-career-application-process",
-            "selector": ".c-image",
-            "count": 7
-          },
-          {
-            "slug": "en-career-our-range-of-jobs",
-            "selector": ".c-image",
-            "count": 5
-          },
-          {
-            "slug": "en-career-what-we-are-working-on",
-            "selector": ".c-image",
-            "count": 4
-          },
-          {
-            "slug": "en-career-working-at-continental",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "en-career-your-career-level",
-            "selector": ".c-image",
-            "count": 3
-          },
-          {
-            "slug": "en-career",
-            "selector": ".c-image",
-            "count": 5
-          },
-          {
-            "slug": "en-company-continental-brand",
-            "selector": ".c-image",
-            "count": 2
-          },
-          {
-            "slug": "en-company-strategy-of-the-continental-group",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "en-company-structure-of-the-continental-group",
-            "selector": ".c-image",
-            "count": 3
-          },
-          {
-            "slug": "en-company-technical-compliance",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "en-company",
-            "selector": ".c-image",
-            "count": 4
-          },
-          {
-            "slug": "en-press",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "en-products-and-innovation",
-            "selector": ".c-image",
-            "count": 2
-          },
-          {
-            "slug": "en-pt",
-            "selector": ".c-image",
-            "count": 31
-          },
-          {
-            "slug": "en-sustainability",
-            "selector": ".c-image",
-            "count": 18
-          },
-          {
-            "slug": "en",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "index",
-            "selector": ".c-image",
-            "count": 1
-          },
-          {
-            "slug": "pt-pt",
-            "selector": ".c-image",
-            "count": 31
-          },
-          {
-            "slug": "sk-sk",
-            "selector": ".c-image",
-            "count": 31
-          }
-        ],
-        "instanceCount": 229,
-        "pageCount": 39,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Standalone image/figure; also wraps video embeds."
-      },
-      {
-        "id": "download-link",
-        "name": "Download link list (c-link--download)",
-        "slots": [
-          "icon",
-          "label",
-          "file meta"
-        ],
-        "instances": [
-          {
-            "slug": "de-investoren-vitesco-technologies-spin-off",
-            "selector": ".c-link--download",
-            "count": 15
-          },
-          {
-            "slug": "de-nachhaltigkeit-berichterstattung-und-downloads",
-            "selector": ".c-link--download",
-            "count": 5
-          },
-          {
-            "slug": "de-nachhaltigkeit",
-            "selector": ".c-link--download",
-            "count": 21
-          },
-          {
-            "slug": "en-investors-vitesco-technologies-spin-off",
-            "selector": ".c-link--download",
-            "count": 15
-          },
-          {
-            "slug": "en-pt",
-            "selector": ".c-link--download",
-            "count": 20
-          },
-          {
-            "slug": "en-sustainability",
-            "selector": ".c-link--download",
-            "count": 21
-          },
-          {
-            "slug": "en-us-general-data-protection",
-            "selector": ".c-link--download",
-            "count": 2
-          },
-          {
-            "slug": "pt-pt",
-            "selector": ".c-link--download",
-            "count": 22
-          },
-          {
-            "slug": "sk-sk",
-            "selector": ".c-link--download",
-            "count": 41
-          }
-        ],
-        "instanceCount": 162,
-        "pageCount": 9,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
-      },
-      {
-        "id": "breadcrumb",
-        "name": "Breadcrumb (c-breadcrumb)",
-        "slots": [
-          "list",
-          "item[].link"
-        ],
-        "instances": [
-          {
-            "slug": "de-investoren-aktie",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-berichte-praesentationen",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-fremdkapital-rating",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-ir-kontakt",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-meldungen",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-praesentationen",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-service",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-ueber-uns",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-veranstaltungen",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-vitesco-technologies-spin-off",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-arbeiten-bei-continental",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-bewerbungsprozess",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-ihr-karrierelevel",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-kontakt-faqs",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-unsere-jobvielfalt",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-veranstaltungen",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-woran-wir-arbeiten",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-nachhaltigkeit-berichterstattung-und-downloads",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-mediathek",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-messen-events",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-pressemitteilungen",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-presskontakte",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-studien-publikationen",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-produkte-und-innovationen-contitech",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-produkte-und-innovationen-reifen",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-corporate-governance",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-geschichte",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-lieferanten",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-marke-continental",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-technische-compliance",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-career-application-process",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-career-contact-faqs",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-career-our-range-of-jobs",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-career-what-we-are-working-on",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-career-working-at-continental",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-career-your-career-level",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-company-continental-brand",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-company-corporate-governance",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-company-history",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-company-strategy-of-the-continental-group",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-company-structure-of-the-continental-group",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-company-suppliers",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-company-technical-compliance",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-about-us",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-debt-and-rating",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-events",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-ir-contact",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-ir-news",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-presentations",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-reports-presentations",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-services",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-shares",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-vitesco-technologies-spin-off",
-            "selector": ".c-breadcrumb",
-            "count": 1
-          }
-        ],
-        "instanceCount": 53,
-        "pageCount": 53,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "System-level; interior pages."
-      },
-      {
-        "id": "hero-teaser",
-        "name": "Hero teaser / page stage (c-heroteaser)",
-        "slots": [
-          "picture",
-          "title (u-text-h1)",
-          "description",
-          "links[] (c-button)",
-          "textcolor-black|white"
-        ],
-        "instances": [
-          {
-            "slug": "de-country-selector",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-impressum",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-berichte-praesentationen",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-ir-kontakt",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-service",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-ueber-uns",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-veranstaltungen",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-arbeiten-bei-continental",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-bewerbungsprozess",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-ihr-karrierelevel",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-kontakt-faqs",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-unsere-jobvielfalt",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-veranstaltungen",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-woran-wir-arbeiten",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-meta-cookie-richtlinie",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-meta-datenschutz",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-meta-ihr-kontakt-zu-uns",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-meta-rechtliche-hinweise",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-presskontakte",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-produkte-und-innovationen-contitech",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-produkte-und-innovationen-produkte",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-produkte-und-innovationen-reifen",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-produkte-und-innovationen",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-marke-continental",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-career-application-process",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-career-contact-faqs",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-career-our-range-of-jobs",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-career-what-we-are-working-on",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-career-working-at-continental",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-career-your-career-level",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-career",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-company-continental-brand",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-company-strategy-of-the-continental-group",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-company-structure-of-the-continental-group",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-country-selector",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-general-contact-form-data-protection",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-general-contact-suppliers",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-general-contact-us",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-general-cookie-policy",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-general-data-protection",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-general-legal-notice",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-general-site-notice",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-about-us",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-events",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-ir-contact",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-reports-presentations",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-services",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-products-and-innovation",
-            "selector": ".c-heroteaser",
-            "count": 1
-          },
-          {
-            "slug": "en-us-general-data-protection",
-            "selector": ".c-heroteaser",
-            "count": 1
-          }
-        ],
-        "instanceCount": 50,
-        "pageCount": 50,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Interior page stage; --small variant on 50 pages."
-      },
-      {
-        "id": "hero-stage-slider",
-        "name": "Hero stage slider (c-heroteaser-fixed)",
-        "slots": [
-          "slides[]",
-          "slide.multimedia (picture|video)",
-          "slide.title",
-          "slide.description",
-          "slide.links[] (c-button)",
-          "arrows",
-          "dots"
-        ],
-        "instances": [
-          {
-            "slug": "cs-cz",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-aktie",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-fremdkapital-rating",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-meldungen",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-praesentationen",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-vitesco-technologies-spin-off",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-meta-kontakt-lieferanten",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-meta-kontakt-nachhaltigkeit",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-meta-produkte",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-nachhaltigkeit-berichterstattung-und-downloads",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-nachhaltigkeit",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-mediathek",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-messen-events",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-pressemitteilungen",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-studien-publikationen",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-presse",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-corporate-governance",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-geschichte",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-lieferanten",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-technische-compliance",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "de",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-company-corporate-governance",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-company-history",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-company-suppliers",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-company-technical-compliance",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-company",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-general-products",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-debt-and-rating",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-ir-news",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-presentations",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-shares",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-vitesco-technologies-spin-off",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-investors",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-press",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-pt",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-sustainability",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en-us-career",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "en",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "es-mx-carrera",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "fr-fr-carriere",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "index",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "pt-pt",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "ro-ro-cariera",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          },
-          {
-            "slug": "sk-sk",
-            "selector": ".c-heroteaser-fixed",
-            "count": 1
-          }
-        ],
-        "instanceCount": 46,
-        "pageCount": 46,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Home/hub stage; --slider variant on 26 pages (glide.js swipe slider)."
-      },
-      {
-        "id": "fact-box",
-        "name": "Fact box / KPI tiles (c-fact-box)",
-        "slots": [
-          "section",
-          "title",
-          "subtitle",
-          "number (countable)",
-          "text"
-        ],
-        "instances": [
-          {
-            "slug": "de-investoren",
-            "selector": ".c-fact-box",
-            "count": 6
-          },
-          {
-            "slug": "de-nachhaltigkeit",
-            "selector": ".c-fact-box",
-            "count": 3
-          },
-          {
-            "slug": "de-unternehmen",
-            "selector": ".c-fact-box",
-            "count": 3
-          },
-          {
-            "slug": "de",
-            "selector": ".c-fact-box",
-            "count": 3
-          },
-          {
-            "slug": "en-company",
-            "selector": ".c-fact-box",
-            "count": 3
-          },
-          {
-            "slug": "en-investors",
-            "selector": ".c-fact-box",
-            "count": 6
-          },
-          {
-            "slug": "en-pt",
-            "selector": ".c-fact-box",
-            "count": 3
-          },
-          {
-            "slug": "en-sustainability",
-            "selector": ".c-fact-box",
-            "count": 3
-          },
-          {
-            "slug": "en",
-            "selector": ".c-fact-box",
-            "count": 3
-          },
-          {
-            "slug": "index",
-            "selector": ".c-fact-box",
-            "count": 3
-          },
-          {
-            "slug": "pt-pt",
-            "selector": ".c-fact-box",
-            "count": 3
-          },
-          {
-            "slug": "sk-sk",
-            "selector": ".c-fact-box",
-            "count": 3
-          }
-        ],
-        "instanceCount": 42,
-        "pageCount": 12,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Animated counting KPIs."
-      },
-      {
-        "id": "accordion",
-        "name": "Accordion (o-accordion)",
-        "slots": [
-          "item[].header",
-          "item[].content"
-        ],
-        "instances": [
-          {
-            "slug": "de-investoren-vitesco-technologies-spin-off",
-            "selector": ".o-accordion",
-            "count": 6
-          },
-          {
-            "slug": "de-karriere-veranstaltungen",
-            "selector": ".o-accordion",
-            "count": 1
-          },
-          {
-            "slug": "de-nachhaltigkeit-berichterstattung-und-downloads",
-            "selector": ".o-accordion",
-            "count": 1
-          },
-          {
-            "slug": "de-nachhaltigkeit",
-            "selector": ".o-accordion",
-            "count": 6
-          },
-          {
-            "slug": "en-investors-vitesco-technologies-spin-off",
-            "selector": ".o-accordion",
-            "count": 6
-          },
-          {
-            "slug": "en-pt",
-            "selector": ".o-accordion",
-            "count": 2
-          },
-          {
-            "slug": "en-sustainability",
-            "selector": ".o-accordion",
-            "count": 6
-          },
-          {
-            "slug": "pt-pt",
-            "selector": ".o-accordion",
-            "count": 2
-          },
-          {
-            "slug": "sk-sk",
-            "selector": ".o-accordion",
-            "count": 2
-          }
-        ],
-        "instanceCount": 32,
-        "pageCount": 9,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
-      },
-      {
-        "id": "page-options",
-        "name": "Page options / share (c-pageoptions + c-sharelist)",
-        "slots": [
-          "item--share",
-          "sharelist[] (social links)"
-        ],
-        "instances": [
-          {
-            "slug": "de-country-selector",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-service",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-arbeiten-bei-continental",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-bewerbungsprozess",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-ihr-karrierelevel",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-kontakt-faqs",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-unsere-jobvielfalt",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-veranstaltungen",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-woran-wir-arbeiten",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-meta-produkte",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-produkte-und-innovationen-produkte",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-produkte-und-innovationen",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-lieferanten",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "en-career-application-process",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "en-career-contact-faqs",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "en-career-our-range-of-jobs",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "en-career-what-we-are-working-on",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "en-career-working-at-continental",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "en-career-your-career-level",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "en-career",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "en-company-structure-of-the-continental-group",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "en-company-suppliers",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "en-country-selector",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "en-general-contact-form-data-protection",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "en-pt",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "pt-pt",
-            "selector": ".c-pageoptions",
-            "count": 1
-          },
-          {
-            "slug": "sk-sk",
-            "selector": ".c-pageoptions",
-            "count": 1
-          }
-        ],
-        "instanceCount": 28,
-        "pageCount": 28,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Sits beside breadcrumb."
-      },
-      {
-        "id": "video-player",
-        "name": "Video player (video.js / AdmiralCloud)",
-        "slots": [
-          "poster",
-          "play-button",
-          "controls",
-          "subtitles"
-        ],
-        "instances": [
-          {
-            "slug": "de-karriere-bewerbungsprozess",
-            "selector": ".video-js",
-            "count": 4
-          },
-          {
-            "slug": "de-presse-mediathek",
-            "selector": ".video-js",
-            "count": 5
-          },
-          {
-            "slug": "de-unternehmen",
-            "selector": ".video-js",
-            "count": 1
-          },
-          {
-            "slug": "de",
-            "selector": ".video-js",
-            "count": 1
-          },
-          {
-            "slug": "en-career-application-process",
-            "selector": ".video-js",
-            "count": 4
-          },
-          {
-            "slug": "en-company",
-            "selector": ".video-js",
-            "count": 1
-          },
-          {
-            "slug": "en",
-            "selector": ".video-js",
-            "count": 1
-          },
-          {
-            "slug": "index",
-            "selector": ".video-js",
-            "count": 1
-          },
-          {
-            "slug": "sk-sk",
-            "selector": ".video-js",
-            "count": 2
-          }
-        ],
-        "instanceCount": 20,
-        "pageCount": 9,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Blob-sourced video.js players."
-      },
-      {
-        "id": "tabs",
-        "name": "Tabs (o-tabs)",
-        "slots": [
-          "header-item[]",
-          "content-item[]"
-        ],
-        "instances": [
-          {
-            "slug": "de-investoren-fremdkapital-rating",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-meldungen",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren-vitesco-technologies-spin-off",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "de-investoren",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere-veranstaltungen",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "de-meta-kontakt-nachhaltigkeit",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-mediathek",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-messen-events",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-pressemitteilungen",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "de-presse",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "en-general-sustainability-contact-form",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-debt-and-rating",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-ir-news",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-vitesco-technologies-spin-off",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "en-investors",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "en-press",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "en-pt",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "fr-fr-carriere",
-            "selector": ".o-tabs",
-            "count": 1
-          },
-          {
-            "slug": "pt-pt",
-            "selector": ".o-tabs",
-            "count": 1
-          }
-        ],
-        "instanceCount": 19,
-        "pageCount": 19,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
-      },
-      {
-        "id": "news-sidebar",
-        "name": "News sidebar (c-news-sidebar)",
-        "slots": [
-          "date",
-          "teaser links"
-        ],
-        "instances": [
-          {
-            "slug": "de-investoren-meldungen",
-            "selector": ".c-news-sidebar",
-            "count": 2
-          },
-          {
-            "slug": "de-investoren",
-            "selector": ".c-news-sidebar",
-            "count": 2
-          },
-          {
-            "slug": "de-karriere",
-            "selector": ".c-news-sidebar",
-            "count": 1
-          },
-          {
-            "slug": "de-nachhaltigkeit",
-            "selector": ".c-news-sidebar",
-            "count": 1
-          },
-          {
-            "slug": "de-presse",
-            "selector": ".c-news-sidebar",
-            "count": 1
-          },
-          {
-            "slug": "en-career",
-            "selector": ".c-news-sidebar",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-ir-news",
-            "selector": ".c-news-sidebar",
-            "count": 2
-          },
-          {
-            "slug": "en-investors",
-            "selector": ".c-news-sidebar",
-            "count": 2
-          },
-          {
-            "slug": "en-press",
-            "selector": ".c-news-sidebar",
-            "count": 1
-          },
-          {
-            "slug": "en-sustainability",
-            "selector": ".c-news-sidebar",
-            "count": 1
+            "slug": "it",
+            "selector": ".js-slick-full .slick-slide"
           }
         ],
         "instanceCount": 14,
-        "pageCount": 10,
+        "pageCount": 14,
+        "signals": [
+          "cssBackgrounds (3 shared hero URLs)",
+          "headings h3 caption first on page",
+          "landmark innerText"
+        ],
+        "confidence": "high",
         "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
+        "note": "index (redirect duplicate of de) excluded from instances"
       },
       {
-        "id": "contact",
-        "name": "Contact card (c-contact)",
+        "id": "candidate-923a561",
+        "label": "section-intro-text",
+        "description": "Module heading (h1 28px or h2 25px navy) above rich text (300/16px #4c5356), optional button row (.text-links).",
         "slots": [
-          "list[].label",
-          "value",
-          "email"
-        ],
-        "instances": [
           {
-            "slug": "de-investoren-ir-kontakt",
-            "selector": ".c-contact",
-            "count": 6
+            "name": "heading",
+            "type": "text",
+            "required": false
           },
           {
-            "slug": "en-investors-ir-contact",
-            "selector": ".c-contact",
-            "count": 6
+            "name": "body",
+            "type": "richtext",
+            "required": true
+          },
+          {
+            "name": "links",
+            "type": "link[]",
+            "required": false
           }
         ],
-        "instanceCount": 12,
-        "pageCount": 2,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
-      },
-      {
-        "id": "table",
-        "name": "Data table (c-table)",
-        "slots": [
-          "wrapper",
-          "table"
-        ],
         "instances": [
           {
-            "slug": "de-meta-datenschutz",
-            "selector": ".c-table",
-            "count": 3
+            "slug": "de",
+            "selector": ".module .module-header + .module-content .text.-columns"
           },
           {
-            "slug": "de-unternehmen-marke-continental",
-            "selector": ".c-table",
-            "count": 1
+            "slug": "de-autoversicherung",
+            "selector": ".module .module-header + .module-content .text.-columns"
           },
           {
-            "slug": "en-company-continental-brand",
-            "selector": ".c-table",
-            "count": 1
+            "slug": "de-datenschutz",
+            "selector": ".module .module-header + .module-content .text.-columns"
           },
           {
-            "slug": "en-general-data-protection",
-            "selector": ".c-table",
-            "count": 4
+            "slug": "de-garantieversicherung",
+            "selector": ".module .module-header + .module-content .text.-columns"
           },
           {
-            "slug": "sk-sk",
-            "selector": ".c-table",
-            "count": 2
+            "slug": "de-impressum",
+            "selector": ".module .module-header + .module-content .text.-columns"
+          },
+          {
+            "slug": "de-kooperationen",
+            "selector": ".module .module-header + .module-content .text.-columns"
+          },
+          {
+            "slug": "de-partnergaragen",
+            "selector": ".module .module-header + .module-content .text.-columns"
+          },
+          {
+            "slug": "de-praemienrechner",
+            "selector": ".module .module-header + .module-content .text.-columns"
+          },
+          {
+            "slug": "de-ratenversicherung",
+            "selector": ".module .module-header + .module-content .text.-columns >> nth=0"
+          },
+          {
+            "slug": "de-ratenversicherung",
+            "selector": ".module .module-header + .module-content .text.-columns >> nth=1"
+          },
+          {
+            "slug": "de-ratenversicherung",
+            "selector": ".module .module-header + .module-content .text.-columns >> nth=2"
+          },
+          {
+            "slug": "de-ratenversicherung",
+            "selector": ".module .module-header + .module-content .text.-columns >> nth=3"
+          },
+          {
+            "slug": "de-ratenversicherung",
+            "selector": ".module .module-header + .module-content .text.-columns >> nth=4"
+          },
+          {
+            "slug": "de-ratenversicherung",
+            "selector": ".module .module-header + .module-content .text.-columns >> nth=5"
+          },
+          {
+            "slug": "de-unternehmen",
+            "selector": ".module .module-header + .module-content .text.-columns >> nth=0"
+          },
+          {
+            "slug": "de-unternehmen",
+            "selector": ".module .module-header + .module-content .text.-columns >> nth=1"
+          },
+          {
+            "slug": "de-unternehmen",
+            "selector": ".module .module-header + .module-content .text.-columns >> nth=2"
+          },
+          {
+            "slug": "de-unternehmen",
+            "selector": ".module .module-header + .module-content .text.-columns >> nth=3"
+          },
+          {
+            "slug": "fr",
+            "selector": ".module .module-header + .module-content .text.-columns"
+          },
+          {
+            "slug": "it",
+            "selector": ".module .module-header + .module-content .text.-columns"
           }
         ],
-        "instanceCount": 11,
-        "pageCount": 5,
+        "instanceCount": 20,
+        "pageCount": 12,
+        "signals": [
+          "headings h1/h2 in .module-header",
+          "landmark innerText"
+        ],
+        "confidence": "high",
         "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "With c-scroll-hint on mobile."
+        "note": "index (redirect duplicate of de) excluded from instances"
       },
       {
-        "id": "content-slider",
-        "name": "Content slider (c-content-slider)",
+        "id": "candidate-b0ed7fc",
+        "label": "icon-tiles",
+        "description": "col-sm-4 grid of icon tiles (.texticon-element: circle icon image, h4 18px/600 navy title, short text); 3, 6 or 7 tiles.",
         "slots": [
-          "slides[]",
-          "arrows",
-          "controls"
-        ],
-        "instances": [
           {
-            "slug": "de-karriere-arbeiten-bei-continental",
-            "selector": ".c-content-slider",
-            "count": 1
+            "name": "heading",
+            "type": "text",
+            "required": false
           },
           {
-            "slug": "de-karriere",
-            "selector": ".c-content-slider",
-            "count": 1
-          },
-          {
-            "slug": "en-career-working-at-continental",
-            "selector": ".c-content-slider",
-            "count": 1
-          },
-          {
-            "slug": "en-career",
-            "selector": ".c-content-slider",
-            "count": 1
-          },
-          {
-            "slug": "en-pt",
-            "selector": ".c-content-slider",
-            "count": 2
-          },
-          {
-            "slug": "pt-pt",
-            "selector": ".c-content-slider",
-            "count": 2
-          },
-          {
-            "slug": "sk-sk",
-            "selector": ".c-content-slider",
-            "count": 1
+            "name": "tiles",
+            "type": "list",
+            "required": true,
+            "item": [
+              {
+                "name": "icon",
+                "type": "image"
+              },
+              {
+                "name": "title",
+                "type": "text"
+              },
+              {
+                "name": "text",
+                "type": "text"
+              }
+            ]
           }
         ],
-        "instanceCount": 9,
-        "pageCount": 7,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
-      },
-      {
-        "id": "content-list",
-        "name": "Content list / events & downloads (c-content-list)",
-        "slots": [
-          "header",
-          "row[]",
-          "calendar (day/month)",
-          "title",
-          "date",
-          "link (event|download)",
-          "footer"
-        ],
         "instances": [
           {
-            "slug": "de-investoren-ir-kontakt",
-            "selector": ".c-content-list",
-            "count": 1
+            "slug": "de-autoversicherung",
+            "selector": ".row.texticon-elements"
           },
           {
-            "slug": "de-investoren-praesentationen",
-            "selector": ".c-content-list",
-            "count": 2
+            "slug": "de-garantieversicherung",
+            "selector": ".row.texticon-elements"
           },
           {
-            "slug": "de-investoren",
-            "selector": ".c-content-list",
-            "count": 1
+            "slug": "de-kundenversprechen",
+            "selector": ".row.texticon-elements"
           },
           {
-            "slug": "en-investors-ir-contact",
-            "selector": ".c-content-list",
-            "count": 1
-          },
-          {
-            "slug": "en-investors-presentations",
-            "selector": ".c-content-list",
-            "count": 2
-          },
-          {
-            "slug": "en-investors",
-            "selector": ".c-content-list",
-            "count": 1
-          }
-        ],
-        "instanceCount": 8,
-        "pageCount": 6,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
-      },
-      {
-        "id": "hotspots-image",
-        "name": "Hotspot image (c-hotspots-image)",
-        "slots": [
-          "image",
-          "hotspots[].indicator",
-          "box.title",
-          "box.content"
-        ],
-        "instances": [
-          {
-            "slug": "cs-cz",
-            "selector": ".c-hotspots-image",
-            "count": 1
-          },
-          {
-            "slug": "de-karriere",
-            "selector": ".c-hotspots-image",
-            "count": 1
-          },
-          {
-            "slug": "de-unternehmen-technische-compliance",
-            "selector": ".c-hotspots-image",
-            "count": 1
-          },
-          {
-            "slug": "en-career",
-            "selector": ".c-hotspots-image",
-            "count": 1
-          },
-          {
-            "slug": "en-company-technical-compliance",
-            "selector": ".c-hotspots-image",
-            "count": 1
-          }
-        ],
-        "instanceCount": 5,
-        "pageCount": 5,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
-      },
-      {
-        "id": "search",
-        "name": "Search results (c-search, Solr)",
-        "slots": [
-          "form.input",
-          "suggest-box",
-          "results[]",
-          "pagination"
-        ],
-        "instances": [
-          {
-            "slug": "de-karriere-veranstaltungen",
-            "selector": ".c-search",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-mediathek",
-            "selector": ".c-search",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-pressemitteilungen",
-            "selector": ".c-search",
-            "count": 1
-          },
-          {
-            "slug": "de-presse",
-            "selector": ".c-search",
-            "count": 1
-          },
-          {
-            "slug": "en-press",
-            "selector": ".c-search",
-            "count": 1
-          }
-        ],
-        "instanceCount": 5,
-        "pageCount": 5,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "tx_solr backed; dynamic."
-      },
-      {
-        "id": "job-widget-list",
-        "name": "Job widget list (c-job-widget-list)",
-        "slots": [
-          "item[].title",
-          "list-icon"
-        ],
-        "instances": [
-          {
-            "slug": "en-pt",
-            "selector": ".c-job-widget-list",
-            "count": 1
-          },
-          {
-            "slug": "es-mx-carrera",
-            "selector": ".c-job-widget-list",
-            "count": 1
-          },
-          {
-            "slug": "pt-pt",
-            "selector": ".c-job-widget-list",
-            "count": 1
-          },
-          {
-            "slug": "sk-sk",
-            "selector": ".c-job-widget-list",
-            "count": 1
+            "slug": "de-ratenversicherung",
+            "selector": ".row.texticon-elements"
           }
         ],
         "instanceCount": 4,
         "pageCount": 4,
+        "signals": [
+          "headings: \"Ihre Vorteile im Überblick\" on 3 pages + h4 tile titles",
+          "images icons-neu_* / vfs_icons_*"
+        ],
+        "confidence": "high",
         "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Career pages; jobs API-backed."
+        "note": "index (redirect duplicate of de) excluded from instances"
       },
       {
-        "id": "webforms",
-        "name": "Web form (c-webforms)",
+        "id": "candidate-6535ec3",
+        "label": "brand-logo-strip",
+        "description": "Six 165x82 group-brand logos in col-xs-6 col-sm-3 col-md-2 cells.",
         "slots": [
-          "fields[]",
-          "select",
-          "checkbox",
-          "submit"
-        ],
-        "instances": [
           {
-            "slug": "de-meta-kontakt-nachhaltigkeit",
-            "selector": ".c-webforms",
-            "count": 1
+            "name": "heading",
+            "type": "text",
+            "required": false
           },
           {
-            "slug": "en-general-sustainability-contact-form",
-            "selector": ".c-webforms",
-            "count": 1
+            "name": "logos",
+            "type": "image[]",
+            "required": true
           },
           {
-            "slug": "en-pt",
-            "selector": ".c-webforms",
-            "count": 1
-          },
-          {
-            "slug": "pt-pt",
-            "selector": ".c-webforms",
-            "count": 1
+            "name": "logo-links",
+            "type": "link[]",
+            "required": false
           }
         ],
-        "instanceCount": 4,
-        "pageCount": 4,
+        "instances": [
+          {
+            "slug": "de",
+            "selector": ".logolist-elements.row"
+          },
+          {
+            "slug": "de-autoversicherung",
+            "selector": ".logolist-elements.row"
+          },
+          {
+            "slug": "de-garantieversicherung",
+            "selector": ".logolist-elements.row"
+          },
+          {
+            "slug": "de-partnergaragen",
+            "selector": ".logolist-elements.row >> nth=0"
+          },
+          {
+            "slug": "de-partnergaragen",
+            "selector": ".logolist-elements.row >> nth=1"
+          },
+          {
+            "slug": "de-praemienrechner",
+            "selector": ".logolist-elements.row >> nth=0"
+          },
+          {
+            "slug": "de-praemienrechner",
+            "selector": ".logolist-elements.row >> nth=1"
+          },
+          {
+            "slug": "de-unternehmen",
+            "selector": ".logolist-elements.row"
+          },
+          {
+            "slug": "fr",
+            "selector": ".logolist-elements.row"
+          },
+          {
+            "slug": "it",
+            "selector": ".logolist-elements.row"
+          }
+        ],
+        "instanceCount": 10,
+        "pageCount": 8,
+        "signals": [
+          "identical 6 logo <img> URLs on 8 pages",
+          "optional h2 heading"
+        ],
+        "confidence": "high",
         "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Dynamic form submission."
+        "note": "index (redirect duplicate of de) excluded from instances"
       },
       {
-        "id": "job-widget-search",
-        "name": "Job widget search (c-job-widget-search + c-job-search-box)",
+        "id": "candidate-787ea96",
+        "label": "image-statement-teaser",
+        "description": "Wide photo with large light navy statement (35px/300) set beside/over it, optional h2 above.",
         "slots": [
-          "searchbox",
-          "dropdown filters",
-          "submit"
+          {
+            "name": "heading",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "image",
+            "type": "image",
+            "required": true
+          },
+          {
+            "name": "statement",
+            "type": "text",
+            "required": true
+          }
         ],
         "instances": [
           {
-            "slug": "de-karriere",
-            "selector": ".c-job-widget-search",
-            "count": 1
+            "slug": "de",
+            "selector": ".teaser-image"
           },
           {
-            "slug": "en-career",
-            "selector": ".c-job-widget-search",
-            "count": 1
+            "slug": "de-garantieversicherung",
+            "selector": ".teaser-image"
           },
           {
-            "slug": "es-mx-carrera",
-            "selector": ".c-job-widget-search",
-            "count": 1
+            "slug": "de-partnergaragen",
+            "selector": ".teaser-image"
+          },
+          {
+            "slug": "fr",
+            "selector": ".teaser-image"
+          },
+          {
+            "slug": "it",
+            "selector": ".teaser-image"
+          }
+        ],
+        "instanceCount": 5,
+        "pageCount": 5,
+        "signals": [
+          "h2 in .teaser-image-header",
+          "large photo <img>"
+        ],
+        "confidence": "high",
+        "status": "candidate",
+        "note": "index (redirect duplicate of de) excluded from instances"
+      },
+      {
+        "id": "candidate-8d90e18",
+        "label": "product-teaser-pair",
+        "description": "Two columns separated by a hairline, each h4 title + photo + green \"Hier mehr erfahren\" button.",
+        "slots": [
+          {
+            "name": "cards",
+            "type": "list",
+            "required": true,
+            "item": [
+              {
+                "name": "title",
+                "type": "text"
+              },
+              {
+                "name": "image",
+                "type": "image"
+              },
+              {
+                "name": "cta",
+                "type": "link"
+              }
+            ]
+          }
+        ],
+        "instances": [
+          {
+            "slug": "de",
+            "selector": ".text-columns .col-sm-6 .text-content"
+          },
+          {
+            "slug": "fr",
+            "selector": ".text-columns .col-sm-6 .text-content"
+          },
+          {
+            "slug": "it",
+            "selector": ".text-columns .col-sm-6 .text-content"
           }
         ],
         "instanceCount": 3,
         "pageCount": 3,
+        "signals": [
+          "h4 \"Autoversicherung\"/\"Garantieversicherung\" on de/fr/it",
+          "CTA \"Hier mehr erfahren\" x2"
+        ],
+        "confidence": "high",
         "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Career pages; dynamic."
+        "note": "index (redirect duplicate of de) excluded from instances"
       },
       {
-        "id": "cs-article-cluster",
-        "name": "Country-site article cluster (c-cs-article-cluster)",
+        "id": "candidate-f2a517c",
+        "label": "advantages-box",
+        "description": "Light-grey (#eeeff0) box with h3 and bullet list of bold-lead advantages.",
         "slots": [
-          "picture",
-          "teaser[].title",
-          "link"
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "items",
+            "type": "list",
+            "required": true,
+            "item": [
+              {
+                "name": "lead",
+                "type": "text"
+              },
+              {
+                "name": "text",
+                "type": "text"
+              }
+            ]
+          }
         ],
         "instances": [
           {
-            "slug": "de-stories",
-            "selector": ".c-cs-article-cluster",
-            "count": 2
+            "slug": "de",
+            "selector": ".text.-columns.text-advantages"
           },
           {
-            "slug": "en-stories",
-            "selector": ".c-cs-article-cluster",
-            "count": 1
+            "slug": "fr",
+            "selector": ".text.-columns.text-advantages"
+          },
+          {
+            "slug": "it",
+            "selector": ".text.-columns.text-advantages"
           }
         ],
         "instanceCount": 3,
-        "pageCount": 2,
+        "pageCount": 3,
+        "signals": [
+          "h3 \"Ihre Vorteile auf einen Blick\" (localised) on de/fr/it"
+        ],
+        "confidence": "high",
         "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Country-site landing."
+        "note": "index (redirect duplicate of de) excluded from instances"
       },
       {
-        "id": "cs-stage",
-        "name": "Country-site stage (c-cs-stage)",
+        "id": "candidate-c394a51",
+        "label": "contact-iconlist",
+        "description": "Three hairline-divided columns: calculator link, company address/phone/email, contact invitation + link.",
         "slots": [
-          "picture",
-          "title-box.label",
-          "title",
-          "popup.text"
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "columns",
+            "type": "list",
+            "required": true,
+            "item": [
+              {
+                "name": "icon",
+                "type": "image"
+              },
+              {
+                "name": "text",
+                "type": "richtext"
+              },
+              {
+                "name": "link",
+                "type": "link"
+              }
+            ]
+          }
         ],
         "instances": [
           {
-            "slug": "de-stories",
-            "selector": ".c-cs-stage",
-            "count": 1
+            "slug": "de",
+            "selector": "#kontaktieren-sie-uns .iconlist"
           },
           {
-            "slug": "en-stories",
-            "selector": ".c-cs-stage",
-            "count": 1
+            "slug": "fr",
+            "selector": "#kontaktieren-sie-uns .iconlist"
+          },
+          {
+            "slug": "it",
+            "selector": "#kontaktieren-sie-uns .iconlist"
+          }
+        ],
+        "instanceCount": 3,
+        "pageCount": 3,
+        "signals": [
+          "h2 \"Kontaktieren Sie uns!\" (localised)",
+          "CTAs tel:/mail/Prämienrechner/Kontakt"
+        ],
+        "confidence": "high",
+        "status": "candidate",
+        "note": "index (redirect duplicate of de) excluded from instances"
+      },
+      {
+        "id": "candidate-be69146",
+        "label": "download-box",
+        "description": "Steel-blue (#80b0c8) box: fa-file-pdf-o icon, title, filename+size, white \"Jetzt downloaden\" button.",
+        "slots": [
+          {
+            "name": "title",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "file-label",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "file",
+            "type": "link",
+            "required": true
+          },
+          {
+            "name": "button-label",
+            "type": "text",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "de-art-45-vag",
+            "selector": "a.download-element"
+          },
+          {
+            "slug": "de-garantieversicherung",
+            "selector": "a.download-element"
+          },
+          {
+            "slug": "de-verhaltensgrundsaetze",
+            "selector": "a.download-element"
+          }
+        ],
+        "instanceCount": 3,
+        "pageCount": 3,
+        "signals": [
+          "CTA \"Jetzt downloaden\" on 3 pages",
+          "PDF hrefs /media/*.pdf"
+        ],
+        "confidence": "high",
+        "status": "candidate",
+        "note": "index (redirect duplicate of de) excluded from instances"
+      },
+      {
+        "id": "candidate-40f7e76",
+        "label": "button-row",
+        "description": "Row of green .btn-success links under a text module.",
+        "slots": [
+          {
+            "name": "buttons",
+            "type": "link[]",
+            "required": true
+          }
+        ],
+        "instances": [
+          {
+            "slug": "de-autoversicherung",
+            "selector": ".text-links"
+          },
+          {
+            "slug": "de-ratenversicherung",
+            "selector": ".text-links"
           }
         ],
         "instanceCount": 2,
         "pageCount": 2,
+        "signals": [
+          "green btn-success after text on 2 pages"
+        ],
+        "confidence": "speculative",
         "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html",
-        "note": "Country-site landing."
+        "note": "index (redirect duplicate of de) excluded from instances"
+      }
+    ],
+    "componentSnippets": [
+      {
+        "name": "Primary Button",
+        "kind": "button",
+        "refersTo": "button-primary",
+        "description": "Olive btn-success CTA (\"Hier mehr erfahren\").",
+        "html": "<a class=\"ds-btn-primary\" href=\"#\">Hier mehr erfahren</a>",
+        "css": ".ds-btn-primary{display:inline-block;background:#95a946;border:1px solid #95a946;color:#fff;font-family:\"Merriweather Sans\", Arial, sans-serif;font-size:16px;font-weight:400;padding:6px 12px;border-radius:5px;text-decoration:none}.ds-btn-primary:hover,.ds-btn-primary:focus-visible{background:#758537;border-color:#6f7e34}"
       },
       {
-        "id": "country-selector",
-        "name": "Country selector (c-country-selector)",
-        "slots": [
-          "title",
-          "list",
-          "country[].name",
-          "languages[]"
-        ],
-        "instances": [
-          {
-            "slug": "de-country-selector",
-            "selector": ".c-country-selector",
-            "count": 1
-          },
-          {
-            "slug": "en-country-selector",
-            "selector": ".c-country-selector",
-            "count": 1
-          }
-        ],
-        "instanceCount": 2,
-        "pageCount": 2,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
+        "name": "Hero Caption",
+        "kind": "custom",
+        "refersTo": "hero-caption-title",
+        "description": "Signature stacked caption: navy title box + veil subtitle strip, ±12px box-shadow bleed.",
+        "html": "<div class=\"ds-hero\"><h3 class=\"ds-hero-title\">Wir versichern, was Sie bewegt.</h3><p class=\"ds-hero-sub\">Damit Sie immer sorglos ankommen.</p></div>",
+        "css": ".ds-hero{padding:40px 24px;background:#80b0c8}.ds-hero-title{display:inline;background:#004666;color:#fff;font:400 20px/60px \"Merriweather Sans\", Arial, sans-serif;box-shadow:#004666 12px 0 0 0,#004666 -12px 0 0 0;margin:0}.ds-hero-sub{margin:0}.ds-hero-sub{display:inline;background:rgba(255,255,255,.7);color:#004666;font:300 30px/50px \"Merriweather Sans\", Arial, sans-serif;box-shadow:rgba(255,255,255,.7) 12px 0 0 0,rgba(255,255,255,.7) -12px 0 0 0}"
       },
       {
-        "id": "section-menu",
-        "name": "Section menu (c-section-menu)",
-        "slots": [
-          "head",
-          "toggle",
-          "list"
-        ],
-        "instances": [
-          {
-            "slug": "de-nachhaltigkeit",
-            "selector": ".c-section-menu",
-            "count": 1
-          },
-          {
-            "slug": "en-sustainability",
-            "selector": ".c-section-menu",
-            "count": 1
-          }
-        ],
-        "instanceCount": 2,
-        "pageCount": 2,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
+        "name": "Top Navigation",
+        "kind": "nav",
+        "refersTo": "nav-link",
+        "description": "Centred single-row text nav under the logo; no menus.",
+        "html": "<nav class=\"ds-nav\"><a href=\"#\" class=\"is-active\">Autoversicherung</a><a href=\"#\">Garantieversicherung</a><a href=\"#\">Ratenversicherung</a></nav>",
+        "css": ".ds-nav{display:flex;gap:28px;justify-content:center;border-top:1px solid #cbcccc;padding:12px 0;font-family:\"Merriweather Sans\", Arial, sans-serif}.ds-nav a{color:#4c5356;font-weight:700;font-size:16px;text-decoration:none}.ds-nav a:hover,.ds-nav a:focus-visible{color:#80b0c8}.ds-nav a.is-active{text-decoration:underline}"
       },
       {
-        "id": "pagination",
-        "name": "Pagination (c-pagination)",
-        "slots": [
-          "item[]",
-          "prev",
-          "next"
-        ],
-        "instances": [
-          {
-            "slug": "de-karriere-veranstaltungen",
-            "selector": ".c-pagination",
-            "count": 1
-          },
-          {
-            "slug": "de-presse-pressemitteilungen",
-            "selector": ".c-pagination",
-            "count": 1
-          }
-        ],
-        "instanceCount": 2,
-        "pageCount": 2,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
+        "name": "Sticky Side Tabs",
+        "kind": "custom",
+        "refersTo": "sticky-tab-calculator",
+        "description": "Right-edge fixed Prämienrechner / Kontakt tabs.",
+        "html": "<ul class=\"ds-tabs\"><li class=\"calc\">Prämienrechner</li><li class=\"contact\">Kontakt</li></ul>",
+        "css": ".ds-tabs{list-style:none;margin:0;padding:0;width:105px;font:700 14px \"Merriweather Sans\", Arial, sans-serif;color:#fff}.ds-tabs li{padding:22px 10px;text-align:center}.ds-tabs .calc{background:#80b0c8}.ds-tabs .contact{background:#004666}"
       },
       {
-        "id": "quote",
-        "name": "Quote (c-quote)",
-        "slots": [
-          "image",
-          "text",
-          "author"
-        ],
-        "instances": [
-          {
-            "slug": "de-presse-studien-publikationen",
-            "selector": ".c-quote",
-            "count": 1
-          }
-        ],
-        "instanceCount": 1,
-        "pageCount": 1,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
+        "name": "Icon Tile",
+        "kind": "card",
+        "refersTo": "tile-title",
+        "description": "Benefit tile: icon, h4 navy title, light body.",
+        "html": "<div class=\"ds-tile\"><div class=\"ds-tile-icon\"></div><h4>Sie bleiben mobil.</h4><p>Wir offerieren europaweite Pannenhilfe mit Ersatzfahrzeug.</p></div>",
+        "css": ".ds-tile{text-align:center;font-family:\"Merriweather Sans\", Arial, sans-serif;max-width:300px}.ds-tile-icon{width:96px;height:96px;margin:0 auto 12px;background:#80b0c8;border-radius:50%}.ds-tile h4{color:#004666;font-size:18px;font-weight:600;line-height:20px}.ds-tile p{color:#4c5356;font-weight:300;font-size:16px;line-height:22px}"
       },
       {
-        "id": "events-list",
-        "name": "Events list (c-events-list)",
-        "slots": [
-          "event[]"
-        ],
-        "instances": [
-          {
-            "slug": "de-karriere-veranstaltungen",
-            "selector": ".c-events-list",
-            "count": 1
-          }
-        ],
-        "instanceCount": 1,
-        "pageCount": 1,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
+        "name": "Download Box",
+        "kind": "card",
+        "refersTo": "download-box",
+        "description": "Steel-blue PDF download block.",
+        "html": "<a class=\"ds-dl\" href=\"#\"><strong>Kundeninformation gemäss Art. 45 VAG</strong><span>VWFS_VAG 45_VVD_A4_DE.pdf (47 KB)</span><span class=\"ds-dl-btn\">Jetzt downloaden</span></a>",
+        "css": ".ds-dl{display:flex;flex-direction:column;gap:8px;align-items:center;background:#80b0c8;color:#fff;padding:24px;font-family:\"Merriweather Sans\", Arial, sans-serif;text-decoration:none;max-width:360px}.ds-dl-btn{background:#fff;color:#004666;border-radius:3px;padding:6px 12px}.ds-dl:hover .ds-dl-btn,.ds-dl:focus-visible .ds-dl-btn{background:#eeeff0}"
       },
       {
-        "id": "tag",
-        "name": "Tag chip (c-tag)",
-        "slots": [
-          "name",
-          "icon"
-        ],
-        "instances": [
-          {
-            "slug": "de-karriere-veranstaltungen",
-            "selector": ".c-tag",
-            "count": 1
-          }
-        ],
-        "instanceCount": 1,
-        "pageCount": 1,
-        "status": "candidate",
-        "source": "class census over stardust/current/pages/*.html"
+        "name": "Footer",
+        "kind": "nav",
+        "refersTo": "footer",
+        "description": "Navy band with pipe-divided legal links.",
+        "html": "<footer class=\"ds-foot\"><a href=\"#\">Impressum</a><a href=\"#\">Datenschutz</a><a href=\"#\">Art. 45 VAG</a><a href=\"#\">Kontakt</a><p>© 2026 Volkswagen Financial Services Schweiz AG</p></footer>",
+        "css": ".ds-foot{background:#004666;color:#fff;text-align:center;padding:20px;font:300 14px \"Merriweather Sans\", Arial, sans-serif}.ds-foot a{color:#fff;text-decoration:none;padding:0 10px;border-left:1px solid #fff}.ds-foot a:first-child{border-left:0}.ds-foot a:hover,.ds-foot a:focus-visible{color:#80b0c8}"
       }
     ],
     "breakpoints": {
-      "containerMaxWidth": "1920px",
+      "containerMaxWidth": "1170px",
       "probeWidth": 2560,
-      "shellMaxWidth": "1920px",
+      "shellMaxWidth": null,
       "caps": [
         {
-          "kind": "shell",
-          "px": 1920,
-          "via": "max-width",
-          "selector": "body > div.o-page",
-          "pages": [
-            "https://www.continental.com/en/",
-            "https://www.continental.com/en-pt/",
-            "https://www.continental.com/en/investors/",
-            "https://www.continental.com/en/career/working-at-continental/",
-            "https://www.continental.com/en/general/contact-us/",
-            "https://www.continental.com/en/general/legal-notice/",
-            "https://www.continental.com/de/presse/pressemitteilungen/",
-            "https://www.continental.com/en/stories/",
-            "https://www.continental.com/en/country-selector/"
-          ]
-        },
-        {
-          "kind": "content",
-          "px": 1460,
-          "via": "max-width",
-          "selector": "div.o-page > main > div.o-container.is-white > div.o-container__content.container",
-          "pages": [
-            "https://www.continental.com/en/general/legal-notice/",
-            "https://www.continental.com/de/presse/pressemitteilungen/",
-            "https://www.continental.com/en/country-selector/"
-          ]
-        },
-        {
           "kind": "module",
-          "px": 1920,
-          "via": "other",
-          "selector": "div.c-heroteaser-fixed.c-heroteaser-fixed--slider > div.c-heroteaser-fixed__track > div.c-heroteaser-fixed__slides > div.c-heroteaser-fixed__slide",
-          "pages": [
-            "https://www.continental.com/en/",
-            "https://www.continental.com/en-pt/",
-            "https://www.continental.com/en/investors/"
-          ]
-        },
-        {
-          "kind": "module",
-          "px": 1460,
-          "via": "max-width",
-          "selector": "div.c-heroteaser-fixed__slides > div.c-heroteaser-fixed__slide > div > div.c-heroteaser-fixed__content",
-          "pages": [
-            "https://www.continental.com/en/",
-            "https://www.continental.com/en-pt/",
-            "https://www.continental.com/en/investors/",
-            "https://www.continental.com/en/career/working-at-continental/",
-            "https://www.continental.com/en/general/contact-us/",
-            "https://www.continental.com/de/presse/pressemitteilungen/",
-            "https://www.continental.com/en/stories/",
-            "https://www.continental.com/en/country-selector/"
-          ]
-        },
-        {
-          "kind": "module",
-          "px": 1428,
-          "via": "other",
-          "selector": "div.o-accordion.u-align-default > div.o-accordion__item > div.o-accordion__content > div.o-accordion__content-inner",
-          "pages": [
-            "https://www.continental.com/en-pt/"
-          ]
-        },
-        {
-          "kind": "module",
-          "px": 886,
+          "px": 1170,
           "via": "fixed",
-          "selector": "div.col > div > div.u-text-h1.mb-0 > span.u-padded-text",
+          "selector": "#wir-versichern-was-sie-bewegt > div.container",
           "pages": [
-            "https://www.continental.com/en/",
-            "https://www.continental.com/en/investors/"
+            "https://www.vwfs.ch/de/",
+            "https://www.vwfs.ch/de/autoversicherung/",
+            "https://www.vwfs.ch/de/datenschutz/",
+            "https://www.vwfs.ch/de/kontakt/"
           ]
         },
         {
           "kind": "module",
-          "px": 741,
+          "px": 1140,
           "via": "fixed",
-          "selector": "div.col > div > div.mt-2.c-heroteaser__description > span.u-padded-text",
+          "selector": "div.contourPage > fieldset.contourFieldSet > div.row-fluid > div.span12.col-md-12",
           "pages": [
-            "https://www.continental.com/en/investors/"
+            "https://www.vwfs.ch/de/kontakt/"
           ]
         },
         {
           "kind": "module",
-          "px": 566,
+          "px": 1091,
           "via": "fixed",
-          "selector": "div.c-media__content.is-textpic > div.c-media__text.s-richtext > p.u-text-copy > a",
+          "selector": "div.module-content > div.text.last-element-no-space > p > span",
           "pages": [
-            "https://www.continental.com/en-pt/",
-            "https://www.continental.com/de/presse/pressemitteilungen/",
-            "https://www.continental.com/en/stories/"
+            "https://www.vwfs.ch/de/autoversicherung/"
           ]
         },
         {
           "kind": "module",
-          "px": 505,
+          "px": 585,
           "via": "fixed",
-          "selector": "div.col > div > div.mt-2.c-heroteaser__description > span.u-padded-text",
+          "selector": "div.text-columns.p-y-0 > div.container > div.row > div.col-sm-6.module-content",
           "pages": [
-            "https://www.continental.com/en/",
-            "https://www.continental.com/en-pt/",
-            "https://www.continental.com/en/investors/"
+            "https://www.vwfs.ch/de/",
+            "https://www.vwfs.ch/de/autoversicherung/",
+            "https://www.vwfs.ch/de/kontakt/"
           ]
         },
         {
           "kind": "module",
-          "px": 435,
+          "px": 542,
           "via": "fixed",
-          "selector": "div.col > div > div.u-text-h1.mb-0 > span.u-padded-text",
+          "selector": "div.slick-track > div.slick-slide.slick-current > div.container > div.slick-slide-caption",
           "pages": [
-            "https://www.continental.com/en-pt/",
-            "https://www.continental.com/en/investors/",
-            "https://www.continental.com/en/stories/"
+            "https://www.vwfs.ch/de/",
+            "https://www.vwfs.ch/de/kontakt/"
           ]
         },
         {
           "kind": "module",
-          "px": 412,
+          "px": 443,
           "via": "fixed",
-          "selector": "div.c-media__content.is-textpic > div.c-media__text.s-richtext > p > a.c-link--download",
+          "selector": "div.module-content > div.teaser-image > div.teaser-image-mobile-wrapper > div.teaser-image-content",
           "pages": [
-            "https://www.continental.com/en-pt/"
+            "https://www.vwfs.ch/de/",
+            "https://www.vwfs.ch/de/datenschutz/"
           ]
         },
         {
           "kind": "module",
-          "px": 368,
+          "px": 375,
           "via": "fixed",
-          "selector": "div.c-media__text.s-richtext > p > a.c-link--download > span.text-uppercase",
+          "selector": "div.teaser-image-mobile-wrapper > div.teaser-image-content > p > span",
           "pages": [
-            "https://www.continental.com/en-pt/",
-            "https://www.continental.com/en/investors/"
+            "https://www.vwfs.ch/de/",
+            "https://www.vwfs.ch/de/autoversicherung/"
           ]
         },
         {
           "kind": "module",
-          "px": 329,
+          "px": 352,
           "via": "fixed",
-          "selector": "div.c-media__content.is-textpic > div.c-media__text.s-richtext > p > a.c-button--internal",
+          "selector": "#heading-4 > span.panel-title.h3",
           "pages": [
-            "https://www.continental.com/en/",
-            "https://www.continental.com/en-pt/",
-            "https://www.continental.com/en/investors/",
-            "https://www.continental.com/de/presse/pressemitteilungen/",
-            "https://www.continental.com/en/stories/"
+            "https://www.vwfs.ch/de/datenschutz/"
           ]
         },
         {
           "kind": "module",
-          "px": 285,
+          "px": 295,
           "via": "fixed",
-          "selector": "a.c-teaser.is-layout-default > div.c-teaser__content.is-color-white > div.c-teaser__link.is-link > span",
+          "selector": "div.slick-slide.slick-current > div.container > div.slick-slide-caption > h3.slick-slide-caption-title",
           "pages": [
-            "https://www.continental.com/en/",
-            "https://www.continental.com/en-pt/",
-            "https://www.continental.com/en/investors/",
-            "https://www.continental.com/en/career/working-at-continental/",
-            "https://www.continental.com/de/presse/pressemitteilungen/",
-            "https://www.continental.com/en/country-selector/"
-          ]
-        },
-        {
-          "kind": "module",
-          "px": 258,
-          "via": "fixed",
-          "selector": "div.col > div > div.c-heroteaser__links.mt-2 > a.c-heroteaser__link.c-button",
-          "pages": [
-            "https://www.continental.com/en/",
-            "https://www.continental.com/en-pt/",
-            "https://www.continental.com/en/investors/",
-            "https://www.continental.com/de/presse/pressemitteilungen/",
-            "https://www.continental.com/en/stories/"
+            "https://www.vwfs.ch/de/",
+            "https://www.vwfs.ch/de/autoversicherung/",
+            "https://www.vwfs.ch/de/datenschutz/",
+            "https://www.vwfs.ch/de/kontakt/"
           ]
         }
       ],
       "modules": [
         {
-          "url": "https://www.continental.com/en/",
+          "url": "https://www.vwfs.ch/de/",
           "section": 0,
-          "selector": "body > div.o-page > main > div.c-heroteaser-fixed.c-heroteaser-fixed--slider",
-          "px": 1920
-        },
-        {
-          "url": "https://www.continental.com/en/",
-          "section": 1,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en/",
-          "section": 2,
-          "selector": "body > div.o-page > main > div.o-container.has-image",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en/",
-          "section": 3,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en/",
-          "section": 4,
-          "selector": "body > div.o-page > main > div.o-container.has-image",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en/",
-          "section": 5,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en-pt/",
-          "section": 0,
-          "selector": "body > div.o-page > main > div.c-heroteaser-fixed.c-heroteaser-fixed--slider",
-          "px": 1920
-        },
-        {
-          "url": "https://www.continental.com/en-pt/",
-          "section": 1,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en-pt/",
-          "section": 2,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en-pt/",
-          "section": 3,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en-pt/",
-          "section": 4,
-          "selector": "body > div.o-page > main > div.o-container.is-lightgray",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en-pt/",
-          "section": 5,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
+          "selector": "body > nav.navbar.navbar-default",
           "px": null
         },
         {
-          "url": "https://www.continental.com/en-pt/",
+          "url": "https://www.vwfs.ch/de/",
+          "section": 1,
+          "selector": "body > nav.sidebar-nav",
+          "px": null
+        },
+        {
+          "url": "https://www.vwfs.ch/de/",
+          "section": 2,
+          "selector": "body > div.module-theme",
+          "px": 542
+        },
+        {
+          "url": "https://www.vwfs.ch/de/",
+          "section": 3,
+          "selector": "body > div.module-theme",
+          "px": 1170
+        },
+        {
+          "url": "https://www.vwfs.ch/de/",
+          "section": 4,
+          "selector": "body > div.module-theme",
+          "px": 1170
+        },
+        {
+          "url": "https://www.vwfs.ch/de/",
+          "section": 5,
+          "selector": "body > div.module-theme",
+          "px": 1170
+        },
+        {
+          "url": "https://www.vwfs.ch/de/",
           "section": 6,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en-pt/",
+          "url": "https://www.vwfs.ch/de/",
           "section": 7,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en-pt/",
+          "url": "https://www.vwfs.ch/de/",
           "section": 8,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en-pt/",
+          "url": "https://www.vwfs.ch/de/",
           "section": 9,
-          "selector": "body > div.o-page > main > div.o-container.is-lightgray",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en-pt/",
+          "url": "https://www.vwfs.ch/de/",
           "section": 10,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en-pt/",
-          "section": 11,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en-pt/",
-          "section": 12,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en-pt/",
-          "section": 13,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en-pt/",
-          "section": 14,
-          "selector": "body > div.o-page > main > div.o-container",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en/investors/",
+          "url": "https://www.vwfs.ch/de/autoversicherung/",
           "section": 0,
-          "selector": "body > div.o-page > main > div.c-heroteaser-fixed.c-heroteaser-fixed--slider",
-          "px": 1920
+          "selector": "body > nav.navbar.navbar-default",
+          "px": null
         },
         {
-          "url": "https://www.continental.com/en/investors/",
+          "url": "https://www.vwfs.ch/de/autoversicherung/",
           "section": 1,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
+          "selector": "body > nav.sidebar-nav",
+          "px": null
         },
         {
-          "url": "https://www.continental.com/en/investors/",
+          "url": "https://www.vwfs.ch/de/autoversicherung/",
           "section": 2,
-          "selector": "body > div.o-page > main > div.o-container.is-lightgray",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 594
         },
         {
-          "url": "https://www.continental.com/en/investors/",
+          "url": "https://www.vwfs.ch/de/autoversicherung/",
           "section": 3,
-          "selector": "body > div.o-page > main > div.o-container.is-gray",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en/investors/",
+          "url": "https://www.vwfs.ch/de/autoversicherung/",
           "section": 4,
-          "selector": "body > div.o-page > main > div.o-container.is-lightgray",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en/investors/",
+          "url": "https://www.vwfs.ch/de/autoversicherung/",
           "section": 5,
-          "selector": "body > div.o-page > main > div.o-container.is-lightgray",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en/investors/",
+          "url": "https://www.vwfs.ch/de/autoversicherung/",
           "section": 6,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en/investors/",
+          "url": "https://www.vwfs.ch/de/autoversicherung/",
           "section": 7,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en/career/working-at-continental/",
+          "url": "https://www.vwfs.ch/de/datenschutz/",
           "section": 0,
-          "selector": "body > div.o-page > main > div.c-heroteaser.c-heroteaser--small",
+          "selector": "body > nav.navbar.navbar-default",
           "px": null
         },
         {
-          "url": "https://www.continental.com/en/career/working-at-continental/",
+          "url": "https://www.vwfs.ch/de/datenschutz/",
           "section": 1,
-          "selector": "body > div.o-page > main > div.o-container.pb-0",
-          "px": 1460
+          "selector": "body > nav.sidebar-nav",
+          "px": null
         },
         {
-          "url": "https://www.continental.com/en/career/working-at-continental/",
+          "url": "https://www.vwfs.ch/de/datenschutz/",
           "section": 2,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": null
         },
         {
-          "url": "https://www.continental.com/en/career/working-at-continental/",
+          "url": "https://www.vwfs.ch/de/datenschutz/",
           "section": 3,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en/career/working-at-continental/",
+          "url": "https://www.vwfs.ch/de/datenschutz/",
           "section": 4,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en/career/working-at-continental/",
+          "url": "https://www.vwfs.ch/de/datenschutz/",
           "section": 5,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en/career/working-at-continental/",
+          "url": "https://www.vwfs.ch/de/datenschutz/",
           "section": 6,
-          "selector": "body > div.o-page > main > div.o-container",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en/general/contact-us/",
+          "url": "https://www.vwfs.ch/de/kontakt/",
           "section": 0,
-          "selector": "body > div.o-page > main > div.c-heroteaser.c-heroteaser--small",
+          "selector": "body > nav.navbar.navbar-default",
           "px": null
         },
         {
-          "url": "https://www.continental.com/en/general/contact-us/",
+          "url": "https://www.vwfs.ch/de/kontakt/",
           "section": 1,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en/general/contact-us/",
-          "section": 2,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en/general/contact-us/",
-          "section": 3,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en/general/legal-notice/",
-          "section": 0,
-          "selector": "body > div.o-page > main > div.c-heroteaser.c-heroteaser--small",
+          "selector": "body > nav.sidebar-nav",
           "px": null
         },
         {
-          "url": "https://www.continental.com/en/general/legal-notice/",
-          "section": 1,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": null
-        },
-        {
-          "url": "https://www.continental.com/de/presse/pressemitteilungen/",
-          "section": 0,
-          "selector": "body > div.o-page > main > div.c-heroteaser-fixed.dir-ltr",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/de/presse/pressemitteilungen/",
-          "section": 1,
-          "selector": "body > div.o-page > main > div.o-container.pb-0",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/de/presse/pressemitteilungen/",
+          "url": "https://www.vwfs.ch/de/kontakt/",
           "section": 2,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 551
         },
         {
-          "url": "https://www.continental.com/de/presse/pressemitteilungen/",
+          "url": "https://www.vwfs.ch/de/kontakt/",
           "section": 3,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 552
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en/stories/",
-          "section": 0,
-          "selector": "body > div.o-page > main > section.o-container.py-0",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en/stories/",
-          "section": 1,
-          "selector": "body > div.o-page > main > section.o-container.my-8",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en/stories/",
-          "section": 2,
-          "selector": "body > div.o-page > main > section.o-container.my-8",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en/stories/",
-          "section": 3,
-          "selector": "body > div.o-page > main > section.o-container.my-8",
-          "px": 1460
-        },
-        {
-          "url": "https://www.continental.com/en/stories/",
+          "url": "https://www.vwfs.ch/de/kontakt/",
           "section": 4,
-          "selector": "body > div.o-page > main > section.o-container.my-8",
-          "px": 1460
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en/country-selector/",
-          "section": 0,
-          "selector": "body > div.o-page > main > div.c-heroteaser.c-heroteaser--small",
-          "px": null
+          "url": "https://www.vwfs.ch/de/kontakt/",
+          "section": 5,
+          "selector": "body > div.module-theme",
+          "px": 1170
         },
         {
-          "url": "https://www.continental.com/en/country-selector/",
-          "section": 1,
-          "selector": "body > div.o-page > main > div.o-container.is-white",
-          "px": 284
-        },
-        {
-          "url": "https://www.continental.com/en/country-selector/",
-          "section": 2,
-          "selector": "body > div.o-page > main > div.o-container",
-          "px": 1460
+          "url": "https://www.vwfs.ch/de/kontakt/",
+          "section": 6,
+          "selector": "body > div.module-theme",
+          "px": 1170
         }
       ],
-      "capRegister": [
-        "contentMaxWidth differs between archetypes: 1920 (https://www.continental.com/en/), 1920 (https://www.continental.com/en-pt/), 1920 (https://www.continental.com/en/investors/), 1920 (https://www.continental.com/en/career/working-at-continental/), 1920 (https://www.continental.com/en/general/contact-us/), 1460 (https://www.continental.com/en/general/legal-notice/), 1460 (https://www.continental.com/de/presse/pressemitteilungen/), 1920 (https://www.continental.com/en/stories/), 1460 (https://www.continental.com/en/country-selector/) — decide per template in the inconsistency register"
-      ],
+      "capRegister": [],
       "capProvenance": {
         "writtenBy": "skills/replica/scripts/cap-probe.mjs",
-        "writtenAt": "2026-10-09T17:31:38.416Z",
+        "writtenAt": "2026-11-26T12:52:37.270Z",
         "baseWidth": 1440,
         "urls": [
-          "https://www.continental.com/en/",
-          "https://www.continental.com/en-pt/",
-          "https://www.continental.com/en/investors/",
-          "https://www.continental.com/en/career/working-at-continental/",
-          "https://www.continental.com/en/general/contact-us/",
-          "https://www.continental.com/en/general/legal-notice/",
-          "https://www.continental.com/de/presse/pressemitteilungen/",
-          "https://www.continental.com/en/stories/",
-          "https://www.continental.com/en/country-selector/"
+          "https://www.vwfs.ch/de/",
+          "https://www.vwfs.ch/de/autoversicherung/",
+          "https://www.vwfs.ch/de/datenschutz/",
+          "https://www.vwfs.ch/de/kontakt/"
         ]
       }
     }
   },
-  "components": [
-    {
-      "name": "Primary Button",
-      "kind": "button",
-      "refersTo": "button-primary",
-      "description": "Orange pill CTA (.c-button) used in stages, teasers and content.",
-      "html": "<a class=\"ds-btn-primary\" href=\"#\"><span class=\"ds-chev\"></span>Find out more</a>",
-      "css": ".ds-btn-primary{font-family:ContinentalStagSansW, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:24px;background:#ffa500;color:#000;font-weight:600;font-size:17.5px;text-decoration:none;transition:all 150ms ease-in-out}.ds-btn-primary:hover,.ds-btn-primary:focus-visible{background:#6b6b6b;color:#fff}.ds-chev{width:8px;height:8px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);margin-right:10px}"
-    },
-    {
-      "name": "Secondary Button",
-      "kind": "button",
-      "refersTo": "button-secondary",
-      "description": "White pill used on orange/photo grounds.",
-      "html": "<a class=\"ds-btn-secondary\" href=\"#\">Read the press release</a>",
-      "css": ".ds-btn-secondary{font-family:ContinentalStagSansW, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:24px;background:#fff;color:#000;font-weight:600;font-size:17.5px;text-decoration:none;transition:all 150ms ease-in-out}.ds-btn-secondary:hover,.ds-btn-secondary:focus-visible{background:#ffa500}"
-    },
-    {
-      "name": "Hollow Button",
-      "kind": "button",
-      "refersTo": "button-hollow",
-      "description": "1px black outline pill; fills orange on hover.",
-      "html": "<a class=\"ds-btn-hollow\" href=\"#\">All materials on the topic</a>",
-      "css": ".ds-btn-hollow{font-family:ContinentalStagSansW, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:24px;border:1px solid #000;color:#000;font-weight:600;font-size:17.5px;text-decoration:none;transition:all 150ms ease-in-out}.ds-btn-hollow:hover,.ds-btn-hollow:focus-visible{background:#ffa500;border-color:#ffa500}"
-    },
-    {
-      "name": "Header Logo Flag",
-      "kind": "nav",
-      "refersTo": "header-logo-flag",
-      "description": "Orange flag hanging from the white meta bar with logo and slogan.",
-      "html": "<div class=\"ds-meta\"><a class=\"ds-flag\" href=\"#\"><b>Continental</b><small>The Future in Motion</small></a><nav class=\"ds-nav\"><a href=\"#\">Press</a><a href=\"#\">Careers</a><a href=\"#\">Investors</a></nav></div>",
-      "css": ".ds-meta{font-family:ContinentalStagSansW, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;position:relative;height:84px;background:#fff;display:flex;justify-content:flex-end;align-items:center;padding:0 76px}.ds-flag{position:absolute;left:76px;top:0;width:255px;height:160px;background:#ffa500;color:#000;display:flex;flex-direction:column;justify-content:flex-end;padding:0 24px 24px;text-decoration:none}.ds-flag b{font-size:30px;font-weight:700}.ds-flag small{font-size:12px}.ds-nav a{color:#6b6b6b;font-weight:600;font-size:16px;padding:6px 10px;text-decoration:none;transition:all 150ms ease-in-out}.ds-nav a:hover,.ds-nav a:focus-visible{color:#e38702}"
-    },
-    {
-      "name": "Teaser Card",
-      "kind": "card",
-      "refersTo": "teaser-card",
-      "description": "Square image + 24px/600 header + text + chevron link (.c-teaser).",
-      "html": "<article class=\"ds-teaser\"><div class=\"ds-teaser-img\"></div><h3>Working at Continental</h3><p>Discover Continental as an employer.</p><a href=\"#\">Find out more</a></article>",
-      "css": ".ds-teaser{font-family:ContinentalStagSansW, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;max-width:320px;color:#000}.ds-teaser-img{aspect-ratio:16/9;background:linear-gradient(120deg,rgba(128,128,128,.05),rgba(128,128,128,.1));margin-bottom:24px}.ds-teaser h3{font-size:24px;font-weight:600;line-height:1.2;margin:0 0 8px}.ds-teaser p{font-weight:300;font-size:17.5px;line-height:1.4;margin:0 0 8px}.ds-teaser a{color:#000;font-weight:600;text-decoration:none;transition:all 150ms ease-in-out}.ds-teaser a:hover,.ds-teaser a:focus-visible{color:#e38702}"
-    },
-    {
-      "name": "Search Input",
-      "kind": "input",
-      "refersTo": "input-search",
-      "description": "Light-gray rounded quick-search field with orange submit circle.",
-      "html": "<form class=\"ds-search\"><input placeholder=\"Search\"><button aria-label=\"Search\"></button></form>",
-      "css": ".ds-search{font-family:ContinentalStagSansW, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;display:flex;align-items:center;gap:8px}.ds-search input{background:#f0f0f0;border:0;border-radius:34px;padding:10px 20px;font-size:17.5px;font-weight:300;min-width:260px}.ds-search input:focus-visible{outline:2px solid #ffa500}.ds-search button{width:56px;height:56px;border-radius:28px;border:0;background:#ffa500;cursor:pointer;transition:all 150ms ease-in-out}.ds-search button:hover{background:#6b6b6b}"
-    },
-    {
-      "name": "Breadcrumb",
-      "kind": "nav",
-      "refersTo": "breadcrumb",
-      "description": "c-breadcrumb: 500-weight links, hover amber.",
-      "html": "<nav class=\"ds-crumb\"><a href=\"#\">Investors</a><span>/</span><a href=\"#\">Reports &amp; Presentations</a><span>/</span><b>Presentations</b></nav>",
-      "css": ".ds-crumb{font-family:ContinentalStagSansW, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;display:flex;gap:8px}.ds-crumb a{color:#6b6b6b;font-weight:500;text-decoration:none}.ds-crumb a:hover,.ds-crumb a:focus-visible{color:#e38702}.ds-crumb b{font-weight:500}"
-    }
-  ],
   "narrative": {
-    "northStar": "The Orange Flag",
-    "overview": "Continental's corporate site is a white, photo-led, grid-disciplined system hung from one unmistakable device: the orange (#ffa500) logo flag that drops from the top-left of a white meta bar on every page. Orange is the only brand hue; everything else is black type, white ground and a short ladder of greys. Depth comes from full-bleed photography in the stage slider and section background images, not from shadows or gradients.\n\nDensity is moderate and corporate. Fluid containers with wide side margins (104px at ≥1279px) hold Bootstrap-style 12-column rows of teaser cards and text-image blocks, separated by a steady 64px content rhythm. Type is a single licensed family, ContinentalStagSansW, set Light (300) for body and Book/Med for headings and UI, which keeps the voice calm and factual. Interaction is quiet: links and nav turn amber (#e38702), orange pill buttons turn slate grey with white text, all on a 150ms ease-in-out.",
+    "northStar": "Navy Caption on a Sunlit Road",
+    "overview": "The site is a calm, corporate insurance brochure for VW Group drivers in Switzerland. Every page except three utility pages (Art. 45 VAG, Verhaltensgrundsätze, Sitemap) opens on a 460px, full-bleed lifestyle photo: people in cars, often convertibles, in warm sunlight. A short caption sits in the lower left as a stack of two highlight strips, a solid petrol-navy box with a white title and a translucent white strip with a large, light navy promise. The rest of the page is quiet: white ground, one sans family (Merriweather Sans) used light for body and regular for headings, petrol navy for every heading, and thin grey hairlines between columns.\n\nDensity is low and content is short. Sections are stacked Bootstrap 3 modules inside a centred container: an intro text, a row of icon tiles, the group-brand logo strip, a wide image teaser, and a download box. Conversion is handled by system chrome rather than page content. Two sticky tabs on the right edge (\"Prämienrechner\", \"Kontakt\") appear on every page, and an olive-green button is the only saturated call to action. Color is used for roles, not decoration: navy carries the brand, steel blue marks links and secondary surfaces, green marks the CTA.\n\nThe site uses no gradients, no elevation shadows and almost no rounding. The one recurring trick is `box-shadow` used as horizontal padding on the hero caption strips (±12px solid spread). It makes the highlight boxes bleed past their text.",
     "keyCharacteristics": [
-      "One brand color (#ffa500) on black and white; greys for structure.",
-      "Orange logo flag + white meta bar + mega-menu main nav on every page.",
-      "Full-bleed hero stage slider with h1-size headline and orange pill CTA.",
-      "Pill-shaped CTAs (24px radius, 48px tall); square-cornered cards and images.",
-      "Light-weight body copy at 17.5px root.",
-      "Flat surfaces: shadows only on the sticky header and slider arrows."
+      "Full-bleed 460px photo hero with a stacked navy/veil caption in the lower left, on 14 of 17 distinct pages.",
+      "One family, Merriweather Sans: 300 body, 400 headings, 600/700 for small titles. All headings are petrol navy.",
+      "Three-color role system: petrol navy #004666 (brand), steel blue #80b0c8 (links, secondary), olive #95a946 (CTA).",
+      "Square geometry. 5px radius only on buttons, 3px on the download button, 0 everywhere else.",
+      "Persistent right-edge sticky tabs, a grey social strip and a navy footer on every page.",
+      "Trilingual (de/fr/it). The same templates are reused with localized copy."
     ],
     "rules": [
       {
-        "name": "The One Hue Rule",
-        "body": "Orange is the only chromatic brand color; it appears as fills (flag, buttons, bands), never as body text.",
+        "name": "The Navy Headings Rule",
+        "body": "Every heading on the site, h1 through h4, is #004666. Headings never take steel blue, green or slate.",
         "section": "colors"
       },
       {
-        "name": "The Amber Hover Rule",
-        "body": "Hover on text means #e38702; hover on an orange button means slate grey with white text.",
+        "name": "The One Green Rule",
+        "body": "Olive #95a946 appears only as a button fill/border. It is never used for text, icons or surfaces.",
         "section": "colors"
       },
       {
-        "name": "The Light Body Rule",
-        "body": "Running text is weight 300. Bold emphasis uses the Med face (700) because no 500/600 face exists.",
+        "name": "The Light Promise Rule",
+        "body": "Large promise lines (30–35px) are set in weight 300, never bold. Emphasis comes from size and the navy/veil strip, not weight.",
         "section": "typography"
       },
       {
-        "name": "The Ad-hoc Ramp Rule",
-        "body": "Sizes are rem multiples of 17.5px (3, 2.25, 2, 1.5, 1.25, 1), not a modular scale (h1→h4 ratios 1.33 / 1.13 / 1.33).",
-        "section": "typography"
-      },
-      {
-        "name": "The Flat Card Rule",
-        "body": "Teaser cards have no shadow, border or radius; the image edge and the type do the work.",
+        "name": "The Flat Brochure Rule",
+        "body": "Surfaces never float. Separation is a hairline, a tonal band or a photo edge.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "**Do** keep #ffa500 as the only chromatic fill, with black text on it.",
-      "**Do** use 24px-radius pills at 48px height for every CTA, hovering to #6b6b6b with white text.",
-      "**Do** keep cards, images and bands square-cornered and shadowless.",
-      "**Do** set body copy in ContinentalStagSansW Light 300 at 17.5px / 1.4, from a licensed source only.",
-      "**Do** hover text links to #e38702 over 150ms ease-in-out."
+      "Do set every heading in petrol navy #004666 and body copy in #4c5356 at Merriweather Sans 300/16px/22px.",
+      "Do open content pages with the 460px photo hero and the stacked navy-box / veil-strip caption, extended ±12px with flat box-shadow.",
+      "Do keep olive #95a946 (hover #758537) for buttons only, at 5px radius and 6px 12px padding.",
+      "Do separate columns with 1px #cbcccc hairlines rather than card shadows.",
+      "Do keep the sticky \"Prämienrechner\"/\"Kontakt\" tabs, the social strip and the navy footer on every page."
     ],
     "donts": [
-      "**Don't** rehost the ContinentalStagSansW files; they are licensed.",
-      "**Don't** introduce gradients, card shadows or rounded image corners; the live site uses none.",
-      "**Don't** use orange for body text or long runs of copy.",
-      "**Don't** apply the stylesheet's Bootstrap `--primary: #007bff`; it is an unused framework default."
+      "Don't add elevation shadows, gradients or rounded cards. The incumbent system has none.",
+      "Don't set the large promise lines in bold. They are weight 300.",
+      "Don't uppercase headings or nav. 0% of the captured headings are uppercase.",
+      "Don't introduce a second typeface. The FontAwesome 4.5 icon font is the only other face in use."
     ]
   }
 }

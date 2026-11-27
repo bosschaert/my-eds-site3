@@ -1,0 +1,93 @@
+{
+  "slug": "de-kundenversprechen",
+  "type": "program",
+  "renderBranch": "A'",
+  "template": "de-autoversicherung",
+  "modules": [
+    "hero",
+    "texticon"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "module-theme",
+    "module-theme"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": null,
+    "css": "67bf22785d24"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Kundenversprechen - Volkswagen Financial Services - VVD Suisse",
+    "description": null,
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Kundenversprechen - Volkswagen Financial Services - VVD Suisse",
+    "url": "https://www.vwfs.ch/de/kundenversprechen/"
+  },
+  "migratedAt": "2026-11-26T15:06:46Z",
+  "designMdSha": "ddeba1f1eb9a",
+  "designJsonSha": "63bfa132dc09",
+  "sourceCurrentSha": "7094515e03ee",
+  "sourceProposedSha": "6105f47d5cd7",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-autoversicherung",
+  "archetypeSha": "fedbcf1ef813",
+  "variants": [
+    "hero.focus-right",
+    "texticon: 7 tiles in 3 rows, no module header"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity",
+    "variance-probe",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "content-count": "content-diff: 40 (0 structural 🔴) (cp-cd-kundenversprechen.log)",
+    "delivery-lint": "FAIL: 0 P0 · 2 P1 · 1 P2 (delivery-lint --path /de/kundenversprechen)",
+    "content-fidelity": "published-origin content-presence (body root both sides) 1440 + 360: MISSING 0 / HIDDEN 0 (unternehmen: 1 = obfuscated e-mail href, documented override); content-diff live vs preview looks-same 0 / nothing-lost 0; block-roundtrip --ew 0 structural (download: prototype href relativised by migrate — instrument) (cluster-program)",
+    "variance-probe": "■ https://www.vwfs.ch/de/kundenversprechen/: 4 delta(s) — variants [hero.focus-right, texticon: 7 tiles in 3 rows, no module header] (cp-variance3.log)",
+    "media-reconcile": "media-reconcile --file content/de/kundenversprechen.html: 8 hosted, 0 omit, 0 unresolved (cp-mr-kundenversprechen.log); .plain.html 0 about:error"
+  },
+  "contentDeviations": [
+    {
+      "kind": "heading-level",
+      "source": "h3 \"Unser Kundenversprechen\" (hero title)",
+      "target": "h1 (hero title, rendered identically)",
+      "reason": "the source page has no <h1>; the delivery contract requires exactly one (delivery-lint P0)"
+    }
+  ],
+  "assetsBundled": 17,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/fr/assurance-voiture/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/assicurazione-auto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr/assurance-voiture/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/assicurazione-auto/",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/kundenversprechen/index.html",
+  "outputPathDefault": null,
+  "sidecar": "de/kundenversprechen/_meta.json",
+  "driverVersion": "1"
+}

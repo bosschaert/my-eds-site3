@@ -1,0 +1,121 @@
+
+Content diff @ 1440px (profile "eds", roots: main, header, footer)
+⚠ root "main": proto fell back to <body>, EDS has it — both sides measured at <body> (aligned)
+root "main" — proto: "main" absent, fell back to <body>
+  proto: 59 text nodes — 7 headings, 0 eyebrows, 32 CTAs, 20 body; 10 img
+  EDS: 56 text nodes — 7 headings, 0 eyebrows, 32 CTAs, 17 body; 12 img
+  editable texts (outermost h*/p/ul/ol): proto 19 / EDS 31
+  attributes (placeholder/aria-label/title): proto 48 / EDS 15; icons: proto 12 / EDS 12
+root "header" — proto: absent (no <header> / [role="banner"] outside the main root(s)) — measured as empty
+  proto: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  EDS: 14 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 0 body; 1 img
+  editable texts (outermost h*/p/ul/ol): proto 0 / EDS 4
+  attributes (placeholder/aria-label/title): proto 0 / EDS 3; icons: proto 0 / EDS 5
+root "footer" — proto: absent (no <footer> / [role="contentinfo"] outside the main root(s)) — measured as empty
+  proto: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  EDS: 13 text nodes — 0 headings, 0 eyebrows, 12 CTAs, 1 body; 0 img
+  editable texts (outermost h*/p/ul/ol): proto 0 / EDS 3
+  attributes (placeholder/aria-label/title): proto 0 / EDS 0; icons: proto 0 / EDS 4
+
+Findings: 94 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 6 (owner 6, auto 0) · advisory 94
+  🟠 EXTRA [main]: EDS cta "info@vwfs.ch" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "de" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "fr" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "it" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "Autoversicherung" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "Garantieversicherung" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "Ratenversicherung" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "Kundenversprechen" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "Partnergaragen" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "Unternehmen" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "de" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "fr" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "it" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "Prämien­rechner" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [header]: EDS cta "Kontakt" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [footer]: EDS cta "VWFS auf Facebook" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [footer]: EDS cta "VWFS auf Xing" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [footer]: EDS cta "VWFS auf LinkedIn" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [footer]: EDS cta "VWFS auf Youtube" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [footer]: EDS cta "Prämien­rechner" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [footer]: EDS cta "Impressum" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [footer]: EDS cta "Datenschutz" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [footer]: EDS cta "Art. 45 VAG" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [footer]: EDS cta "Verhaltensgrundsätze" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [footer]: EDS cta "Kontakt" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [footer]: EDS cta "Sitemap" has no proto source — Unexpected node with no proto source.
+  🟠 EXTRA [footer]: EDS cta "Kooperationen" has no proto source — Unexpected node with no proto source.
+  🟡 MISSING BODY [main]: proto body "Wir haben auf jede"… not found in EDS. Often fine (a prototype placeholder rewritten to real copy) — confirm it is not dropped prose.
+  🟡 MISSING BODY [main]: proto body "Ihrer Versicherungsfragen"… not found in EDS. Often fine (a prototype placeholder rewritten to real copy) — confirm it is not dropped prose.
+  🟡 MISSING BODY [main]: proto body "eine einfache Antwort."… not found in EDS. Often fine (a prototype placeholder rewritten to real copy) — confirm it is not dropped prose.
+  🟡 MISSING BODY [main]: proto body "Volkswagen Financial Services Schweiz AG Alte St"… not found in EDS. Often fine (a prototype placeholder rewritten to real copy) — confirm it is not dropped prose.
+  🟡 MISSING BODY [main]: proto body "Telefon"… not found in EDS. Often fine (a prototype placeholder rewritten to real copy) — confirm it is not dropped prose.
+  🟡 EXTRA [main]: EDS body "Wir haben auf jede Ihrer Versicherungsfragen ein" has no proto source — Invented / placeholder-filled copy; confirm it is intended.
+  🟡 EXTRA [main]: EDS body "Volkswagen Financial Services Schweiz AG Alte St" has no proto source — Invented / placeholder-filled copy; confirm it is intended.
+  🟡 MISSING TITLE [main]: proto <a> title="German (Switzerland)" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="French (Switzerland)" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Italian (Switzerland)" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <img> title="VVD Suisse" has no EDS <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Autoversicherung" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Garantieversicherung" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Ratenversicherung" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Kundenversprechen" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Partnergaragen" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Unternehmen" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="German (Switzerland)" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="French (Switzerland)" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Italian (Switzerland)" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Prämien­rechner" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <img> title="shutterstock_387127942-2.jpg" has no EDS <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <img> title="Garantieversicherung_Header.jpg" has no EDS <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <img> title="VW_nbdLogo_reg_darkblue_digital_sRGB_1000px.png" has no EDS <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <img> title="vwnf2.png" has no EDS <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <img> title="Audi" has no EDS <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <img> title="Skoda" has no EDS <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <img> title="Seat" has no EDS <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="https://www.cupra-versicherung.ch/de/versicherun" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <img> title="cupra2.png" has no EDS <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <img> title="Sicheres Kuscheltier" has no EDS <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="043 233 6000" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Kontakt" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="VWFS auf Facebook" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="VWFS auf Xing" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="VWFS auf LinkedIn" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="VWFS auf Youtube" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Prämien­rechner" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Impressum" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Datenschutz" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Art. 45 VAG" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Verhaltensgrundsätze" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Kontakt" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Sitemap" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: proto <a> title="Kooperationen" has no EDS <a> with that title (EDS <a> titles: "Hier mehr erfahren", "Hier mehr erfahren", "Volkswagen Schweiz"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [main]: EDS <nav> aria-label="Hauptnavigation" has no proto source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: EDS <button> aria-label="Navigation öffnen" has no proto source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: EDS <nav> aria-label="Schnellzugriff" has no proto source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: EDS <a> title="CUPRA Schweiz" has no proto source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: EDS <a> title="043 233 60 00" has no proto source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON KIND [main]: proto icon-font glyph U+F1EC (FontAwesome, 45×45) vs EDS image calculator.svg (16×16) at "prämienrechner". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 EXTRA ICON [main]: EDS empty icon box (0×0) at "navigation öffnen" has no proto source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: EDS empty icon box (0×0) at "navigation öffnen" has no proto source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: EDS empty icon box (0×0) at "navigation öffnen" has no proto source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ARIA-LABEL [header]: EDS <nav> aria-label="Hauptnavigation" has no proto source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: EDS <button> aria-label="Navigation öffnen" has no proto source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: EDS <nav> aria-label="Schnellzugriff" has no proto source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: EDS empty icon box (0×0) at "navigation öffnen" has no proto source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: EDS empty icon box (0×0) at "navigation öffnen" has no proto source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: EDS empty icon box (0×0) at "navigation öffnen" has no proto source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: EDS icon-font glyph U+F1EC (fontawesome, 85×15) at "prämien­rechner" has no proto source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: EDS icon-font glyph U+F1FA (fontawesome, 85×15) at "kontakt" has no proto source. Build-only icon — confirm it is intended.
+  🟡 EXTRA [footer]: EDS body "© 2026 Volkswagen Financial Services Schweiz AG" has no proto source — Invented / placeholder-filled copy; confirm it is intended.
+  🟡 EXTRA ICON [footer]: EDS icon-font glyph U+F09A (fontawesome, 49×50) at "vwfs auf facebook" has no proto source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [footer]: EDS icon-font glyph U+F168 (fontawesome, 59×50) at "vwfs auf xing" has no proto source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [footer]: EDS icon-font glyph U+F0E1 (fontawesome, 63×50) at "vwfs auf linkedin" has no proto source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [footer]: EDS icon-font glyph U+F167 (fontawesome, 63×50) at "vwfs auf youtube" has no proto source. Build-only icon — confirm it is intended.
+  🟢 MISSING CTA [main] accepted (stardust/replica/accepted.json): the source obfuscates the e-mail link as a javascript:sendEmail(...) href; DA cannot author javascript: URLs, so the same visible address is a mailto:info@vwfs.ch link (archetype-landing unit, inconsistency register).
+  🟢 ICON DIFF [main] accepted (stardust/replica/accepted.json): anonymous-button index shift: the source's button#1 is the unnamed mobile menu toggle (icon bars), button#2/#3 the hidden slick arrows (U+F053/U+F054, display:none on a single slide). The build's toggle carries the accepted aria-label 'Navigation öffnen', so it is keyed by name and the build's hidden hero arrows (same glyphs U+F053/U+F054) take indices #1/#2. Same icons, same (hidden) state; no pixel change.
+  🟢 MISSING ICON [main] accepted (stardust/replica/accepted.json): the source's unnamed mobile menu toggle (button#1) icon bars (0x0 hidden at 1440; 22x2 at 360) are present in the build's header under the toggle's accepted accessible name 'Navigation öffnen' (chrome-parity entry above): the anchor key changed, not the icon (header chrome-parity 1/1 icons, crop 0.00 %).
+  🟢 MISSING ICON [main] accepted (stardust/replica/accepted.json): the source's unnamed mobile menu toggle (button#1) icon bars (0x0 hidden at 1440; 22x2 at 360) are present in the build's header under the toggle's accepted accessible name 'Navigation öffnen' (chrome-parity entry above): the anchor key changed, not the icon (header chrome-parity 1/1 icons, crop 0.00 %).
+  🟢 ICON DIFF [main] accepted (stardust/replica/accepted.json): anonymous-button index shift: the source's button#1 is the unnamed mobile menu toggle (icon bars), button#2/#3 the hidden slick arrows (U+F053/U+F054, display:none on a single slide). The build's toggle carries the accepted aria-label 'Navigation öffnen', so it is keyed by name and the build's hidden hero arrows (same glyphs U+F053/U+F054) take indices #1/#2. Same icons, same (hidden) state; no pixel change.
+  🟢 MISSING ICON [main] accepted (stardust/replica/accepted.json): anonymous-button index shift: the source's button#1 is the unnamed mobile menu toggle (icon bars), button#2/#3 the hidden slick arrows (U+F053/U+F054, display:none on a single slide). The build's toggle carries the accepted aria-label 'Navigation öffnen', so it is keyed by name and the build's hidden hero arrows (same glyphs U+F053/U+F054) take indices #1/#2. Same icons, same (hidden) state; no pixel change.

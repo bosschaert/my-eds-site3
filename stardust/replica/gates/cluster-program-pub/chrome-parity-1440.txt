@@ -1,0 +1,22 @@
+[live-session] waiting to pace live navigations to www.vwfs.ch (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 584 ms
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.vwfs.ch/de/garantieversicherung/
+  build: https://main--0d9f1b56--aemcoder.aem.page/de/garantieversicherung
+
+■ header: ✓ parity — 9 paired of 9/9 texts, 1/1 icons
+  region live:  nav.navbar — given by --region, box 0,-1 1440×131
+  region build: nav.navbar — given by --region, box 0,-1 1440×131
+
+■ footer: ✓ parity — 9 paired of 9/9 texts, 0/0 icons
+  region live:  body > div.module-theme.-secondary — given by --region, box 0,3223 1440×151
+  region build: footer .footer-legal — given by --region, box 0,3223 1440×151
+
+■ social: ✓ parity — 4 paired of 4/4 texts, 0/0 icons
+  region live:  body > div.module-theme.-primary — given by --region, box 0,3113 1440×110
+  region build: footer .footer-social — given by --region, box 0,3113 1440×110
+
+■ sidebar: ✓ parity — 2 paired of 2/2 texts, 0/0 icons
+  region live:  nav.sidebar-nav — given by --region, box 1335,380 105×140
+  region build: nav.sidebar-nav — given by --region, box 1335,380 105×140
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

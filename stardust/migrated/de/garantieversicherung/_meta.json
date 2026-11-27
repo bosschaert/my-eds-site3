@@ -1,0 +1,138 @@
+{
+  "slug": "de-garantieversicherung",
+  "type": "program",
+  "renderBranch": "A'",
+  "template": "de-autoversicherung",
+  "modules": [
+    "hero",
+    "text-columns",
+    "texticon",
+    "teaser-image",
+    "logolist",
+    "download"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme",
+    "module-theme"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": null,
+    "css": "67bf22785d24"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Garantieversicherung - Volkswagen Financial Services - VVD Suisse",
+    "description": null,
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Garantieversicherung - Volkswagen Financial Services - VVD Suisse",
+    "url": "https://www.vwfs.ch/de/garantieversicherung/"
+  },
+  "migratedAt": "2026-11-26T14:40:25Z",
+  "designMdSha": "ddeba1f1eb9a",
+  "designJsonSha": "63bfa132dc09",
+  "sourceCurrentSha": "2f510fcf4994",
+  "sourceProposedSha": "3e7d62c23fea",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-autoversicherung",
+  "archetypeSha": "fedbcf1ef813",
+  "variants": [
+    "texticon: 6 text-only tiles in 2 rows (content-driven; row gap in texticon.css) download (new block) text-columns: h1/h2 + h3 subheading in the module header"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity",
+    "variance-probe",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "content-count": "content-diff: 53 (0 structural 🔴) (cp-cd2-garantieversicherung.log)",
+    "delivery-lint": "FAIL: 0 P0 · 2 P1 · 1 P2 (delivery-lint --path /de/garantieversicherung)",
+    "content-fidelity": "published-origin content-presence (body root both sides) 1440 + 360: MISSING 0 / HIDDEN 0 (unternehmen: 1 = obfuscated e-mail href, documented override); content-diff live vs preview looks-same 0 / nothing-lost 0; block-roundtrip --ew 0 structural (download: prototype href relativised by migrate — instrument) (cluster-program)",
+    "variance-probe": "■ https://www.vwfs.ch/de/garantieversicherung/: 3 delta(s) — variants [texticon: 6 text-only tiles in 2 rows (content-driven; row gap in texticon.css) download (new block) text-columns: h1/h2 + h3 subheading in the module header] (cp-variance3.log)",
+    "media-reconcile": "media-reconcile --file content/de/garantieversicherung.html: 14 hosted, 0 omit, 0 unresolved (cp-mr-garantieversicherung.log); .plain.html 0 about:error"
+  },
+  "contentDeviations": [
+    {
+      "kind": "link-label",
+      "source": "logo link title=\"https://www.vw-nutzfahrzeuge-versicherung.ch/de/anschlussgarantie/\"",
+      "target": "sr-only brand name \"VW Nutzfahrzeuge\"",
+      "reason": "the source's link title is its URL; the tile names the brand (archetype's accepted deviation)"
+    },
+    {
+      "kind": "link-label",
+      "source": "logo link title=\"https://www.cupra-versicherung.ch/de/anschlussgarantie/\"",
+      "target": "sr-only brand name \"CUPRA Schweiz\"",
+      "reason": "the source's link title is its URL; the tile names the brand (archetype's accepted deviation)"
+    },
+    {
+      "kind": "link-host",
+      "source": "/media/1192/perfect_carlife_folder_2026_a5_d_low.pdf",
+      "target": "https://www.vwfs.ch/media/1192/perfect_carlife_folder_2026_a5_d_low.pdf",
+      "reason": "PDF stays on the source host (da-media-upload rehosts images/mp4 only)"
+    }
+  ],
+  "assetsBundled": 23,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/fr/assurance-voiture/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/assicurazione-auto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/fr/assurance-voiture/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/it/assicurazione-auto/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.vwfs.ch/media/1192/perfect_carlife_folder_2026_a5_d_low.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/impressum/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/art-45-vag/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/verhaltensgrundsaetze/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/sitemap/",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kooperationen/",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "de/garantieversicherung/index.html",
+  "outputPathDefault": null,
+  "sidecar": "de/garantieversicherung/_meta.json",
+  "driverVersion": "1"
+}

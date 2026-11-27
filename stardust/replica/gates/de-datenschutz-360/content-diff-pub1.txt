@@ -1,0 +1,98 @@
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+⚠ root "main": source fell back to <body>, build has it — both sides measured at <body> (aligned)
+root "main" — source: "main" absent, fell back to <body>
+  source: 48 text nodes — 3 headings, 0 eyebrows, 30 CTAs, 15 body; 1 img
+  build: 48 text nodes — 3 headings, 0 eyebrows, 30 CTAs, 15 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 22 / build 28
+  attributes (placeholder/aria-label/title): source 27 / build 3; icons: source 15 / build 15
+root "header" — source: absent (no <header> / [role="banner"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 14 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 0 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 4
+  attributes (placeholder/aria-label/title): source 0 / build 3; icons: source 0 / build 5
+root "footer" — source: absent (no <footer> / [role="contentinfo"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 13 text nodes — 0 headings, 0 eyebrows, 12 CTAs, 1 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 4
+
+Findings: 72 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 5 (owner 5, auto 0) · advisory 72
+  🟠 EXTRA [header]: build cta "de" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "fr" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "it" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Autoversicherung" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Garantieversicherung" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ratenversicherung" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Kundenversprechen" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Partnergaragen" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Unternehmen" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "de" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "fr" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "it" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Prämien­rechner" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Kontakt" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "VWFS auf Facebook" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "VWFS auf Xing" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "VWFS auf LinkedIn" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "VWFS auf Youtube" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Prämien­rechner" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Impressum" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Datenschutz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Art. 45 VAG" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Verhaltensgrundsätze" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Kontakt" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Sitemap" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Kooperationen" has no source source — Unexpected node with no source.
+  🟡 MISSING TITLE [main]: source <a> title="German (Switzerland)" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="French (Switzerland)" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Italian (Switzerland)" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <img> title="VVD Suisse" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Autoversicherung" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Garantieversicherung" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Ratenversicherung" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Kundenversprechen" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Partnergaragen" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Unternehmen" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="German (Switzerland)" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="French (Switzerland)" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Italian (Switzerland)" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Prämien­rechner" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Kontakt" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="VWFS auf Facebook" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="VWFS auf Xing" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="VWFS auf LinkedIn" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="VWFS auf Youtube" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Prämien­rechner" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Impressum" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Datenschutz" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Art. 45 VAG" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Verhaltensgrundsätze" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Kontakt" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Sitemap" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Kooperationen" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [main]: build <nav> aria-label="Hauptnavigation" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="Navigation öffnen" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <nav> aria-label="Schnellzugriff" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [main]: build empty icon box (22×2) at "navigation öffnen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build empty icon box (22×2) at "navigation öffnen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build empty icon box (22×2) at "navigation öffnen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Hauptnavigation" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="Navigation öffnen" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Schnellzugriff" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build empty icon box (22×2) at "navigation öffnen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build empty icon box (22×2) at "navigation öffnen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build empty icon box (22×2) at "navigation öffnen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F1EC (fontawesome, 207×15) at "prämien­rechner" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F1FA (fontawesome, 113×15) at "kontakt" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA [footer]: build body "© 2026 Volkswagen Financial Services Schweiz AG" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ICON [footer]: build icon-font glyph U+F09A (fontawesome, 149×30) at "vwfs auf facebook" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [footer]: build icon-font glyph U+F168 (fontawesome, 150×30) at "vwfs auf xing" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [footer]: build icon-font glyph U+F0E1 (fontawesome, 149×30) at "vwfs auf linkedin" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [footer]: build icon-font glyph U+F167 (fontawesome, 150×30) at "vwfs auf youtube" has no source source. Build-only icon — confirm it is intended.
+  🟢 ICON DIFF [main] accepted (stardust/replica/accepted.json): anonymous-button index shift: the source's button#1 is the unnamed mobile menu toggle (icon bars), button#2/#3 the hidden slick arrows (U+F053/U+F054, display:none on a single slide). The build's toggle carries the accepted aria-label 'Navigation öffnen', so it is keyed by name and the build's hidden hero arrows (same glyphs U+F053/U+F054) take indices #1/#2. Same icons, same (hidden) state; no pixel change.
+  🟢 MISSING ICON [main] accepted (stardust/replica/accepted.json): the source's unnamed mobile menu toggle (button#1) icon bars (0x0 hidden at 1440; 22x2 at 360) are present in the build's header under the toggle's accepted accessible name 'Navigation öffnen' (chrome-parity entry above): the anchor key changed, not the icon (header chrome-parity 1/1 icons, crop 0.00 %).
+  🟢 MISSING ICON [main] accepted (stardust/replica/accepted.json): the source's unnamed mobile menu toggle (button#1) icon bars (0x0 hidden at 1440; 22x2 at 360) are present in the build's header under the toggle's accepted accessible name 'Navigation öffnen' (chrome-parity entry above): the anchor key changed, not the icon (header chrome-parity 1/1 icons, crop 0.00 %).
+  🟢 ICON DIFF [main] accepted (stardust/replica/accepted.json): anonymous-button index shift: the source's button#1 is the unnamed mobile menu toggle (icon bars), button#2/#3 the hidden slick arrows (U+F053/U+F054, display:none on a single slide). The build's toggle carries the accepted aria-label 'Navigation öffnen', so it is keyed by name and the build's hidden hero arrows (same glyphs U+F053/U+F054) take indices #1/#2. Same icons, same (hidden) state; no pixel change.
+  🟢 MISSING ICON [main] accepted (stardust/replica/accepted.json): anonymous-button index shift: the source's button#1 is the unnamed mobile menu toggle (icon bars), button#2/#3 the hidden slick arrows (U+F053/U+F054, display:none on a single slide). The build's toggle carries the accepted aria-label 'Navigation öffnen', so it is keyed by name and the build's hidden hero arrows (same glyphs U+F053/U+F054) take indices #1/#2. Same icons, same (hidden) state; no pixel change.

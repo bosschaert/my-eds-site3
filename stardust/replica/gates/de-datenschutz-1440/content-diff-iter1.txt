@@ -1,0 +1,25 @@
+[live-session] waiting to pace live navigations to www.vwfs.ch (7500 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Content diff @ 1440px (profile "generic", roots: body > div.module-theme:nth-of-type(1), body > div.module-theme:nth-of-type(2), body > div.module-theme:nth-of-type(3), header, footer)
+root "body > div.module-theme:nth-of-type(1)"
+  source: 1 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 1 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 2 / build 2
+root "body > div.module-theme:nth-of-type(2)"
+  source: 11 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 10 body; 0 img
+  build: 11 text nodes — 1 headings, 0 eyebrows, 0 CTAs, 10 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 11 / build 11
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+root "body > div.module-theme:nth-of-type(3)"
+  source: 9 text nodes — 1 headings, 0 eyebrows, 4 CTAs, 4 body; 0 img
+  build: 9 text nodes — 1 headings, 0 eyebrows, 4 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 5
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 4 / build 4
+root "header": absent on both sides (no <header> / [role="banner"] outside the main root(s)) — not compared
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+⚠ one side has almost no content — a blank/failed render; fix that before trusting the diff.
+
+Findings: none — content + roles match
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0

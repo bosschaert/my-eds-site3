@@ -1,0 +1,18 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.vwfs.ch/de/autoversicherung/
+  modules  8 sections: capped 1170 ×5, 594 ×1 · full-bleed ×2
+  contentMaxWidth 1170px (module) · shellMaxWidth fluid · root body
+build  http://localhost:8791/de-autoversicherung-proposed.html
+  modules  8 sections: capped 1170 ×5, 594 ×1 · full-bleed ×2
+  contentMaxWidth 1170px (module) · shellMaxWidth fluid · root body
+rows
+  ✓ content cap: live 1170px = build 1170px (±20, shared module cap)
+  ✓ module 1/8: full-bleed on both
+  ✓ module 2/8: full-bleed on both
+  ✓ module 3/8: 594px = 594px
+  ✓ module 4/8: 1170px = 1170px
+  ✓ module 5/8: 1170px = 1170px
+  ✓ module 6/8: 1170px = 1170px
+  ✓ module 7/8: 1170px = 1170px
+  ✓ module 8/8: 1170px = 1170px
+cap-probe: PASS at 2560 — 0 of 9 rows failed (evidence stardust/replica/gates/de-autoversicherung-2560/cap-body-root.json)

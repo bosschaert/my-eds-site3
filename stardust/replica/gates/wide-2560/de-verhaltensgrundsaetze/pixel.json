@@ -1,0 +1,119 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-verhaltensgrundsaetze/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-verhaltensgrundsaetze/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 900,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 66,
+  "pct": 0,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/de-verhaltensgrundsaetze/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 900,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0,
+    "differingPixels": 66,
+    "compared": {
+      "width": 2560,
+      "height": 900,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 900,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0d9f1b56--aemcoder.aem.live/de/verhaltensgrundsaetze",
+    "key": {
+      "v": 3,
+      "build": "https://main--0d9f1b56--aemcoder.aem.live/de/verhaltensgrundsaetze",
+      "source": "https://www.vwfs.ch/de/verhaltensgrundsaetze/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "44e1b20536b01432",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b61884f880a75d2a",
+      "instruments": "eb81d8f0db728617",
+      "page content": "0491a0a4ac768521",
+      "shared code": "4d50fcaa353f21ab",
+      "block download": "0cdb1c13fb38bbdc"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 28,
+          "controls": 25,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-11-26T16:39:13.646Z"
+  }
+}

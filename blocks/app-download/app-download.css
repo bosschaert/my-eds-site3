@@ -1,0 +1,240 @@
+/* app-download — .top-pickupservice > .top-app-appeal (index.css) */
+main .section > :where(.app-download-wrapper) {
+  margin: 0;
+  max-width: none;
+  width: auto;
+}
+
+.app-download .top-app-appeal {
+  margin-top: 32px;
+  position: relative;
+  z-index: 2;
+}
+
+@media screen and (width >= 768px) {
+  .app-download .top-app-appeal {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1242px;
+  }
+}
+
+@media screen and (width <= 768px) {
+  .app-download .top-app-appeal {
+    margin-left: 4%;
+    margin-right: 4%;
+    margin-top: 48px;
+    max-width: 92%;
+  }
+}
+
+.app-download .top-app-appeal__wrapper {
+  background: linear-gradient(45deg, #bfd8ff, #fff8fa, #ffe9e9);
+  border-radius: 10px;
+  padding: 40px 15px 32px;
+}
+
+.app-download .top-app-appeal__content {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.app-download .top-app-appeal__info {
+  width: 47.62%;
+}
+
+.app-download .top-app-appeal__phone {
+  width: 47.62%;
+}
+
+.app-download .top-app-appeal__phone img {
+  display: block;
+  width: 100%;
+}
+
+.app-download .top-app-appeal__info-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.app-download .top-app-appeal__info-text {
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+.app-download .top-app-appeal__content + .top-app-appeal__download-container {
+  margin-top: 24px;
+}
+
+.app-download .top-app-appeal__download {
+  background-color: rgb(255 255 255 / 60%);
+  border: 1px solid var(--c-white);
+  border-radius: 10px;
+  box-shadow: 0 0 20px 0 rgb(0 0 0 / 20%);
+  margin-left: auto;
+  margin-right: auto;
+  max-width: initial;
+  padding: 15px;
+  text-align: center;
+}
+
+.app-download .top-app-appeal__download + .top-app-appeal__notes {
+  margin-top: 16px;
+}
+
+.app-download .top-app-appeal__download-title {
+  align-items: center;
+  color: var(--c-link-blue);
+  display: inline-flex;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.app-download .top-app-appeal__download-title::before,
+.app-download .top-app-appeal__download-title::after {
+  background-color: var(--c-link-blue);
+  border-radius: 10px;
+  content: "";
+  height: 2px;
+  width: 20px;
+}
+
+.app-download .top-app-appeal__download-title::before {
+  margin-right: 5px;
+  transform: rotate(60deg);
+}
+
+.app-download .top-app-appeal__download-title::after {
+  margin-left: 5px;
+  transform: rotate(-60deg);
+}
+
+.app-download .top-app-appeal__download-wrap {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.app-download .top-app-appeal__download-block {
+  max-width: 150px;
+  width: 47.62%;
+}
+
+.app-download .top-app-appeal__download-block:nth-child(n+2) {
+  border-left: 1px solid var(--c-rule);
+  margin-left: 11.3%;
+  padding: 0 0 0 11.3%;
+}
+
+@media screen and (width <= 768px) {
+  .app-download .top-app-appeal__download-block:nth-child(n+2) {
+    border: none;
+    margin-left: 0;
+    padding: 0;
+  }
+}
+
+.app-download .top-app-appeal__download-link {
+  display: block;
+}
+
+.app-download .top-app-appeal__download-link :is(a, picture) {
+  display: block;
+}
+
+.app-download .top-app-appeal__download-link img {
+  display: block;
+  width: 100%;
+}
+
+.app-download .top-app-appeal__download-qrcode {
+  display: none;
+}
+
+.app-download .top-app-appeal__download-qrcode img {
+  display: block;
+  width: 100%;
+}
+
+@media screen and (width >= 768px) {
+  .app-download .top-app-appeal__wrapper {
+    padding: 40px 42px;
+  }
+
+  .app-download .top-app-appeal__content {
+    margin: 0 auto;
+    max-width: 490px;
+  }
+
+  .app-download .top-app-appeal__info {
+    width: 58.77%;
+  }
+
+  .app-download .top-app-appeal__phone {
+    width: 32.65%;
+  }
+
+  .app-download .top-app-appeal__info-title {
+    font-size: 3rem;
+  }
+
+  .app-download .top-app-appeal__info-text {
+    font-size: 1.8rem;
+    margin-top: 16px;
+  }
+
+  .app-download .top-app-appeal__download-container {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: initial;
+  }
+
+  .app-download .top-app-appeal__download-title {
+    font-size: 1.8rem;
+  }
+
+  .app-download .top-app-appeal__download-title::before,
+  .app-download .top-app-appeal__download-title::after {
+    display: none;
+  }
+
+  .app-download .top-app-appeal__download-wrap {
+    gap: 0;
+    margin-top: 0;
+  }
+
+  .app-download .top-app-appeal__download-block {
+    max-width: none;
+    width: auto;
+  }
+
+  .app-download .top-app-appeal__download-inner {
+    align-items: center;
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 8px;
+  }
+
+  .app-download .top-app-appeal__download-link {
+    width: calc(100% - 110px - 16px);
+  }
+
+  .app-download .top-app-appeal__download-link img {
+    margin: 0 auto;
+    max-width: 100%;
+    width: 150px;
+  }
+
+  .app-download .top-app-appeal__download-qrcode {
+    display: block;
+    width: 110px;
+  }
+}
+
+.app-download .top-app-appeal__notes li + li {
+  margin-top: 8px;
+}

@@ -1,0 +1,60 @@
+/* anchor-links — section__list-box + section__list-flex + section__link-anchor (help.css) */
+.anchor-links {
+  border: 1px solid var(--c-rule);
+  border-radius: 10px;
+  padding: 24px 15px;
+}
+
+.anchor-links li {
+  line-height: 1.6;
+  position: relative;
+}
+
+.anchor-links li + li {
+  margin-top: 16px;
+}
+
+.anchor-links a:any-link {
+  color: var(--c-royal-blue);
+  display: inline-block;
+  font-weight: 700;
+  padding-left: 20px;
+  position: relative;
+  text-decoration: none;
+}
+
+.anchor-links a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.anchor-links a:active {
+  color: var(--c-link-blue);
+}
+
+.anchor-links a::before {
+  background: url("/icons/icon_triangle_bottom.svg") no-repeat;
+  background-size: cover;
+  content: "";
+  height: 12px;
+  left: 0;
+  position: absolute;
+  top: 5px;
+  width: 12px;
+}
+
+@media screen and (width >= 768px) {
+  .anchor-links {
+    padding: 40px;
+  }
+
+  .anchor-links ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 32px;
+  }
+
+  .anchor-links li + li {
+    margin-top: 0;
+  }
+}

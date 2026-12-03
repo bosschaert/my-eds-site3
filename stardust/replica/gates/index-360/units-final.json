@@ -1,0 +1,4240 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-08T19:50:07.984Z",
+  "tol": 4,
+  "n": 8,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.mizuhobank.co.jp/",
+  "at": "2026-11-08T19:49:15.057Z",
+  "docH": 11028
+ },
+ "eds": {
+  "url": "http://localhost:8791/prototypes/index-proposed.html",
+  "at": "2026-11-08T19:50:07.862Z",
+  "docH": 11028
+ },
+ "results": [
+  {
+   "sel": ".top-accountservice__content=.top-accountservice__content",
+   "family": "home-account-cards",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.top-accountservice__inner > div.top-accountservice__body > div.top-accountservice__content"
+     },
+     "eds": {
+      "path": "div.top-accountservice__inner > div.top-accountservice__body > div.top-accountservice__content"
+     },
+     "rows": [
+      {
+       "key": "box:div.top-accountservice__content-inner#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 225
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 225,
+        "sel": "div.top-accountservice__content-inner",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.top-accountservice__content-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 24,
+        "w": 64,
+        "h": 64
+       },
+       "eds": {
+        "x": 15,
+        "y": 24,
+        "w": 64,
+        "h": 64,
+        "sel": "div.top-accountservice__content-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:口座の開設",
+       "role": "image",
+       "text": "口座の開設",
+       "edsText": "口座の開設",
+       "byPosition": false,
+       "origin": {
+        "x": 31,
+        "y": 40,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 31,
+        "y": 40,
+        "w": 32,
+        "h": 32,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:口座を開設する",
+       "role": "text",
+       "text": "口座を開設する",
+       "edsText": "口座を開設する",
+       "byPosition": false,
+       "origin": {
+        "x": 95,
+        "y": 45,
+        "w": 191,
+        "h": 22
+       },
+       "eds": {
+        "x": 95,
+        "y": 45,
+        "w": 191,
+        "h": 22,
+        "sel": "p.top-accountservice__content-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:来店不要！webからのお申し込みなら最短当日に開設いただけます。",
+       "role": "text",
+       "text": "来店不要！webからのお申し込みなら最短当日に開設いただけます。",
+       "edsText": "来店不要！webからのお申し込みなら最短当日に開設いただけます。",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 100,
+        "w": 271,
+        "h": 51
+       },
+       "eds": {
+        "x": 15,
+        "y": 100,
+        "w": 271,
+        "h": 51,
+        "sel": "p.section__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "link:詳しくはこちら",
+       "role": "link",
+       "text": "詳しくはこちら",
+       "edsText": "詳しくはこちら",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 167,
+        "w": 134,
+        "h": 26
+       },
+       "eds": {
+        "x": 15,
+        "y": 167,
+        "w": 134,
+        "h": 26,
+        "sel": "a.section__link.section__link-default",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 29,
+       "y": 1005,
+       "w": 301,
+       "h": 225
+      },
+      "eds": {
+       "x": 29,
+       "y": 1005,
+       "w": 301,
+       "h": 225
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.top-accountservice__inner.top-accountservice__pattern-B > div.top-accountservice__body.top-accountservice__body-column > div.top-accountservice__content"
+     },
+     "eds": {
+      "path": "div.top-accountservice__inner.top-accountservice__pattern-B > div.top-accountservice__body.top-accountservice__body-column > div.top-accountservice__content"
+     },
+     "rows": [
+      {
+       "key": "box:div.top-accountservice__content-inner#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 221
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 221,
+        "sel": "div.top-accountservice__content-inner",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.top-accountservice__content-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 24,
+        "w": 64,
+        "h": 64
+       },
+       "eds": {
+        "x": 15,
+        "y": 24,
+        "w": 64,
+        "h": 64,
+        "sel": "div.top-accountservice__content-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:アプリで残高確認・振込",
+       "role": "image",
+       "text": "アプリで残高確認・振込",
+       "edsText": "アプリで残高確認・振込",
+       "byPosition": false,
+       "origin": {
+        "x": 31,
+        "y": 40,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 31,
+        "y": 40,
+        "w": 32,
+        "h": 32,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:家にいながら、24時間いつでも各種お取引を行っていただけます。",
+       "role": "text",
+       "text": "家にいながら、24時間いつでも各種お取引を行っていただけます。",
+       "edsText": "家にいながら、24時間いつでも各種お取引を行っていただけます。",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 96,
+        "w": 271,
+        "h": 51
+       },
+       "eds": {
+        "x": 15,
+        "y": 96,
+        "w": 271,
+        "h": 51,
+        "sel": "p.section__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "link:詳しくはこちら",
+       "role": "link",
+       "text": "詳しくはこちら",
+       "edsText": "詳しくはこちら",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 163,
+        "w": 134,
+        "h": 26
+       },
+       "eds": {
+        "x": 15,
+        "y": 163,
+        "w": 134,
+        "h": 26,
+        "sel": "a.section__link.section__link-default",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 29,
+       "y": 1429,
+       "w": 301,
+       "h": 221
+      },
+      "eds": {
+       "x": 29,
+       "y": 1429,
+       "w": 301,
+       "h": 221
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.top-accountservice__inner.top-accountservice__pattern-B > div.top-accountservice__body.top-accountservice__body-column > div.top-accountservice__content"
+     },
+     "eds": {
+      "path": "div.top-accountservice__inner.top-accountservice__pattern-B > div.top-accountservice__body.top-accountservice__body-column > div.top-accountservice__content"
+     },
+     "rows": [
+      {
+       "key": "box:div.top-accountservice__content-inner#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 246
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 246,
+        "sel": "div.top-accountservice__content-inner",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.top-accountservice__content-icon#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 24,
+        "w": 64,
+        "h": 64
+       },
+       "eds": {
+        "x": 15,
+        "y": 24,
+        "w": 64,
+        "h": 64,
+        "sel": "div.top-accountservice__content-icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:オンラインでお金の相談",
+       "role": "image",
+       "text": "オンラインでお金の相談",
+       "edsText": "オンラインでお金の相談",
+       "byPosition": false,
+       "origin": {
+        "x": 31,
+        "y": 40,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 31,
+        "y": 40,
+        "w": 32,
+        "h": 32,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:納得して進められる資産形成についてご相談いただけます。口座をお持ちでない方もご利",
+       "role": "text",
+       "text": "納得して進められる資産形成についてご相談いただけます。口座をお持ちでない方もご利用可能です。",
+       "edsText": "納得して進められる資産形成についてご相談いただけます。口座をお持ちでない方もご利用可能です。",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 96,
+        "w": 271,
+        "h": 77
+       },
+       "eds": {
+        "x": 15,
+        "y": 96,
+        "w": 271,
+        "h": 77,
+        "sel": "p.section__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "link:詳しくはこちら",
+       "role": "link",
+       "text": "詳しくはこちら",
+       "edsText": "詳しくはこちら",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 189,
+        "w": 134,
+        "h": 26
+       },
+       "eds": {
+        "x": 15,
+        "y": 189,
+        "w": 134,
+        "h": 26,
+        "sel": "a.section__link.section__link-default",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 29,
+       "y": 1665,
+       "w": 301,
+       "h": 246
+      },
+      "eds": {
+       "x": 29,
+       "y": 1665,
+       "w": 301,
+       "h": 246
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".top-service-content=.top-service-content",
+   "family": "home-service-cards",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.top-service > div.top-service__inner > div.top-service-content"
+     },
+     "eds": {
+      "path": "div.top-service > div.top-service__inner > div.top-service-content"
+     },
+     "rows": [
+      {
+       "key": "text:atm・店舗のご案内",
+       "role": "text",
+       "text": "atm・店舗のご案内",
+       "edsText": "atm・店舗のご案内",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 273,
+        "h": 40
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 273,
+        "h": 40,
+        "sel": "p.top-service-content__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/40/700",
+        "eds": "20/40/700"
+       }
+      },
+      {
+       "key": "image:atm・店舗のご案内",
+       "role": "image",
+       "text": "atm・店舗のご案内",
+       "edsText": "atm・店舗のご案内",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/40/700",
+        "eds": "20/40/700"
+       }
+      },
+      {
+       "key": "link:atm・店舗のご案内",
+       "role": "link",
+       "text": "atm・店舗のご案内",
+       "edsText": "atm・店舗のご案内",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 93,
+        "w": 166,
+        "h": 26
+       },
+       "eds": {
+        "x": 29,
+        "y": 93,
+        "w": 166,
+        "h": 26,
+        "sel": "a.top-service-content-list__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      },
+      {
+       "key": "link:来店予約サービス",
+       "role": "link",
+       "text": "来店予約サービス",
+       "edsText": "来店予約サービス",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 127,
+        "w": 149,
+        "h": 26
+       },
+       "eds": {
+        "x": 29,
+        "y": 127,
+        "w": 149,
+        "h": 26,
+        "sel": "a.top-service-content-list__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      },
+      {
+       "key": "link:貸金庫",
+       "role": "link",
+       "text": "貸金庫",
+       "edsText": "貸金庫",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 160,
+        "w": 68,
+        "h": 26
+       },
+       "eds": {
+        "x": 29,
+        "y": 160,
+        "w": 68,
+        "h": 26,
+        "sel": "a.top-service-content-list__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 2626,
+       "w": 331,
+       "h": 215
+      },
+      "eds": {
+       "x": 14,
+       "y": 2626,
+       "w": 331,
+       "h": 215
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.top-service > div.top-service__inner > div.top-service-content"
+     },
+     "eds": {
+      "path": "div.top-service > div.top-service__inner > div.top-service-content"
+     },
+     "rows": [
+      {
+       "key": "text:各種お手続き",
+       "role": "text",
+       "text": "各種お手続き",
+       "edsText": "各種お手続き",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 273,
+        "h": 40
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 273,
+        "h": 40,
+        "sel": "p.top-service-content__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/40/700",
+        "eds": "20/40/700"
+       }
+      },
+      {
+       "key": "image:各種お手続き",
+       "role": "image",
+       "text": "各種お手続き",
+       "edsText": "各種お手続き",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/40/700",
+        "eds": "20/40/700"
+       }
+      },
+      {
+       "key": "link:カード・通帳などの紛失・再発行",
+       "role": "link",
+       "text": "カード・通帳などの紛失・再発行",
+       "edsText": "カード・通帳などの紛失・再発行",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 93,
+        "w": 262,
+        "h": 26
+       },
+       "eds": {
+        "x": 29,
+        "y": 93,
+        "w": 262,
+        "h": 26,
+        "sel": "a.top-service-content-list__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      },
+      {
+       "key": "link:住所・氏名・暗証番号などの変更",
+       "role": "link",
+       "text": "住所・氏名・暗証番号などの変更",
+       "edsText": "住所・氏名・暗証番号などの変更",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 127,
+        "w": 261,
+        "h": 26
+       },
+       "eds": {
+        "x": 29,
+        "y": 127,
+        "w": 261,
+        "h": 26,
+        "sel": "a.top-service-content-list__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      },
+      {
+       "key": "link:送金・外貨両替",
+       "role": "link",
+       "text": "送金・外貨両替",
+       "edsText": "送金・外貨両替",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 160,
+        "w": 132,
+        "h": 26
+       },
+       "eds": {
+        "x": 29,
+        "y": 160,
+        "w": 132,
+        "h": 26,
+        "sel": "a.top-service-content-list__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      },
+      {
+       "key": "link:通帳繰越・税金支払・残高証明書発行",
+       "role": "link",
+       "text": "通帳繰越・税金支払・残高証明書発行",
+       "edsText": "通帳繰越・税金支払・残高証明書発行",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 194,
+        "w": 273,
+        "h": 51
+       },
+       "eds": {
+        "x": 29,
+        "y": 194,
+        "w": 273,
+        "h": 51,
+        "sel": "a.top-service-content-list__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      },
+      {
+       "key": "link:相続・成年後見制度など",
+       "role": "link",
+       "text": "相続・成年後見制度など",
+       "edsText": "相続・成年後見制度など",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 253,
+        "w": 197,
+        "h": 26
+       },
+       "eds": {
+        "x": 29,
+        "y": 253,
+        "w": 197,
+        "h": 26,
+        "sel": "a.top-service-content-list__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 2855,
+       "w": 331,
+       "h": 308
+      },
+      "eds": {
+       "x": 14,
+       "y": 2855,
+       "w": 331,
+       "h": 308
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.top-service > div.top-service__inner > div.top-service-content"
+     },
+     "eds": {
+      "path": "div.top-service > div.top-service__inner > div.top-service-content"
+     },
+     "rows": [
+      {
+       "key": "text:金利・手数料・為替情報",
+       "role": "text",
+       "text": "金利・手数料・為替情報",
+       "edsText": "金利・手数料・為替情報",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 273,
+        "h": 80
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 273,
+        "h": 80,
+        "sel": "p.top-service-content__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/40/700",
+        "eds": "20/40/700"
+       }
+      },
+      {
+       "key": "image:金利・手数料・為替情報",
+       "role": "image",
+       "text": "金利・手数料・為替情報",
+       "edsText": "金利・手数料・為替情報",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 29,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 29,
+        "y": 29,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/40/700",
+        "eds": "20/40/700"
+       }
+      },
+      {
+       "key": "link:金利一覧",
+       "role": "link",
+       "text": "金利一覧",
+       "edsText": "金利一覧",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 133,
+        "w": 84,
+        "h": 26
+       },
+       "eds": {
+        "x": 29,
+        "y": 133,
+        "w": 84,
+        "h": 26,
+        "sel": "a.top-service-content-list__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      },
+      {
+       "key": "link:手数料一覧",
+       "role": "link",
+       "text": "手数料一覧",
+       "edsText": "手数料一覧",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 167,
+        "w": 100,
+        "h": 26
+       },
+       "eds": {
+        "x": 29,
+        "y": 167,
+        "w": 100,
+        "h": 26,
+        "sel": "a.top-service-content-list__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      },
+      {
+       "key": "link:外国為替相場情報",
+       "role": "link",
+       "text": "外国為替相場情報",
+       "edsText": "外国為替相場情報",
+       "byPosition": false,
+       "origin": {
+        "x": 29,
+        "y": 200,
+        "w": 148,
+        "h": 26
+       },
+       "eds": {
+        "x": 29,
+        "y": 200,
+        "w": 148,
+        "h": 26,
+        "sel": "a.top-service-content-list__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 3178,
+       "w": 331,
+       "h": 255
+      },
+      "eds": {
+       "x": 14,
+       "y": 3178,
+       "w": 331,
+       "h": 255
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".top-otherservice-list__item=.top-otherservice-list__item",
+   "family": "home-shortcut-tiles",
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "eds": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "rows": [
+      {
+       "key": "link:口座を開く",
+       "role": "link",
+       "text": "口座を開く",
+       "edsText": "口座を開く",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66,
+        "sel": "a.top-otherservice-list__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 3513,
+       "w": 331,
+       "h": 66
+      },
+      "eds": {
+       "x": 14,
+       "y": 3513,
+       "w": 331,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "eds": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "rows": [
+      {
+       "key": "link:nisa",
+       "role": "link",
+       "text": "nisa",
+       "edsText": "nisa",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66,
+        "sel": "a.top-otherservice-list__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 3592,
+       "w": 331,
+       "h": 66
+      },
+      "eds": {
+       "x": 14,
+       "y": 3592,
+       "w": 331,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "eds": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "rows": [
+      {
+       "key": "link:投資信託",
+       "role": "link",
+       "text": "投資信託",
+       "edsText": "投資信託",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66,
+        "sel": "a.top-otherservice-list__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 3670,
+       "w": 331,
+       "h": 66
+      },
+      "eds": {
+       "x": 14,
+       "y": 3670,
+       "w": 331,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "eds": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "rows": [
+      {
+       "key": "link:宝くじ",
+       "role": "link",
+       "text": "宝くじ",
+       "edsText": "宝くじ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66,
+        "sel": "a.top-otherservice-list__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 3749,
+       "w": 331,
+       "h": 66
+      },
+      "eds": {
+       "x": 14,
+       "y": 3749,
+       "w": 331,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "eds": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "rows": [
+      {
+       "key": "link:みずほ銀行オンライン相談",
+       "role": "link",
+       "text": "みずほ銀行オンライン相談",
+       "edsText": "みずほ銀行オンライン相談",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66,
+        "sel": "a.top-otherservice-list__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 3828,
+       "w": 331,
+       "h": 66
+      },
+      "eds": {
+       "x": 14,
+       "y": 3828,
+       "w": 331,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "eds": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "rows": [
+      {
+       "key": "link:クレジットカード",
+       "role": "link",
+       "text": "クレジットカード",
+       "edsText": "クレジットカード",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66,
+        "sel": "a.top-otherservice-list__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 3907,
+       "w": 331,
+       "h": 66
+      },
+      "eds": {
+       "x": 14,
+       "y": 3907,
+       "w": 331,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "eds": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "rows": [
+      {
+       "key": "link:カードローン",
+       "role": "link",
+       "text": "カードローン",
+       "edsText": "カードローン",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66,
+        "sel": "a.top-otherservice-list__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 3986,
+       "w": 331,
+       "h": 66
+      },
+      "eds": {
+       "x": 14,
+       "y": 3986,
+       "w": 331,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "eds": {
+      "path": "div.top-otherservice__body > ul.top-otherservice-list > li.top-otherservice-list__item"
+     },
+     "rows": [
+      {
+       "key": "link:住宅ローン",
+       "role": "link",
+       "text": "住宅ローン",
+       "edsText": "住宅ローン",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 66,
+        "sel": "a.top-otherservice-list__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 4065,
+       "w": 331,
+       "h": 66
+      },
+      "eds": {
+       "x": 14,
+       "y": 4065,
+       "w": 331,
+       "h": 66
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".top-academy-article-contents=.top-academy-article-contents",
+   "family": "home-academy-cards",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.top-academy__body > div.top-academy-article > div.top-academy-article-contents"
+     },
+     "eds": {
+      "path": "div.top-academy__body > div.top-academy-article > div.top-academy-article-contents"
+     },
+     "rows": [
+      {
+       "key": "link:貯蓄の平均値と中央値とは？20代から50代までの平均貯蓄額や老後に必要な金額も解",
+       "role": "link",
+       "text": "貯蓄の平均値と中央値とは？20代から50代までの平均貯蓄額や老後に必要な金額も解説！",
+       "edsText": "貯蓄の平均値と中央値とは？20代から50代までの平均貯蓄額や老後に必要な金額も解説！",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 335
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 335,
+        "sel": "a.top-academy-article__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:貯蓄の平均値と中央値とは？",
+       "role": "image",
+       "text": "貯蓄の平均値と中央値とは？",
+       "edsText": "貯蓄の平均値と中央値とは？",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 222
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 222,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 4590,
+       "w": 331,
+       "h": 335
+      },
+      "eds": {
+       "x": 14,
+       "y": 4590,
+       "w": 331,
+       "h": 335
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.top-academy__body > div.top-academy-article > div.top-academy-article-contents"
+     },
+     "eds": {
+      "path": "div.top-academy__body > div.top-academy-article > div.top-academy-article-contents"
+     },
+     "rows": [
+      {
+       "key": "link:一時金？年金？後悔しないidecoの受け取り方とは",
+       "role": "link",
+       "text": "一時金？年金？後悔しないidecoの受け取り方とは",
+       "edsText": "一時金？年金？後悔しないidecoの受け取り方とは",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 312
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 312,
+        "sel": "a.top-academy-article__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:idecoの受け取り方とは",
+       "role": "image",
+       "text": "idecoの受け取り方とは",
+       "edsText": "idecoの受け取り方とは",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 221
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 221,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 4950,
+       "w": 331,
+       "h": 312
+      },
+      "eds": {
+       "x": 14,
+       "y": 4950,
+       "w": 331,
+       "h": 312
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.top-academy__body > div.top-academy-article > div.top-academy-article-contents"
+     },
+     "eds": {
+      "path": "div.top-academy__body > div.top-academy-article > div.top-academy-article-contents"
+     },
+     "rows": [
+      {
+       "key": "link:あなたの公的年金、「受け取り方」でこんなに変わります！受給開始は「70歳から」が",
+       "role": "link",
+       "text": "あなたの公的年金、「受け取り方」でこんなに変わります！受給開始は「70歳から」が、もっともお得？",
+       "edsText": "あなたの公的年金、「受け取り方」でこんなに変わります！受給開始は「70歳から」が、もっともお得？",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 355
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 355,
+        "sel": "a.top-academy-article__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:あなたの公的年金、「受け取り方」でこんなに変わります！",
+       "role": "image",
+       "text": "あなたの公的年金、「受け取り方」でこんなに変わります！",
+       "edsText": "あなたの公的年金、「受け取り方」でこんなに変わります！",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 221
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 331,
+        "h": 221,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 14,
+       "y": 5288,
+       "w": 331,
+       "h": 355
+      },
+      "eds": {
+       "x": 14,
+       "y": 5288,
+       "w": 331,
+       "h": 355
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".top-news__tab-body.is-show .top-news-topics__item=.top-news__tab-body.is-show .top-news-topics__item",
+   "family": "home-news-rows",
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.section__tab-body.top-news__tab-body > div.top-news-topics > div.top-news-topics__item"
+     },
+     "eds": {
+      "path": "div#top-news-panel-1 > div.top-news-topics > div.top-news-topics__item"
+     },
+     "rows": [
+      {
+       "key": "text:2026年11月5日",
+       "role": "text",
+       "text": "2026年11月5日",
+       "edsText": "2026年11月5日",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 19,
+        "sel": "p.top-news-topics__date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      },
+      {
+       "key": "link:特殊詐欺の被害拡大防止等を目的とした「情報共有型連携」の運用開始について(pdf",
+       "role": "link",
+       "text": "特殊詐欺の被害拡大防止等を目的とした「情報共有型連携」の運用開始について(pdf/326kb)",
+       "edsText": "特殊詐欺の被害拡大防止等を目的とした「情報共有型連携」の運用開始について(pdf/326kb)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 44,
+        "w": 301,
+        "h": 77
+       },
+       "eds": {
+        "x": 0,
+        "y": 44,
+        "w": 301,
+        "h": 77,
+        "sel": "a.top-news-topics__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 5907,
+       "w": 301,
+       "h": 145
+      },
+      "eds": {
+       "x": 30,
+       "y": 5907,
+       "w": 301,
+       "h": 145
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.section__tab-body.top-news__tab-body > div.top-news-topics > div.top-news-topics__item"
+     },
+     "eds": {
+      "path": "div#top-news-panel-1 > div.top-news-topics > div.top-news-topics__item"
+     },
+     "rows": [
+      {
+       "key": "text:2026年10月29日",
+       "role": "text",
+       "text": "2026年10月29日",
+       "edsText": "2026年10月29日",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 19,
+        "sel": "p.top-news-topics__date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      },
+      {
+       "key": "link:円定期預金金利の改定について(pdf/98kb)",
+       "role": "link",
+       "text": "円定期預金金利の改定について(pdf/98kb)",
+       "edsText": "円定期預金金利の改定について(pdf/98kb)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 44,
+        "w": 301,
+        "h": 51
+       },
+       "eds": {
+        "x": 0,
+        "y": 44,
+        "w": 301,
+        "h": 51,
+        "sel": "a.top-news-topics__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 6052,
+       "w": 301,
+       "h": 119
+      },
+      "eds": {
+       "x": 30,
+       "y": 6052,
+       "w": 301,
+       "h": 119
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.section__tab-body.top-news__tab-body > div.top-news-topics > div.top-news-topics__item"
+     },
+     "eds": {
+      "path": "div#top-news-panel-1 > div.top-news-topics > div.top-news-topics__item"
+     },
+     "rows": [
+      {
+       "key": "text:2026年10月21日",
+       "role": "text",
+       "text": "2026年10月21日",
+       "edsText": "2026年10月21日",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 19,
+        "sel": "p.top-news-topics__date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      },
+      {
+       "key": "link:「〈みずほ〉削減貢献量フォーカスレポート 2026」の公表について(pdf/20",
+       "role": "link",
+       "text": "「〈みずほ〉削減貢献量フォーカスレポート 2026」の公表について(pdf/205kb)",
+       "edsText": "「〈みずほ〉削減貢献量フォーカスレポート 2026」の公表について(pdf/205kb)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 44,
+        "w": 301,
+        "h": 77
+       },
+       "eds": {
+        "x": 0,
+        "y": 44,
+        "w": 301,
+        "h": 77,
+        "sel": "a.top-news-topics__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 6172,
+       "w": 301,
+       "h": 145
+      },
+      "eds": {
+       "x": 30,
+       "y": 6172,
+       "w": 301,
+       "h": 145
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.section__tab-body.top-news__tab-body > div.top-news-topics > div.top-news-topics__item"
+     },
+     "eds": {
+      "path": "div#top-news-panel-1 > div.top-news-topics > div.top-news-topics__item"
+     },
+     "rows": [
+      {
+       "key": "text:2026年10月16日",
+       "role": "text",
+       "text": "2026年10月16日",
+       "edsText": "2026年10月16日",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 19,
+        "sel": "p.top-news-topics__date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      },
+      {
+       "key": "link:複数銀行によるステーブルコイン共同発行およびクロスボーダー決済高度化に関する実証",
+       "role": "link",
+       "text": "複数銀行によるステーブルコイン共同発行およびクロスボーダー決済高度化に関する実証実験を実施(pdf/283kb)",
+       "edsText": "複数銀行によるステーブルコイン共同発行およびクロスボーダー決済高度化に関する実証実験を実施(pdf/283kb)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 44,
+        "w": 301,
+        "h": 102
+       },
+       "eds": {
+        "x": 0,
+        "y": 44,
+        "w": 301,
+        "h": 102,
+        "sel": "a.top-news-topics__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 6317,
+       "w": 301,
+       "h": 171
+      },
+      "eds": {
+       "x": 30,
+       "y": 6317,
+       "w": 301,
+       "h": 171
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.section__tab-body.top-news__tab-body > div.top-news-topics > div.top-news-topics__item"
+     },
+     "eds": {
+      "path": "div#top-news-panel-1 > div.top-news-topics > div.top-news-topics__item"
+     },
+     "rows": [
+      {
+       "key": "text:2026年10月14日",
+       "role": "text",
+       "text": "2026年10月14日",
+       "edsText": "2026年10月14日",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 19,
+        "sel": "p.top-news-topics__date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      },
+      {
+       "key": "link:対話型aiアシスタント「あおまるバンク」の提供開始について(pdf/1123kb",
+       "role": "link",
+       "text": "対話型aiアシスタント「あおまるバンク」の提供開始について(pdf/1123kb)",
+       "edsText": "対話型aiアシスタント「あおまるバンク」の提供開始について(pdf/1123kb)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 44,
+        "w": 301,
+        "h": 77
+       },
+       "eds": {
+        "x": 0,
+        "y": 44,
+        "w": 301,
+        "h": 77,
+        "sel": "a.top-news-topics__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 6487,
+       "w": 301,
+       "h": 145
+      },
+      "eds": {
+       "x": 30,
+       "y": 6487,
+       "w": 301,
+       "h": 145
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.section__tab-body.top-news__tab-body > div.top-news-topics > div.top-news-topics__item"
+     },
+     "eds": {
+      "path": "div#top-news-panel-1 > div.top-news-topics > div.top-news-topics__item"
+     },
+     "rows": [
+      {
+       "key": "text:2026年10月13日",
+       "role": "text",
+       "text": "2026年10月13日",
+       "edsText": "2026年10月13日",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 19
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 19,
+        "sel": "p.top-news-topics__date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      },
+      {
+       "key": "link:環境省「令和8年度国内資源循環体制構築に向けた再エネ関連製品及びベース素材の全体",
+       "role": "link",
+       "text": "環境省「令和8年度国内資源循環体制構築に向けた再エネ関連製品及びベース素材の全体最適化実証事業（委託）」にリバー株式会社",
+       "edsText": "環境省「令和8年度国内資源循環体制構築に向けた再エネ関連製品及びベース素材の全体最適化実証事業（委託）」にリバー株式会社",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 44,
+        "w": 301,
+        "h": 128
+       },
+       "eds": {
+        "x": 0,
+        "y": 44,
+        "w": 301,
+        "h": 128,
+        "sel": "a.top-news-topics__link.section__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/700",
+        "eds": "16/26/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 6632,
+       "w": 301,
+       "h": 197
+      },
+      "eds": {
+       "x": 30,
+       "y": 6632,
+       "w": 301,
+       "h": 197
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".important-topics__item=.important-topics__item",
+   "family": "home-important-rows",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.important__box-body > div.important-topics > div.important-topics__item"
+     },
+     "eds": {
+      "path": "div.important__box-body > div.important-topics > div.important-topics__item"
+     },
+     "rows": [
+      {
+       "key": "link:かんたん残高照会（インターネット残高照会）サービス終了のご案内 （2025年12",
+       "role": "link",
+       "text": "かんたん残高照会（インターネット残高照会）サービス終了のご案内 （2025年12月5日更新）",
+       "edsText": "かんたん残高照会（インターネット残高照会）サービス終了のご案内 （2025年12月5日更新）",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 299,
+        "h": 77
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 299,
+        "h": 77,
+        "sel": "a.important-topics__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:（2025年12月5日更新）",
+       "role": "text",
+       "text": "（2025年12月5日更新）",
+       "edsText": "（2025年12月5日更新）",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 30,
+        "w": 277,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 30,
+        "w": 277,
+        "h": 43,
+        "sel": "span.important-topics__update-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 598,
+       "w": 299,
+       "h": 83
+      },
+      "eds": {
+       "x": 30,
+       "y": 598,
+       "w": 299,
+       "h": 83
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.important__box-body > div.important-topics > div.important-topics__item"
+     },
+     "eds": {
+      "path": "div.important__box-body > div.important-topics > div.important-topics__item"
+     },
+     "rows": [
+      {
+       "key": "link:オンラインカジノを利用した賭博は犯罪です （2025年4月18日更新）",
+       "role": "link",
+       "text": "オンラインカジノを利用した賭博は犯罪です （2025年4月18日更新）",
+       "edsText": "オンラインカジノを利用した賭博は犯罪です （2025年4月18日更新）",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 7,
+        "w": 299,
+        "h": 51
+       },
+       "eds": {
+        "x": 0,
+        "y": 7,
+        "w": 299,
+        "h": 51,
+        "sel": "a.important-topics__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:（2025年4月18日更新）",
+       "role": "text",
+       "text": "（2025年4月18日更新）",
+       "edsText": "（2025年4月18日更新）",
+       "byPosition": false,
+       "origin": {
+        "x": 49,
+        "y": 37,
+        "w": 174,
+        "h": 17
+       },
+       "eds": {
+        "x": 49,
+        "y": 37,
+        "w": 174,
+        "h": 17,
+        "sel": "span.important-topics__update-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 681,
+       "w": 299,
+       "h": 64
+      },
+      "eds": {
+       "x": 30,
+       "y": 681,
+       "w": 299,
+       "h": 64
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.important__box-body > div.important-topics > div.important-topics__item"
+     },
+     "eds": {
+      "path": "div.important__box-body > div.important-topics > div.important-topics__item"
+     },
+     "rows": [
+      {
+       "key": "link:特殊詐欺等犯罪対策へのみずほ銀行の主な取り組みおよび大阪府改正条例への対応につい",
+       "role": "link",
+       "text": "特殊詐欺等犯罪対策へのみずほ銀行の主な取り組みおよび大阪府改正条例への対応について （2025年6月5日更新）",
+       "edsText": "特殊詐欺等犯罪対策へのみずほ銀行の主な取り組みおよび大阪府改正条例への対応について （2025年6月5日更新）",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 7,
+        "w": 299,
+        "h": 102
+       },
+       "eds": {
+        "x": 0,
+        "y": 7,
+        "w": 299,
+        "h": 102,
+        "sel": "a.important-topics__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:（2025年6月5日更新）",
+       "role": "text",
+       "text": "（2025年6月5日更新）",
+       "edsText": "（2025年6月5日更新）",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 62,
+        "w": 252,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 62,
+        "w": 252,
+        "h": 43,
+        "sel": "span.important-topics__update-text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 745,
+       "w": 299,
+       "h": 109
+      },
+      "eds": {
+       "x": 30,
+       "y": 745,
+       "w": 299,
+       "h": 109
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".top-social-list__item=.top-social-list__item",
+   "family": "home-social-groups",
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.top-social__inner > div.top-social-list > div.top-social-list__item"
+     },
+     "eds": {
+      "path": "div.top-social__inner > div.top-social-list > div.top-social-list__item"
+     },
+     "rows": [
+      {
+       "key": "text:みずほ銀行 ソーシャルメディア公式アカウント",
+       "role": "text",
+       "text": "みずほ銀行 ソーシャルメディア公式アカウント",
+       "edsText": "みずほ銀行 ソーシャルメディア公式アカウント",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 16,
+        "w": 301,
+        "h": 40
+       },
+       "eds": {
+        "x": 0,
+        "y": 16,
+        "w": 301,
+        "h": 40,
+        "sel": "p.top-social-list__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/700",
+        "eds": "14/20/700"
+       }
+      },
+      {
+       "key": "image:x",
+       "role": "image",
+       "text": "x",
+       "edsText": "x",
+       "byPosition": false,
+       "origin": {
+        "x": 67,
+        "y": 71,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 67,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:line",
+       "role": "image",
+       "text": "line",
+       "edsText": "line",
+       "byPosition": false,
+       "origin": {
+        "x": 131,
+        "y": 71,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 131,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:youtube",
+       "role": "image",
+       "text": "youtube",
+       "edsText": "youtube",
+       "byPosition": false,
+       "origin": {
+        "x": 195,
+        "y": 71,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 195,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 67,
+        "y": 92,
+        "w": 40,
+        "h": 17
+       },
+       "eds": {
+        "x": 67,
+        "y": 92,
+        "w": 40,
+        "h": 17,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:a#2",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 131,
+        "y": 92,
+        "w": 40,
+        "h": 17
+       },
+       "eds": {
+        "x": 131,
+        "y": 92,
+        "w": 40,
+        "h": 17,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:a#3",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 195,
+        "y": 92,
+        "w": 40,
+        "h": 17
+       },
+       "eds": {
+        "x": 195,
+        "y": 92,
+        "w": 40,
+        "h": 17,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 29,
+       "y": 6993,
+       "w": 301,
+       "h": 127
+      },
+      "eds": {
+       "x": 29,
+       "y": 6993,
+       "w": 301,
+       "h": 127
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.top-social__inner > div.top-social-list > div.top-social-list__item"
+     },
+     "eds": {
+      "path": "div.top-social__inner > div.top-social-list > div.top-social-list__item"
+     },
+     "rows": [
+      {
+       "key": "text:みずほフィナンシャルグループ ソーシャルメディア公式アカウント",
+       "role": "text",
+       "text": "みずほフィナンシャルグループ ソーシャルメディア公式アカウント",
+       "edsText": "みずほフィナンシャルグループ ソーシャルメディア公式アカウント",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 40
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 301,
+        "h": 40,
+        "sel": "p.top-social-list__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/700",
+        "eds": "14/20/700"
+       }
+      },
+      {
+       "key": "image:instagram",
+       "role": "image",
+       "text": "instagram",
+       "edsText": "instagram",
+       "byPosition": false,
+       "origin": {
+        "x": 67,
+        "y": 72,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 67,
+        "y": 72,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:facebook",
+       "role": "image",
+       "text": "facebook",
+       "edsText": "facebook",
+       "byPosition": false,
+       "origin": {
+        "x": 131,
+        "y": 72,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 131,
+        "y": 72,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:youtube",
+       "role": "image",
+       "text": "youtube",
+       "edsText": "youtube",
+       "byPosition": false,
+       "origin": {
+        "x": 195,
+        "y": 72,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 195,
+        "y": 72,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 67,
+        "y": 93,
+        "w": 40,
+        "h": 17
+       },
+       "eds": {
+        "x": 67,
+        "y": 93,
+        "w": 40,
+        "h": 17,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:a#2",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 131,
+        "y": 93,
+        "w": 40,
+        "h": 17
+       },
+       "eds": {
+        "x": 131,
+        "y": 93,
+        "w": 40,
+        "h": 17,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:a#3",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 195,
+        "y": 93,
+        "w": 40,
+        "h": 17
+       },
+       "eds": {
+        "x": 195,
+        "y": 93,
+        "w": 40,
+        "h": 17,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 29,
+       "y": 7120,
+       "w": 301,
+       "h": 128
+      },
+      "eds": {
+       "x": 29,
+       "y": 7120,
+       "w": 301,
+       "h": 128
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".footer-menu__button-list-item=.footer-menu__button-list-item",
+   "family": "canon-footer-buttons",
+   "required": true,
+   "originMatches": 11,
+   "edsMatches": 11,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item.footer-retail-only"
+     },
+     "eds": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item.footer-retail-only"
+     },
+     "rows": [
+      {
+       "key": "link:取引時確認について",
+       "role": "link",
+       "text": "取引時確認について",
+       "edsText": "取引時確認について",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73,
+        "sel": "a.footer__button",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/700",
+        "eds": "16/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 8628,
+       "w": 330,
+       "h": 73
+      },
+      "eds": {
+       "x": 15,
+       "y": 8628,
+       "w": 330,
+       "h": 73
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item"
+     },
+     "eds": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item"
+     },
+     "rows": [
+      {
+       "key": "link:お取引目的等確認web",
+       "role": "link",
+       "text": "お取引目的等確認web",
+       "edsText": "お取引目的等確認web",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73,
+        "sel": "a.footer__button",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/700",
+        "eds": "16/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 8717,
+       "w": 330,
+       "h": 73
+      },
+      "eds": {
+       "x": 15,
+       "y": 8717,
+       "w": 330,
+       "h": 73
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item.footer-retail-only"
+     },
+     "eds": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item.footer-retail-only"
+     },
+     "rows": [
+      {
+       "key": "link:実特法に基づく届出書の提出",
+       "role": "link",
+       "text": "実特法に基づく届出書の提出",
+       "edsText": "実特法に基づく届出書の提出",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73,
+        "sel": "a.footer__button",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/700",
+        "eds": "16/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 8806,
+       "w": 330,
+       "h": 73
+      },
+      "eds": {
+       "x": 15,
+       "y": 8806,
+       "w": 330,
+       "h": 73
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item"
+     },
+     "eds": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item"
+     },
+     "rows": [
+      {
+       "key": "link:マイナンバー制度について",
+       "role": "link",
+       "text": "マイナンバー制度について",
+       "edsText": "マイナンバー制度について",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73,
+        "sel": "a.footer__button",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/700",
+        "eds": "16/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 8896,
+       "w": 330,
+       "h": 73
+      },
+      "eds": {
+       "x": 15,
+       "y": 8896,
+       "w": 330,
+       "h": 73
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item"
+     },
+     "eds": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item"
+     },
+     "rows": [
+      {
+       "key": "link:休眠預金等活用法について",
+       "role": "link",
+       "text": "休眠預金等活用法について",
+       "edsText": "休眠預金等活用法について",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73,
+        "sel": "a.footer__button",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/700",
+        "eds": "16/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 8985,
+       "w": 330,
+       "h": 73
+      },
+      "eds": {
+       "x": 15,
+       "y": 8985,
+       "w": 330,
+       "h": 73
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item"
+     },
+     "eds": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item"
+     },
+     "rows": [
+      {
+       "key": "link:預金保険制度について",
+       "role": "link",
+       "text": "預金保険制度について",
+       "edsText": "預金保険制度について",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73,
+        "sel": "a.footer__button",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/700",
+        "eds": "16/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 9075,
+       "w": 330,
+       "h": 73
+      },
+      "eds": {
+       "x": 15,
+       "y": 9075,
+       "w": 330,
+       "h": 73
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item"
+     },
+     "eds": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item"
+     },
+     "rows": [
+      {
+       "key": "link:副印鑑廃止のお知らせ",
+       "role": "link",
+       "text": "副印鑑廃止のお知らせ",
+       "edsText": "副印鑑廃止のお知らせ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73,
+        "sel": "a.footer__button",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/700",
+        "eds": "16/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 9164,
+       "w": 330,
+       "h": 73
+      },
+      "eds": {
+       "x": 15,
+       "y": 9164,
+       "w": 330,
+       "h": 73
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item"
+     },
+     "eds": {
+      "path": "div.footer-menu__item > ul.footer-menu__button-list > li.footer-menu__button-list-item"
+     },
+     "rows": [
+      {
+       "key": "link:復興特別所得税に関するお知らせ",
+       "role": "link",
+       "text": "復興特別所得税に関するお知らせ",
+       "edsText": "復興特別所得税に関するお知らせ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 73,
+        "sel": "a.footer__button",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/700",
+        "eds": "16/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 9253,
+       "w": 330,
+       "h": 73
+      },
+      "eds": {
+       "x": 15,
+       "y": 9253,
+       "w": 330,
+       "h": 73
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 36,
+  "within": 87,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

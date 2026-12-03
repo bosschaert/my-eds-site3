@@ -1,0 +1,95 @@
+/* advisor-cards — .customer / .customer__item / .customer__head (help.css) */
+main .section > :where(.advisor-cards-wrapper) {
+  margin-top: 32px;
+}
+
+.advisor-cards .advisor-cards-item {
+  background: var(--c-cream);
+  border-radius: 10px;
+  padding: 16px 15px 24px;
+}
+
+.advisor-cards .advisor-cards-item + .advisor-cards-item {
+  margin-top: 15px;
+}
+
+.advisor-cards .advisor-cards-info {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  text-align: right;
+}
+
+.advisor-cards .advisor-cards-head {
+  align-items: center;
+  display: flex;
+  gap: 15px;
+  margin-top: 4px;
+}
+
+.advisor-cards .advisor-cards-icon {
+  border-radius: 50%;
+  min-width: 96px;
+  overflow: hidden;
+  width: 96px;
+}
+
+.advisor-cards .advisor-cards-icon img {
+  display: block;
+  width: 100%;
+}
+
+.advisor-cards .advisor-cards-name {
+  font-weight: 700;
+  line-height: 1.2;
+  width: calc(100% - 96px);
+}
+
+.advisor-cards .advisor-cards-body {
+  margin-top: 16px;
+}
+
+.advisor-cards .advisor-cards-body p {
+  line-height: 1.6;
+}
+
+.advisor-cards .advisor-cards-body > * + * {
+  margin-top: 12px;
+}
+
+@media screen and (width >= 768px) {
+  .advisor-cards .advisor-cards-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .advisor-cards .advisor-cards-item {
+    padding: 16px 32px 40px;
+    width: 47.8%;
+  }
+
+  .advisor-cards .advisor-cards-item + .advisor-cards-item {
+    margin-top: 0;
+  }
+
+  .advisor-cards .advisor-cards-item:nth-child(n+3) {
+    margin-top: 40px;
+  }
+
+  .advisor-cards .advisor-cards-info {
+    font-size: 1.4rem;
+  }
+
+  .advisor-cards .advisor-cards-head {
+    gap: 16px;
+    margin-top: 8px;
+  }
+
+  .advisor-cards .advisor-cards-name {
+    font-size: 1.8rem;
+  }
+
+  .advisor-cards .advisor-cards-body > * + * {
+    margin-top: 16px;
+  }
+}

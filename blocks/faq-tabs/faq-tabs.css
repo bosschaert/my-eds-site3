@@ -1,0 +1,223 @@
+/* faq-tabs — .faq panel holding a .section__tab (help.css) */
+main .section > :where(.faq-tabs-wrapper) {
+  margin-top: 32px;
+}
+
+.faq-tabs .faq-tabs-inner {
+  background-color: #f3f3f3;
+  border-radius: 10px;
+  padding: 24px 15px;
+}
+
+.faq-tabs .faq-tabs-title {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.4;
+  min-height: 33px;
+  padding-left: 48px;
+  position: relative;
+}
+
+.faq-tabs .faq-tabs-title::before {
+  background: url("/icons/icon_faq.svg") no-repeat;
+  background-size: contain;
+  content: "";
+  display: block;
+  height: 40px;
+  left: 0;
+  position: absolute;
+  top: -5px;
+  width: 40px;
+}
+
+.faq-tabs .faq-tabs-box {
+  margin-top: 16px;
+}
+
+/* tab head (section__tab-list / -item / -item-inner) */
+.faq-tabs .faq-tabs-list {
+  display: flex;
+}
+
+.faq-tabs .faq-tabs-item {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+}
+
+.faq-tabs .faq-tabs-item + .faq-tabs-item::before {
+  background: var(--c-rule);
+  content: "";
+  display: block;
+  height: calc(100% - 26px);
+  left: 0;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  z-index: 1;
+}
+
+.faq-tabs .faq-tabs-item.is-active::before,
+.faq-tabs .faq-tabs-item.is-active + .faq-tabs-item::before {
+  display: none;
+}
+
+.faq-tabs .faq-tabs-label {
+  border-bottom: 1px solid var(--c-rule);
+  border-radius: 10px 10px 0 0;
+  border-top: 1px solid transparent;
+  color: var(--c-text-muted);
+  cursor: pointer;
+  font-size: 1.4rem;
+  font-weight: 700;
+  height: 100%;
+  line-height: 1.2;
+  padding: 12px;
+  text-align: center;
+  width: 100%;
+}
+
+.faq-tabs .faq-tabs-item.is-active .faq-tabs-label {
+  border: 1px solid var(--c-rule);
+  border-bottom: 1px solid transparent;
+  color: var(--c-royal-blue);
+}
+
+.faq-tabs .faq-tabs-content {
+  border: 1px solid var(--c-rule);
+  border-radius: 0 0 10px 10px;
+  border-top: none;
+  padding: 24px 4%;
+}
+
+.faq-tabs .faq-tabs-body {
+  display: none;
+}
+
+.faq-tabs .faq-tabs-body.is-show {
+  display: block;
+}
+
+.faq-tabs .faq-tabs-body > * + * {
+  margin-top: 16px;
+}
+
+/* question cards (faq__link + section__list-qa) */
+.faq-tabs .faq-tabs-body li {
+  background: var(--c-white);
+  border-radius: 10px;
+  box-shadow: 0 0 10px 0 rgb(0 0 0 / 10.2%);
+  line-height: 1.6;
+  padding: 12px 35px 12px 15px;
+  position: relative;
+}
+
+.faq-tabs .faq-tabs-body li + li {
+  margin-top: 15px;
+}
+
+.faq-tabs .faq-tabs-body li::after {
+  background: url("/icons/icon_triangle.svg") no-repeat;
+  background-size: cover;
+  content: "";
+  display: block;
+  height: 12px;
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 12px;
+}
+
+.faq-tabs .faq-tabs-body a:any-link {
+  color: var(--c-royal-blue);
+  display: inline-block;
+  font-weight: 700;
+  line-height: 1.6;
+  padding-left: 34px;
+  position: relative;
+  text-decoration: none;
+}
+
+.faq-tabs .faq-tabs-body a::before {
+  background-image: url("/icons/icon_qa_q.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  content: "";
+  display: block;
+  height: 27px;
+  left: 0;
+  position: absolute;
+  top: 3px;
+  width: 19px;
+}
+
+.faq-tabs .faq-tabs-body a[target="_blank"]::after {
+  background: url("/icons/icon_blank.svg") no-repeat;
+  background-size: contain;
+  content: "";
+  display: inline-block;
+  height: 16px;
+  margin: 0 0 0 8px;
+  transform: translateY(2px);
+  width: 16px;
+}
+
+@media screen and (width >= 768px) {
+  main .section > :where(.faq-tabs-wrapper) {
+    margin-top: 48px;
+  }
+
+  .faq-tabs .faq-tabs-inner {
+    padding: 32px 40px;
+  }
+
+  .faq-tabs .faq-tabs-title {
+    font-size: 2.4rem;
+    min-height: 42px;
+    padding-left: 60px;
+  }
+
+  .faq-tabs .faq-tabs-title::before {
+    height: 48px;
+    width: 48px;
+  }
+
+  .faq-tabs .faq-tabs-box {
+    margin-top: 24px;
+  }
+
+  .faq-tabs .faq-tabs-label {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.8rem;
+    justify-content: center;
+    min-height: 69px;
+    padding: 12px 16px;
+  }
+
+  .faq-tabs .faq-tabs-content {
+    padding: 40px;
+  }
+
+  .faq-tabs .faq-tabs-body > * + * {
+    margin-top: 24px;
+  }
+
+  .faq-tabs .faq-tabs-body li {
+    padding: 16px 36px 16px 16px;
+  }
+
+  .faq-tabs .faq-tabs-body li + li {
+    margin-top: 16px;
+  }
+
+  .faq-tabs .faq-tabs-body a:any-link {
+    padding-left: 35px;
+  }
+}

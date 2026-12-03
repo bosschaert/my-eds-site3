@@ -1,0 +1,20 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.mizuhobank.co.jp/help/dial4.html
+  modules  10 sections: capped 966 ×10 · full-bleed ×0
+  contentMaxWidth 966px (module) · shellMaxWidth fluid · root body > main.content
+build  http://localhost:8791/prototypes/help-dial4-html-proposed.html
+  modules  10 sections: capped 966 ×10 · full-bleed ×0
+  contentMaxWidth 966px (module) · shellMaxWidth fluid · root body > main.content
+rows
+  ✓ content cap: live 966px = build 966px (±20, shared module cap)
+  ✓ module 1/10: 966px = 966px
+  ✓ module 2/10: 966px = 966px
+  ✓ module 3/10: 966px = 966px
+  ✓ module 4/10: 966px = 966px
+  ✓ module 5/10: 966px = 966px
+  ✓ module 6/10: 966px = 966px
+  ✓ module 7/10: 966px = 966px
+  ✓ module 8/10: 966px = 966px
+  ✓ module 9/10: 966px = 966px
+  ✓ module 10/10: 966px = 966px
+cap-probe: PASS at 2560 — 0 of 11 rows failed (evidence stardust/replica/gates/help-dial4-html-2560/cap-iter.json)

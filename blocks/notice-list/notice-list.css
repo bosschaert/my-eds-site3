@@ -1,0 +1,122 @@
+/* notice-list — .top-firstitem > .important (index.css) */
+main .section > :where(.notice-list-wrapper) {
+  margin: 0;
+  max-width: none;
+  width: auto;
+}
+
+.notice-list .important {
+  margin: 16px 4% 0;
+  max-width: 92%;
+  position: relative;
+  z-index: 1;
+}
+
+@media screen and (width >= 768px) {
+  .notice-list .important {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1242px;
+  }
+}
+
+.notice-list .important__box-inner {
+  background: #fcfcfc;
+  border: 1px solid var(--c-rule-light);
+  border-radius: 10px;
+  padding: 16px 15px;
+}
+
+@media screen and (width >= 768px) {
+  .notice-list .important__box-inner {
+    padding: 16px 32px;
+  }
+}
+
+.notice-list .important__box-title {
+  color: var(--c-alert-red);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.4;
+  padding-left: 32px;
+  position: relative;
+}
+
+@media screen and (width >= 768px) {
+  .notice-list .important__box-title {
+    font-size: 1.8rem;
+  }
+}
+
+.notice-list .important__box-title::before {
+  background-image: url("./icon_attention.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  content: "";
+  display: block;
+  height: 24px;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 24px;
+}
+
+.notice-list .important__box-body {
+  margin-top: 16px;
+}
+
+@media screen and (width >= 768px) {
+  .notice-list .important__box-body {
+    margin-top: 6px;
+  }
+}
+
+.notice-list .important-topics__item {
+  padding: 6px 0;
+}
+
+@media screen and (width >= 768px) {
+  .notice-list .important-topics__item {
+    padding: 4px 0;
+  }
+}
+
+.notice-list .important-topics__item:not(:first-child) {
+  border-top: 1px solid var(--c-rule-light);
+}
+
+.notice-list .important-topics__item:first-child {
+  padding-top: 0;
+}
+
+.notice-list .important-topics__item:last-child {
+  padding-bottom: 0;
+}
+
+.notice-list .important-topics__item a {
+  color: var(--c-alert-red);
+  display: block;
+  line-height: 1.6;
+  padding-right: 20px;
+  position: relative;
+  text-decoration: none;
+}
+
+.notice-list .important-topics__item a::after {
+  background: url("./icon_triangle_red.png") no-repeat;
+  background-size: contain;
+  bottom: 0;
+  content: "";
+  display: block;
+  height: 12px;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 12px;
+}
+
+.notice-list .important-topics__item a em {
+  color: var(--c-text);
+  font-style: normal;
+}

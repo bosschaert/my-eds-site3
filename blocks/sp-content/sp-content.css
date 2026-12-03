@@ -1,0 +1,24 @@
+/* sp-content — phone-only default content (.sp-only, help.css) */
+.sp-content .sp-content-body > h3:first-child {
+  margin-top: 16px;
+}
+
+.sp-content .sp-content-body > * + h3 {
+  margin-top: 32px;
+}
+
+.sp-content .sp-content-body > h3 + * {
+  margin-top: 16px;
+}
+
+@media screen and (width <= 767.9px) {
+  main .section > .sp-content-wrapper:has(> .sp-content.pc) {
+    display: none;
+  }
+}
+
+@media screen and (width >= 768px) {
+  main .section > .sp-content-wrapper:has(> .sp-content:not(.pc)) {
+    display: none;
+  }
+}

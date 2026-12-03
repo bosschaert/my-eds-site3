@@ -1,87 +1,119 @@
-/* table — source c-table / c-table__wrapper / c-scroll-hint (site.css), s-richtext rhythm */
-.table {
-  box-sizing: border-box;
-  width: 100%;
-  max-width: var(--content-max);
-  margin: 1.8286rem auto;
-  padding: 0 16px;
-}
-
-main .section > div:first-child > .table { margin-top: 0; }
-main .section > div:last-child > .table { margin-bottom: 0; }
-
-.table .table-shell { position: relative; }
-
-.table .table-scroll {
-  width: 100%;
-  overflow-x: auto;
-}
-
-.table .table-shell::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-}
-
-.table .table-shell.is-left-scrollable::after {
-  background: linear-gradient(90deg, rgb(0 0 0 / 15%) 0, rgb(0 0 0 / 0%) 16px);
-}
-
-.table .table-shell.is-right-scrollable::after {
-  background: linear-gradient(270deg, rgb(0 0 0 / 15%) 0, rgb(0 0 0 / 0%) 16px);
-}
-
-.table .table-shell.is-left-scrollable.is-right-scrollable::after {
-  background:
-    linear-gradient(90deg, rgb(0 0 0 / 15%) 0, rgb(0 0 0 / 0%) 16px),
-    linear-gradient(270deg, rgb(0 0 0 / 15%) 0, rgb(0 0 0 / 0%) 16px);
-}
-
+/* table — section__table section__table-C-1 (help.css) */
 .table table {
-  width: 100%;
-  margin: 0;
   border-collapse: collapse;
-  border-spacing: 0;
+  font-family: Arial, "游ゴシック体", yugothic, "游ゴシック", "Yu Gothic", sans-serif;
+  width: 100%;
 }
 
-.table :is(th, td) {
-  font-weight: 300;
-  padding: 1.0286rem;
-  vertical-align: middle;
-  text-align: inherit;
-}
-
-.table :is(th, td)::after {
-  content: "";
+.table th,
+.table td {
+  border: 1px solid #c0d2ff;
   display: block;
-  height: 1px;
-  width: 200px;
+  font-size: 90%;
+  line-height: 1.6;
+  padding: 8px;
+  vertical-align: middle;
+  width: 100%;
 }
 
-.table :is(th, td) a { overflow-wrap: anywhere; }
-
-.table :is(th, td) * {
-  hyphens: none;
-  word-break: keep-all;
+.table th {
+  background: var(--c-pale-blue);
 }
 
-.table :is(th, td) > :first-child { margin-top: 0; }
-.table :is(th, td) > :last-child { margin-bottom: 0; }
-.table :is(th, td):first-child { text-align: left; }
-.table.striped tbody tr:nth-child(even) { background: var(--c-gray-mid); }
-
-.table.head thead :is(th, td) {
-  background: var(--c-slate);
-  color: var(--c-white);
+.table th.table-head-strong {
+  background: #e2eaff;
+  border-bottom: none;
 }
 
-/* authored RTE cell formatting (variants set by the encoder from the source's inline styles) */
-.table.highlight-head tr:first-child > :is(th, td) { background: #ffc000; }
-.table.highlight-orange :is(th, td) { background: #fe9a2e; }
+.table td {
+  background: var(--c-white);
+  border-bottom: none;
+  border-top: none;
+  padding: 6px;
+}
 
-.table.centered :is(th, td),
-.table.centered :is(th, td):first-child { text-align: center; }
-.table.top :is(th, td) { vertical-align: top; }
-.table.bordered :is(th, td) { border: 1px solid var(--c-black); }
-.table.compact :is(th, td) { padding: 0 7.2px; }
+.table tr:last-of-type td {
+  border-bottom: 1px solid #c0d2ff;
+}
+
+.table :is(th, td) p,
+.table :is(th, td) li {
+  line-height: 1.6;
+}
+
+.table td > * + * {
+  margin-top: 16px;
+}
+
+.table td > * + .notes {
+  margin-top: 8px;
+}
+
+.table .notes li {
+  font-size: 1.2rem;
+}
+
+/* the source hangs the mark in a 14.5px gutter: the text keeps that indent on every line */
+.table .notes > :is(ul, ol) > li {
+  text-indent: 0;
+}
+
+.table li + li {
+  margin-top: 8px;
+}
+
+.table .table-image {
+  text-align: center;
+}
+
+.table .table-image img {
+  max-width: 100%;
+  width: auto;
+}
+
+.table p img {
+  display: inline-block;
+  margin-right: 8px;
+  max-width: 20px;
+  vertical-align: text-bottom;
+  width: auto;
+}
+
+.table .table-image p img {
+  display: inline;
+  margin-right: 0;
+  max-width: 100%;
+  vertical-align: bottom;
+}
+
+@media screen and (width <= 767.9px) {
+  main .section > .table-wrapper:has(> .table.pc-only) {
+    display: none;
+  }
+}
+
+@media screen and (width >= 768px) {
+  main .section > .table-wrapper:has(> .table.sp-only) {
+    display: none;
+  }
+
+  .table th,
+  .table td {
+    border: 1px solid #c0d2ff;
+    display: table-cell;
+    padding: 12px;
+    width: auto;
+  }
+
+  .table th:first-child {
+    width: 200px;
+  }
+
+  .table th.table-head-strong {
+    border-bottom: none;
+  }
+
+  .table td {
+    padding: 12px;
+  }
+}

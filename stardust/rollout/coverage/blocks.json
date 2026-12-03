@@ -1,328 +1,418 @@
 {
   "_provenance": {
     "writtenBy": "stardust:rollout/blocks",
-    "writtenAt": "2026-10-09T18:42:50.206Z",
+    "writtenAt": "2026-11-08T20:27:07.130Z",
     "readArtifacts": [
       "stardust/rollout/coverage/pages.json"
     ],
     "stardustVersion": "0.0.0"
   },
-  "generatedAt": "2026-10-10T13:00:31.955Z",
+  "generatedAt": "2026-11-08T23:42:37.265Z",
   "blocks": [
     {
-      "id": "breadcrumb",
-      "label": "breadcrumb",
+      "id": "accordion",
+      "label": "accordion",
       "kind": "module",
-      "signature": "module:breadcrumb",
+      "signature": "module:accordion",
       "source": null,
       "usedByTemplates": [
-        "en-career-working-at-continental"
+        "help-dial4-html",
+        "help-direct"
       ],
       "usedByPages": [
-        "en-career-working-at-continental"
-      ],
-      "instanceCount": 1,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "breadcrumb",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "content-list",
-      "label": "content-list",
-      "kind": "module",
-      "signature": "module:content-list",
-      "source": null,
-      "usedByTemplates": [
-        "en-investors"
-      ],
-      "usedByPages": [
-        "en-investors"
-      ],
-      "instanceCount": 1,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "content-list",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "content-slider",
-      "label": "content-slider",
-      "kind": "module",
-      "signature": "module:content-slider",
-      "source": null,
-      "usedByTemplates": [
-        "en-career-working-at-continental"
-      ],
-      "usedByPages": [
-        "en-career-working-at-continental"
-      ],
-      "instanceCount": 1,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "content-slider",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "cs-article-cluster",
-      "label": "cs-article-cluster",
-      "kind": "module",
-      "signature": "module:cs-article-cluster",
-      "source": null,
-      "usedByTemplates": [
-        "en-stories"
-      ],
-      "usedByPages": [
-        "en-stories"
-      ],
-      "instanceCount": 1,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "cs-article-cluster",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "cs-stage",
-      "label": "cs-stage",
-      "kind": "module",
-      "signature": "module:cs-stage",
-      "source": null,
-      "usedByTemplates": [
-        "en-stories"
-      ],
-      "usedByPages": [
-        "en-stories"
-      ],
-      "instanceCount": 1,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "cs-stage",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "fact-box",
-      "label": "fact-box",
-      "kind": "module",
-      "signature": "module:fact-box",
-      "source": null,
-      "usedByTemplates": [
-        "en",
-        "en-investors"
-      ],
-      "usedByPages": [
-        "en",
-        "en-investors"
+        "help-dial4-html",
+        "help-direct"
       ],
       "instanceCount": 2,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "fact-box",
+        "edsBlockName": "accordion",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "hero-stage-slider",
-      "label": "hero-stage-slider",
+      "id": "advisor-cards",
+      "label": "advisor-cards",
       "kind": "module",
-      "signature": "module:hero-stage-slider",
+      "signature": "module:advisor-cards",
       "source": null,
       "usedByTemplates": [
-        "en",
-        "en-investors"
+        "help-dial4-html"
       ],
       "usedByPages": [
-        "en",
-        "en-investors"
+        "help-dial4-html"
       ],
-      "instanceCount": 2,
+      "instanceCount": 1,
       "delivery": {
-        "status": "deployed",
-        "edsBlockName": "hero-stage-slider",
+        "status": "verified",
+        "edsBlockName": "advisor-cards",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "hero-teaser",
-      "label": "hero-teaser",
+      "id": "anchor-links",
+      "label": "anchor-links",
       "kind": "module",
-      "signature": "module:hero-teaser",
+      "signature": "module:anchor-links",
       "source": null,
       "usedByTemplates": [
-        "en-career-working-at-continental",
-        "en-general-legal-notice"
+        "help-direct"
       ],
       "usedByPages": [
-        "en-career-working-at-continental",
-        "en-general-legal-notice"
-      ],
-      "instanceCount": 2,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "hero-teaser",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "image",
-      "label": "image",
-      "kind": "module",
-      "signature": "module:image",
-      "source": null,
-      "usedByTemplates": [
-        "en",
-        "en-career-working-at-continental"
-      ],
-      "usedByPages": [
-        "en",
-        "en-career-working-at-continental"
-      ],
-      "instanceCount": 2,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "figure",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "news-sidebar",
-      "label": "news-sidebar",
-      "kind": "module",
-      "signature": "module:news-sidebar",
-      "source": null,
-      "usedByTemplates": [
-        "en-investors"
-      ],
-      "usedByPages": [
-        "en-investors"
+        "help-direct"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "news-sidebar",
+        "edsBlockName": "anchor-links",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "page-options",
-      "label": "page-options",
+      "id": "app-download",
+      "label": "app-download",
       "kind": "module",
-      "signature": "module:page-options",
+      "signature": "module:app-download",
       "source": null,
       "usedByTemplates": [
-        "en-career-working-at-continental"
+        "index"
       ],
       "usedByPages": [
-        "en-career-working-at-continental"
+        "index"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "page-options",
+        "edsBlockName": "app-download",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "tabs",
-      "label": "tabs",
+      "id": "article-cards",
+      "label": "article-cards",
       "kind": "module",
-      "signature": "module:tabs",
+      "signature": "module:article-cards",
       "source": null,
       "usedByTemplates": [
-        "en-investors"
+        "index"
       ],
       "usedByPages": [
-        "en-investors"
+        "index"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "tabs",
+        "edsBlockName": "article-cards",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "teaser",
-      "label": "teaser",
+      "id": "campaign",
+      "label": "campaign",
       "kind": "module",
-      "signature": "module:teaser",
+      "signature": "module:campaign",
       "source": null,
       "usedByTemplates": [
-        "en",
-        "en-career-working-at-continental",
-        "en-investors"
+        "index"
       ],
       "usedByPages": [
-        "en",
-        "en-career-working-at-continental",
-        "en-investors"
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "campaign",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "category-cards",
+      "label": "category-cards",
+      "kind": "module",
+      "signature": "module:category-cards",
+      "source": null,
+      "usedByTemplates": [
+        "help"
+      ],
+      "usedByPages": [
+        "help"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "category-cards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "faq-band",
+      "label": "faq-band",
+      "kind": "module",
+      "signature": "module:faq-band",
+      "source": null,
+      "usedByTemplates": [
+        "help",
+        "help-dial4-html",
+        "help-direct"
+      ],
+      "usedByPages": [
+        "help",
+        "help-dial4-html",
+        "help-direct"
       ],
       "instanceCount": 3,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "teaser",
+        "edsBlockName": "faq-band",
         "blockPath": null,
         "convertedAt": null
       }
     },
     {
-      "id": "text-media",
-      "label": "text-media",
+      "id": "faq-box",
+      "label": "faq-box",
       "kind": "module",
-      "signature": "module:text-media",
+      "signature": "module:faq-box",
       "source": null,
       "usedByTemplates": [
-        "en",
-        "en-career-working-at-continental",
-        "en-general-legal-notice",
-        "en-investors"
+        "help-direct"
       ],
       "usedByPages": [
-        "en",
-        "en-career-working-at-continental",
-        "en-general-legal-notice",
-        "en-investors"
-      ],
-      "instanceCount": 4,
-      "delivery": {
-        "status": "deployed",
-        "edsBlockName": "text-media",
-        "blockPath": null,
-        "convertedAt": null
-      }
-    },
-    {
-      "id": "video-player",
-      "label": "video-player",
-      "kind": "module",
-      "signature": "module:video-player",
-      "source": null,
-      "usedByTemplates": [
-        "en"
-      ],
-      "usedByPages": [
-        "en"
+        "help-direct"
       ],
       "instanceCount": 1,
       "delivery": {
         "status": "deployed",
-        "edsBlockName": "video-player",
+        "edsBlockName": "faq-box",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "flow-steps",
+      "label": "flow-steps",
+      "kind": "module",
+      "signature": "module:flow-steps",
+      "source": null,
+      "usedByTemplates": [
+        "help-dial4-html"
+      ],
+      "usedByPages": [
+        "help-dial4-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "accordion",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hero-carousel",
+      "label": "hero-carousel",
+      "kind": "module",
+      "signature": "module:hero-carousel",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "hero-carousel",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "link-menus",
+      "label": "link-menus",
+      "kind": "module",
+      "signature": "module:link-menus",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "link-menus",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "news-tabs",
+      "label": "news-tabs",
+      "kind": "module",
+      "signature": "module:news-tabs",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "news-tabs",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "notice-list",
+      "label": "notice-list",
+      "kind": "module",
+      "signature": "module:notice-list",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "notice-list",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "phone-panel",
+      "label": "phone-panel",
+      "kind": "module",
+      "signature": "module:phone-panel",
+      "source": null,
+      "usedByTemplates": [
+        "help-dial4-html",
+        "help-direct"
+      ],
+      "usedByPages": [
+        "help-dial4-html",
+        "help-direct"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "phone-panel",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "promo-banners",
+      "label": "promo-banners",
+      "kind": "module",
+      "signature": "module:promo-banners",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "promo-banners",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "segment-cards",
+      "label": "segment-cards",
+      "kind": "module",
+      "signature": "module:segment-cards",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "segment-cards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "social-links",
+      "label": "social-links",
+      "kind": "module",
+      "signature": "module:social-links",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "social-links",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "step-cards",
+      "label": "step-cards",
+      "kind": "module",
+      "signature": "module:step-cards",
+      "source": null,
+      "usedByTemplates": [
+        "help-dial4-html"
+      ],
+      "usedByPages": [
+        "help-dial4-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "steps",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "video-modal",
+      "label": "video-modal",
+      "kind": "module",
+      "signature": "module:video-modal",
+      "source": null,
+      "usedByTemplates": [
+        "help-dial4-html"
+      ],
+      "usedByPages": [
+        "help-dial4-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "video-modal",
         "blockPath": null,
         "convertedAt": null
       }

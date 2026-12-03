@@ -1,0 +1,20 @@
+/* list-box — section__list-box (help.css) */
+.list-box {
+  border: 1px solid var(--c-rule);
+  border-radius: 10px;
+  padding: 24px 15px;
+}
+
+.list-box .list-box-body > * + * {
+  margin-top: 0;
+}
+
+@media screen and (width >= 768px) {
+  .list-box {
+    padding: 40px;
+  }
+
+  .list-box .list-box-body > * + * {
+    margin-top: 0;
+  }
+}

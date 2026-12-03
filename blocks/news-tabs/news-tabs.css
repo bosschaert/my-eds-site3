@@ -1,0 +1,211 @@
+/* news-tabs — .top-seconditem > .top-news (index.css) over the foundation .section__tab */
+main .section > :where(.news-tabs-wrapper) {
+  margin: 0;
+  max-width: none;
+  width: auto;
+}
+
+.news-tabs .top-news {
+  margin-top: 48px;
+  position: relative;
+  z-index: 2;
+}
+
+@media screen and (width >= 768px) {
+  .news-tabs .top-news {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1242px;
+  }
+}
+
+.news-tabs .top-news__inner {
+  background-color: rgb(255 255 255 / 90%);
+  border: 1px solid var(--c-white);
+  border-radius: 10px;
+  box-shadow: 0 0 20px 0 rgb(0 0 0 / 20%);
+  padding: 32px 4%;
+}
+
+@media screen and (width >= 768px) {
+  .news-tabs .top-news__inner {
+    padding: 48px 60px 30px;
+  }
+
+  .news-tabs .top-news__tab {
+    margin: 0;
+    width: 100%;
+  }
+}
+
+.news-tabs .top-news__tab-head {
+  max-width: 100%;
+  padding: 0;
+}
+
+.news-tabs .top-news__tab-item-inner {
+  cursor: pointer;
+  padding: 20px 12px;
+}
+
+@media screen and (width >= 768px) {
+  .news-tabs .top-news__tab-item-inner {
+    padding: 20px 24px;
+  }
+}
+
+.news-tabs .top-news__tab-body {
+  margin-top: 24px;
+}
+
+@media screen and (width >= 768px) {
+  .news-tabs .top-news__tab-body {
+    margin-top: 32px;
+  }
+}
+
+.news-tabs .top-news-topics__item {
+  border-top: 1px solid var(--c-rule);
+  padding: 16px 0 24px;
+}
+
+.news-tabs .top-news-topics__item:last-child {
+  border-bottom: 1px solid var(--c-rule);
+}
+
+.news-tabs .top-news-topics__head > :not(:first-child) {
+  margin-top: 8px;
+}
+
+@media screen and (width >= 768px) {
+  .news-tabs .top-news-topics__head {
+    align-items: center;
+    display: flex;
+  }
+
+  .news-tabs .top-news-topics__head > :not(:first-child) {
+    margin-left: 8px;
+    margin-top: 0;
+  }
+}
+
+.news-tabs .top-news-topics__date {
+  color: var(--c-text-muted);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: left;
+}
+
+@media screen and (width >= 768px) {
+  .news-tabs .top-news-topics__date {
+    line-height: 1.18;
+  }
+}
+
+.news-tabs .top-news-topics__list-label-item {
+  background-color: var(--c-ice-blue);
+  color: var(--c-text);
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+@media screen and (width >= 768px) {
+  .news-tabs .top-news-topics__list-label-item {
+    font-size: 1.2rem;
+  }
+}
+
+.news-tabs .top-news-topics__body {
+  margin-top: 8px;
+}
+
+.news-tabs .top-news-topics__body > * {
+  line-height: 1.6;
+}
+
+.news-tabs .top-news-topics__body > :not(:last-child) {
+  margin-bottom: 4px;
+}
+
+@media screen and (width >= 768px) {
+  .news-tabs .top-news-topics__body > :not(:last-child) {
+    margin-bottom: 6px;
+  }
+
+  .news-tabs .top-news-topics__body > * {
+    margin-right: 14px;
+  }
+}
+
+.news-tabs .top-news-topics__body > p:not(:has(a)) {
+  font-size: 1.4rem;
+}
+
+.news-tabs :is(.top-news-topics__body, .top-news-others) a:any-link {
+  color: var(--c-royal-blue);
+  display: inline-block;
+  font-weight: 700;
+  padding-left: 20px;
+  position: relative;
+  text-decoration: none;
+}
+
+.news-tabs :is(.top-news-topics__body, .top-news-others) a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.news-tabs :is(.top-news-topics__body, .top-news-others) a::before {
+  background: url("/icons/icon_triangle.svg") no-repeat;
+  background-size: contain;
+  content: "";
+  display: block;
+  height: 12px;
+  left: 0;
+  position: absolute;
+  top: 6px;
+  width: 12px;
+}
+
+.news-tabs .top-news-topics__body a[href$=".pdf"]::after {
+  background: url("/icons/icon_pdf.svg") no-repeat;
+  background-size: cover;
+  content: "";
+  display: inline-block;
+  height: 16px;
+  margin: 0 8px 0 4px;
+  transform: translateY(2px);
+  width: 16px;
+}
+
+.news-tabs .top-news__tab-body > .top-news-others {
+  margin-top: 24px;
+  max-width: 100%;
+}
+
+@media screen and (width >= 768px) {
+  .news-tabs .top-news__tab-body > .top-news-others {
+    margin-top: 32px;
+  }
+
+  .news-tabs .top-news-others ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 32px;
+  }
+}
+
+.news-tabs .top-news-others li {
+  line-height: 1.6;
+  position: relative;
+}
+
+.news-tabs .top-news-others li + li {
+  margin-top: 16px;
+}
+
+@media screen and (width >= 768px) {
+  .news-tabs .top-news-others li + li {
+    margin-top: 0;
+  }
+}

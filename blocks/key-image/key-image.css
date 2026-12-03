@@ -1,0 +1,52 @@
+/* key-image — .aln-center > img.actual-img (help.css) */
+main .section > :where(.key-image-wrapper) {
+  margin-top: 48px;
+}
+
+@media screen and (width >= 768px) {
+  main .section > :where(.key-image-wrapper) {
+    margin-top: 56px;
+  }
+}
+
+.key-image {
+  text-align: center;
+}
+
+.key-image img {
+  max-width: 100%;
+  width: auto;
+}
+
+.key-image picture {
+  display: inline;
+}
+
+.key-image .key-image-sp {
+  display: none;
+}
+
+@media screen and (width <= 767.9px) {
+  .key-image.has-sp .key-image-pc {
+    display: none;
+  }
+
+  .key-image.has-sp .key-image-sp {
+    display: block;
+  }
+}
+
+/* variant inline — section__image-box in the running flow: regular rhythm, full width */
+main .section > .key-image-wrapper:has(> .key-image.inline) {
+  margin-top: 16px;
+}
+
+.key-image.inline img {
+  width: 100%;
+}
+
+@media screen and (width >= 768px) {
+  main .section > .key-image-wrapper:has(> .key-image.inline) {
+    margin-top: 24px;
+  }
+}

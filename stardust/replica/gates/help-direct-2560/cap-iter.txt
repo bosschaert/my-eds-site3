@@ -1,0 +1,12 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.mizuhobank.co.jp/help/direct/
+  modules  2 sections: capped 966 ×2 · full-bleed ×0
+  contentMaxWidth 966px (module) · shellMaxWidth fluid · root body > main.content
+build  http://localhost:8791/prototypes/help-direct-proposed.html
+  modules  2 sections: capped 966 ×2 · full-bleed ×0
+  contentMaxWidth 966px (module) · shellMaxWidth fluid · root body > main.content
+rows
+  ✓ content cap: live 966px = build 966px (±20, shared module cap)
+  ✓ module 1/2: 966px = 966px
+  ✓ module 2/2: 966px = 966px
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/help-direct-2560/cap-iter.json)

@@ -1,0 +1,45 @@
+[live-session] waiting to pace live navigations to www.mizuhobank.co.jp (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.mizuhobank.co.jp/help/
+  build: http://localhost:8791/prototypes/help-proposed.html
+
+■ header: 35 delta(s) — 23 paired of 38/23 texts, 3/3 icons
+  PAIR         "宝くじ"  Δy -68px (-433→-501)
+  PAIR         "ログイン"  Δy -68px (-433→-501)
+  PAIR         "口座開設"  Δy -68px (-382→-450)
+  PAIR         "来店不要・スマホで完結"  Δy -68px (-333→-401)
+  PAIR         "支払う・つかう"  Δy -68px (-285→-353)
+  PAIR         "クレジットカード・デビット"  Δy -68px (-258→-326)
+  PAIR         "ローン"  Δy -68px (-211→-279)
+  PAIR         "住宅ローン・カードローン"  Δy -68px (-184→-252)
+  PAIR         "貯める・増やす"  Δy -68px (-137→-205)
+  PAIR         "預金・NISA・資産運用"  Δy -68px (-110→-178)
+  PAIR         "備える"  Δy -68px (-63→-131)
+  PAIR         "相続・保険"  Δy -68px (-36→-104)
+  PAIR         "学ぶ・考える"  Δy -68px (11→-57)
+  PAIR         "生涯学習"  Δy -68px (38→-30)
+  PAIR         "お客さまサポート"  Δy -68px (85→17)
+  PAIR         "困ったときは・よくあるご質問"  Δy -68px (112→44)
+  PAIR         "困ったときは"  Δy -68px (142→74)
+  PAIR         "詳しく知りたいときは"  Δy -949px (1128→179)
+  PAIR         "よくあるご質問"  Δy -949px (1152→203)
+  PAIR         "みずほ銀行について"  Δy -949px (1230→281)
+  MISSING      "インターネットバンキング（みずほダイレクト）"  live <a> "インターネットバンキング（みずほダイレクト）" has no build element with the same text
+  MISSING      "ATM"  live <a> "ATM" has no build element with the same text
+  MISSING      "お手続き"  live <a> "お手続き" has no build element with the same text
+  MISSING      "紛失・喪失"  live <a> "紛失・喪失" has no build element with the same text
+  MISSING      "みずほマイレージクラブ"  live <a> "みずほマイレージクラブ" has no build element with the same text
+  MISSING      "振込"  live <a> "振込" has no build element with the same text
+  MISSING      "その他商品・サービス"  live <a> "その他商品・サービス" has no build element with the same text
+  MISSING      "新規口座開設"  live <a> "新規口座開設" has no build element with the same text
+  MISSING      "宝くじ"  live <a> "宝くじ" has no build element with the same text
+  MISSING      "みずほチャットサポート"  live <a> "みずほチャットサポート" has no build element with the same text
+  MISSING      "みずほ銀行手話通訳サービス"  live <a> "みずほ銀行手話通訳サービス" has no build element with the same text
+  MISSING      "みずほ銀行オンライン相談"  live <a> "みずほ銀行オンライン相談" has no build element with the same text
+  MISSING      "教えてみずほさん（資産運用相談専用LINE公式アカウント）"  live <a> "教えてみずほさん（資産運用相談専用LINE公式アカウント）" has no build element with the same text
+  MISSING      "不正利用に関するお問い合わせ"  live <a> "不正利用に関するお問い合わせ" has no build element with the same text
+  MISSING      "マネー・ローンダリングについて"  live <a> "マネー・ローンダリングについて" has no build element with the same text
+
+■ footer: ✓ parity — 51 paired of 51/51 texts, 0/0 icons
+
+✗ 35 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

@@ -1,0 +1,48 @@
+/* icon-points — .section__text with .section__text-icon spans (help.css) */
+.icon-points .icon-points-item {
+  line-height: 1.6;
+}
+
+.icon-points .icon-points-item + .icon-points-item {
+  margin-top: 16px;
+}
+
+.icon-points .icon-points-icon,
+.icon-points .icon-points-text,
+.icon-points .icon-points-icon picture,
+.icon-points .icon-points-text p {
+  display: inline;
+}
+
+.icon-points .icon-points-icon {
+  display: inline-block;
+  font-size: 0;
+  line-height: 1;
+  margin-right: 8px;
+  max-width: 20px;
+  vertical-align: text-bottom;
+  width: auto;
+}
+
+.icon-points .icon-points-icon img {
+  max-width: 20px;
+  width: auto;
+}
+
+@media screen and (width >= 768px) {
+  .icon-points {
+    text-align: center;
+  }
+
+  .icon-points .icon-points-item {
+    display: inline;
+  }
+
+  .icon-points .icon-points-item + .icon-points-item {
+    margin-top: 0;
+  }
+
+  .icon-points .icon-points-item + .icon-points-item .icon-points-icon {
+    margin-left: 8px;
+  }
+}

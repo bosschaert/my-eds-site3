@@ -1,175 +1,159 @@
 {
   "_provenance": {
     "writtenBy": "stardust:rollout/plan",
-    "writtenAt": "2026-10-09T18:42:50.276Z",
+    "writtenAt": "2026-11-08T20:27:07.190Z",
     "readArtifacts": [
       "stardust/rollout/coverage"
     ],
     "stardustVersion": "0.0.0"
   },
-  "generatedAt": "2026-10-09T18:42:50.276Z",
+  "generatedAt": "2026-11-08T20:27:07.190Z",
   "fragments": [],
   "deliveryOrder": [
-    "en",
-    "en-career-working-at-continental",
-    "en-general-legal-notice",
-    "en-investors",
-    "en-stories"
+    "help",
+    "help-dial4-html",
+    "help-direct",
+    "index"
   ],
   "steps": [
     {
-      "slug": "en",
-      "path": "/en",
-      "templateId": "en",
+      "slug": "help",
+      "path": "/help",
+      "templateId": "help",
       "status": "pending",
       "isRepresentative": true,
       "convert": [
         {
-          "id": "fact-box",
-          "edsBlockName": "fact-box"
+          "id": "category-cards",
+          "edsBlockName": "category-cards"
         },
         {
-          "id": "hero-stage-slider",
-          "edsBlockName": "hero-stage-slider"
-        },
-        {
-          "id": "image",
-          "edsBlockName": "image"
-        },
-        {
-          "id": "teaser",
-          "edsBlockName": "teaser"
-        },
-        {
-          "id": "text-media",
-          "edsBlockName": "text-media"
-        },
-        {
-          "id": "video-player",
-          "edsBlockName": "video-player"
+          "id": "faq-band",
+          "edsBlockName": "faq-band"
         }
       ],
       "reuse": []
     },
     {
-      "slug": "en-career-working-at-continental",
-      "path": "/en/career/working-at-continental",
-      "templateId": "en-career-working-at-continental",
+      "slug": "help-dial4-html",
+      "path": "/help/dial4",
+      "templateId": "help-dial4-html",
       "status": "pending",
       "isRepresentative": true,
       "convert": [
         {
-          "id": "breadcrumb",
-          "edsBlockName": "breadcrumb"
+          "id": "video-modal",
+          "edsBlockName": "video-modal"
         },
         {
-          "id": "content-slider",
-          "edsBlockName": "content-slider"
+          "id": "step-cards",
+          "edsBlockName": "step-cards"
         },
         {
-          "id": "hero-teaser",
-          "edsBlockName": "hero-teaser"
+          "id": "advisor-cards",
+          "edsBlockName": "advisor-cards"
         },
         {
-          "id": "page-options",
-          "edsBlockName": "page-options"
+          "id": "accordion",
+          "edsBlockName": "accordion"
+        },
+        {
+          "id": "flow-steps",
+          "edsBlockName": "flow-steps"
+        },
+        {
+          "id": "phone-panel",
+          "edsBlockName": "phone-panel"
         }
       ],
       "reuse": [
         {
-          "id": "image",
-          "edsBlockName": "image",
-          "convertedBy": "en"
-        },
-        {
-          "id": "teaser",
-          "edsBlockName": "teaser",
-          "convertedBy": "en"
-        },
-        {
-          "id": "text-media",
-          "edsBlockName": "text-media",
-          "convertedBy": "en"
+          "id": "faq-band",
+          "edsBlockName": "faq-band",
+          "convertedBy": "help"
         }
       ]
     },
     {
-      "slug": "en-general-legal-notice",
-      "path": "/en/general/legal-notice",
-      "templateId": "en-general-legal-notice",
-      "status": "pending",
-      "isRepresentative": false,
-      "convert": [],
-      "reuse": [
-        {
-          "id": "hero-teaser",
-          "edsBlockName": "hero-teaser",
-          "convertedBy": "en-career-working-at-continental"
-        },
-        {
-          "id": "text-media",
-          "edsBlockName": "text-media",
-          "convertedBy": "en"
-        }
-      ]
-    },
-    {
-      "slug": "en-investors",
-      "path": "/en/investors",
-      "templateId": "en-investors",
+      "slug": "help-direct",
+      "path": "/help/direct",
+      "templateId": "help-direct",
       "status": "pending",
       "isRepresentative": true,
       "convert": [
         {
-          "id": "content-list",
-          "edsBlockName": "content-list"
+          "id": "anchor-links",
+          "edsBlockName": "anchor-links"
         },
         {
-          "id": "news-sidebar",
-          "edsBlockName": "news-sidebar"
-        },
-        {
-          "id": "tabs",
-          "edsBlockName": "tabs"
+          "id": "faq-box",
+          "edsBlockName": "faq-box"
         }
       ],
       "reuse": [
         {
-          "id": "fact-box",
-          "edsBlockName": "fact-box",
-          "convertedBy": "en"
+          "id": "accordion",
+          "edsBlockName": "accordion",
+          "convertedBy": "help-dial4-html"
         },
         {
-          "id": "hero-stage-slider",
-          "edsBlockName": "hero-stage-slider",
-          "convertedBy": "en"
+          "id": "phone-panel",
+          "edsBlockName": "phone-panel",
+          "convertedBy": "help-dial4-html"
         },
         {
-          "id": "teaser",
-          "edsBlockName": "teaser",
-          "convertedBy": "en"
-        },
-        {
-          "id": "text-media",
-          "edsBlockName": "text-media",
-          "convertedBy": "en"
+          "id": "faq-band",
+          "edsBlockName": "faq-band",
+          "convertedBy": "help"
         }
       ]
     },
     {
-      "slug": "en-stories",
-      "path": "/en/stories",
-      "templateId": "en-stories",
+      "slug": "index",
+      "path": "/",
+      "templateId": "index",
       "status": "pending",
       "isRepresentative": true,
       "convert": [
         {
-          "id": "cs-article-cluster",
-          "edsBlockName": "cs-article-cluster"
+          "id": "hero-carousel",
+          "edsBlockName": "hero-carousel"
         },
         {
-          "id": "cs-stage",
-          "edsBlockName": "cs-stage"
+          "id": "notice-list",
+          "edsBlockName": "notice-list"
+        },
+        {
+          "id": "segment-cards",
+          "edsBlockName": "segment-cards"
+        },
+        {
+          "id": "app-download",
+          "edsBlockName": "app-download"
+        },
+        {
+          "id": "link-menus",
+          "edsBlockName": "link-menus"
+        },
+        {
+          "id": "campaign",
+          "edsBlockName": "campaign"
+        },
+        {
+          "id": "article-cards",
+          "edsBlockName": "article-cards"
+        },
+        {
+          "id": "news-tabs",
+          "edsBlockName": "news-tabs"
+        },
+        {
+          "id": "social-links",
+          "edsBlockName": "social-links"
+        },
+        {
+          "id": "promo-banners",
+          "edsBlockName": "promo-banners"
         }
       ],
       "reuse": []

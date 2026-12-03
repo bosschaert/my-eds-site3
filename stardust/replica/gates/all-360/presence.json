@@ -1,0 +1,9 @@
+{
+  "index": {
+    "variable": [
+      ".top-keyvisual-carousel=.hero-carousel .top-keyvisual-carousel",
+      ".campaign-carousel=.campaign .campaign-carousel"
+    ],
+    "reason": "capture-state residual: both home carousels autoplay (5000ms, loop) on live and on EDS; the live stitch freezes wherever autoplay stood, so which slides are visible is session-variable (replica progress.json types.landing.captureState)"
+  }
+}

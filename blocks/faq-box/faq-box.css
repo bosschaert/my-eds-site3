@@ -1,0 +1,195 @@
+/* faq-box — .faq / .faq__inner / .faq__title / .faq__link + section__list-qa (help.css) */
+.faq-box .faq-box-item + .faq-box-item {
+  margin-top: 32px;
+}
+
+.faq-box .faq-box-inner {
+  background-color: #f3f3f3;
+  border-radius: 10px;
+  padding: 24px 15px;
+}
+
+.faq-box .faq-box-title {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.4;
+  min-height: 33px;
+  padding-left: 48px;
+  position: relative;
+}
+
+.faq-box .faq-box-title::before {
+  background: url("/icons/icon_faq.svg") no-repeat;
+  background-size: contain;
+  content: "";
+  display: block;
+  height: 40px;
+  left: 0;
+  position: absolute;
+  top: -5px;
+  width: 40px;
+}
+
+.faq-box .faq-box-content {
+  margin-top: 16px;
+}
+
+.faq-box .faq-box-content li {
+  background: var(--c-white);
+  border-radius: 10px;
+  box-shadow: 0 0 10px 0 rgb(0 0 0 / 10.2%);
+  line-height: 1.6;
+  padding: 12px 35px 12px 15px;
+  position: relative;
+}
+
+.faq-box .faq-box-content li + li {
+  margin-top: 15px;
+}
+
+.faq-box .faq-box-content li::after {
+  background: url("/icons/icon_triangle.svg") no-repeat;
+  background-size: cover;
+  content: "";
+  display: block;
+  height: 12px;
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 12px;
+}
+
+.faq-box .faq-box-content a:any-link {
+  color: var(--c-royal-blue);
+  display: inline-block;
+  font-weight: 700;
+  line-height: 1.6;
+  padding-left: 34px;
+  position: relative;
+  text-decoration: none;
+}
+
+.faq-box .faq-box-content a::before {
+  background-image: url("/icons/icon_qa_q.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  content: "";
+  display: block;
+  height: 27px;
+  left: 0;
+  position: absolute;
+  top: 3px;
+  width: 19px;
+}
+
+.faq-box .faq-box-content a[target="_blank"]::after {
+  background: url("/icons/icon_blank.svg") no-repeat;
+  background-size: contain;
+  content: "";
+  display: inline-block;
+  height: 16px;
+  margin: 0 0 0 8px;
+  transform: translateY(2px);
+  width: 16px;
+}
+
+@media screen and (width >= 768px) {
+  .faq-box .faq-box-item + .faq-box-item {
+    margin-top: 48px;
+  }
+
+  .faq-box .faq-box-inner {
+    padding: 32px 40px;
+  }
+
+  .faq-box .faq-box-title {
+    font-size: 2.4rem;
+    min-height: 42px;
+    padding-left: 60px;
+  }
+
+  .faq-box .faq-box-title::before {
+    height: 48px;
+    width: 48px;
+  }
+
+  .faq-box .faq-box-content {
+    margin-top: 24px;
+  }
+
+  .faq-box .faq-box-content li {
+    padding: 16px 36px 16px 16px;
+  }
+
+  .faq-box .faq-box-content li + li {
+    margin-top: 16px;
+  }
+
+  .faq-box .faq-box-content a:any-link {
+    padding-left: 35px;
+  }
+}
+
+/* variant `topics` (help hub 注目のトピック): the .faq sits 32/48px under the h1, not the
+ * h1 rhythm's 48/64 — the negative margin collapses with the wrapper's (foundation request) */
+.faq-box.topics {
+  margin-top: -16px;
+}
+
+/* free content in a panel (help hub よくあるご質問): lead text + a tertiary button
+ * (section__button--tertiary, authored as an emphasised link) */
+.faq-box .faq-box-content p:not(.button-wrapper) {
+  line-height: 1.6;
+}
+
+.faq-box .faq-box-content p + p {
+  margin-top: 16px;
+}
+
+.faq-box .faq-box-content a.button:any-link {
+  background: var(--c-white);
+  border: 1px solid var(--c-rule);
+  border-radius: 24px;
+  box-shadow: 0 0 20px 0 rgb(0 0 0 / 10.2%);
+  color: var(--c-text-muted);
+  display: flex;
+  font-size: 1.8rem;
+  line-height: 1.2;
+  padding: 0 32px;
+}
+
+.faq-box .faq-box-content a.button::before {
+  content: none;
+}
+
+.faq-box .faq-box-content a.button:hover {
+  background: var(--c-rule-light);
+}
+
+.faq-box .faq-box-content a.button[target="_blank"]::after {
+  background: url("/icons/icon_blank_black.svg") no-repeat;
+  background-size: contain;
+  display: block;
+  margin: 0;
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@media screen and (width >= 768px) {
+  .faq-box .faq-box-content p + p {
+    margin-top: 24px;
+  }
+
+  .faq-box .faq-box-content a.button:any-link {
+    border-radius: 32px;
+    font-size: 2rem;
+    padding: 0 36px;
+  }
+
+  .faq-box .faq-box-content a.button[target="_blank"]::after {
+    right: 16px;
+  }
+}

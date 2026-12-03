@@ -1,7 +1,7 @@
-# Learnings — continental.com replica run
+# Learnings
 
-- **Gate ingest is last-writer-wins per page.** `update-coverage.mjs --gate` keeps one `delivery.gate` per page, so re-ingesting an older `all-<w>/summary.json` after `--only` runs silently reverts fixed pages, and replaying runs/ blindly is worse. Merge first: latest row per slug per width by `_provenance.writtenAt`, then pass = both widths (`stardust/.work/rollout/probes/merge-gate-tables.mjs`). Upstream candidate: a `--gate` mode that takes several tables and merges.
-- **Replica vs the single-h1 rule.** verify.mjs (render check) and optimize.mjs (P1) both demand exactly one `<h1>`; a replica keeps the source's heading structure (16 pages had 0, 2, 3 or 4 h1s on the source). Both project copies now accept source parity from the capture sidecar — upstream candidate.
-- **Numeric entities break optimize's parity.** `&#x26;` in a `<title>` was not decoded, so a shared title the source also shares read as a design-pass finding.
-- **Chrome documents are where the 404s live.** Page bodies passed `localize-links --check`, but nav/footer docs authored root-relative to the whole source site carried 607 dead targets; the E2 GET sweep has to include the chrome documents, not only pages.
-- **Block coverage rows for page-specific modules** (cs-stage, cs-article-cluster) stayed `pending` after their pages went live; record `--block <id> --status deployed` when the cluster ships.
+- 2026-11-08 · gate-all · unit-geometry caches the origin inventory at stardust/current/measure/<slug>-units.json without the width: a 360 run poisons the next 1440 run (units "off 71" at 0.02 % pixel). Clear the cache between widths, or run widths sequentially with a fresh cache.
+- 2026-11-08 · delivery · an intermediate cache in the sandbox kept serving pre-change block CSS from aem.live (Age header, max-age 7200) after a code push; admin cache purge did not reach it. aem.page and cache-busted fetches were current — gate on aem.page and record why.
+- 2026-11-08 · coverage · inventory kept the source segment `sign_language`; EDS serves `sign-language`. assemble/verify read coverage.path, so the served sitemap check fails until the path is the sanitised one.
+- 2026-11-08 · coverage · publicUrl() adds a trailing slash for folder-index sources; when the pages were delivered as leaves (/help/direct), every `/x/` needs a redirect row or verify/done-check 404s.
+- 2026-11-08 · seo · a `JSON-LD` page-metadata row is rendered by the EDS pipeline as an ld+json script; no scripts.js code is needed.

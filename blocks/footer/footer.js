@@ -1,157 +1,162 @@
 import { getMetadata } from '../../scripts/aem.js';
 import { loadFragment } from '../fragment/fragment.js';
-import {
-  createIcon,
-  uIcon,
-  throttle,
-  loadChromeFragment,
-  fragmentSections,
-  itemLink,
-} from '../../scripts/utils.js';
 
 /**
- * Footer chrome (source: c-socialmedia-list band + o-footer + scroll-to-top).
- * Content: /<locale>/footer — section 1 = social band (label + link list), then one
- * section per link column (label paragraph + list), last section = copyright line.
- * The social band is placed before <footer> (the source's footer element holds only
- * the link columns); authored nodes are moved, never copied.
+ * Footer — the mizuhobank.co.jp footer + floating chrome, template-slotted.
+ *
+ * The authored `/footer` document (default content only), by section:
+ *   1..n-2  bands — each becomes one `.footer-menu` row; inside a band a bold-only `<p>`
+ *           (`<p><strong>…</strong></p>`) opens a headed column, a plain `<p>` is the
+ *           column text, a `<ul>` of `<strong>`-wrapped links is the button list, a `<ul>`
+ *           right after a heading is a note list, any other `<ul>` a link list.
+ *           A band holding only plain text is the copyright line.
+ *   n-1     (same rules — usually the copyright band)
+ *   n       floating chrome — `<ul>` (chat support, help) + `<p><a>` page-top link.
+ * Markup and classes follow stardust/prototypes/partials/{footer,floating}.html so the
+ * canon CSS (footer.css) applies unchanged. Page metadata `footer-variant: top` adds the
+ * home page's `.top-footer` variant.
  */
 
-const el = (tag, className, ...children) => {
+function h(tag, attrs = {}, ...kids) {
   const node = document.createElement(tag);
-  if (className) node.className = className;
-  children.filter(Boolean).forEach((c) => node.append(c));
+  Object.entries(attrs).forEach(([k, v]) => {
+    if (k === 'class') node.className = v;
+    else node.setAttribute(k, v);
+  });
+  kids.flat().filter((k) => k !== null && k !== undefined).forEach((k) => node.append(k));
   return node;
-};
-
-const SOCIAL = ['facebook', 'tiktok', 'youtube', 'instagram', 'linkedin', 'glassdoor',
-  'xing', 'kununu', 'rss', 'x', 'reddit', 'tumblr'];
-
-function socialName(a) {
-  const label = a.textContent.trim().toLowerCase();
-  if (SOCIAL.includes(label)) return label;
-  const host = new URL(a.href, window.location).hostname;
-  return SOCIAL.find((s) => host.includes(`${s}.`)) || (/rss/.test(a.href) ? 'rss' : null);
 }
 
-function isExternal(a) {
-  const url = new URL(a.href, window.location);
-  return url.origin !== window.location.origin && !/(^|\.)continental\.com$/.test(url.hostname);
+function sectionsOf(fragment) {
+  return [...fragment.querySelectorAll(':scope > .section')].map((section) => {
+    const wrapper = section.querySelector(':scope > .default-content-wrapper') || section;
+    return [...wrapper.children];
+  });
 }
 
-function buildSocial(section) {
-  const label = section.querySelector(':scope > p');
-  const list = section.querySelector(':scope > ul');
-  const band = el('section', 'social-band');
-  const container = el('div', 'social-band-container container');
-  const row = el('div', 'row');
-  const labelCol = el('div', 'social-band-label-col');
-  if (label) {
-    label.className = 'social-band-label';
-    labelCol.append(label);
+const isHead = (n) => n.matches('p')
+  && !n.querySelector('a')
+  && n.querySelector('strong')
+  && n.textContent.trim() === n.querySelector('strong').textContent.trim();
+const isButtonList = (n) => n.matches('ul, ol')
+  && n.querySelector('a')
+  && [...n.querySelectorAll('a')].every((a) => a.closest('strong'));
+const isPlainText = (n) => n.matches('p') && !n.querySelector('a, strong');
+
+function decorateBand(nodes) {
+  if (nodes.length && nodes.every(isPlainText)) {
+    nodes.forEach((p) => p.classList.add('footer-copyright__text'));
+    return h('div', { class: 'footer-menu footer-copyright' }, nodes);
   }
-  const content = el('div', 'social-band-content');
-  if (list) {
-    list.className = 'social-band-list';
-    [...list.children].forEach((li) => {
-      li.className = 'social-band-item';
-      const a = itemLink(li);
-      if (!a) return;
-      if (a.parentElement !== li) a.parentElement.replaceWith(a);
-      a.className = 'social-band-link';
-      if (!a.title) a.title = a.textContent.trim();
-      if (isExternal(a)) {
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
+  const band = h('div', { class: 'footer-menu' });
+  let item = null;
+  let headed = false;
+  let lastKind = '';
+  const open = () => {
+    item = h('div', { class: 'footer-menu__item' });
+    band.append(item);
+    headed = false;
+  };
+  nodes.forEach((n) => {
+    if (isHead(n)) {
+      open();
+      headed = true;
+      n.classList.add('footer-menu__head');
+      item.append(n);
+      lastKind = 'head';
+      return;
+    }
+    if (n.matches('ul, ol')) {
+      if (isButtonList(n)) {
+        open();
+        n.className = 'footer-menu__button-list';
+        [...n.children].forEach((li) => {
+          li.className = 'footer-menu__button-list-item';
+          li.querySelectorAll('a').forEach((a) => a.classList.add('footer__button'));
+        });
+        item.append(n);
+        lastKind = 'buttons';
+        return;
       }
-      const name = socialName(a);
-      const text = el('span', 'social-band-text');
-      while (a.firstChild) text.append(a.firstChild);
-      a.append(uIcon(name || 'link-external', `mr-1 is-${name || 'link'}`), text);
-    });
-    content.append(list);
-  }
-  row.append(labelCol, content);
-  container.append(row);
-  band.append(container);
+      if (headed && (lastKind === 'head' || lastKind === 'note')) {
+        n.className = 'footer-menu__note-list';
+        [...n.children].forEach((li) => { li.className = 'footer-menu__note-list-item'; });
+        item.append(n);
+        lastKind = 'note';
+        return;
+      }
+      open();
+      n.className = 'footer-menu__list';
+      [...n.children].forEach((li) => {
+        li.className = 'footer-menu__list-item';
+        li.querySelectorAll('a').forEach((a) => a.classList.add('footer__link'));
+      });
+      item.append(n);
+      lastKind = 'list';
+      return;
+    }
+    if (!item || lastKind === 'list' || lastKind === 'buttons') open();
+    if (n.matches('p')) n.classList.add('footer-menu__text');
+    item.append(n);
+    lastKind = 'text';
+  });
+  // a note list followed by another one is the source's `.main-list`
+  band.querySelectorAll('.footer-menu__note-list').forEach((ul) => {
+    const next = ul.nextElementSibling;
+    if (next && next.classList.contains('footer-menu__note-list')) ul.classList.add('main-list');
+  });
   return band;
 }
 
-function buildColumn(section, index, total) {
-  const header = section.querySelector(':scope > p');
-  const list = section.querySelector(':scope > ul');
-  const wide = total === 4 && index === 3;
-  const col = el('div', `footer-col${wide ? ' is-wide' : ''}`);
-  const sec = el('div', `footer-nav-section${index === total - 1 ? ' is-last' : ''}`);
-  const content = el('div', 'footer-nav-content');
-  if (header) {
-    header.className = 'footer-nav-header';
-    const pm = el('span', 'u-icon-plus-minus');
-    const icon = el('i', 'footer-nav-icon u-icon has-bg', pm);
-    header.append(icon);
-    header.addEventListener('click', () => {
-      if (window.innerWidth >= 767) return;
-      content.classList.toggle('is-visible');
-      pm.classList.toggle('is-active');
-    });
-    sec.append(header);
-  }
+function decorateFloating(nodes) {
+  const list = nodes.find((n) => n.matches('ul, ol'));
+  const pagetopP = nodes.find((n) => n.matches('p') && n.querySelector('a'));
+  let rightarea = null;
   if (list) {
-    list.className = 'c-list-clean';
+    list.className = 'floating-rightarea-list';
     [...list.children].forEach((li) => {
-      const a = itemLink(li);
-      if (a && a.parentElement !== li) a.parentElement.replaceWith(a);
-      if (a && !a.title) a.title = a.textContent.trim();
-      if (a && isExternal(a)) {
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
-        a.append(' ', uIcon('link-external', 'is-xs ml-1'));
-      }
+      const a = li.querySelector('a');
+      const help = a && /\/help(\/|$|\.)/.test(new URL(a.href, window.location.href).pathname);
+      li.className = help
+        ? 'floating-rightarea-list__item'
+        : 'floating-rightarea-list__item floating-rightarea-list__item-chat';
+      if (a) a.classList.add('floating-rightarea-btn', help ? 'floating-rightarea-btn-help' : 'floating-rightarea-btn-chat');
     });
-    content.append(list);
+    rightarea = h('div', { class: 'floating-rightarea' }, list);
   }
-  sec.append(content);
-  col.append(sec);
-  return col;
+  let pagetop = null;
+  if (pagetopP) {
+    const a = pagetopP.querySelector('a');
+    a.classList.add('pagetop-btn');
+    pagetop = h('div', { class: 'pagetop' }, pagetopP);
+    const onScroll = () => pagetop.classList.toggle('is-show', window.scrollY >= window.innerHeight);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+  return { rightarea, pagetop };
 }
 
-function buildScrollTop() {
-  const button = el(
-    'button',
-    'scroll-to-top',
-    el('span', 'scroll-to-top-icon', createIcon('chevron-down')),
-  );
-  button.type = 'button';
-  button.setAttribute('aria-label', 'Scroll to top');
-  button.addEventListener('click', (e) => {
-    e.preventDefault();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-  const check = () => button.classList.toggle('is-visible', window.innerHeight < window.scrollY);
-  window.addEventListener('scroll', throttle(check, 300));
-  check();
-  return button;
-}
-
+/**
+ * loads and decorates the footer
+ * @param {Element} block The footer block element
+ */
 export default async function decorate(block) {
-  const fragment = await loadChromeFragment('footer', getMetadata('footer'), loadFragment);
+  const footerMeta = getMetadata('footer');
+  const footerPath = footerMeta ? new URL(footerMeta, window.location).pathname : '/footer';
+  const fragment = await loadFragment(footerPath);
   if (!fragment) return;
-  const sections = fragmentSections(fragment);
-  const social = sections.find((s) => s.querySelector(':scope > p > strong'));
-  const rest = sections.filter((s) => s !== social);
-  const columns = rest.filter((s) => s.querySelector(':scope > ul'));
-  const copyright = rest.filter((s) => !s.querySelector(':scope > ul')).pop();
 
-  const nav = el('div', 'row footer-nav');
-  columns.forEach((s, i) => nav.append(buildColumn(s, i, columns.length)));
-  const content = el('div', 'footer-content container', nav);
-  if (copyright) {
-    const p = copyright.querySelector('p') || copyright;
-    p.className = 'footer-copyright';
-    content.append(p);
-  }
-  block.replaceChildren(content, buildScrollTop());
+  const sections = sectionsOf(fragment);
+  const floatingNodes = sections.length > 1 ? sections.pop() : [];
+  const inner = h('div', { class: 'footer__inner', id: 'anchorFooter' }, sections.map(decorateBand));
+  const { rightarea, pagetop } = decorateFloating(floatingNodes);
 
-  const host = block.closest('footer');
-  if (social && host) host.before(buildSocial(social));
+  block.classList.add('footer--retail');
+  if (getMetadata('footer-variant') === 'top') block.classList.add('top-footer');
+  block.id = 'footer-area';
+  block.replaceChildren(inner, pagetop || '', rightarea || '');
 }

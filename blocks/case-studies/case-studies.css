@@ -1,0 +1,109 @@
+/* case-studies — .aln-center.pc-only > img.actual-img + .sp-only images and dl.section__accordion (help.css) */
+.case-studies .case-studies-pc,
+.case-studies .case-studies-image {
+  text-align: center;
+}
+
+.case-studies .case-studies-pc img,
+.case-studies .case-studies-image img {
+  max-width: 100%;
+  width: auto;
+}
+
+.case-studies .case-studies-pc picture,
+.case-studies .case-studies-image picture {
+  display: inline;
+}
+
+.case-studies .case-studies-item + .case-studies-item,
+.case-studies .case-studies-accordion {
+  margin-top: 16px;
+}
+
+.case-studies .case-studies-accordion {
+  border-bottom: 1px solid var(--c-rule);
+}
+
+.case-studies .case-studies-head {
+  border-top: 1px solid var(--c-rule);
+  position: relative;
+}
+
+.case-studies .case-studies-switch {
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  font-weight: 700;
+  line-height: 1.6;
+  padding: 16px 28px 16px 0;
+  position: relative;
+  width: 100%;
+  z-index: 3;
+}
+
+.case-studies .case-studies-switch > p {
+  display: contents;
+}
+
+.case-studies .case-studies-icon {
+  background: var(--c-royal-blue);
+  border-radius: 20px;
+  display: block;
+  height: 20px;
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+}
+
+.case-studies .case-studies-icon::before,
+.case-studies .case-studies-icon::after {
+  background: var(--c-white);
+  border-radius: 5px;
+  content: "";
+  display: block;
+  height: 2px;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  width: 10px;
+}
+
+.case-studies .case-studies-icon::after {
+  transform: translateX(-50%) translateY(-50%) rotate(90deg);
+  transition: all 0.5s;
+}
+
+.case-studies .case-studies-head.is-active .case-studies-icon::after {
+  transform: translateX(-50%) translateY(-50%) rotate(0);
+}
+
+.case-studies .case-studies-body {
+  display: none;
+}
+
+.case-studies .case-studies-body.is-open {
+  display: block;
+}
+
+.case-studies .case-studies-body-inner {
+  padding: 0 4% 24px;
+}
+
+.case-studies .case-studies-body-inner strong {
+  color: var(--c-link-blue);
+}
+
+@media screen and (width <= 767.9px) {
+  .case-studies .case-studies-pc {
+    display: none;
+  }
+}
+
+@media screen and (width >= 768px) {
+  .case-studies .case-studies-list {
+    display: none;
+  }
+}

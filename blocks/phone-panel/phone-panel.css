@@ -1,0 +1,135 @@
+/* phone-panel — .contact-block (help.css) */
+.phone-panel .phone-panel-title {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.phone-panel .phone-panel-column {
+  display: flex;
+  flex-flow: column wrap;
+  gap: 8px;
+}
+
+.phone-panel .phone-panel-title + .phone-panel-column {
+  margin-top: 16px;
+}
+
+.phone-panel .phone-panel-column + .phone-panel-column {
+  margin-top: 8px;
+}
+
+.phone-panel .phone-panel-box {
+  background: var(--c-cream);
+  border-radius: 10px;
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.phone-panel .phone-panel-box-info {
+  background: #f3f3f3;
+  padding: 24px 15px;
+  text-align: left;
+}
+
+.phone-panel .phone-panel-box-content > * + * {
+  margin-top: 8px;
+}
+
+.phone-panel .phone-panel-box-title {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.phone-panel .phone-panel-box-inner {
+  margin-top: 8px;
+  padding: 0 15px;
+}
+
+.phone-panel .phone-panel-box-inner > * + * {
+  margin-top: 8px;
+}
+
+.phone-panel .phone-panel-box p:has(a[href^="tel:"]) {
+  line-height: 1.4;
+}
+
+.phone-panel .phone-panel-box a[href^="tel:"] {
+  font-family: Arial, "游ゴシック体", yugothic, "游ゴシック", "Yu Gothic", sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.phone-panel .phone-panel-box-content > p:not(:has(a)) {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.phone-panel .phone-panel-supplement {
+  margin-top: 16px;
+}
+
+/* plain text under the number (section__text in a tel box) */
+.phone-panel .phone-panel-box-text > * + * {
+  margin-top: 8px;
+}
+
+.phone-panel .phone-panel-box-text p {
+  line-height: 1.6;
+}
+
+/* several info entries in one box (contact-block__box-content siblings) */
+.phone-panel .phone-panel-box-info .phone-panel-box-content + .phone-panel-box-content {
+  margin-top: 16px;
+}
+
+.phone-panel .phone-panel-supplement > * + * {
+  margin-top: 0;
+}
+
+@media screen and (width >= 768px) {
+  .phone-panel .phone-panel-title {
+    font-size: 2.4rem;
+  }
+
+  .phone-panel .phone-panel-title + .phone-panel-column {
+    margin-top: 32px;
+  }
+
+  .phone-panel .phone-panel-column + .phone-panel-column {
+    margin-top: 16px;
+  }
+
+  .phone-panel .phone-panel-box {
+    padding: 24px;
+  }
+
+  .phone-panel .phone-panel-box-inner {
+    margin-top: 12px;
+    padding: 0 24px;
+  }
+
+  .phone-panel .phone-panel-box-title {
+    font-size: 1.8rem;
+  }
+
+  .phone-panel .phone-panel-box a[href^="tel:"] {
+    color: var(--c-link-blue);
+    font-size: 4rem;
+    font-weight: 700;
+  }
+
+  .phone-panel .phone-panel-box-content > p:not(:has(a)) {
+    font-size: 1.4rem;
+  }
+
+  .phone-panel .phone-panel-supplement {
+    margin-top: 24px;
+  }
+
+  .phone-panel .phone-panel-supplement > * + * {
+    margin-top: 0;
+  }
+}

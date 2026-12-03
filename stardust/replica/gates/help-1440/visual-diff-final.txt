@@ -1,0 +1,653 @@
+[live-session] waiting to pace live navigations to www.mizuhobank.co.jp (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 667 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/help-1440/vdiff-final/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4714,
+  "textLen": 1145,
+  "images": [
+   {
+    "src": "logo_bk_header.svg",
+    "natural": "300x40",
+    "rendered": "217x29",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_login_direct.svg",
+    "natural": "150x96",
+    "rendered": "150x96",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo_bk_header.svg",
+    "natural": "300x40",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_login_direct.svg",
+    "natural": "150x96",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_login_direct.svg",
+    "natural": "150x96",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_faq.svg",
+    "natural": "150x150",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_trouble.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_app.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_procedure.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_transfer.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_bank.svg",
+    "natural": "150x150",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_account_open.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_lottery_whale.svg",
+    "natural": "49x49",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_present.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_money.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_faq.svg",
+    "natural": "150x150",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_other.svg",
+    "natural": "150x150",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_faq.svg",
+    "natural": "150x150",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "困ったときは",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "36px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "カテゴリ",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "紛失・不正利用",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "インターネットバンキング（みずほダイレクト）",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "お手続き",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "振込",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "ATM・店舗",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "新規口座開設",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "宝くじ",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "みずほマイレージクラブ",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "その他商品・サービス",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "サポートサービス",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "その他",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "section__list-qa",
+    "width": 886,
+    "left": 277
+   },
+   {
+    "sel": "section__list-qa",
+    "width": 886,
+    "left": 277
+   },
+   {
+    "sel": "section__list-qa",
+    "width": 886,
+    "left": 277
+   },
+   {
+    "sel": "section__list-qa",
+    "width": 886,
+    "left": 277
+   },
+   {
+    "sel": "section__list-qa",
+    "width": 886,
+    "left": 277
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4714,
+  "textLen": 1145,
+  "images": [
+   {
+    "src": "logo_bk_header.svg",
+    "natural": "300x40",
+    "rendered": "217x29",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_login_direct.svg",
+    "natural": "150x96",
+    "rendered": "150x96",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo_bk_header.svg",
+    "natural": "300x40",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_login_direct.svg",
+    "natural": "150x96",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_login_direct.svg",
+    "natural": "150x96",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_faq.svg",
+    "natural": "150x150",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_trouble.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_app.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_procedure.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_transfer.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_bank.svg",
+    "natural": "150x150",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_account_open.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_lottery_whale.svg",
+    "natural": "49x49",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_present.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_money.svg",
+    "natural": "64x64",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_faq.svg",
+    "natural": "150x150",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_other.svg",
+    "natural": "150x150",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon_faq.svg",
+    "natural": "150x150",
+    "rendered": "48x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "困ったときは",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "36px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "カテゴリ",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "紛失・不正利用",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "インターネットバンキング（みずほダイレクト）",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "お手続き",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "振込",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "ATM・店舗",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "新規口座開設",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "宝くじ",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "みずほマイレージクラブ",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "その他商品・サービス",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "サポートサービス",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "その他",
+    "color": "rgb(51, 51, 51)",
+    "fontSize": "30px",
+    "family": "Yu Gothic",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "section__list-qa",
+    "width": 886,
+    "left": 277
+   },
+   {
+    "sel": "section__list-qa",
+    "width": 886,
+    "left": 277
+   },
+   {
+    "sel": "section__list-qa",
+    "width": 886,
+    "left": 277
+   },
+   {
+    "sel": "section__list-qa",
+    "width": 886,
+    "left": 277
+   },
+   {
+    "sel": "section__list-qa",
+    "width": 886,
+    "left": 277
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   },
+   {
+    "sel": "product__guide",
+    "width": 906,
+    "left": 261
+   }
+  ]
+ }
+}

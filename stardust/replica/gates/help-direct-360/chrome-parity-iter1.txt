@@ -1,0 +1,96 @@
+[live-session] waiting to pace live navigations to www.mizuhobank.co.jp (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.mizuhobank.co.jp/help/direct/
+  build: http://localhost:8791/prototypes/help-direct-proposed.html
+
+■ header: 35 delta(s) — 20 paired of 38/20 texts, 3/3 icons
+  PAIR         "宝くじ"  Δy +584px (-507→77)
+  PAIR         "ログイン"  Δy +584px (-507→77)
+  PAIR         "口座開設"  Δy +584px (-456→128)
+  PAIR         "来店不要・スマホで完結"  Δy +584px (-407→177)
+  PAIR         "支払う・つかう"  Δy +584px (-359→225)
+  PAIR         "クレジットカード・デビット"  Δy +584px (-332→252)
+  PAIR         "ローン"  Δy +584px (-285→299)
+  PAIR         "住宅ローン・カードローン"  Δy +584px (-258→326)
+  PAIR         "貯める・増やす"  Δy +584px (-211→373)
+  PAIR         "預金・NISA・資産運用"  Δy +584px (-184→400)
+  PAIR         "備える"  Δy +584px (-137→447)
+  PAIR         "相続・保険"  Δy +584px (-110→474)
+  PAIR         "学ぶ・考える"  Δy +584px (-63→521)
+  PAIR         "生涯学習"  Δy +584px (-36→548)
+  PAIR         "お客さまサポート"  Δy +584px (11→595)
+  PAIR         "困ったときは・よくあるご質問"  Δy +584px (38→622)
+  PAIR         "みずほ銀行について"  Δy -500px (1156→656)
+  MISSING      "困ったときは"  live <a> "困ったときは" has no build element with the same text
+  MISSING      "インターネットバンキング（みずほダイレクト）"  live <a> "インターネットバンキング（みずほダイレクト）" has no build element with the same text
+  MISSING      "ATM"  live <a> "ATM" has no build element with the same text
+  MISSING      "お手続き"  live <a> "お手続き" has no build element with the same text
+  MISSING      "紛失・喪失"  live <a> "紛失・喪失" has no build element with the same text
+  MISSING      "みずほマイレージクラブ"  live <a> "みずほマイレージクラブ" has no build element with the same text
+  MISSING      "振込"  live <a> "振込" has no build element with the same text
+  MISSING      "その他商品・サービス"  live <a> "その他商品・サービス" has no build element with the same text
+  MISSING      "新規口座開設"  live <a> "新規口座開設" has no build element with the same text
+  MISSING      "宝くじ"  live <a> "宝くじ" has no build element with the same text
+  MISSING      "みずほチャットサポート"  live <a> "みずほチャットサポート" has no build element with the same text
+  MISSING      "みずほ銀行手話通訳サービス"  live <a> "みずほ銀行手話通訳サービス" has no build element with the same text
+  MISSING      "みずほ銀行オンライン相談"  live <a> "みずほ銀行オンライン相談" has no build element with the same text
+  MISSING      "教えてみずほさん（資産運用相談専用LINE公式アカウント）"  live <a> "教えてみずほさん（資産運用相談専用LINE公式アカウント）" has no build element with the same text
+  MISSING      "不正利用に関するお問い合わせ"  live <a> "不正利用に関するお問い合わせ" has no build element with the same text
+  MISSING      "マネー・ローンダリングについて"  live <a> "マネー・ローンダリングについて" has no build element with the same text
+  MISSING      "詳しく知りたいときは"  live <p> "詳しく知りたいときは" has no build element with the same text
+  MISSING      "よくあるご質問"  live <a> "よくあるご質問" has no build element with the same text
+
+■ footer: 51 delta(s) — 51 paired of 51/51 texts, 0/0 icons
+  REGION BOX   Δy +56px (6321→6377)
+  PAIR         "株式会社みずほ銀行"  Δy +56px (6353→6409)
+  PAIR         "登録金融機関 関東財務局長（登金） 第6号 加入協会：日本証券業協会 一般社団法"  Δy +56px (6391→6447)
+  PAIR         "みずほ銀行について"  Δy +56px (6660→6716)
+  PAIR         "ニュースリリース"  Δy +56px (6719→6775)
+  PAIR         "採用情報"  Δy +56px (6778→6834)
+  PAIR         "Global"  Δy +56px (6836→6892)
+  PAIR         "金融犯罪等にご注意ください"  Δy +56px (6895→6951)
+  PAIR         "ソーシャルメディアアカウント"  Δy +56px (6953→7009)
+  PAIR         "その他みずほ銀行に関する情報"  Δy +56px (7044→7100)
+  PAIR         "商品概要説明書一覧"  Δy +56px (7082→7138)
+  PAIR         "規定一覧"  Δy +56px (7120→7176)
+  PAIR         "電子公告"  Δy +56px (7158→7214)
+  PAIR         "取引時確認について"  Δy +56px (7281→7337)
+  PAIR         "お取引目的等確認web"  Δy +56px (7370→7426)
+  PAIR         "実特法に基づく届出書の提出"  Δy +56px (7459→7515)
+  PAIR         "マイナンバー制度について"  Δy +56px (7549→7605)
+  PAIR         "休眠預金等活用法について"  Δy +56px (7638→7694)
+  PAIR         "預金保険制度について"  Δy +56px (7728→7784)
+  PAIR         "副印鑑廃止のお知らせ"  Δy +56px (7817→7873)
+  PAIR         "復興特別所得税に関するお知らせ"  Δy +56px (7906→7962)
+  PAIR         "東日本大震災で被災されたみなさまへ"  Δy +56px (7996→8052)
+  PAIR         "金融商品勧誘方針"  Δy +56px (8134→8190)
+  PAIR         "個人情報のお取扱いについて"  Δy +56px (8193→8249)
+  PAIR         "法人のお客さま情報の共有について"  Δy +56px (8251→8307)
+  PAIR         "特定投資家制度における期限日について"  Δy +56px (8310→8366)
+  PAIR         "商品先物取引法「プロ・アマ制度」における期限日のお知らせ"  Δy +56px (8368→8424)
+  PAIR         "投資運用商品のお取引にかかるご留意事項について"  Δy +56px (8453→8509)
+  PAIR         "みずほ銀行のマネー・ローンダリング等防止態勢"  Δy +56px (8537→8593)
+  PAIR         "利益相反管理方針の概要"  Δy +56px (8621→8677)
+  PAIR         "反社会的勢力との関係遮断に向けた取り組み強化について"  Δy +56px (8680→8736)
+  PAIR         "電子決済等代行業に係る利用者に対する説明"  Δy +56px (8764→8820)
+  PAIR         "本ウェブサイトのご利用にあたって"  Δy +56px (8822→8878)
+  PAIR         "サイトマップ"  Δy +56px (8881→8937)
+  PAIR         "グループ会社"  Δy +56px (8972→9028)
+  PAIR         "みずほフィナンシャルグループ"  Δy +56px (9009→9065)
+  PAIR         "みずほ銀行"  Δy +56px (9047→9103)
+  PAIR         "みずほ信託銀行"  Δy +56px (9085→9141)
+  PAIR         "みずほ証券"  Δy +56px (9123→9179)
+  PAIR         "アセットマネジメントOne"  Δy +56px (9161→9217)
+  PAIR         "米州みずほ"  Δy +56px (9199→9255)
+  PAIR         "日本カストディ銀行"  Δy +56px (9237→9293)
+  PAIR         "MIデジタルサービス"  Δy +56px (9275→9331)
+  PAIR         "みずほリース"  Δy +56px (9313→9369)
+  PAIR         "オリエントコーポレーション"  Δy +56px (9363→9419)
+  PAIR         "みずほキャピタル"  Δy +56px (9401→9457)
+  PAIR         "LINE Credit"  Δy +56px (9439→9495)
+  PAIR         "PayPay証券"  Δy +56px (9477→9533)
+  PAIR         "楽天証券"  Δy +56px (9515→9571)
+  PAIR         "みずほグループサービシーズ"  Δy +56px (9553→9609)
+  PAIR         "©2013 Mizuho Bank, Ltd."  Δy +56px (9643→9699)
+
+✗ 86 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

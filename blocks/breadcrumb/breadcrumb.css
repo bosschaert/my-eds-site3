@@ -1,92 +1,57 @@
-/* breadcrumb — source c-breadcrumb in its own o-container (pb-0, d-none d-sm-flex, no ground) */
-main > .section.breadcrumb-container {
-  padding-top: 2.7429rem;
-  padding-bottom: 0;
+/* breadcrumb — #breadcrumbTop / #breadcrumbBtm (stardust/prototypes/css/help.css) */
+.breadcrumb ul {
+  line-height: 1.8;
+  padding: 0 4%;
 }
 
-/* the source breadcrumb band is not is-white: the white section after it keeps its top padding */
-main > .section.breadcrumb-container + .section.is-white { padding-top: 2.7429rem; }
-
-@media (width < 767px) {
-  main > .section.breadcrumb-container { display: none; }
+.breadcrumb li {
+  color: var(--c-text);
+  display: inline-block;
+  font-size: 1.6rem;
+  line-height: 1.6;
 }
 
-.breadcrumb {
-  max-width: var(--content-max);
-  margin: 0 auto;
-  padding: 0 16px;
+.breadcrumb a:any-link {
+  color: var(--c-royal-blue);
+  text-decoration: underline;
 }
 
-@media (767px <= width < 1023px) {
-  .breadcrumb { margin-top: 12px; }
+.breadcrumb li:not(:last-child)::after {
+  background-image: url("/icons/icon_breadcrumb_arrow.svg");
+  background-repeat: no-repeat;
+  content: "";
+  display: inline-block;
+  height: 14px;
+  margin-left: 11px;
+  margin-right: 11px;
+  width: 8px;
 }
 
-.breadcrumb .breadcrumb-list {
-  display: flex;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.breadcrumb.breadcrumb-bottom {
+  margin-bottom: 8px;
+  margin-top: 64px;
 }
 
-.breadcrumb .breadcrumb-item {
-  margin: 0;
-  color: var(--c-slate);
-  text-overflow: ellipsis;
-  overflow: hidden;
-  white-space: nowrap;
-  flex-shrink: 4;
-  flex-grow: 0;
+.breadcrumb.breadcrumb-bottom + footer .footer {
+  margin-top: 0;
 }
 
-.breadcrumb .breadcrumb-item.is-spacer {
-  flex-shrink: 0;
-  flex-basis: auto;
-  padding: 0 12px;
-}
+@media screen and (width >= 768px) {
+  .breadcrumb ul {
+    padding: 0;
+  }
 
-.breadcrumb .breadcrumb-item.is-current {
-  flex: 1 1 50%;
-}
-
-.breadcrumb .breadcrumb-link {
-  color: inherit;
-  font-weight: 500;
-  text-decoration: none;
-}
-
-.breadcrumb .u-icon { color: inherit; }
-
-
-/* an image band (section-background) right under the breadcrumb: the source breadcrumb band keeps
-   its own 2.7429rem bottom space above an opaque band (a white band shows it as padding);
-   the band is hidden below 767 */
-@media (width >= 767px) {
-  main > .section.breadcrumb-container + .section:has(> .section-background-wrapper) {
-    margin-top: 2.7429rem;
+  .breadcrumb.breadcrumb-bottom {
+    margin: 64px auto 12px;
+    max-width: 966px;
+    width: 100%;
   }
 }
 
-
-
-/* section Style nested-full (cluster-content print-wrap.mjs): a white o-container.is-nested —
-   no side padding, the grid row's -16px margins run the cards edge to edge (source); the 16px
-   overhang is empty column padding, clipped */
-main > .section.nested-full {
-  padding-left: 0;
-  padding-right: 0;
-  overflow-x: clip;
+@media screen and (width >= 768px) and (width <= 1050px) {
+  .breadcrumb.breadcrumb-bottom {
+    margin-left: 42px;
+    margin-right: 42px;
+    width: auto;
+  }
 }
-
-main > .section.nested-full > div { max-width: none; }
-
-main > .section.nested-full > .default-content-wrapper {
-  padding-left: 0;
-  padding-right: 0;
-}
-
-main > .section.nested-full > .teaser-wrapper {
-  margin-left: -16px;
-  margin-right: -16px;
-}
-
-main > .section.nested-full .teaser { max-width: none; }

@@ -1,0 +1,79 @@
+/* help-dial4-html — page-only layer for /help/dial4.html on top of canon.css + help.css.
+   Only the video thumbnail (live: third-party J-Stream eqPlayer, styles injected by its script). */
+.movie-player {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #000;
+  cursor: pointer;
+}
+.movie-player__thumb {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.movie-player__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 64px;
+  height: 64px;
+  margin: -32px 0 0 -32px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .6);
+}
+.movie-player__play::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: -12px 0 0 -7px;
+  border-style: solid;
+  border-width: 12px 0 12px 20px;
+  border-color: transparent transparent transparent #fff;
+}
+/* Video modal — live: clicking the thumbnail opens J-Stream's .eqp-modal with a "zoom" keyframe on
+   its content (motion/help-dial4-html.json). Playback itself is the third-party J-Stream stream. */
+.movie-modal {
+  max-width: none;
+  max-height: none;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.movie-modal::backdrop {
+  background: rgba(0, 0, 0, .8);
+}
+.movie-modal__content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(90vw, 160vh);
+  aspect-ratio: 16 / 9;
+  transform: translate(-50%, -50%);
+  background: #000;
+  animation: zoom .3s ease;
+}
+.movie-modal__content img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.movie-modal__close {
+  position: absolute;
+  top: -44px;
+  right: 0;
+  width: 40px;
+  height: 40px;
+  color: #fff;
+  font-size: 3.2rem;
+  line-height: 1;
+}
+@keyframes zoom {
+  from { transform: translate(-50%, -50%) scale(0); }
+  to { transform: translate(-50%, -50%) scale(1); }
+}

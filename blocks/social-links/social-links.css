@@ -1,0 +1,106 @@
+/* social-links — .top-seconditem > .top-social (index.css) */
+main .section > :where(.social-links-wrapper) {
+  margin: 0;
+  max-width: none;
+  width: auto;
+}
+
+.social-links .top-social {
+  margin: 48px 4% 0;
+  max-width: 92%;
+  position: relative;
+  z-index: 2;
+}
+
+@media screen and (width >= 768px) {
+  .social-links .top-social {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1242px;
+  }
+}
+
+.social-links .top-social__inner {
+  background-color: rgb(255 255 255 / 90%);
+  border-radius: 10px;
+  box-shadow: 0 0 20px 0 rgb(0 0 0 / 20%);
+  padding: 8px 15px;
+}
+
+@media screen and (width >= 768px) {
+  .social-links .top-social__inner {
+    padding: 24px;
+  }
+}
+
+.social-links .top-social-list {
+  display: flex;
+  flex-direction: column;
+}
+
+@media screen and (width >= 768px) {
+  .social-links .top-social-list {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.social-links .top-social-list__item {
+  padding: 16px 0;
+}
+
+@media screen and (width >= 768px) {
+  .social-links .top-social-list__item {
+    align-items: center;
+    display: flex;
+    padding: 0 42px;
+  }
+}
+
+.social-links .top-social-list__item + .top-social-list__item {
+  border-top: 1px solid var(--c-rule);
+}
+
+@media screen and (width >= 768px) {
+  .social-links .top-social-list__item + .top-social-list__item {
+    border-left: 1px solid var(--c-rule);
+    border-top: none;
+  }
+}
+
+.social-links .top-social-list__text {
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.42;
+  text-align: center;
+}
+
+@media screen and (width >= 768px) {
+  .social-links .top-social-list__text {
+    text-align: left;
+  }
+}
+
+.social-links .top-social-icon-list {
+  margin-top: 15px;
+}
+
+.social-links .top-social-icon-list ul {
+  display: flex;
+  justify-content: center;
+}
+
+@media screen and (width >= 768px) {
+  .social-links .top-social-icon-list {
+    margin-left: 32px;
+    margin-top: 0;
+  }
+}
+
+.social-links .top-social-icon-list li {
+  max-width: 40px;
+}
+
+.social-links .top-social-icon-list li + li {
+  margin-left: 24px;
+}

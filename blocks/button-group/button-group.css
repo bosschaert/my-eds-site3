@@ -1,0 +1,92 @@
+/* button-group — .section__column--2 .section__column--sp-single (help.css) */
+main .section > :where(.button-group-wrapper) {
+  margin-top: 32px;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.button-group .button-group-col {
+  width: 100%;
+}
+
+.button-group .button-group-col + .button-group-col {
+  margin-top: 15px;
+}
+
+.button-group .button-group-col > * + * {
+  margin-top: 16px;
+}
+
+/* variant start: section__button without aln-center (left-aligned) */
+.button-group.start a.button:any-link {
+  margin: 0;
+}
+
+@media screen and (width >= 768px) {
+  main .section > :where(.button-group-wrapper) {
+    margin-top: 48px;
+  }
+
+  .button-group .button-group-col {
+    margin-right: 4.35%;
+    width: 47.825%;
+  }
+
+  .button-group .button-group-col:nth-of-type(2n) {
+    margin-right: 0;
+  }
+
+  .button-group .button-group-col + .button-group-col {
+    margin-top: 0;
+  }
+
+  .button-group .button-group-col:nth-of-type(n + 3) {
+    margin-top: 4.35%;
+  }
+
+  .button-group .button-group-col > * + * {
+    margin-top: 24px;
+  }
+
+  .button-group.start .button-group-col {
+    margin-right: 0;
+    width: 100%;
+  }
+}
+
+/* variant center — section__button-wrap aln-center: lead line over a centred button */
+main .section > .button-group-wrapper:has(> .button-group.center) {
+  margin-top: 16px;
+}
+
+.button-group.center .button-group-col {
+  margin-right: 0;
+  text-align: center;
+  width: 100%;
+}
+
+.button-group.center .button-group-col > p {
+  line-height: 1.6;
+}
+
+.button-group.center .button-group-col > * + * {
+  margin-top: 12px;
+}
+
+@media screen and (width >= 768px) {
+  main .section > .button-group-wrapper:has(> .button-group.center) {
+    margin-top: 24px;
+  }
+
+  .button-group.center .button-group-col {
+    margin-right: 0;
+    width: 100%;
+  }
+
+  .button-group.center .button-group-col > * + * {
+    margin-top: 12px;
+  }
+}

@@ -1,0 +1,210 @@
+/* official-line — .official-line LINE promo (help.css) */
+main .section > :where(.official-line-wrapper) {
+  margin-top: 32px;
+}
+
+.official-line {
+  background: linear-gradient(45deg, #bfd8ff, #ffe9e9);
+  border-radius: 10px;
+}
+
+.official-line .official-line-inner {
+  padding: 32px 15px;
+}
+
+.official-line .official-line-desc-title p {
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.official-line .official-line-desc-inner {
+  align-items: flex-start;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.official-line .official-line-desc-text {
+  line-height: 1.6;
+  width: 55.07%;
+}
+
+.official-line .official-line-image {
+  width: 40.58%;
+}
+
+.official-line .official-line-image img {
+  width: 100%;
+}
+
+.official-line .official-line-info {
+  background-color: rgb(255 255 255 / 60%);
+  border: 1px solid var(--c-white);
+  border-radius: 10px;
+  box-shadow: 0 0 20px 0 rgb(0 0 0 / 20%);
+  margin-top: 24px;
+  padding: 15px;
+}
+
+.official-line .official-line-info-head {
+  text-align: center;
+}
+
+.official-line .official-line-info-head p {
+  align-items: center;
+  color: var(--c-royal-blue);
+  display: inline-flex;
+  font-weight: 700;
+  justify-content: center;
+  line-height: 1.4;
+}
+
+.official-line .official-line-info-head p::before,
+.official-line .official-line-info-head p::after {
+  background-color: var(--c-royal-blue);
+  border-radius: 10px;
+  content: "";
+  height: 2px;
+  width: 22px;
+}
+
+.official-line .official-line-info-head p::before {
+  transform: rotate(60deg);
+}
+
+.official-line .official-line-info-head p::after {
+  transform: rotate(-60deg);
+}
+
+.official-line .official-line-info-content {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin: 12px auto 0;
+  max-width: 440px;
+}
+
+.official-line .official-line-info-qr {
+  width: 127px;
+}
+
+.official-line .official-line-info-qr img {
+  width: 100%;
+}
+
+.official-line .official-line-info-desc {
+  width: calc(100% - 127px - 16px);
+}
+
+.official-line .official-line-info-desc p {
+  line-height: 1.6;
+}
+
+.official-line .official-line-info-line {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.official-line .official-line-info-label p {
+  background: #ffcfc9;
+  border-radius: 16px;
+  color: var(--c-royal-blue);
+  display: inline-block;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 7.5px 16px;
+}
+
+.official-line .official-line-info-id p {
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.official-line .official-line-info-btn {
+  max-width: 165px;
+}
+
+.official-line .official-line-info-btn img {
+  width: 100%;
+}
+
+@media screen and (width <= 767.9px) {
+  .official-line .official-line-info-qr,
+  .official-line .official-line-info-desc {
+    display: none;
+  }
+}
+
+@media screen and (width >= 768px) {
+  main .section > :where(.official-line-wrapper) {
+    margin-top: 48px;
+  }
+
+  .official-line .official-line-inner {
+    margin: 0 auto;
+    max-width: 714px;
+    padding: 48px 42px;
+    width: 100%;
+  }
+
+  /* one authored mascot: beside the whole description, vertically centred */
+  .official-line .official-line-main {
+    align-items: center;
+    column-gap: 42px;
+    display: grid;
+    grid-template-columns: minmax(0, 452px) auto;
+    grid-template-rows: 1fr auto auto 1fr;
+    justify-content: space-between;
+  }
+
+  .official-line .official-line-desc,
+  .official-line .official-line-desc-inner {
+    display: contents;
+  }
+
+  .official-line .official-line-desc-title {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .official-line .official-line-desc-title p {
+    font-size: 4.6rem;
+  }
+
+  .official-line .official-line-desc-text {
+    align-self: start;
+    font-size: 1.8rem;
+    grid-column: 1;
+    grid-row: 3;
+    margin-top: 16px;
+    width: 100%;
+  }
+
+  .official-line .official-line-image {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    max-width: 220px;
+    width: auto;
+  }
+
+  .official-line .official-line-image img {
+    width: auto;
+  }
+
+  .official-line .official-line-info {
+    padding: 16px;
+  }
+
+  .official-line .official-line-info-head p {
+    font-size: 1.8rem;
+  }
+
+  .official-line .official-line-info-btn {
+    display: none;
+  }
+}

@@ -1,0 +1,98 @@
+/* faq-band — .floating-conversion (help.css): fixed band at the viewport bottom */
+.faq-band {
+  background: var(--c-ice-blue);
+  bottom: 0;
+  left: 0;
+  margin: 0 auto;
+  max-width: 100% !important;
+  position: fixed;
+  width: 100%;
+  z-index: 10;
+}
+
+.faq-band .faq-band-inner {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  margin: 0 auto;
+  max-width: 966px;
+  padding: 10px 70px 10px 10px;
+}
+
+.faq-band a:any-link {
+  align-items: center;
+  background: var(--c-navy);
+  border-radius: 24px;
+  box-shadow: 0 0 20px 0 rgb(0 0 0 / 20%);
+  color: var(--c-white);
+  display: flex;
+  flex-direction: column;
+  font-size: 1.2rem;
+  font-weight: 700;
+  height: 48px;
+  justify-content: center;
+  line-height: 1.4;
+  min-width: 148.5px;
+  padding: 0 36px;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  width: 100%;
+}
+
+.faq-band a:hover {
+  background: #1d2e59;
+  opacity: 1;
+}
+
+.faq-band a[target="_blank"]::after {
+  background: url("/icons/icon_blank_white.svg") no-repeat;
+  background-size: contain;
+  content: "";
+  display: block;
+  height: 16px;
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+}
+
+@media screen and (width >= 768px) {
+  .faq-band .faq-band-inner {
+    gap: 32px;
+    justify-content: center;
+    padding: 16px 80px;
+  }
+
+  .faq-band a:any-link {
+    border-radius: 32px;
+    font-size: 2rem;
+    line-height: 1.2;
+    max-width: 336px;
+  }
+
+  .faq-band a[target="_blank"]::after {
+    right: 16px;
+  }
+}
+
+/* variant reserve — floating-conversion holding the high-priority (red) reservation button */
+.faq-band.reserve a:any-link {
+  background: #e6002d;
+}
+
+.faq-band.reserve a:hover {
+  background: #8d1930;
+}
+
+.faq-band.reserve .faq-band-inner > p {
+  width: 100%;
+}
+
+@media screen and (width >= 768px) {
+  .faq-band.reserve .faq-band-inner > p {
+    max-width: 336px;
+  }
+}

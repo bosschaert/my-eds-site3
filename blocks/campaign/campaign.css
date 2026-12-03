@@ -1,0 +1,253 @@
+/* campaign — .top-seconditem > .top-cp > .campaign-carousel (index.css; carousel mechanics
+ * re-authored, the source used Swiper 8) */
+main .section > :where(.campaign-wrapper) {
+  margin: 0;
+  max-width: none;
+  width: auto;
+}
+
+.campaign .top-cp {
+  margin-top: 48px;
+  position: relative;
+  z-index: 2;
+}
+
+.campaign .top-cp__inner {
+  margin-left: 4%;
+  margin-right: 4%;
+}
+
+@media screen and (width >= 768px) {
+  .campaign .top-cp {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1242px;
+  }
+
+  .campaign .top-cp__inner {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+.campaign .campaign-carousel {
+  backdrop-filter: blur(5px);
+  border-radius: 10px;
+  box-shadow: 0 0 20px 0 rgb(0 0 0 / 20%);
+  margin-left: auto;
+  margin-right: auto;
+  min-height: 250px;
+  opacity: 0;
+  overflow: hidden;
+  padding-bottom: 48px;
+  position: relative;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.campaign .campaign-carousel.is-initialized {
+  opacity: 1;
+}
+
+@media screen and (width <= 767.9px) {
+  .campaign .campaign-carousel {
+    backdrop-filter: unset;
+    background-color: rgb(255 255 255 / 90%);
+    min-height: 120px;
+  }
+}
+
+@media screen and (width >= 768px) {
+  .campaign .campaign-carousel {
+    backdrop-filter: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding-bottom: 64px;
+  }
+}
+
+.campaign .campaign-carousel__inner {
+  box-sizing: content-box;
+  display: flex;
+  position: relative;
+  transform: translateX(-100%);
+  transition-property: transform;
+  transition-timing-function: ease;
+  width: 100%;
+  z-index: 1;
+}
+
+@media screen and (width >= 768px) {
+  /* centred first slide behind one leading loop clone: 50% − 462/2 − (462 + 42) */
+  .campaign .campaign-carousel__inner {
+    transform: translateX(calc(50% - 735px));
+  }
+}
+
+.campaign .campaign-carousel__item {
+  border-radius: 10px 10px 0 0;
+  flex-shrink: 0;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+@media screen and (width >= 768px) {
+  .campaign .campaign-carousel__item {
+    border-radius: 10px;
+    margin-right: 42px;
+    width: 462px;
+  }
+
+  .campaign .campaign-carousel__item.is-active {
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 20px 0 rgb(0 0 0 / 20%);
+  }
+}
+
+.campaign .campaign-carousel__item::before {
+  background: var(--c-white);
+  content: "";
+  display: block;
+  height: 100%;
+  left: 0;
+  opacity: 0.7;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.campaign .campaign-carousel__item.is-active::before {
+  display: none;
+}
+
+.campaign .campaign-carousel__item.is-out {
+  visibility: hidden;
+}
+
+.campaign .campaign-carousel__item--clone {
+  pointer-events: none;
+}
+
+.campaign .campaign-carousel__item :is(p, a, picture) {
+  display: block;
+}
+
+.campaign .campaign-carousel__item img {
+  display: block;
+  width: 100%;
+}
+
+.campaign .campaign-carousel__button-prev,
+.campaign .campaign-carousel__button-next {
+  align-items: center;
+  height: 40px;
+  justify-content: center;
+  padding: 0;
+  position: absolute;
+  top: 50%;
+  width: 40px;
+  z-index: 10;
+}
+
+@media screen and (width >= 768px) {
+  .campaign .campaign-carousel__button-prev,
+  .campaign .campaign-carousel__button-next {
+    display: flex;
+    margin-top: -52px;
+  }
+
+  .campaign .campaign-carousel__button-prev {
+    left: calc((100% - 570px) / 2);
+  }
+
+  .campaign .campaign-carousel__button-next {
+    right: calc((100% - 570px) / 2);
+  }
+}
+
+@media screen and (width <= 767.9px) {
+  .campaign .campaign-carousel__button-prev,
+  .campaign .campaign-carousel__button-next {
+    display: none;
+  }
+}
+
+.campaign .campaign-carousel__button-prev::after,
+.campaign .campaign-carousel__button-next::after {
+  background: url("./icon_carousel_control.svg") no-repeat;
+  background-size: contain;
+  border-radius: 50%;
+  box-shadow: 0 0 20px 0 rgb(0 0 0 / 20%);
+  content: "";
+  height: 100%;
+  width: 100%;
+}
+
+.campaign .campaign-carousel__button-prev {
+  transform: rotate(180deg);
+}
+
+.campaign .campaign-carousel__button-pouse {
+  background: url("./icon_pouse.svg") no-repeat;
+  background-size: cover;
+  border-radius: 100%;
+  bottom: 8px;
+  box-shadow: 0 0 20px 0 rgb(0 0 0 / 20%);
+  cursor: pointer;
+  height: 30px;
+  padding: 0;
+  position: absolute;
+  right: 8px;
+  width: 30px;
+  z-index: 10;
+}
+
+@media screen and (width >= 768px) {
+  .campaign .campaign-carousel__button-pouse {
+    bottom: 16px;
+    height: 32px;
+    right: calc(50% - 231px);
+    width: 32px;
+  }
+}
+
+.campaign .campaign-carousel__button-pouse.is-stop {
+  background: url("./icon_play.svg") no-repeat;
+  background-size: cover;
+}
+
+.campaign .campaign-carousel__pagination {
+  bottom: 16.5px;
+  font-size: 0;
+  left: 0;
+  line-height: 1;
+  position: absolute;
+  right: 0;
+  text-align: center;
+  z-index: 10;
+}
+
+@media screen and (width >= 768px) {
+  .campaign .campaign-carousel__pagination {
+    bottom: 24px;
+  }
+}
+
+.campaign .campaign-carousel__bullet {
+  background: #f3f3f3;
+  border-radius: 50%;
+  cursor: pointer;
+  display: inline-block;
+  height: 15px;
+  margin: 0;
+  padding: 0;
+  width: 15px;
+}
+
+.campaign .campaign-carousel__bullet + .campaign-carousel__bullet {
+  margin-left: 15px;
+}
+
+.campaign .campaign-carousel__bullet.is-active {
+  background: var(--c-royal-blue);
+}

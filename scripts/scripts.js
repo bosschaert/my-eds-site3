@@ -142,41 +142,39 @@ function decorateButtons(main) {
   });
 }
 
-const GROUNDS = ['is-yellow', 'is-lightgray', 'is-gray', 'is-pastel-yellow', 'is-pastel-red',
-  'is-pastel-blue', 'is-pastel-green', 'full-bleed'];
+const NOTE_MARK = /^\s*[*\u203b\u2460-\u2473]/;
 
 /**
- * Marks sections without a background style as `is-white` (o-container.is-white rhythm:
- * adjacent white sections collapse their top padding).
+ * Wraps note lists (every item opens with `*`, `\u203b` or a circled digit) in a
+ * `div.notes` so the note styles hang off a wrapper, never the authored list.
  * @param {Element} main The container element
  */
-function decorateSectionGrounds(main) {
-  main.querySelectorAll(':scope > .section').forEach((section) => {
-    if (!GROUNDS.some((c) => section.classList.contains(c))) section.classList.add('is-white');
+function decorateNotes(main) {
+  main.querySelectorAll('ul, ol').forEach((list) => {
+    if (list.parentElement.classList.contains('notes')) return;
+    const items = [...list.children];
+    if (!items.length || !items.every((li) => NOTE_MARK.test(li.textContent))) return;
+    const wrap = document.createElement('div');
+    wrap.className = 'notes';
+    list.before(wrap);
+    wrap.append(list);
   });
 }
 
-const FILE_META = /^(.*\S)(\s+-\s+)([a-z0-9]{2,5}\s+\(\d[\d.,]*\s?[kmg]?b\))\s*$/i;
-
 /**
- * Inline file links (source a.c-link--download): the authored text ends in " - pdf (263KB)";
- * the trailing meta is wrapped for the uppercase style. Running text only (default content,
- * accordion and media-columns cells); buttons and teaser links keep their own decoration.
+ * Opens off-site links in a new tab (the source's target=_blank convention).
+ * The source host stays same-tab: those links are pages not migrated yet.
  * @param {Element} main The container element
  */
-function decorateDownloadLinks(main) {
-  main.querySelectorAll(':is(.default-content-wrapper, .accordion, .media-columns) a[href]')
-    .forEach((a) => {
-      if (a.classList.contains('button') || a.children.length) return;
-      const m = a.textContent.match(FILE_META);
-      if (!m) return;
-      const meta = document.createElement('span');
-      meta.className = 'text-uppercase';
-      const [, label, dash, info] = m;
-      meta.textContent = info;
-      a.replaceChildren(`${label}${dash}`, meta);
-      a.classList.add('c-link-download');
-    });
+function decorateExternalLinks(main) {
+  const sameTab = [window.location.hostname, 'www.mizuhobank.co.jp'];
+  main.querySelectorAll('a[href^="http"]').forEach((a) => {
+    try {
+      if (sameTab.includes(new URL(a.href).hostname)) return;
+      a.target = '_blank';
+      a.rel = 'noopener';
+    } catch { /* keep the link as authored */ }
+  });
 }
 
 /**
@@ -188,10 +186,10 @@ export function decorateMain(main) {
   decorateIcons(main);
   buildAutoBlocks(main);
   decorateSections(main);
-  decorateSectionGrounds(main);
   decorateBlocks(main);
   decorateButtons(main);
-  decorateDownloadLinks(main);
+  decorateNotes(main);
+  decorateExternalLinks(main);
 }
 
 /**
@@ -199,8 +197,8 @@ export function decorateMain(main) {
  * @param {Element} doc The container element
  */
 async function loadEager(doc) {
-  const locale = window.location.pathname.split('/').filter(Boolean)[0] || '';
-  document.documentElement.lang = /^[a-z]{2}(-[a-z]{2})?$/.test(locale) ? locale.slice(0, 2) : 'en';
+  import('./martech.js').then((m) => m.loadConsent());
+  document.documentElement.lang = 'ja';
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');
   if (main) {
@@ -235,10 +233,6 @@ async function loadLazy(doc) {
 
   loadFooter(doc.querySelector('body > footer'));
 
-  if (main.querySelector('a[data-lightbox], a.lightbox')) {
-    import('./lightbox.js').then(({ bindLightboxes }) => bindLightboxes(main));
-  }
-
   loadCSS(`${window.hlx.codeBasePath}/styles/lazy-styles.css`);
   loadFonts();
 }
@@ -248,6 +242,7 @@ async function loadLazy(doc) {
  * without impacting the user experience.
  */
 function loadDelayed() {
+  import('./martech.js').then((m) => m.loadTags());
   import('./consent-check.js');
   // load anything that can be postponed to the latest here
 }

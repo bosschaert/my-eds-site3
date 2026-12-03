@@ -1,0 +1,122 @@
+/* info-box — section__box / section__box-head / section__box-body (help.css) */
+.info-box {
+  background: var(--c-pale-blue);
+  border-radius: 10px;
+  padding: 24px 15px 32px;
+}
+
+.info-box .info-box-head p {
+  color: var(--c-text);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.info-box .info-box-head + .info-box-body {
+  margin-top: 16px;
+}
+
+.info-box .info-box-body p {
+  line-height: 1.6;
+}
+
+.info-box .info-box-body p + p {
+  margin-top: 16px;
+}
+
+@media screen and (width >= 768px) {
+  .info-box {
+    padding: 40px;
+  }
+
+  .info-box .info-box-head p {
+    font-size: 1.8rem;
+  }
+}
+
+/* variant supplement — section__box-supplement: grey box, title breaks on phones only */
+.info-box.supplement {
+  background: #f3f3f3;
+}
+
+/* variant attention — important__box-attention */
+main .section > .info-box-wrapper:has(> .info-box.attention) {
+  margin-top: 32px;
+}
+
+.info-box.attention {
+  background: #f3f3f3;
+  padding: 24px 15px;
+}
+
+.info-box.attention .info-box-head p {
+  color: #d92214;
+  padding-left: 32px;
+  position: relative;
+}
+
+.info-box.attention .info-box-head p::before {
+  background: url("/icons/icon_attention.svg") no-repeat;
+  background-size: cover;
+  content: "";
+  display: block;
+  height: 24px;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 24px;
+}
+
+.info-box.attention .info-box-head + .info-box-body {
+  margin-top: 12px;
+}
+
+.info-box.attention .info-box-body li {
+  line-height: 1.6;
+  padding-left: 14px;
+  position: relative;
+}
+
+.info-box.attention .info-box-body li::before {
+  background: #d92214;
+  border-radius: 5px;
+  content: "";
+  display: block;
+  height: 6px;
+  left: 0;
+  position: absolute;
+  top: 10px;
+  width: 6px;
+}
+
+.info-box.attention .info-box-body li + li {
+  margin-top: 8px;
+}
+
+.info-box.attention .info-box-body a:any-link {
+  color: #d92214;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.info-box.attention .info-box-body strong {
+  font-weight: 700;
+}
+
+@media screen and (width >= 768px) {
+  .info-box.supplement .info-box-head br {
+    display: none;
+  }
+
+  main .section > .info-box-wrapper:has(> .info-box.attention) {
+    margin-top: 48px;
+  }
+
+  .info-box.attention {
+    padding: 40px;
+  }
+
+  .info-box.attention .info-box-head + .info-box-body {
+    margin-top: 16px;
+  }
+}

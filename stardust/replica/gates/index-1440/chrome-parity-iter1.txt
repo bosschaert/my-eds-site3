@@ -1,0 +1,10 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.mizuhobank.co.jp/
+  build: http://localhost:8791/prototypes/index-proposed.html
+
+■ header: 1 delta(s) — 79 paired of 79/79 texts, 2/2 icons
+  PAIR         "ログイン"  paddingRight 24px → 20px; paddingLeft 24px → 20px
+
+■ footer: ✓ parity — 51 paired of 51/51 texts, 0/0 icons
+
+✗ 1 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

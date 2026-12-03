@@ -1,432 +1,393 @@
 {
-  "_note": "per page type; detail in progress/<slug>.json",
   "types": {
-    "content": {
-      "archetype": "en-career-working-at-continental",
-      "file": "stardust/replica/progress/en-career-working-at-continental.json",
-      "iterations": {
-        "360": 3,
-        "1440": 3
-      },
-      "gates": {
-        "360": {
-          "pixel": 2.41,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeParity": "quiet",
-          "units": "PASS, 29 elements within 4px",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-career-working-at-continental-360/*-iter3.*"
-        },
-        "1440": {
-          "pixel": 0.04,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "clipAdvisory": "horizontal 4 (content slider off-screen slides, live identical)",
-          "overflow": 0,
-          "chromeParity": "quiet",
-          "units": "PASS 7 units, 45 elements within 4px (fresh-origin run units-recheck.json; gate.sh confirm-round units FAIL was the width-agnostic origin cache holding the 360 inventory)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-career-working-at-continental-1440/*-confirm.*"
-        }
-      },
-      "capProbe": "PASS at 2560 — 0 of 8 rows failed (stardust/replica/gates/en-career-working-at-continental-2560/cap-iter.json)",
-      "residuals": [
-        {
-          "id": "content-icon-moved",
-          "breakpoint": "both",
-          "cause": "granularity",
-          "detail": "content-diff 3× 🟡 ICON MOVED: breadcrumb/share icons, context key differs only by whitespace joining ('careersworking' vs 'careers working'); same position on both sides.",
-          "justified": true
-        },
-        {
-          "id": "content-360-band-2500",
-          "breakpoint": 360,
-          "cause": "slider",
-          "detail": "band 2500–3000 at 2.7 %: content slider image sub-pixel rendering; under bar, iteration cap reached.",
-          "justified": true
-        }
+    "landing": {
+      "archetype": "index",
+      "liveUrl": "https://www.mizuhobank.co.jp/",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "css": [
+        "stardust/prototypes/css/canon.css",
+        "stardust/prototypes/css/index.css"
       ],
-      "motion": {
-        "observed": [
-          "sticky header morph",
-          "lazy images",
-          "content slider (is-active)",
-          "glightbox video/content lightbox open (gzoomIn/gfadeIn)",
-          "scroll-to-top"
-        ],
-        "implemented": [
-          "canon.js chrome + lazy images",
-          "en-career-working-at-continental.js slider + lightbox"
-        ],
-        "dead": [],
-        "compare": "motion-compare: 31 parity, 0 missing, 0 extra, 0 advisory (8 dead or unobserved on live)",
-        "evidence": [
-          "stardust/replica/motion/en-career-working-at-continental.json",
-          "stardust/replica/motion/en-career-working-at-continental-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 2.41,
-          "1440": 0.04
-        }
-      },
-      "passed": true
-    },
-    "legal": {
-      "archetype": "en-general-legal-notice",
-      "file": "stardust/replica/progress/en-general-legal-notice.json",
+      "js": [
+        "stardust/prototypes/js/canon.js",
+        "stardust/prototypes/js/index.js"
+      ],
+      "partials": [
+        "stardust/prototypes/partials/header.html",
+        "stardust/prototypes/partials/footer.html",
+        "stardust/prototypes/partials/floating.html"
+      ],
+      "regime": "prototype",
       "iterations": {
         "360": 1,
         "1440": 1
       },
-      "gates": {
+      "rounds": {
+        "360": [
+          "iter1 --full",
+          "iter2 pixel",
+          "final --full"
+        ],
+        "1440": [
+          "iter1 --full",
+          "iter2 pixel",
+          "final --full"
+        ]
+      },
+      "gate": {
         "360": {
-          "pixel": 0.09,
+          "pixel": "1.98%",
+          "pixelMaskedKeyvisual": "0.12% (mask 116:411)",
           "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
+          "contentDiff": "looks-same 0 / nothing-lost 0 (18 accepted, pending owner ratification)",
+          "visualDiff": "0 flags",
           "clipped": 0,
-          "overflow": 0,
+          "overflow": "none",
           "chromeCrop": {
-            "header": 0,
-            "footer": 0.11
+            "header": "100.00%",
+            "footer": "100.00%"
           },
-          "units": "n/a (no repeated units)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-general-legal-notice-360/*-iter1.*, *-confirm.*"
+          "chromeParity": "quiet",
+          "units": "PASS 36 units / 87 elements",
+          "evidence": "stardust/replica/gates/index-360/verdict-final.json"
         },
         "1440": {
-          "pixel": 0.08,
+          "pixel": "2.43%",
+          "pixelMaskedKeyvisual": "0.00% (mask 182:396)",
           "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
+          "contentDiff": "looks-same 0 / nothing-lost 0 (18 accepted, pending owner ratification)",
+          "visualDiff": "0 flags",
           "clipped": 0,
-          "overflow": 0,
+          "overflow": "none",
           "chromeCrop": {
-            "header": 0.01,
-            "footer": 0.02
+            "header": "100.00%",
+            "footer": "100.00%"
           },
-          "units": "n/a (no repeated units)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-general-legal-notice-1440/*-iter1.*, *-confirm.*"
-        }
-      },
-      "capProbe": "PASS at 2560 — 0 of 4 rows failed (stardust/replica/gates/en-general-legal-notice-2560/cap-iter.json)",
-      "residuals": [],
-      "motion": {
-        "observed": [
-          "sticky header morph (is-sticky)",
-          "language menu toggle",
-          "main-nav mega dropdown + overlay",
-          "hover colour: country selector button, download-cart toggle"
-        ],
-        "implemented": [
-          "all via canon.js/canon.css unchanged — no page-specific behaviour on this archetype"
-        ],
-        "dead": [
-          "hover: .s-richtext a, hero picture, social links, footer nav links (no measured diff on live)"
-        ],
-        "compare": "motion-compare: 25 parity, 0 missing, 0 extra, 1 advisory (z-index transition on overlay, same as home)",
-        "evidence": [
-          "stardust/replica/motion/en-general-legal-notice.json",
-          "stardust/replica/motion/en-general-legal-notice-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 0.09,
-          "1440": 0.08
-        }
-      },
-      "passed": true
-    },
-    "hub": {
-      "archetype": "en-investors",
-      "file": "stardust/replica/progress/en-investors.json",
-      "iterations": {
-        "360": 3,
-        "1440": 2
-      },
-      "gates": {
-        "360": {
-          "pixel": 1.31,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
           "chromeParity": "quiet",
-          "units": "n/a (none declared)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-investors-360/*-confirm.*"
+          "units": "PASS 36 units / 87 elements",
+          "evidence": "stardust/replica/gates/index-1440/verdict-final.json"
+        }
+      },
+      "capProbe": "PASS (2560: 0 of 4 rows failed — stardust/replica/gates/index-2560/cap-iter.json)",
+      "captureState": [
+        {
+          "what": "key-visual carousel position",
+          "capture": "build renders slide 1 at rest; the live stitch freezes wherever Swiper autoplay stood (slide 5 on this run) — the only hot band (0–500px)",
+          "restoreAtDelivery": "autoplay every 5000ms, 500ms slide, loop, bullets + pause/play (implemented: js/index.js)"
         },
-        "1440": {
-          "pixel": 0.21,
-          "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
-          "clipped": 0,
-          "overflow": 0,
-          "chromeParity": "quiet",
-          "units": "n/a (none declared)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-investors-1440/*-confirm.*"
+        {
+          "what": "campaign carousel position",
+          "capture": "centred slide 1 with one presentational leading clone (static translateX(calc(50% - 735px)) ≥768, -100% SP)",
+          "restoreAtDelivery": "autoplay every 5000ms, 300ms slide, loop, centred 462px slides + 42px gap ≥768, prev/next, bullets, pause/play (implemented: js/index.js)"
         }
-      },
-      "capProbe": "PASS at 2560 — 0 of 9 rows failed (stardust/replica/gates/en-investors-2560/cap-iter.json)",
+      ],
       "residuals": [
         {
-          "id": "en-investors-counter-midstate",
-          "breakpoint": "both",
-          "cause": "animation-timing",
-          "detail": "content-diff 🟡 MISSING/EXTRA pairs on the key-figure numbers (live 2.1/284/6.4… vs build 1.7/232/5.2…): both sides run the same count-up (canon.js data-count-to) and are sampled mid-animation; final values identical to the captured data-count-to.",
-          "justified": true
+          "zone": "key-visual 0–500px (both widths)",
+          "cause": "authored-volatile carousel position (live autoplay)",
+          "evidence": "masked pixel-compare 0.00% @1440, 0.12% @360",
+          "status": "justified"
+        },
+        {
+          "zone": ".content aria-labels '1 / 5'…'5 / 5', '1 / 4'…'4 / 4'",
+          "cause": "live Swiper loop duplicates repeat each slide aria-label 3x; build carries each once (recreation § Carousels: clones presentational)",
+          "evidence": "stardust/replica/accepted.json (18 findings)",
+          "status": "accepted — needs owner ratification"
+        },
+        {
+          "zone": "header SP-menu accordion buttons",
+          "cause": "107 EXTRA ARIA-LABEL advisories: build labels the 103 icon-only accordion toggles ('サブメニューを開閉') and carousel controls; live has none",
+          "status": "advisory, semantic improvement"
         }
+      ],
+      "liftNotes": [
+        "CSS lifted per component from common.css / top/css/style.css / chatbot.css, tree-shaken to the selectors in the markup, source order + breakpoints kept, colours mapped to DESIGN.json tokens; Safari/Firefox-only hack rules dropped (they never apply in Chromium either). Not a page-level portation: only used rules, no swiper-bundle.css (carousel mechanics re-authored).",
+        "Box model: border-box universal, as the source's destyle reset.",
+        "Sanctioned JS: header .is-fixed via IntersectionObserver (source), SP .is-scrolldown-sp (33ms throttle + trailing call), .top-bg/.top-rect1 swap at .top-pickupservice top < 0 (source /top/js/script.js).",
+        "4 icons only used in interaction states were fetched through a browser page into stardust/prototypes/assets/media/ (icon_acd_minus_blue, icon_acd_plus_blue, icon_play, icon_triangle_bottom_blue)."
       ],
       "motion": {
         "observed": [
-          "sticky header morph",
-          "off-canvas mobile menu",
-          "lazy images",
-          "key-figure count-up",
-          "scroll-to-top",
-          "teaser hover"
+          "key-visual autoplay (transform 0.5s, 5s)",
+          "campaign autoplay",
+          "header is-fixed + headIn",
+          "is-scrolldown-sp",
+          "blue-link background (top-bg is-show / hide-immd, bluelink-grad-pc)",
+          "PC mega-menu open (is-open, height 0.3s, overlay)",
+          "PC login dropdown + header shade (is-login-show / is-login-showed / is-fade)",
+          "pause button is-stop",
+          "page-top is-show"
         ],
         "implemented": [
-          "canon.js chrome + count-up + lazy images",
-          "en-investors.js module behaviour"
+          "key-visual autoplay/loop/bullets/pause",
+          "campaign autoplay/loop/prev-next/bullets/pause",
+          "header is-fixed",
+          "is-scrolldown-sp",
+          "top-bg swap",
+          "PC mega-menu",
+          "PC + SP login with shade",
+          "SP menu open/close + nested accordions",
+          "news tabs",
+          "page-top"
         ],
-        "dead": [],
-        "compare": "motion-compare: 17 parity, 0 missing, 0 extra, 0 advisory (5 dead or unobserved on live)",
-        "evidence": [
-          "stardust/replica/motion/en-investors.json",
-          "stardust/replica/motion/en-investors-build.json"
+        "dead": [
+          "news tab click (no sampled motion on live)",
+          "hover diffs on shortcut tiles / academy cards",
+          "header scroll-morph sample (static across traversal)"
         ],
-        "postMotionPixel": {
-          "360": 1.31,
-          "1440": 0.21
-        }
-      },
-      "passed": true
+        "compare": "17 parity; remaining MISSING lines are swiper-* class names (build uses is-active) and the .header__pc-menu-btn--acd widget sample, which on live sampled the first .swiper-wrapper on the page (the hero autoplay), not the menu — menu open verified separately (panel height 0→331px over 300ms, overlay)"
+      }
     },
-    "stories": {
-      "archetype": "en-stories",
-      "file": "stardust/replica/progress/en-stories.json",
+    "static": {
+      "archetype": "help-direct",
+      "liveUrl": "https://www.mizuhobank.co.jp/help/direct/",
+      "prototype": "stardust/prototypes/help-direct-proposed.html",
+      "css": [
+        "stardust/prototypes/css/canon.css",
+        "stardust/prototypes/css/help.css"
+      ],
+      "js": [
+        "stardust/prototypes/js/canon.js",
+        "stardust/prototypes/js/help.js"
+      ],
+      "partials": [
+        "stardust/prototypes/partials/header.html",
+        "stardust/prototypes/partials/footer.html (minus home-only top-footer)",
+        "stardust/prototypes/partials/floating.html"
+      ],
+      "siblings": [
+        "help-laundering",
+        "help-mmc",
+        "help-products",
+        "help-takarakuji",
+        "help-mizuhosan",
+        "help-sign-language"
+      ],
+      "regime": "prototype",
       "iterations": {
-        "360": 3,
-        "1440": 2
+        "360": 1,
+        "1440": 1
       },
-      "gates": {
+      "rounds": {
+        "360": [
+          "iter1 --full",
+          "iter2 pixel",
+          "final --full"
+        ],
+        "1440": [
+          "iter1 --full",
+          "iter2 pixel",
+          "final --full"
+        ]
+      },
+      "gate": {
         "360": {
-          "pixel": 0.08,
+          "pixel": "0.00%",
           "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
+          "contentDiff": "looks-same 0 / nothing-lost 0 (105 advisory EXTRA ARIA-LABEL from canon chrome)",
+          "visualDiff": "0 flags",
           "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0,
-            "footer": 0.1
-          },
-          "chromeParity": "quiet",
-          "units": "PASS 6/6, 44 elements within 4px",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-stories-360/*-confirm.*"
+          "overflow": "none",
+          "chromeParity": "35 deltas, all Δy +6px inside the closed (opacity 0) SP menu — see residuals",
+          "evidence": "stardust/replica/gates/help-direct-360/verdict-final.json",
+          "units": "PASS 30 units / 75 elements (stardust/replica/gates/help-direct-360/units-final.json)"
         },
         "1440": {
-          "pixel": 0.04,
+          "pixel": "0.00%",
           "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "justified — 20× STRETCHED IMAGE (object-fit:cover fixed-height cards/stage, identical on live); 1× SURFACE/GROUND MISMATCH (duplicate heading text 'What Drives People…' stage h3 white + card h3 black — per-heading metrics identical on both sides, matcher artefact)",
+          "contentDiff": "looks-same 0 / nothing-lost 0 (105 advisory EXTRA ARIA-LABEL from canon chrome)",
+          "visualDiff": "0 flags",
           "clipped": 0,
-          "clipAdvisory": "1 TEXT X-HIDDEN: stage popup parked off-canvas right until hover (live identical)",
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0.01,
-            "footer": 0.02
-          },
+          "overflow": "none",
           "chromeParity": "quiet",
-          "units": "PASS 6/6, 44 elements within 4px (fresh-origin run units-confirm-fresh.txt; gate.sh units row FAIL was the width-agnostic origin cache holding the 360 inventory)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-stories-1440/*-confirm.*"
+          "evidence": "stardust/replica/gates/help-direct-1440/verdict-final.json",
+          "units": "PASS 30 units / 75 elements (stardust/replica/gates/help-direct-1440/units-final.json)"
         }
       },
-      "capProbe": "PASS at 2560 — 0 of 6 rows failed (stardust/replica/gates/en-stories-2560/cap-iter.json)",
+      "capProbe": "PASS (2560: 0 of 3 rows failed — stardust/replica/gates/help-direct-2560/cap-iter.json)",
       "residuals": [
         {
-          "id": "en-stories-cd-yellow-none",
-          "breakpoint": "both",
-          "cause": "n/a",
-          "detail": "content-diff 0 findings after removing a build-only aria-label on the stage overlay link (live overlay <a> is empty and unlabeled — mirrored; an a11y improvement would be a register entry).",
-          "justified": true
+          "zone": "header SP menu (closed, opacity 0) @360",
+          "cause": "live opens the current section branch (お客さまサポート > 困ったときは, current item --active) and scrolls .header__sp-menu to it; build replicates (help.js) but lands 6px short of the live scrollTop (584 vs top-level item offsetTop 578) — source JS not harvested",
+          "evidence": "stardust/replica/gates/help-direct-360/chrome-parity-final.txt",
+          "status": "open — invisible at rest (pixel 0.00%), visible as a 6px scroll offset when the SP menu opens"
         },
         {
-          "id": "en-stories-loadmore-latency",
-          "breakpoint": 1440,
-          "cause": "network",
-          "detail": "motion-compare: load-more settle 620ms live vs 205ms build — live fetches the TYPO3 constories API, prototype fetches a local snapshot; mechanism identical (disable+pulse → fetch → remove buttonwrapper → append).",
-          "justified": true
+          "zone": "PC side menu tab (.floating-menu.pc-only)",
+          "cause": "open/close behaviour not observed by motion-observe (no click probe); markup + styles replicated, no JS",
+          "status": "advisory"
         },
         {
-          "id": "en-stories-spin-name",
-          "breakpoint": "both",
-          "cause": "canon-keyframe-name",
-          "detail": "motion-compare spin MISSING / c-spin EXTRA: canon names the spinner keyframes c-spin; canon request filed.",
-          "justified": true
+          "zone": "help.css icons",
+          "cause": "icon_qa_a.svg, icon_blank_red.svg referenced by sibling-only rules are not harvested",
+          "status": "fetch through a browser page before migrating siblings that use .section__accordion-qa / red blank links"
         }
+      ],
+      "liftNotes": [
+        "help.css generated by selector-lifting from common.css: every rule whose selectors use only the class vocabulary of the 8 captured help pages' <main> (+ breadcrumb ids, floating-conversion, PC floating-menu tab), source order and media queries kept, comments dropped, url() rewritten to /current/assets/media/; floating-menu selectors canon already carries were skipped.",
+        "Appended: #breadcrumbBtm + .footer {margin-top:0} (common.css L2310) and clip-path: inset(0) on the breadcrumb separator span (image-replacement idiom; no visual change, stops the clip-probe false-red).",
+        "Body carries data-current-path for help.js's SP-menu current-section logic (falls back to location.pathname when deployed)."
       ],
       "motion": {
         "observed": [
-          "sticky header morph (is-sticky ×6 elements)",
-          "ip-redirect banner .is-hidden",
-          "scroll-to-top .is-visible",
-          "lazy images entered/is-lazy-loading/is-lazy-loaded + placeholder fade",
-          "featured single image .has-focus via IntersectionObserver rootMargin -50% 0% -50% 0% (transform scale 1.05, 500ms)",
-          "stage hover/focus-within: popup right -420px → 0 (500ms cubic-bezier(.5,0,0,.5)); overlay link colour; popup button bg",
-          "story card hover: image scale(1.05) 500ms cubic-bezier(.1,.41,.65,.89)",
-          "featured teaser hover: .c-button bg #6b6b6b / #fff (150ms)",
-          "load-more click: button disabled + pulse 2s → fetch data-constories-xhr → buttonwrapper removed, 1 card appended"
+          "accordion: dt/dl .is-active, dd .is-open, height 0.3s, icon transform",
+          "header is-fixed + headIn",
+          "is-scrolldown-sp",
+          "pagetop is-show (bottom 0.15s)",
+          "SP menu current-section branch open (static state, via chrome-parity)"
         ],
         "implemented": [
-          "header/banner/scroll-to-top/lazy images (canon.js, unchanged)",
-          "has-focus IntersectionObserver (en-stories.js)",
-          "stage popup hover/focus-within (CSS)",
-          "card image scale + featured button hover (CSS)",
-          "load-more state machine (en-stories.js; local snapshot endpoint)",
-          ".c-button[disabled] pulse (CSS)"
+          "accordion toggles (help.js)",
+          "tabs for siblings (help.js, by index)",
+          "SP menu current-section open + scroll (help.js)",
+          "chrome behaviours via canon.js"
         ],
         "dead": [
-          "hover .c-cs-stage__popup .c-button (no measured diff beyond stage hover)",
-          "hover featured teaser self (no measured diff on the anchor itself)"
+          "accordion widget frame sampling (no track/scroll change — expected for accordions)",
+          "header scroll-morph"
         ],
-        "compare": "motion-compare: 22 parity, 1 missing (spin, canon keyframe name), 1 extra (c-spin), 0 advisory; out-of-tolerance: load-more latency (network), stage hover sub-element sampled differently (live transitions log shows the same overlay colour 150ms transition)",
-        "evidence": [
-          "stardust/replica/motion/en-stories.json",
-          "stardust/replica/motion/en-stories-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 0.08,
-          "1440": 0.04
-        }
-      },
-      "passed": true
+        "compare": "9 parity, 0 missing, 0 extra (stardust/replica/motion/help-direct.json vs help-direct-build.json)"
+      }
     },
-    "home": {
-      "archetype": "en",
-      "file": "stardust/replica/progress/en.json",
+    "unique": {
+      "archetype": "help-dial4-html",
+      "liveUrl": "https://www.mizuhobank.co.jp/help/dial4.html",
+      "prototype": "stardust/prototypes/help-dial4-html-proposed.html",
+      "css": [
+        "stardust/prototypes/css/canon.css",
+        "stardust/prototypes/css/help.css",
+        "stardust/prototypes/css/help-dial4-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/js/canon.js",
+        "stardust/prototypes/js/help.js",
+        "stardust/prototypes/js/help-dial4-html.js"
+      ],
+      "partials": [
+        "stardust/prototypes/partials/header.html",
+        "stardust/prototypes/partials/footer.html (minus home-only top-footer)",
+        "stardust/prototypes/partials/floating.html"
+      ],
+      "regime": "prototype",
       "iterations": {
-        "360": 3,
-        "1440": 3
+        "360": 0,
+        "1440": 0
       },
-      "gates": {
+      "rounds": {
+        "360": [
+          "iter1 --full",
+          "final --full"
+        ],
+        "1440": [
+          "iter1 --full",
+          "final --full"
+        ]
+      },
+      "gate": {
         "360": {
-          "pixel": 2.82,
-          "pixelMaskedHero": 0.25,
+          "pixel": "0.05%",
           "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
+          "contentDiff": "looks-same 0 / nothing-lost 0 (105 advisory EXTRA ARIA-LABEL from canon chrome)",
+          "visualDiff": "0 flags",
           "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0,
-            "footer": 0.11
-          },
-          "units": "PASS 9/9 fresh-origin run (units-confirm-fresh.txt); gate.sh units row FAIL is a cache artefact (origin cache stardust/current/measure/en-units.json is width-agnostic and held the 1440 inventory)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-360/*-confirm.*"
+          "overflow": "none",
+          "chromeParity": "35 deltas, all Δy +6px inside the closed (opacity 0) SP menu — same canon residual as help-direct",
+          "evidence": "stardust/replica/gates/help-dial4-html-360/verdict-final.json"
         },
         "1440": {
-          "pixel": 0.23,
+          "pixel": "0.02%",
           "dh": 0,
-          "structuralRed": 0,
-          "visualFlags": "none",
+          "contentDiff": "looks-same 0 / nothing-lost 0 (105 advisory EXTRA ARIA-LABEL from canon chrome)",
+          "visualDiff": "0 flags",
           "clipped": 0,
-          "overflow": 0,
-          "chromeCrop": {
-            "header": 0,
-            "footer": 0.02
-          },
-          "units": "PASS 11/11 (59 elements within 4px)",
-          "verdict": "PASS",
-          "evidence": "stardust/replica/gates/en-1440/*-confirm.*"
+          "overflow": "none",
+          "chromeParity": "quiet",
+          "evidence": "stardust/replica/gates/help-dial4-html-1440/verdict-final.json"
         }
       },
-      "capProbe": "PASS at 2560 — 0 of 7 rows failed (stardust/replica/gates/en-2560/cap-iter.json)",
+      "capProbe": "PASS",
       "residuals": [
-        {
-          "id": "en-360-hero-autoplay",
-          "breakpoint": 360,
-          "band": "y 0–500 (44.6%)",
-          "cause": "carousel-state",
-          "detail": "Live Glide hero autoplays every 8000ms; the 360 live capture's settle pass outlasts 8s so live froze on slide 2 (ContiTech) while the prototype captures its initial slide 1. Not a geometry fault: with rows 56–592 masked the page diffs 0.25%; the 1440 live capture froze on slide 1 and the hero matches there.",
-          "justified": true
-        },
-        {
-          "id": "en-content-diff-yellow",
-          "breakpoint": "both",
-          "cause": "vendor-widget-internals",
-          "detail": "🟡 MISSING BODY ×~75: AdmiralCloud/video.js caption-settings menu strings (Foreground, White, 50%…) injected by the vendor player; prototype carries the pre-play surface (poster, big play button, hidden control bar with the vendor aria-labels). 🟡 EXTRA: fact-box count-up values mid-animation at probe time (both sides animate 0 → data-count-to over 2s). 🟡 MISSING ICON U+F1EB (vendor BandwidthInfo font glyph).",
-          "justified": true
-        },
-        {
-          "id": "en-font-fork-player",
-          "breakpoint": "both",
-          "cause": "vendor-ui-face",
-          "detail": "🟠 vendor player time labels render Arial on live; prototype player uses Arial too after iter3 (hidden pre-play).",
-          "justified": true
-        },
-        {
-          "id": "en-unobserved-mobile-offcanvas",
-          "breakpoint": 360,
-          "cause": "not-observed",
-          "detail": "c-offcanvas mobile navigation (burger) and download-cart lightbox / country selector page were not poked by motion-observe (1440 run); markup for the burger toggle is in canon, the offcanvas panel itself is not implemented. Observe at 360 before the content/hub archetypes rely on it."
-        }
+        "360 chrome-parity: 35 Δy +6px deltas in the closed SP menu (canon, shared with help-direct)",
+        "Video: live J-Stream eqPlayer (third-party script) re-authored as a thumbnail + play button opening a <dialog> modal showing the thumbnail; real playback needs the J-Stream embed at deploy time",
+        "Only page-specific CSS is the video thumbnail/modal; everything else reuses help.css unchanged"
       ],
       "motion": {
         "observed": [
-          "sticky header morph (.is-sticky on spacer/meta/logo/slogan/meta-items/burger when floor(scrollY) > header.offsetHeight, lodash.throttle 300ms)",
-          "scroll-to-top .is-visible when innerHeight < scrollY (throttle 300ms)",
-          "ip-redirect banner .is-hidden while sticky",
-          "hero Glide slider: arrows/dots, 1000ms track transform, title/description/links re-enter 300ms via .is-active; autoplay 8000ms hoverpause",
-          "language menu dropdown toggle",
-          "main-nav mega dropdown + overlay (.is-visible)",
-          "lazy teaser images entered/is-lazy-loading/is-lazy-loaded + spinner fade",
-          "hover: teaser link colour, download-cart icon colour, country selector (a:hover #e38702)",
-          "fact-box count-up 0→data-count-to 2000ms on viewport entry (throttle 250ms; values observed mid-count in live probes)",
-          "equalize-height min-heights on fact-box head/foot groups"
+          "headIn header entrance",
+          "pagetop bottom transition",
+          "accordion is-active/is-open + 0.3s height",
+          "video thumbnail → eqp-modal zoom"
         ],
         "implemented": [
-          "sticky header morph",
-          "scroll-to-top",
-          "ip-redirect banner hide",
-          "hero slider (Glide mechanics, startAt 0, autoplay 8000 hoverpause)",
-          "hero arrows arrows--md/lg by innerWidth",
-          "language menu",
-          "main-nav mega dropdown + overlay + close",
-          "lazy images",
-          "a:hover + teaser/download-cart hovers",
-          "fact-box count-up",
-          "equalize heights",
-          "footer accordion <767 (live CSS state machine)"
+          "video modal (zoom keyframe) in help-dial4-html.js"
+        ],
+        "reused": [
+          "header/pagetop via canon.js",
+          "accordion via help.js"
         ],
         "dead": [
-          "hover: hero CTA, .pt-3 button, main-nav link, social links, footer links, rich-text links (no measured diff on live)",
-          "header element scroll-morph (o-header itself static; morph is on meta/spacer)"
-        ],
-        "compare": "motion-compare: 30 parity, 0 missing, 0 extra, 1 advisory (z-index transition on overlay)",
-        "evidence": [
-          "stardust/replica/motion/en.json",
-          "stardust/replica/motion/en-build.json"
-        ],
-        "postMotionPixel": {
-          "360": 2.82,
-          "1440": 0.22
+          "header scroll-morph",
+          "widget frame sampling (no carousel)"
+        ]
+      }
+    },
+    "listing": {
+      "archetype": "help",
+      "liveUrl": "https://www.mizuhobank.co.jp/help/",
+      "prototype": "stardust/prototypes/help-proposed.html",
+      "css": [
+        "css/canon.css",
+        "css/help.css",
+        "css/help-hub.css"
+      ],
+      "js": [
+        "js/canon.js",
+        "js/help.js",
+        "js/help-hub.js"
+      ],
+      "iterations": {
+        "1440": 1,
+        "360": 2
+      },
+      "gate": {
+        "1440": {
+          "pixel": "0.01%",
+          "dh": 0,
+          "contentDiff": "0 red / 0 yellow (105 advisory)",
+          "visualDiff": "0 flags",
+          "clipped": 0,
+          "chromeParity": "ok"
+        },
+        "360": {
+          "pixel": "0.01%",
+          "dh": 0,
+          "contentDiff": "0 red / 0 yellow (105 advisory)",
+          "visualDiff": "0 flags",
+          "clipped": 0,
+          "chromeParity": "ok"
         }
       },
-      "passed": true
+      "capProbe": "PASS",
+      "residuals": [
+        "360 clip-probe advisory horizontal 2 (advisory only, Clipped 0)",
+        "help-hub.js SP-menu scroll uses empirical offsetTop-68 to match live (chrome-parity measured)"
+      ],
+      "motion": {
+        "observed": [
+          "accordion is-open height 300ms",
+          "is-active/is-show/is-fixed/is-scrolldown-sp classes",
+          "headIn entrance",
+          "bottom transition",
+          "product__inner hover opacity"
+        ],
+        "implemented": [
+          "all via shared canon.js/help.js/canon.css (no new behaviour); help-hub.js opens the SP-menu hub branch on load"
+        ],
+        "dead": [
+          "header scroll-morph",
+          "accordion widget frame-sampled change"
+        ]
+      }
     }
   }
 }

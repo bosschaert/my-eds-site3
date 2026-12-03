@@ -1,0 +1,166 @@
+
+Content diff @ 360px (profile "generic", roots: .content, header, footer)
+root ".content"
+  source: 121 text nodes — 0 headings, 0 eyebrows, 45 CTAs, 76 body; 48 img
+  build: 101 text nodes — 0 headings, 0 eyebrows, 45 CTAs, 56 body; 33 img
+  editable texts (outermost h*/p/ul/ol): source 95 / build 75
+  attributes (placeholder/aria-label/title): source 46 / build 30; icons: source 12 / build 12
+root "header"
+  source: 740 text nodes — 0 headings, 0 eyebrows, 705 CTAs, 35 body; 5 img
+  build: 740 text nodes — 0 headings, 0 eyebrows, 705 CTAs, 35 body; 5 img
+  editable texts (outermost h*/p/ul/ol): source 21 / build 21
+  attributes (placeholder/aria-label/title): source 2 / build 107; icons: source 0 / build 0
+root "footer"
+  source: 53 text nodes — 0 headings, 0 eyebrows, 48 CTAs, 5 body; 0 img
+  build: 53 text nodes — 0 headings, 0 eyebrows, 48 CTAs, 5 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 11 / build 11
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+
+Findings: 128 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 18 (owner 18, auto 0) · advisory 128
+  🟡 MISSING BODY [.content]: source body "あなたの毎日に、新しい5つのナットクを"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "〈みずほ〉が提供するのは、いつでも、どこでも、安心できる、シンプルでおトクなサービス。"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "最⼤5万円相当もらえるキャンペーン開催中！"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "新規口座開設等で、最大5万円相当がもらえる！みずほで始めトク？秋トクキャンペーンスタート！！"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "貯蓄預金キャンペーン実施中！"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "預けるだけで金利2倍！さらに抽せんでみずほポイントが当たるチャンス！"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "毎日、どこでも、ダブルでおトク！"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "最大合計2%還元（みずほポイント＋楽天ポイント）でおトクなみずほ楽天カード"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "宝くじ付き定期預金キャンペーン実施中"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "「エントリー＋対象の定期預金の預け入れ」で、宝くじを 最大100枚プレゼント！"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "あなたの毎日に、新しい5つのナットクを"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "〈みずほ〉が提供するのは、いつでも、どこでも、安心できる、シンプルでおトクなサービス。"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "最⼤5万円相当もらえるキャンペーン開催中！"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "新規口座開設等で、最大5万円相当がもらえる！みずほで始めトク？秋トクキャンペーンスタート！！"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "貯蓄預金キャンペーン実施中！"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "預けるだけで金利2倍！さらに抽せんでみずほポイントが当たるチャンス！"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "毎日、どこでも、ダブルでおトク！"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "最大合計2%還元（みずほポイント＋楽天ポイント）でおトクなみずほ楽天カード"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "宝くじ付き定期預金キャンペーン実施中"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.content]: source body "「エントリー＋対象の定期預金の預け入れ」で、宝くじを 最大100枚プレゼント！"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EDITABLE COUNT [.content]: build has 75 outermost editable element(s) vs 95 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 EXTRA ARIA-LABEL [.content]: build <button> aria-label="自動再生を停止" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.content]: build <button> aria-label="自動再生を停止" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="検索" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="メインメニュー" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <button> aria-label="サブメニューを開閉" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Live key-visual is a Swiper loop: its duplicated loop slides (swiper-slide-duplicate) repeat each aria-label 3x. recreation-procedure.md § Carousels: loop clones are presentational (no aria-*); each label is carried once on its real slide. Pending owner ratification (index archetype worker).
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (key-visual); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (key-visual); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (key-visual); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (key-visual); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Live key-visual is a Swiper loop: its duplicated loop slides (swiper-slide-duplicate) repeat each aria-label 3x. recreation-procedure.md § Carousels: loop clones are presentational (no aria-*); each label is carried once on its real slide. Pending owner ratification (index archetype worker).
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (key-visual); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (key-visual); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (key-visual); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (key-visual); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (campaign carousel); label carried once on the real slide, clones are presentational — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (campaign carousel); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (campaign carousel); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (campaign carousel); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (campaign carousel); label carried once on the real slide, clones are presentational — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (campaign carousel); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (campaign carousel); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.
+  🟢 MISSING ARIA-LABEL [.content] accepted (stardust/replica/accepted.json): Swiper loop duplicates on live (campaign carousel); label carried once on the real slide — recreation-procedure.md § Carousels. Pending owner ratification.

@@ -1,0 +1,30 @@
+[live-session] waiting to pace live navigations to www.mizuhobank.co.jp (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.mizuhobank.co.jp/
+  build: http://localhost:8791/prototypes/index-proposed.html
+
+■ header: 20 delta(s) — 20 paired of 20/20 texts, 3/3 icons
+  PAIR         "ログイン"  Δy -68px (10→-58)
+  PAIR         "メニュー"  Δy -68px (10→-58)
+  PAIR         "閉じる"  Δy -68px (39→-29)
+  PAIR         "宝くじ"  Δy -68px (77→9)
+  PAIR         "ログイン"  Δy -68px (77→9)
+  PAIR         "口座開設"  Δy -68px (128→60)
+  PAIR         "来店不要・スマホで完結"  Δy -68px (177→109)
+  PAIR         "支払う・つかう"  Δy -68px (225→157)
+  PAIR         "クレジットカード・デビット"  Δy -68px (252→184)
+  PAIR         "ローン"  Δy -68px (299→231)
+  PAIR         "住宅ローン・カードローン"  Δy -68px (326→258)
+  PAIR         "貯める・増やす"  Δy -68px (373→305)
+  PAIR         "預金・NISA・資産運用"  Δy -68px (400→332)
+  PAIR         "備える"  Δy -68px (447→379)
+  PAIR         "相続・保険"  Δy -68px (474→406)
+  PAIR         "学ぶ・考える"  Δy -68px (521→453)
+  PAIR         "生涯学習"  Δy -68px (548→480)
+  PAIR         "お客さまサポート"  Δy -68px (595→527)
+  PAIR         "困ったときは・よくあるご質問"  Δy -68px (622→554)
+  PAIR         "みずほ銀行について"  Δy -68px (656→588)
+
+■ footer: ✓ parity — 51 paired of 51/51 texts, 0/0 icons
+
+✗ 20 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

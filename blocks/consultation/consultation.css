@@ -1,0 +1,268 @@
+/* consultation — .consultation.consultation-style (help.css) */
+.consultation .consultation-panel {
+  background: var(--c-cream);
+  border-radius: 10px;
+  padding: 32px 15px;
+}
+
+.consultation .consultation-inner {
+  margin: 0 auto;
+  max-width: 966px;
+  position: relative;
+}
+
+.consultation .consultation-title {
+  align-items: center;
+  display: flex;
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.4;
+  position: relative;
+  width: calc(100% - 141px - 8px);
+  z-index: 2;
+}
+
+.consultation .consultation-image {
+  position: absolute;
+  right: 0;
+  text-align: center;
+  top: -4px;
+  width: 141px;
+  z-index: 1;
+}
+
+.consultation .consultation-image img {
+  width: 138px;
+}
+
+.consultation .consultation-container {
+  margin-top: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.consultation .consultation-subtitle {
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.consultation .consultation-box {
+  background: var(--c-white);
+  border-radius: 10px;
+  display: block;
+  margin-top: 15px;
+  padding: 24px 15px;
+}
+
+.consultation .consultation-box-title {
+  color: var(--c-text);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  padding-left: 40px;
+  position: relative;
+}
+
+.consultation .consultation-box-title picture,
+.consultation .consultation-box-title img {
+  left: 0;
+  position: absolute;
+  top: -3px;
+  width: 30px;
+}
+
+.consultation .consultation-box-title picture img {
+  position: static;
+  width: 100%;
+}
+
+.consultation .consultation-box-body {
+  margin-top: 8px;
+}
+
+.consultation .consultation-box-body p {
+  line-height: 1.6;
+}
+
+.consultation .consultation-box-body > * + * {
+  margin-top: 16px;
+}
+
+.consultation .consultation-box-body > * + .notes {
+  margin-top: 8px;
+}
+
+.consultation .consultation-box-body strong {
+  font-weight: 700;
+}
+
+.consultation .consultation-tel {
+  background: var(--c-cream);
+  border-radius: 10px;
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.consultation .consultation-tel a:any-link {
+  color: var(--c-royal-blue);
+  display: inline;
+  font-family: Arial, "游ゴシック体", yugothic, "游ゴシック", "Yu Gothic", sans-serif;
+  font-size: 3.2rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: underline;
+}
+
+.consultation .consultation-tel p + p {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.consultation .consultation-line-sp > p {
+  width: 165px;
+}
+
+.consultation .consultation-line-sp > * + * {
+  margin-top: 16px;
+}
+
+.consultation .consultation-line-sp img,
+.consultation .consultation-line-pc img {
+  display: block;
+  width: 100%;
+}
+
+.consultation .consultation-line-sp > * + .notes {
+  margin-top: 8px;
+}
+
+.consultation .consultation-line-pc {
+  display: none;
+}
+
+.consultation .consultation-line-flex {
+  display: flex;
+  justify-content: space-between;
+}
+
+.consultation .consultation-line-qr {
+  max-width: 127px;
+  width: 32%;
+}
+
+.consultation .consultation-line-info {
+  width: 64.05%;
+}
+
+.consultation .consultation-line-info > * + * {
+  margin-top: 16px;
+}
+
+.consultation .consultation-line-info p:has(> strong + em) {
+  align-items: center;
+  display: flex;
+}
+
+.consultation .consultation-line-info p > strong {
+  background: var(--c-alert-pink);
+  border-radius: 16px;
+  color: var(--c-link-blue);
+  font-size: 1.4rem;
+  line-height: 1.2;
+  padding: 7.5px 23.5px;
+}
+
+.consultation .consultation-line-info p > em {
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.6;
+  margin-left: 8px;
+}
+
+.consultation .consultation-line-pc > .notes {
+  margin-top: 8px;
+}
+
+.consultation .consultation-date {
+  line-height: 1.6;
+  margin-top: 8px;
+  text-align: right;
+}
+
+@media screen and (width >= 768px) {
+  .consultation .consultation-panel {
+    padding: 48px 42px;
+  }
+
+  .consultation .consultation-title {
+    font-size: 3rem;
+    min-height: 90px;
+    width: calc(100% - 256px - 32px);
+  }
+
+  .consultation .consultation-image {
+    right: 20px;
+    width: 256px;
+  }
+
+  .consultation .consultation-image img {
+    width: 216px;
+  }
+
+  .consultation .consultation-container {
+    margin-top: 40px;
+  }
+
+  .consultation .consultation-subtitle {
+    font-size: 2rem;
+  }
+
+  .consultation .consultation-box-wrap {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 24px;
+  }
+
+  .consultation .consultation-box {
+    margin-top: 0;
+    padding: 32px 32px 40px;
+    width: 48%;
+  }
+
+  .consultation .consultation-box-title {
+    font-size: 2.4rem;
+    padding-left: 50px;
+  }
+
+  .consultation .consultation-box-title picture,
+  .consultation .consultation-box-title img {
+    top: -8px;
+    width: 40px;
+  }
+
+  .consultation .consultation-tel {
+    padding: 24px;
+  }
+
+  .consultation .consultation-tel a:any-link {
+    color: var(--c-link-blue);
+    font-size: 4.4rem;
+    pointer-events: none;
+    text-decoration: none;
+  }
+
+  .consultation .consultation-tel p + p {
+    font-size: 1.4rem;
+  }
+
+  .consultation .consultation-line-sp {
+    display: none;
+  }
+
+  .consultation .consultation-line-pc {
+    display: block;
+  }
+}

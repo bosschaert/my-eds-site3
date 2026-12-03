@@ -1,0 +1,170 @@
+/* steps — .step-block / .step-block__content / .step__img--vertical (help.css) */
+main .section > :where(.steps-wrapper) {
+  margin-top: 32px;
+}
+
+.steps .steps-item {
+  background: var(--c-pale-blue);
+  border-radius: 10px;
+  margin-bottom: 48px;
+  padding: 32px 15px 40px;
+  position: relative;
+  width: 100%;
+}
+
+.steps .steps-item::before {
+  background: url("/icons/icon_arrow_bottom.svg") no-repeat;
+  background-size: contain;
+  bottom: -36px;
+  content: "";
+  display: block;
+  height: 24px;
+  left: 50%;
+  position: absolute;
+  transform: translateX(-50%);
+  width: 24px;
+}
+
+.steps .steps-item:last-child {
+  margin-bottom: 0;
+}
+
+.steps .steps-item:last-child::before {
+  display: none;
+}
+
+.steps .steps-head {
+  align-items: center;
+  display: flex;
+  gap: 15px;
+  justify-content: space-between;
+}
+
+.steps .steps-label p {
+  align-items: center;
+  background: #c0d2ff;
+  border-radius: 50%;
+  color: var(--c-text);
+  display: flex;
+  flex-direction: column;
+  font-size: 1.2rem;
+  font-weight: 700;
+  gap: 2px;
+  height: 64px;
+  justify-content: center;
+  line-height: 1.2;
+  width: 64px;
+}
+
+.steps .steps-label strong {
+  display: block;
+  font-family: Arial, "游ゴシック体", yugothic, "游ゴシック", "Yu Gothic", sans-serif;
+  font-size: 2.4rem;
+  line-height: 1;
+}
+
+.steps .steps-lead {
+  font-weight: 700;
+  width: calc(100% - 64px);
+}
+
+.steps .steps-info {
+  margin-top: 16px;
+}
+
+.steps .steps-image {
+  margin-left: auto;
+  margin-right: auto;
+  width: 150px;
+}
+
+.steps .steps-image p {
+  line-height: 1.6;
+  text-align: center;
+}
+
+.steps .steps-image img {
+  width: 100%;
+}
+
+@media screen and (width >= 768px) {
+  .steps .steps-item {
+    padding: 32px 40px 40px;
+  }
+
+  .steps .steps-head {
+    gap: 16px;
+  }
+
+  .steps.two-column .steps-inner {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 32px;
+  }
+
+  .steps.two-column .steps-item {
+    margin: 0 4.8% 0 0;
+    padding: 32px 32px 40px;
+    width: 45.2%;
+  }
+
+  .steps.two-column .steps-item:last-child {
+    margin-right: 0;
+  }
+
+  .steps.two-column .steps-item::before {
+    bottom: 50%;
+    left: auto;
+    right: -8%;
+    transform: rotate(-90deg) translateY(-50%);
+    transform-origin: right;
+  }
+}
+
+/* variant cards — dial4 step cards: full-width illustration (section__image-box) + bullet list */
+.steps.cards .steps-image {
+  width: auto;
+}
+
+.steps.cards .steps-image > * + * {
+  margin-top: 16px;
+}
+
+.steps.cards .steps-image :is(p:has(> picture, > img), picture) {
+  display: block;
+  overflow: hidden;
+  text-align: center;
+}
+
+.steps.cards .steps-image img {
+  max-width: 100%;
+  width: auto;
+}
+
+.steps.cards .steps-image li {
+  line-height: 1.6;
+  padding-left: 14px;
+  position: relative;
+}
+
+.steps.cards .steps-image li::before {
+  background: var(--c-royal-blue);
+  border-radius: 5px;
+  content: "";
+  display: block;
+  height: 6px;
+  left: 0;
+  position: absolute;
+  top: 10px;
+  width: 6px;
+}
+
+.steps.cards .steps-image li + li {
+  margin-top: 8px;
+}
+
+@media screen and (width <= 767.9px) {
+  .steps.cards .steps-image img {
+    width: 100%;
+  }
+}

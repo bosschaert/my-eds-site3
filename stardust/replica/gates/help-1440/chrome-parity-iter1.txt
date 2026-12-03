@@ -1,0 +1,10 @@
+[live-session] waiting to pace live navigations to www.mizuhobank.co.jp (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.mizuhobank.co.jp/help/
+  build: http://localhost:8791/prototypes/help-proposed.html
+
+■ header: ✓ parity — 79 paired of 79/79 texts, 2/2 icons
+
+■ footer: ✓ parity — 51 paired of 51/51 texts, 0/0 icons
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

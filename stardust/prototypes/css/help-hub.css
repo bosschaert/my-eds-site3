@@ -1,0 +1,111 @@
+/* help-hub.css — /help/ hub (listing archetype). Loaded after canon.css + help.css.
+   Adds the icon-headed category link cards (.product.product-list); values lifted from
+   common2024/css/common.css L3552/L10606–10910. */
+* + .product {
+  margin-top: 32px;
+}
+.product {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+.product-list {
+  list-style: none;
+  padding: 0;
+}
+.product__inner {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.product__inner:focus {
+  outline-offset: -2px;
+}
+.product-list .product__inner {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: row-reverse;
+  gap: 15px;
+  position: relative;
+  padding: 16px 35px 16px 15px;
+}
+.product-list .product__inner::after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  width: 12px;
+  height: 12px;
+  background: url(/current/assets/media/common2024/images/icon/icon_triangle.svg) no-repeat;
+  background-size: contain;
+  transform: translateY(-50%);
+}
+.product-list__item:nth-child(n+2) .product__inner::before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: calc(100% - 35px);
+  height: 1px;
+  background: #ccc;
+  transform: translateX(-50%);
+}
+.product__guide {
+  position: relative;
+  padding: 16px 15px 24px;
+  background: #fff;
+}
+.product-list .product__guide {
+  width: 100%;
+  padding: 0;
+}
+.product__guide > * + * {
+  margin-top: 8px;
+}
+.product__guide-title {
+  display: inline-block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #285ae1;
+  line-height: 1.2;
+}
+.product__guide-title + .section__text {
+  margin-top: 8px;
+}
+@media screen and (min-width: 768px) {
+  * + .product {
+    margin-top: 48px;
+  }
+  .product__inner {
+    display: flex;
+    justify-content: space-between;
+  }
+  .product-list .product__inner {
+    padding: 16px 36px 16px 24px;
+    gap: 16px;
+  }
+  .product-list__item:first-child .product__inner {
+    padding-top: 24px;
+  }
+  .product-list__item:last-child .product__inner {
+    padding-bottom: 24px;
+  }
+  .product-list__item:nth-child(n+2) .product__inner::before {
+    width: calc(100% - 48px);
+  }
+  .product__guide {
+    padding: 32px 24px;
+    width: calc(100% - 294px);
+  }
+  .product-list .product__guide {
+    width: 100%;
+    padding: 0;
+  }
+  .product__guide-title {
+    font-size: 2rem;
+  }
+}

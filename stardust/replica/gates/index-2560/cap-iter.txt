@@ -1,0 +1,13 @@
+cap-probe  base 1440 → probe 2560 (from stardust/current/DESIGN.json)
+live   https://www.mizuhobank.co.jp/
+  modules  3 sections: capped 1324 ×1, 1302 ×1 · full-bleed ×1
+  contentMaxWidth 1324px (module) · shellMaxWidth fluid · root body.js-top-loading > main.content
+build  http://localhost:8791/prototypes/index-proposed.html
+  modules  3 sections: capped 1324 ×1, 1302 ×1 · full-bleed ×1
+  contentMaxWidth 1324px (module) · shellMaxWidth fluid · root body > main.content
+rows
+  ✓ content cap: live 1324px = build 1324px (±20, shared module cap)
+  ✓ module 1/3: full-bleed on both
+  ✓ module 2/3: 1302px = 1302px
+  ✓ module 3/3: 1324px = 1324px
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/index-2560/cap-iter.json)

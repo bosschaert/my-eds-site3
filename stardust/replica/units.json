@@ -1,94 +1,218 @@
 {
-  "teaser-card": {
-    "origin": "a.c-teaser.is-layout-default",
-    "build": "a.c-teaser.is-layout-default, .teaser-wrapper > .teaser > .teaser-item > a.teaser-card",
-    "n": 4,
-    "required": true,
-    "pages": [
-      "en"
-    ],
-    "templates": [
-      "home"
-    ]
-  },
-  "fact-box": {
-    "origin": ".c-fact-box",
-    "build": ".c-fact-box, .fact-box .fact-box-card",
+  "home-account-cards": {
+    "origin": ".top-accountservice__content",
+    "build": ".top-accountservice__content",
     "n": 3,
     "required": true,
     "pages": [
-      "en"
+      "index"
     ],
     "templates": [
-      "home"
+      "landing"
     ]
   },
-  "footer-nav-column": {
-    "origin": ".o-footer-navigation__section",
-    "build": ".o-footer-navigation__section, footer .footer-nav-section",
-    "n": 4,
+  "home-service-cards": {
+    "origin": ".top-service-content",
+    "build": ".top-service-content",
+    "n": 3,
     "required": true,
     "pages": [
-      "en"
+      "index"
     ],
     "templates": [
-      "home"
+      "landing"
     ]
   },
-  "story-card": {
-    "origin": "a.c-cs-article-cluster__teaser",
-    "build": "a.c-cs-article-cluster__teaser, a.cs-article-cluster-teaser",
+  "home-shortcut-tiles": {
+    "origin": ".top-otherservice-list__item",
+    "build": ":is(.top-otherservice-list__item, .link-menus .top-otherservice__body li)",
+    "n": 8,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "home-academy-cards": {
+    "origin": ".top-academy-article-contents",
+    "build": ".top-academy-article-contents",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "home-news-rows": {
+    "origin": ".top-news__tab-body.is-show .top-news-topics__item",
+    "build": ".top-news__tab-body.is-show .top-news-topics__item",
     "n": 6,
     "required": true,
     "pages": [
-      "en-stories"
+      "index"
     ],
     "templates": [
-      "stories"
+      "landing"
     ]
   },
-  "content-teaser-card": {
-    "origin": ".row > .col-md-3 > .o-page__ce > a.c-teaser.is-layout-default",
-    "build": ".row > .col-md-3 > .o-page__ce > a.c-teaser.is-layout-default, .teaser.cols-4 > .teaser-item > a.teaser-card",
+  "home-important-rows": {
+    "origin": ".important-topics__item",
+    "build": ".important-topics__item",
     "n": 3,
     "required": true,
     "pages": [
-      "de-investoren-aktie",
-      "de-investoren-berichte-praesentationen",
-      "de-investoren-fremdkapital-rating",
-      "de-investoren-ir-kontakt",
-      "de-investoren-meldungen",
-      "de-investoren-service",
-      "de-investoren-veranstaltungen",
-      "de-karriere-arbeiten-bei-continental",
-      "de-presse-mediathek",
-      "de-presse-messen-events",
-      "de-presse-studien-publikationen",
-      "de-produkte-und-innovationen-contitech",
-      "de-unternehmen-corporate-governance",
-      "de-unternehmen-geschichte",
-      "en-career-working-at-continental",
-      "en-company-corporate-governance",
-      "en-company-history",
-      "en-investors-debt-and-rating",
-      "en-investors-events",
-      "en-investors-ir-contact",
-      "en-investors-ir-news",
-      "en-investors-reports-presentations",
-      "en-investors-services",
-      "en-investors-shares"
+      "index"
     ],
-    "templates": []
+    "templates": [
+      "landing"
+    ]
   },
-  "content-slider-slide": {
-    "origin": ".c-content-slider__slide",
-    "build": ".c-content-slider__slide, .content-slider-slide",
+  "home-social-groups": {
+    "origin": ".top-social-list__item",
+    "build": ".top-social-list__item",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "canon-footer-buttons": {
+    "origin": ".footer-menu__button-list-item",
+    "build": ".footer-menu__button-list-item",
     "n": 4,
     "required": true,
     "pages": [
-      "de-karriere-arbeiten-bei-continental",
-      "en-career-working-at-continental"
+      "index"
     ],
-    "templates": []
+    "templates": [
+      "landing"
+    ]
+  },
+  "help-accordion-items": {
+    "origin": ".section__accordion-head",
+    "build": ":is(.section__accordion-head, .accordion .accordion-head)",
+    "n": 9,
+    "required": true,
+    "pages": [
+      "help-direct"
+    ],
+    "templates": [
+      "static"
+    ]
+  },
+  "help-faq-links": {
+    "origin": ".faq__link .section__list-qa",
+    "build": ":is(.faq__link .section__list-qa, .faq-box .faq-box-content li)",
+    "n": 7,
+    "required": true,
+    "pages": [
+      "help-direct"
+    ],
+    "templates": [
+      "static"
+    ]
+  },
+  "help-contact-blocks": {
+    "origin": ".contact-block__box",
+    "build": ":is(.contact-block__box, .phone-panel .phone-panel-box)",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "help-direct"
+    ],
+    "templates": [
+      "static"
+    ]
+  },
+  "help-anchor-pills": {
+    "origin": ".section__list-flex .section__list-link",
+    "build": ":is(.section__list-flex .section__list-link, .anchor-links li)",
+    "n": 11,
+    "required": true,
+    "pages": [
+      "help-direct"
+    ],
+    "templates": [
+      "static"
+    ]
+  },
+  "dial4-step-cards": {
+    "origin": ".step-block__content",
+    "build": ":is(.step-block__content, .steps .steps-item)",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "help-dial4-html"
+    ],
+    "templates": [
+      "unique"
+    ]
+  },
+  "dial4-advisor-cards": {
+    "origin": ".customer__item",
+    "build": ":is(.customer__item, .advisor-cards .advisor-cards-item)",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "help-dial4-html"
+    ],
+    "templates": [
+      "unique"
+    ]
+  },
+  "dial4-faq-rows": {
+    "origin": ".section__accordion-qa > .section__accordion-head",
+    "build": ":is(.section__accordion-qa > .section__accordion-head, .accordion.qa .accordion-head)",
+    "n": 5,
+    "required": true,
+    "pages": [
+      "help-dial4-html"
+    ],
+    "templates": [
+      "unique"
+    ]
+  },
+  "dial4-flow-steps": {
+    "origin": ".section__accordion:not(.section__accordion-qa):not(.sp-only) > .section__accordion-head",
+    "build": ":is(.section__accordion:not(.section__accordion-qa):not(.sp-only) > .section__accordion-head, .accordion.open .accordion-head)",
+    "n": 5,
+    "required": true,
+    "pages": [
+      "help-dial4-html"
+    ],
+    "templates": [
+      "unique"
+    ]
+  },
+  "help-hub-category-cards": {
+    "origin": ".product-list > .product-list__item",
+    "build": ":is(.product-list > .product-list__item, .category-cards .category-cards-item)",
+    "n": 17,
+    "required": true,
+    "pages": [
+      "help"
+    ],
+    "templates": [
+      "listing"
+    ]
+  },
+  "help-hub-icon-headings": {
+    "origin": ".section__h2.section__heading-icon",
+    "build": ":is(.section__h2.section__heading-icon, .category-cards .category-cards-head h2)",
+    "n": 11,
+    "required": true,
+    "pages": [
+      "help"
+    ],
+    "templates": [
+      "listing"
+    ]
   }
 }

@@ -1,0 +1,337 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-06T11:19:57.990Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://static-website.david-bosschaert.workers.dev/page1",
+      "http://localhost:8791/page1-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://static-website.david-bosschaert.workers.dev/page1",
+    "http://localhost:8791/page1-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body",
+      "isBody": true,
+      "leaves": 14,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 800,
+        "via": "max-width",
+        "selector": "body > p",
+        "tier": 1,
+        "share": 0.07,
+        "section": 2,
+        "w1": 800,
+        "maxWidth": "800px"
+      },
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "body > figure.fields-gallery",
+        "tier": 1,
+        "share": 0,
+        "section": 3,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "body > figure.video-gallery",
+        "tier": 1,
+        "share": 0.14,
+        "section": 4,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 588,
+        "via": "fixed",
+        "selector": "body > figure.video-gallery > video",
+        "tier": 2,
+        "share": 0.07,
+        "section": 4,
+        "w1": 588,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 588,
+        "via": "fixed",
+        "selector": "body > figure.video-gallery > video",
+        "tier": 2,
+        "share": 0.07,
+        "section": 4,
+        "w1": 588,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 635,
+        "via": "other",
+        "selector": "div.tabs-section > div.tab-content.active > div.team-card > p",
+        "tier": 4,
+        "share": 0.07,
+        "section": 5,
+        "w1": 613,
+        "maxWidth": "800px"
+      },
+      {
+        "kind": "module",
+        "px": 607,
+        "via": "fixed",
+        "selector": "div.tabs-section > div.tab-content.active > div.team-card > p",
+        "tier": 4,
+        "share": 0.07,
+        "section": 5,
+        "w1": 607,
+        "maxWidth": "800px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > nav.site-header",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#heading",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "body > p",
+        "px": 800,
+        "capSelector": "body > p"
+      },
+      {
+        "index": 3,
+        "selector": "body > figure.fields-gallery",
+        "px": 1200,
+        "capSelector": "body > figure.fields-gallery"
+      },
+      {
+        "index": 4,
+        "selector": "body > figure.video-gallery",
+        "px": 1200,
+        "capSelector": "body > figure.video-gallery"
+      },
+      {
+        "index": 5,
+        "selector": "body > div.tabs-section",
+        "px": 635,
+        "capSelector": "div.tabs-section > div.tab-content.active > div.team-card > p"
+      },
+      {
+        "index": 6,
+        "selector": "body > footer.site-footer",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1200,
+    "contentFrom": "module",
+    "maxCap": 1200,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 18
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > main.page-main",
+      "isBody": false,
+      "leaves": 11,
+      "w2": 2496
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 800,
+        "via": "max-width",
+        "selector": "body > main.page-main > p",
+        "tier": 1,
+        "share": 0.09,
+        "section": 1,
+        "w1": 800,
+        "maxWidth": "800px"
+      },
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "body > main.page-main > figure.fields-gallery",
+        "tier": 1,
+        "share": 0,
+        "section": 2,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "body > main.page-main > figure.video-gallery",
+        "tier": 1,
+        "share": 0.18,
+        "section": 3,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 588,
+        "via": "fixed",
+        "selector": "body > main.page-main > figure.video-gallery > video",
+        "tier": 2,
+        "share": 0.09,
+        "section": 3,
+        "w1": 588,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 588,
+        "via": "fixed",
+        "selector": "body > main.page-main > figure.video-gallery > video",
+        "tier": 2,
+        "share": 0.09,
+        "section": 3,
+        "w1": 588,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 635,
+        "via": "other",
+        "selector": "div.tabs-section > div.tab-content.active > div.team-card > p",
+        "tier": 4,
+        "share": 0.09,
+        "section": 4,
+        "w1": 613,
+        "maxWidth": "800px"
+      },
+      {
+        "kind": "module",
+        "px": 607,
+        "via": "fixed",
+        "selector": "div.tabs-section > div.tab-content.active > div.team-card > p",
+        "tier": 4,
+        "share": 0.09,
+        "section": 4,
+        "w1": 607,
+        "maxWidth": "800px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#heading",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body > main.page-main > p",
+        "px": 800,
+        "capSelector": "body > main.page-main > p"
+      },
+      {
+        "index": 2,
+        "selector": "body > main.page-main > figure.fields-gallery",
+        "px": 1200,
+        "capSelector": "body > main.page-main > figure.fields-gallery"
+      },
+      {
+        "index": 3,
+        "selector": "body > main.page-main > figure.video-gallery",
+        "px": 1200,
+        "capSelector": "body > main.page-main > figure.video-gallery"
+      },
+      {
+        "index": 4,
+        "selector": "body > main.page-main > div.tabs-section",
+        "px": 635,
+        "capSelector": "div.tabs-section > div.tab-content.active > div.team-card > p"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1200,
+    "contentFrom": "module",
+    "maxCap": 1200,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 20
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1200px = build 1200px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 7 vs build 5 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/7",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/7",
+        "detail": "live full-bleed (#heading) → build 800px (body > main.page-main > p)",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 3/7",
+        "detail": "live 800px → build 1200px, Δ400px (body > main.page-main > figure.fields-gallery)",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 4/7",
+        "detail": "1200px = 1200px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 5/7",
+        "detail": "live 1200px → build 635px, Δ-565px (div.tabs-section > div.tab-content.active > div.team-card > p)",
+        "advisory": true
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/page1-2560/cap-iter.json"
+}

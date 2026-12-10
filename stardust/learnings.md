@@ -1,7 +1,6 @@
-# Learnings — continental.com replica run
+# Learnings
 
-- **Gate ingest is last-writer-wins per page.** `update-coverage.mjs --gate` keeps one `delivery.gate` per page, so re-ingesting an older `all-<w>/summary.json` after `--only` runs silently reverts fixed pages, and replaying runs/ blindly is worse. Merge first: latest row per slug per width by `_provenance.writtenAt`, then pass = both widths (`stardust/.work/rollout/probes/merge-gate-tables.mjs`). Upstream candidate: a `--gate` mode that takes several tables and merges.
-- **Replica vs the single-h1 rule.** verify.mjs (render check) and optimize.mjs (P1) both demand exactly one `<h1>`; a replica keeps the source's heading structure (16 pages had 0, 2, 3 or 4 h1s on the source). Both project copies now accept source parity from the capture sidecar — upstream candidate.
-- **Numeric entities break optimize's parity.** `&#x26;` in a `<title>` was not decoded, so a shared title the source also shares read as a design-pass finding.
-- **Chrome documents are where the 404s live.** Page bodies passed `localize-links --check`, but nav/footer docs authored root-relative to the whole source site carried 607 dead targets; the E2 GET sweep has to include the chrome documents, not only pages.
-- **Block coverage rows for page-specific modules** (cs-stage, cs-article-cluster) stayed `pending` after their pages went live; record `--block <id> --status deployed` when the cluster ships.
+- 2026-11-06 rollout E: `rollout/lib.mjs publicUrl()` appends `/` for any page migrated as `<slug>/index.html`, so a slash-less source URL (`/page1`, with `/page1/` 307 → `/page1`) failed verify with a 404 and would have failed done-check too. The project copy now uses `source.sourceUrl`; the fix belongs upstream.
+- 2026-11-06 rollout D: chrome docs (`/nav`, `/footer`) deployed without `Robots | noindex` appeared in the served sitemap (4 vs 2). After the row was added and the docs re-published, `/sitemap.xml` settled within ~20 s.
+- 2026-11-06 rollout D2: the dynamics-check closed set has no "click switches panel" type, so the tab flow is measured by a one-shot probe and recorded in `verifiedBy`. Replayed checks are dom-count only.
+- 2026-11-06 rollout: `test/seed-redirects.test.mjs` imports `stardust/deploy/scripts/eds-path.mjs` (plugin layout), so it fails from the project copy. This is a pre-existing issue.

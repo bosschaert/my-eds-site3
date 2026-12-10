@@ -1,0 +1,13 @@
+[live-session] waiting to pace live navigations to static-website.david-bosschaert.workers.dev (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+content-presence @ 1440px (chrome) — origin https://static-website.david-bosschaert.workers.dev/page1 (docH 1715, 18 items, HTTP 200) vs served https://main--80001950--aemcoder.aem.page/page1 (docH 1715, 16 items, HTTP 200)
+scope: whole page (one side has no <main> / --main root) (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 2/0 | 0/0 | 0/0 | 0/0 | MISSING LINK |
+| 1 | super page | 0/0 | 3/3 | 5/3 | 4/4 | - |
+  🔴 MISSING LINK: "home" → / in band "(top)" (origin y 48) not on the served page
+  🔴 MISSING LINK: "page 1" → /page1 in band "(top)" (origin y 48) not on the served page
+Content: MISSING 2 (headings 0, links 2) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 0 hidden 0 / moved 0 extra 0 / count deltas 0
+Findings: 2 (2 structural 🔴)
+Clipped (served side): 0 — origin side 0
+json → stardust/replica/gates/page1-1440/content-presence-pub1.json

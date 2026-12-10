@@ -1,18 +1,12 @@
-# Inconsistency register — continental.com
+# Inconsistency register — static-website.david-bosschaert.workers.dev replica
 
-The ONLY permitted design deltas of this replica. **Empty — pure replica.**
+Everything not listed here is frozen; any design delta found by the gate is a
+defect, not an improvement.
 
-| id | evidence | minimal change | status |
-|---|---|---|---|
-| — | — | — | — |
+## R-01 — Team tab strip overflows the page at phone widths
 
-## Measured divergences kept verbatim (not deltas)
-
-- **Content cap per template** (cap-probe, 2026-10-09, probe 2560): the page shell caps at
-  1920 px on every archetype; a 1460 px content container (`.o-container__content.container`)
-  caps the whole content root on legal, listing and country-selector pages, while home,
-  locale-home, hub, content, form and stories pages cap per module. Each template keeps its own
-  measured model — no unification.
-- **Audit tensions** in `stardust/current/brand-review.html` (unused Bootstrap `--primary`,
-  empty alt text on 80 % of images, generic "Find out more" labels) are improvement candidates,
-  not register entries: no audit was requested, so none ships.
+- **Evidence:** measure.mjs @360 on the live pages: root scrollWidth 401 > viewport 360 (+41px) on `/` and `/page1`; `.tab-buttons button:nth-child(3)` ("Team Gamma") at x 266, w 135 → right edge 401 (stardust/replica/gates/page1-360/overflow-iter1.txt shows the identical build mirror).
+- **Finding:** a defect, not a taste call — the three fixed-padding tab buttons (`padding: 1em 2em`) are wider than the 296px content box at 360, so the whole document scrolls sideways and the third tab sits off-screen. The gate's horizontal-overflow assert forbids mirroring it.
+- **Minimal change:** `.tab-buttons { overflow-x: auto; }` — the strip scrolls inside itself; button sizes, padding, colours and positions in the visible viewport are unchanged; no effect at widths where the buttons fit.
+- **Status:** applied
+- **Where:** team tabs (both page types), widths below ~440px.

@@ -1,0 +1,16 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://static-website.david-bosschaert.workers.dev/page1
+  modules  7 sections: capped 1200 ×2, 800 ×1, 635 ×1 · full-bleed ×3
+  contentMaxWidth 1200px (module) · shellMaxWidth fluid · root body
+build  http://localhost:8791/page1-proposed.html
+  modules  5 sections: capped 1200 ×2, 800 ×1, 635 ×1 · full-bleed ×1
+  contentMaxWidth 1200px (module) · shellMaxWidth fluid · root body > main.page-main
+rows
+  ✓ content cap: live 1200px = build 1200px (±20, shared module cap)
+  ⚠ sections: live 7 vs build 5 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ✓ module 1/7: full-bleed on both
+  ⚠ module 2/7: live full-bleed (#heading) → build 800px (body > main.page-main > p)
+  ⚠ module 3/7: live 800px → build 1200px, Δ400px (body > main.page-main > figure.fields-gallery)
+  ✓ module 4/7: 1200px = 1200px
+  ⚠ module 5/7: live 1200px → build 635px, Δ-565px (div.tabs-section > div.tab-content.active > div.team-card > p)
+cap-probe: PASS at 2560 — 0 of 7 rows failed (evidence stardust/replica/gates/page1-2560/cap-iter.json)

@@ -1,0 +1,65 @@
+/* Home archetype — media rows and callout, lifted from source styles.css */
+.media-table {
+  display: table;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 1.5rem auto;
+  border-collapse: separate;
+  border-spacing: 1.5rem;
+}
+
+.media-row { display: table-row; }
+
+.media-card {
+  display: table-cell;
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  vertical-align: top;
+  border: 2px solid transparent;
+}
+
+.media-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 150, 136, 0.2);
+  border-color: var(--color-cyan);
+}
+
+.media-card img,
+.media-card iframe {
+  display: block;
+  border-radius: 8px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+}
+
+.callout {
+  background: linear-gradient(135deg, #fff 0%, #fce4ec 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(233, 30, 99, 0.1);
+  max-width: var(--max-width);
+  margin: 2rem auto;
+  font-size: 1.05rem;
+  color: #444;
+  line-height: 1.8;
+  border-left: 4px solid #ec407a;
+}
+
+@media (max-width: 768px) {
+  .media-table { border-spacing: 0; }
+
+  .media-row {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .media-card {
+    display: block;
+    margin-bottom: 1rem;
+  }
+}

@@ -1,0 +1,227 @@
+[live-session] waiting to pace live navigations to static-website.david-bosschaert.workers.dev (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/index-1440/vdiff-pub1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": true,
+  "mainHeight": 0,
+  "textLen": 0,
+  "images": [
+   {
+    "src": "600",
+    "natural": "800x600",
+    "rendered": "768x432",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "600",
+    "natural": "800x600",
+    "rendered": "528x297",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "600",
+    "natural": "800x600",
+    "rendered": "528x297",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "45.jpg",
+    "natural": "128x128",
+    "rendered": "120x120",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "57.jpg",
+    "natural": "128x128",
+    "rendered": "120x120",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "37.jpg",
+    "natural": "128x128",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "43.jpg",
+    "natural": "128x128",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "59.jpg",
+    "natural": "128x128",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "25.jpg",
+    "natural": "128x128",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Super page",
+    "color": "rgb(106, 27, 154)",
+    "fontSize": "48px",
+    "family": "Playfair Display",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Here is a subheading",
+    "color": "rgb(0, 137, 123)",
+    "fontSize": "32px",
+    "family": "Playfair Display",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": []
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1836,
+  "textLen": 778,
+  "images": [
+   {
+    "src": "media_1e47b0c35aa5524eac6a0581c6bea12628efd731a.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "800x600",
+    "rendered": "768x432",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1bd9d7a80500c7bf24260dad75208cded173f9e92.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "800x600",
+    "rendered": "528x297",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_18a51891b6a172e4f4a9c08493d0a72306901ab9d.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "800x600",
+    "rendered": "528x297",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1f1ae594c4a8242d6ef0b0399aa3e2da3cce12e58.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "128x128",
+    "rendered": "120x120",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_13ae5ce64fb1f17afb3d0661f2c63f59b238674ce.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "128x128",
+    "rendered": "120x120",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_132c2a2a8484ed10bfe4aa0c78fc3fae424c12a49.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_10e61530777c2d9054a60977efb309cb784068a5c.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1a97975165d7cdfc1e8d0097193d47380fe02feee.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1185d628cfbbb29837623c43b4b084b01421fb96f.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Super page",
+    "color": "rgb(106, 27, 154)",
+    "fontSize": "48px",
+    "family": "Playfair Display",
+    "fontLoaded": false
+   },
+   {
+    "tag": "h2",
+    "text": "Here is a subheading",
+    "color": "rgb(0, 137, 123)",
+    "fontSize": "32px",
+    "family": "Playfair Display",
+    "fontLoaded": false
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "callout",
+    "width": 1200,
+    "left": 120
+   },
+   {
+    "sel": "tab-buttons",
+    "width": 1344,
+    "left": 48
+   },
+   {
+    "sel": "tab-content",
+    "width": 1344,
+    "left": 48
+   }
+  ]
+ }
+}

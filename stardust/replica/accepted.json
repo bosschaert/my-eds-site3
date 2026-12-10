@@ -1,0 +1,11 @@
+{
+  "accepted": [
+    {
+      "probe": "chrome-parity",
+      "kind": "EXTRA",
+      "root": "footer",
+      "text": "Super Page. All rights reserved.",
+      "reason": "Granularity only: the source footer text is a bare text node in footer.site-footer; DA authors it as a <p> (reset to the band's type in footer.css). Same text, same box — verified by crop-compare."
+    }
+  ]
+}

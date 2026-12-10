@@ -1,0 +1,12 @@
+[live-session] waiting to pace live navigations to main--80001950--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 243 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://static-website.david-bosschaert.workers.dev/ (live side from cache stardust/replica/gates/index-360/chrome-live.json, probed 2026-11-06T11:14:17.052Z — delete the file to re-probe)
+  build: https://main--80001950--aemcoder.aem.page/
+
+■ header: 1 delta(s)
+  REGION       live: no element matches "header" — pass --region header=<liveSel>|<buildSel>
+
+■ footer: ✓ parity — 0 paired of 0/1 texts, 0/0 icons
+  🟢 EXTRA        "© 2026 Super Page. All rights reserved."  build <p> "© 2026 Super Page. All rights reserved." has no live source  — accepted: Granularity only: the source footer text is a bare text node in footer.site-footer; DA authors it as a <p> (reset to the band's type in footer.css). Same text, same box — verified by crop-compare.
+
+✗ 1 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

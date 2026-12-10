@@ -1,0 +1,101 @@
+/* Team tabs — the source `.tabs-section` (styles.css), lifted verbatim; R-01 applied */
+.team-tabs {
+  margin: 2em 0;
+  padding: 1em;
+  border-radius: 12px;
+  background: #f8f8f8;
+}
+
+.team-tabs .tab-buttons {
+  display: flex;
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 1em;
+  overflow-x: auto; /* R-01: no page-level overflow at phone widths */
+}
+
+/* the source tabs are <button>s in the UA button font (Arial, line-height normal) */
+.team-tabs .tab-button {
+  font-family: arial, sans-serif;
+  line-height: normal;
+  text-align: center;
+  background: none;
+  border: none;
+  padding: 1em 2em;
+  cursor: pointer;
+  font-size: 1.1em;
+  font-weight: bold;
+  color: #666;
+  transition: color 0.2s;
+  outline: none;
+  user-select: none;
+}
+
+.team-tabs .tab-button p {
+  max-width: none;
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  color: inherit;
+  text-align: inherit;
+}
+
+.team-tabs .tab-button.active {
+  color: var(--color-tab-active);
+  border-bottom: 3px solid var(--color-tab-active);
+  background: #fff;
+}
+
+.team-tabs .tab-content {
+  display: none;
+  animation: team-tabs-fade-in 0.4s;
+}
+
+.team-tabs .tab-content.active {
+  display: flex;
+  justify-content: space-between;
+  gap: 2em;
+}
+
+@keyframes team-tabs-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.team-tabs .team-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 7%);
+  width: 48%;
+  padding: 1em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s;
+}
+
+.team-tabs .team-card picture {
+  display: contents;
+}
+
+.team-tabs .team-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1em;
+}
+
+.team-tabs .team-card h4 {
+  margin: 0.2em 0;
+}
+
+@media (width <= 900px) {
+  .team-tabs .tab-content.active {
+    flex-direction: column;
+    gap: 1.2em;
+  }
+
+  .team-tabs .team-card {
+    width: 100%;
+  }
+}

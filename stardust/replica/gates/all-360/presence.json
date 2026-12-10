@@ -1,0 +1,10 @@
+{
+  "index": {
+    "variable": ["nav.site-header=header nav.site-header"],
+    "reason": "Chrome asymmetry, not session state: the source nav.site-header sits in <body> with no <header> landmark, so content-presence scores its two links as content while the EDS nav (inside <header>) is left to the chrome gate. The nav is judged by chrome-parity (--region header=nav.site-header|header nav.site-header: 2/2 texts paired) and crop-compare (header band 0.00%)."
+  },
+  "page1": {
+    "variable": ["nav.site-header=header nav.site-header"],
+    "reason": "Chrome asymmetry, not session state: the source nav.site-header sits in <body> with no <header> landmark, so content-presence scores its two links as content while the EDS nav (inside <header>) is left to the chrome gate. The nav is judged by chrome-parity (--region header=nav.site-header|header nav.site-header: 2/2 texts paired) and crop-compare (header band 0.00%)."
+  }
+}

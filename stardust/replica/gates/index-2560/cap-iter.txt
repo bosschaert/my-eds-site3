@@ -1,0 +1,18 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://static-website.david-bosschaert.workers.dev/
+  modules  9 sections: capped 1200 ×3, 800 ×1, 635 ×1, 285 ×1 · full-bleed ×3
+  contentMaxWidth 1200px (module) · shellMaxWidth fluid · root body
+build  http://localhost:8791/index-proposed.html
+  modules  7 sections: capped 1200 ×3, 800 ×1, 635 ×1, 285 ×1 · full-bleed ×1
+  contentMaxWidth 1200px (module) · shellMaxWidth fluid · root body > main.page-main
+rows
+  ✓ content cap: live 1200px = build 1200px (±20, shared module cap)
+  ⚠ sections: live 9 vs build 7 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ✓ module 1/9: full-bleed on both
+  ⚠ module 2/9: live full-bleed (#heading) → build 800px (body > main.page-main > p)
+  ⚠ module 3/9: live 800px → build 1200px, Δ400px (body > main.page-main > div.media-table)
+  ⚠ module 4/9: live 1200px → build 285px, Δ-915px (body > main.page-main > h2)
+  ⚠ module 5/9: live 285px → build 1200px, Δ915px (body > main.page-main > div.media-table)
+  ✓ module 6/9: 1200px = 1200px
+  ⚠ module 7/9: live 1200px → build 635px, Δ-565px (div.tabs-section > div.tab-content.active > div.team-card > p)
+cap-probe: PASS at 2560 — 0 of 9 rows failed (evidence stardust/replica/gates/index-2560/cap-iter.json)

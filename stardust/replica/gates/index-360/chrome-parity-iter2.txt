@@ -1,0 +1,10 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://static-website.david-bosschaert.workers.dev/ (live side from cache stardust/replica/gates/index-360/chrome-live.json, probed 2026-11-06T11:14:17.052Z — delete the file to re-probe)
+  build: http://localhost:8791/index-proposed.html
+
+■ header: 1 delta(s)
+  REGION       live: no element matches "header" — pass --region header=<liveSel>|<buildSel>
+
+■ footer: ✓ parity — 0 paired of 0/0 texts, 0/0 icons
+
+✗ 1 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

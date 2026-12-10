@@ -1,50 +1,28 @@
-# EDS conversion log — continental.com
+# EDS conversion log — static-website.david-bosschaert.workers.dev → aemcoder/80001950
 
-## Publish decision (2026-10-09)
+## Publish decision (2026-11-06T11:24:22Z)
+Decision: **publish** (made by the run owner up front, hands-off). Every delivered page, the redirects sheet and the chrome documents (nav, footer) go live on the aem.live origin — deploy-batch.mjs without --no-publish / POST https://admin.hlx.page/live/aemcoder/80001950/main/<path>.
 
-Decision: **publish**. Every delivered page, the redirects sheet and the chrome documents (nav, footer and their locale variants) go live on the aem.live origin (deploy-batch.mjs without --no-publish, or POST https://admin.hlx.page/live/…). Decided by the run brief; not re-asked.
+## Target
+- DA org `aemcoder`, site `80001950`, branch `main`; preview https://main--80001950--aemcoder.aem.page/, live https://main--80001950--aemcoder.aem.live/
+- Archetypes: `/` (index, landing), `/page1` (page1, static). No siblings.
 
-## C0 foundation (2026-10-09)
+## C0 foundation — delivered (2026-11-06)
+- `styles/styles.css` rewritten from the gated canon (tokens, gradient body canvas, 2rem/1rem padding, h1/h2/p source values; boilerplate heading/link/img/section rules dropped; `main > .section` + its wrappers neutralised to margin/padding 0, no max-width; `main .section:empty` hidden). Boilerplate `button { font: inherit }` dropped on purpose — the source tab buttons render in the UA button font (Arial 17.6px).
+- `styles/fonts.css` emptied (no web fonts on the source). Favicon: boilerplate kept. `scripts/` untouched (martech hooks intact).
+- header block: template-slotted `nav.site-header`; the authored `/nav` list moved in, ul/li/section wrappers `display: contents` so each link is a flex item. footer block: `div.site-footer` band; authored `/footer` paragraph moved in, p reset to the band's type.
+- `/nav`, `/footer` DA documents PUT → preview → live (deploy-batch, 2/2 ok).
+- `stardust/runtime-contract.json` written (vanilla-eds, formatted-only buttonization).
+- Lint: `stardust/` added to `.eslintignore` — `lint:fix` otherwise rewrites the captured source evidence (`stardust/current/assets/source/script.js`); `content/` added to `.hlxignore`. `npm run lint` clean.
+- No `extensions.breakpoints.target` in DESIGN.json → no `lint:breakpoints` wiring.
 
-- Chrome decode tier: **template-slotted** (header, footer, social band). Authored nav/footer nodes are
-  moved into the canon chrome template; the off-canvas tree and the dropdown title (when no alt h3) are
-  presentational clones (EW4, stripInstrumentation). Exempt (`@ew-exempt`): search placeholder /
-  aria-labels read from authored link text.
-- EW7 deviation recorded by chrome-parity: live `<button>` nav triggers / language button are `<a role=button>`
-  (no `<button>` may host authored text); footer column labels / copyright are `<p>` (live `<div>`).
-- Chrome documents: 10 locale pairs (/en, /de, /cs-cz, /sk-sk, /pt-pt, /en-pt, /es-mx, /fr-fr, /ro-ro,
-  /en-us) generated verbatim from each locale's capture (stardust/.work/foundation/gen-chrome.cjs), Robots noindex.
-- Shell: /en/general/legal-notice as default content only (legal archetype unit replaces it).
-- Lint: clean (eslint airbnb-base, stylelint standard; per-file `no-descending-specificity` disable keeps the
-  source cascade order); `lint:breakpoints` wired (no target set in DESIGN.json → skipped).
-
-## C-archetype legal — en-general-legal-notice (2026-10-09)
-
-- Blocks: `hero-teaser` (variant small) — template-slotted (art-directed renditions moved into
-  range slots); `text-media` — template-slotted (header / gallery / richtext slots). Encoder core
-  `stardust/rollout/encoders/encode.mjs` + modules hero-teaser, text-media; notes in
-  `stardust/rollout/encoders/legal.md`.
-- Text-only c-media CEs are authored as default content (David's model; foundation default-content
-  rhythm equals o-page__ce stacking). The legal archetype therefore has 1 block (hero-teaser);
-  text-media is exercised by image CEs on sibling templates (render-harness --ew: 7/7 editable).
-- davids-model-lint 🟡 D1 on hero-teaser (3 image-only rows): justified — art-directed renditions
-  (1920×327 / tablet / 800×454) differ in aspect ratio, one image cannot reproduce the hero height.
-- qa-gate cap row (DESIGN.json containerMaxWidth 1920 vs content cap 1460 at 2560) fails on the
-  default-content wrapper the foundation owns; prototype carries the same 1460 cap — not a block defect.
-
-## C-archetype home — en (2026-10-09)
-
-- Blocks: NEW `video-player` (template-slotted: poster / play / caption / text-column slots; D3
-  AdmiralCloud embed on click, poster fallback when the vendor refuses the host), NEW
-  `section-background` (template-slotted: o-container__bg-image layer). Shared, additive only:
-  text-media variant `header-row`; teaser `wide-narrow.with-embed` 512px frame; fact-box guarded
-  equalise re-run (boxes with foot text). Encoder modules + notes: stardust/rollout/encoders/home.md.
-- Section schema: stardust/eds-schema/en.json from an annotated copy (one data-section per block,
-  stardust/.work/archetype-home/annotate.cjs). qa-gate PASS 39/0/0; block-roundtrip --ew
-  video-player 4/4 editable, section-background 0/0. Whole page: pre-existing EW findings in the
-  shared hero-stage-slider (7 dead: textLine moves childNodes) and fact-box (6 dead), teaser
-  URL-display embed link (by design), text-media role swap on the light h1 — not touched (shared).
-- davids-model-lint 🟡 D1 section-background (image-only layer, decorative), D1 text-media eyebrow
-  header (bespoke c-media__meta styling), D3 teaser with-embed (embed row is one cell by design).
-- Published gate: 1440 2.42 % Δh 2 PASS; 360 16.09 % Δh 0 → override (headed-both 4.08 % Δh 2;
-  hero autoplay tick). Crop 1440 header 1.27 % / footer 0.92 %.
+## C-archetype landing (`/` → DA `/index`) and static (`/page1`) — delivered + gated (2026-11-06)
+- Decode tiers: `media-row` template-slotted (row → `display:table-row`, cell → `display:table-cell` card; source auto-layout table reproduced exactly). `callout` template-slotted, CSS-only (🟡 D1 "default-content candidate" kept as a block: it is the source's bespoke gradient panel with its own type, a distinct component). `team-tabs` reconstructive (row = one tab: cell 1 label, cells 2..n team cards; cells MOVED into `.tab-buttons` + `.tab-content` panels; pictures lifted out of their `<p>`). `gallery` template-slotted (cells are grid items; used twice on /page1 — photos and videos).
+- D1 embed rule: the YouTube URL is authored as a plain-link paragraph right above the first `media-row`; the block absorbs it as its first card and decorates it into the source iframe (same src/attributes; link label → iframe title, `@ew-exempt`).
+- Tabs: EW7 forbids `<button>` hosting authored text → each tab is a `div[role=button][tabindex=0]` (source buttons carry no tab roles) styled in the UA button font the source renders (Arial, line-height normal, 1.1em bold); click + Enter/Space activate. R-01 `overflow-x: auto` on `.tab-buttons` kept.
+- Video: `vids/rec_1.mp4`, `vids/rec-2.mp4` committed at the code-repo root (served from the code origin, never content.da.live). Cell = label paragraph (source aria-label "Recording N") + the verbatim fallback "Your browser does not support embedded video. Download recording N." — all moved inside `<video controls playsinline preload="metadata" width="362" height="308">` (`@ew-exempt`).
+- Media mapping (DA media scope `replica`, ledger `stardust/deploy/media-ledger.json`): picsum 152/155/164 @800×600 → `picsum-<id>.jpg`; randomuser men/45, women/57, men/37, women/43, men/59, women/25 → `portrait-<g>-<n>.jpg`; `/images/fields_a.jpg`, `/images/fields-b.jpg` → same names. Local copies in `stardust/current/assets/media/replica/`.
+- Chain: localize-links (0 to rewrite, --check pass) → davids-model-lint PASS (0 🔴, 2 🟡) → sanitise → block-roundtrip --ew whole page exit 0 (index EW 10/10, page1 13/13, dead 0, duplicated 0) → delivery-lint clean → media-reconcile all hosted → deploy-batch PUT→preview→live 2/2. `.plain.html`: 1 h1, 0 about:error, img/alt 9/9 and 8/8, no /img/. ai-readability code 100% both. Live probe: tabs toggle, iframe src identical, both videos readyState 4, 0 pageerror. section-schema found 0 `<section>`s in the prototypes (main-flow layout) — schema files empty.
+- Published-origin gate (gate-all, build = main--80001950--aemcoder.aem.page): `/` 1440 0.01% Δh 0, 360 0.14% Δh 0; `/page1` 1440 0.02% Δh 0, 360 0.19% Δh 0; clipped 0, MISSING/HIDDEN 0, no overflow at 360. gate.sh pub1: 0.27%/0.14% (index), 0.02%/0.19% (page1). crop-compare header/footer 0.00%/0.00% on all four. chrome-parity with `--region header=nav.site-header|header nav.site-header --region footer=footer.site-footer|footer .site-footer`: quiet at both widths on both pages (footer `<p>` granularity accepted in `stardust/replica/accepted.json`). Fix rounds: 1 (tab role → button so content-presence pairs the source buttons).
+- Gate harness notes: gate-all selects `state.json` pages with status `deployed` + `liveUrl`; state.json is coordinator-owned, so the gate ran with `--state stardust/.work/deploy/state-gate.json` (a derived copy with those two fields). `--eds-host` needs the scheme (`https://…`) — the script swaps the whole origin. `gates/all-<w>/presence.json` marks the source's landmark-less `nav.site-header` as a counts-only region (it would otherwise be scored as two MISSING content links while the EDS nav sits in `<header>`); the nav is judged by chrome-parity + crop-compare.
+- Residuals: header nav carries `aria-label="Main"` (build-only attribute, advisory in content-diff); `.eslintignore` gains `stardust/`.

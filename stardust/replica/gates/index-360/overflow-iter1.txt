@@ -1,0 +1,9 @@
+measure: http://localhost:8791/index-proposed.html @360: horizontal overflow +41px (scrollWidth 401 > viewport 360)
+measure  http://localhost:8791/index-proposed.html
+  widths 360 · 1 selector(s) · 1 props · first match
+
+@ 360px
+  root  scrollWidth   401  viewport 360  scrollHeight   2784  ◄◄ OVERFLOW +41px
+  html
+       x     0  y      0  w   360  h  2784  vis  "Home Page 1 Super page Tralalala ladida…"
+      display: block

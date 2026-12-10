@@ -1,0 +1,10 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://static-website.david-bosschaert.workers.dev/page1
+  build: https://main--80001950--aemcoder.aem.page/page1
+
+■ header: ✓ parity — 2 paired of 2/2 texts, 0/0 icons
+
+■ footer: ✓ parity — 0 paired of 0/1 texts, 0/0 icons
+  🟢 EXTRA        "© 2026 Super Page. All rights reserved."  build <p> "© 2026 Super Page. All rights reserved." has no live source  — accepted: Granularity only: the source footer text is a bare text node in footer.site-footer; DA authors it as a <p> (reset to the band's type in footer.css). Same text, same box — verified by crop-compare.
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

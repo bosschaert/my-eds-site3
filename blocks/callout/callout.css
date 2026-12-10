@@ -1,0 +1,23 @@
+/* Callout — the source's gradient content block with the pink left rule */
+.callout {
+  background: linear-gradient(135deg, #fff 0%, #fce4ec 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgb(233 30 99 / 10%);
+  max-width: var(--max-width);
+  margin: 2rem auto;
+  font-size: 1.05rem;
+  color: #444;
+  line-height: 1.8;
+  border-left: 4px solid #ec407a;
+}
+
+/* the source text is a bare text node: authored paragraphs take the panel's type */
+.callout p {
+  max-width: none;
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  color: inherit;
+  text-align: inherit;
+}
